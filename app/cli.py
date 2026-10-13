@@ -40,7 +40,7 @@ from app.collectors import (
     write_report as write_m7_report,
 )
 from app.models.database import Database
-from app.models import PostgresReadStore
+from app.models import PostgresReadStore, SQLiteReadStore
 from app.m10 import build_manifest, compare_reports, run_quality, write_markdown_report
 from app.knowledge import (
     audit_identity_catalog,
@@ -419,7 +419,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         )
         return 0
     database = Database(arguments.database)
-    database.initialize()
+    if arguments.command in {"m10-manifest", "m10-evaluate", "m10-shadow"}:
+        database = SQLiteReadStore(database)
+    else:
+        database.initialize()
     exit_code = 0
 
     if arguments.command == "discover":

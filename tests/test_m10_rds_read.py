@@ -9,7 +9,7 @@ from unittest import mock
 
 from app.api.main import build_read_store
 from app.cloud.validation import _chunk_retrieval_metadata
-from app.cli import build_parser
+from app.cli import build_parser, main
 from app.m10 import compare_reports, manifest_acceptance, quality_gates
 from app.models import Database, PostgresReadStore, SQLiteReadStore
 from app.models.read_store import _decode_chunked_metadata
@@ -46,6 +46,31 @@ class BackendSelectionTests(unittest.TestCase):
             self.assertEqual(facade.statistics()["counts"], database.statistics()["counts"])
             self.assertEqual(facade.entity_catalog(), database.entity_catalog())
             self.assertFalse(facade.mutable)
+            with self.assertRaises(AttributeError):
+                facade.rebuild_fts()
+            with self.assertRaises(AttributeError):
+                facade.connect()
+            with self.assertRaises(PermissionError):
+                facade.relation_audit(update=True)
+
+    def test_read_facade_does_not_create_a_missing_database(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "absent" / "evidence.sqlite3"
+            store = SQLiteReadStore(Database(path))
+            self.assertFalse(store.readiness()["ready"])
+            self.assertFalse(path.parent.exists())
+
+    def test_postgres_manifest_never_initializes_sqlite(self) -> None:
+        manifest = {"accepted_m7_snapshot": {"passed": True}}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "absent.sqlite3"
+            with mock.patch("app.cli.PostgresReadStore"), \
+                    mock.patch("app.cli.CloudDatabaseConfig.from_environment"), \
+                    mock.patch("app.cli.build_manifest", return_value=manifest), \
+                    mock.patch.object(Database, "initialize", side_effect=AssertionError("SQLite DDL")), \
+                    mock.patch("builtins.print"):
+                self.assertEqual(main(["--database", str(path), "m10-manifest", "--backend", "postgres"]), 0)
+            self.assertFalse(path.exists())
 
 
 class PoolContractTests(unittest.TestCase):

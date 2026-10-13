@@ -5,8 +5,11 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
+import sqlite3
 from contextlib import contextmanager
 from typing import Any, Dict, Iterator, List, Mapping, Optional, Protocol, Sequence
+
+from app.models.database import Database
 
 
 class ReadStore(Protocol):
@@ -754,6 +757,25 @@ class PostgresReadStore:
         return [dict(row) for row in rows]
 
 
+class _ReadOnlySQLiteDatabase(Database):
+    mutable = False
+
+    @contextmanager
+    def connect(self) -> Iterator[sqlite3.Connection]:
+        connection = sqlite3.connect(self.path.resolve().as_uri() + "?mode=ro", uri=True)
+        connection.row_factory = sqlite3.Row
+        connection.execute("PRAGMA query_only = ON")
+        try:
+            yield connection
+        finally:
+            connection.close()
+
+    def initialize(self) -> None:
+        # Schema creation, migration and FTS repair belong to the write path.
+        with self.connect() as connection:
+            connection.execute("SELECT version FROM hksr_sqlite_migrations LIMIT 1")
+
+
 class SQLiteReadStore:
     """Behavior-preserving read facade over the mutable SQLite database."""
 
@@ -761,14 +783,25 @@ class SQLiteReadStore:
     mutable = False
 
     def __init__(self, database: Any) -> None:
-        self._database = database
+        self._database = _ReadOnlySQLiteDatabase(database.path)
 
     def __getattr__(self, name: str) -> Any:
+        if name.startswith("_") or name not in ReadStore.__dict__:
+            raise AttributeError(name)
         return getattr(self._database, name)
 
     def initialize(self) -> None:
         self._database.initialize()
 
     def readiness(self) -> Dict[str, Any]:
-        readiness = self._database.readiness()
-        return {**readiness, "mutable": self.mutable}
+        try:
+            self.initialize()
+            return {"backend": self.backend_name, "ready": True, "mutable": False}
+        except sqlite3.Error:
+            return {"backend": self.backend_name, "ready": False, "mutable": False,
+                    "error": "database_unavailable"}
+
+    def relation_audit(self, *, update: bool = False) -> Dict[str, Any]:
+        if update:
+            raise PermissionError("Read-only relation audit cannot update stale flags")
+        return self._database.relation_audit(update=False)

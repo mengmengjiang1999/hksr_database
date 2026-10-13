@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 from app.collectors import fetch_sources, parse_sources
 from app.cloud import CloudDatabaseConfig
 from app.knowledge import audit_relations, build_relations, identity_catalog, list_relations
-from app.models import Database, PostgresReadStore, ReadStore, ReadStoreUnavailable
+from app.models import Database, PostgresReadStore, ReadStore, ReadStoreUnavailable, SQLiteReadStore
 from app.qa import GenerationService, answer_question, answer_question_legacy, resolve_query_entities
 from app.retrieval import build_retrieval_index, hybrid_search, source_context
 
@@ -103,8 +103,10 @@ def create_app(
     entity_qa_enabled: Optional[bool] = None,
     read_store: Optional[ReadStore] = None,
 ) -> FastAPI:
-    database = read_store or build_read_store(Path(database_path))
-    database.initialize()
+    configured_store = read_store or build_read_store(Path(database_path))
+    configured_store.initialize()
+    database = (SQLiteReadStore(configured_store)
+                if isinstance(configured_store, Database) else configured_store)
     app = FastAPI(
         title="崩坏：星穹铁道剧情与设定知识库",
         version="0.1.0",
@@ -253,19 +255,19 @@ def create_app(
     def admin_sync(request: SyncRequest) -> Dict[str, Any]:
         stages: Dict[str, Any] = {}
         try:
-            if not getattr(database, "mutable", False):
+            if not getattr(configured_store, "mutable", False):
                 raise PermissionError("Administrative sync is disabled for the read-only backend")
             if request.fetch:
                 stages["fetch"] = fetch_sources(
-                    database, app.state.raw_root, force=request.force_fetch,
+                    configured_store, app.state.raw_root, force=request.force_fetch,
                     limit=request.limit, timeout=request.timeout,
                 )
             stages["parse"] = parse_sources(
-                database, force=request.force_parse, limit=request.limit
+                configured_store, force=request.force_parse, limit=request.limit
             )
-            stages["fts"] = {"rows": database.rebuild_fts()}
-            stages["retrieval"] = build_retrieval_index(database, app.state.entity_path)
-            stages["relations"] = build_relations(database, app.state.relation_path)
+            stages["fts"] = {"rows": configured_store.rebuild_fts()}
+            stages["retrieval"] = build_retrieval_index(configured_store, app.state.entity_path)
+            stages["relations"] = build_relations(configured_store, app.state.relation_path)
         except Exception as error:
             return {
                 "success": False, "stages": stages,

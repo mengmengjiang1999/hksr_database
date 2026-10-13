@@ -220,6 +220,19 @@ class ApiTests(unittest.TestCase):
         self.assertTrue(relations)
         self.assertTrue(all(item["review_status"] == "approved" for item in relations))
 
+    def test_read_endpoints_never_enter_mutable_sqlite_paths(self) -> None:
+        if self.client.app.state.database.backend_name != "sqlite":
+            return  # The inherited PostgreSQL suite already uses read-only sessions.
+        before = self.database_path.read_bytes()
+        with mock.patch.object(Database, "initialize", side_effect=AssertionError("read ran DDL")), \
+                mock.patch.object(Database, "connect", side_effect=AssertionError("mutable connection")):
+            for path in ("/api/health", "/api/catalog", "/api/identities", "/api/sources/1",
+                         "/api/entities/1", "/api/relations", "/api/admin/status", "/api/search?q=三月七"):
+                with self.subTest(path=path):
+                    self.assertEqual(self.client.get(path).status_code, 200)
+            self.assertEqual(self.client.post("/api/ask", json={"question": "小三月保持了什么？"}).status_code, 200)
+        self.assertEqual(before, self.database_path.read_bytes())
+
     def test_sync_is_explicit_and_can_run_without_network_fetch(self) -> None:
         response = self.client.post("/api/admin/sync", json={"fetch": False})
         self.assertEqual(response.status_code, 200)
