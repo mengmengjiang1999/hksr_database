@@ -160,8 +160,7 @@ def _query_entities(query: str, catalog: Sequence[Mapping[str, Any]]) -> List[Ma
         ):
             continue
         retained.append((start, end, entity))
-    retained.sort(key=lambda item: (item[0], -(item[1] - item[0]),
-                                    item[2]["entity_type"], item[2]["canonical_name"]))
+    retained.sort(key=lambda item: (item[0], -(item[1] - item[0]), int(item[2]["id"])))
     matched = []
     seen = set()
     for _, _, entity in retained:
@@ -286,14 +285,12 @@ def hybrid_search(
         )
     lexical_denominator = float(sum(len(term) ** 2 for term in lexical_terms)) or 1.0
     fts_scores: Dict[int, float] = {}
-    candidate_evidence_ids: Dict[int, str] = {}
     for term in _lexical_search_terms(query, matched_entities, lexical_terms):
         fts_results = database.search(
             term, limit=100, source_kinds=candidate_source_kinds or None, version=version
         )
         for rank, result in enumerate(fts_results, start=1):
             chunk_id = int(result["chunk_id"])
-            candidate_evidence_ids[chunk_id] = str(result["evidence_id"])
             fts_scores[chunk_id] = fts_scores.get(chunk_id, 0.0) + 1.0 / (20.0 + rank)
     entity_candidate_ids = database.entity_chunk_ids(
         sorted(matched_entity_ids), limit=MAX_ENTITY_CANDIDATES,
@@ -302,7 +299,7 @@ def hybrid_search(
     candidate_ids = list(entity_candidate_ids)
     seen_candidate_ids = set(candidate_ids)
     for chunk_id, _score in sorted(
-        fts_scores.items(), key=lambda item: (-item[1], candidate_evidence_ids[item[0]])
+        fts_scores.items(), key=lambda item: (-item[1], item[0])
     ):
         if chunk_id not in seen_candidate_ids:
             candidate_ids.append(chunk_id)
@@ -393,14 +390,14 @@ def hybrid_search(
             "section": round(section, 6),
             "source_quality": round(source, 6),
         }
-    candidates.sort(key=lambda item: (-item["score"], str(item["evidence_id"])))
+    candidates.sort(key=lambda item: (-item["score"], int(item["chunk_id"])))
     for original_rank, item in enumerate(candidates, start=1):
         item["retrieval_diagnostics"] = {"original_rank": original_rank}
     selected = []
     source_counts: Counter[tuple[str, str]] = Counter()
     remaining = list(candidates)
     while remaining and len(selected) < limit:
-        def adjusted(candidate: Mapping[str, Any]) -> tuple[float, str]:
+        def adjusted(candidate: Mapping[str, Any]) -> tuple[float, int]:
             source_key = (str(candidate["provider"]), str(candidate["external_id"]))
             rate = (
                 CHARACTER_SOURCE_DIVERSITY_PENALTY
@@ -408,8 +405,8 @@ def hybrid_search(
                 else SOURCE_DIVERSITY_PENALTY
             )
             penalty = rate * source_counts[source_key]
-            return -(float(candidate["score"]) - penalty), str(candidate["evidence_id"])
-        best = min(remaining, key=adjusted)
+            return float(candidate["score"]) - penalty, -int(candidate["chunk_id"])
+        best = max(remaining, key=adjusted)
         remaining.remove(best)
         source_key = (str(best["provider"]), str(best["external_id"]))
         rate = (
