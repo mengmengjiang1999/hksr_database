@@ -45,6 +45,7 @@ DROP INDEX IF EXISTS hksr.documents_sqlite_id_idx;
 DROP INDEX IF EXISTS hksr.chunks_sqlite_id_idx;
 DROP INDEX IF EXISTS hksr.entities_sqlite_id_idx;
 DROP INDEX IF EXISTS hksr.relations_sqlite_id_idx;
+DROP INDEX IF EXISTS hksr.chunks_lexical_simple_idx;
 ALTER TABLE hksr.sources DROP COLUMN IF EXISTS sqlite_id;
 ALTER TABLE hksr.documents DROP COLUMN IF EXISTS sqlite_id;
 ALTER TABLE hksr.chunks DROP COLUMN IF EXISTS sqlite_id;

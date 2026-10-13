@@ -87,6 +87,18 @@ class PostgresApiTests(api_suite.ApiTests):
                     self.assertEqual([r["chunk_id"] for r in sqlite.search(query, **filters)],
                                      [r["chunk_id"] for r in self.store.search(query, **filters)])
 
+    def test_lexical_query_has_a_matching_index(self):
+        with self.store._connection() as connection:
+            # A one-row fixture normally prefers a scan; prove the production
+            # expression is indexable without imposing a plan on runtime queries.
+            connection.execute("SET LOCAL enable_seqscan = off")
+            plan = connection.execute(
+                """EXPLAIN (FORMAT JSON) SELECT id FROM hksr.chunks
+                   WHERE to_tsvector('simple', text || ' ' || section_path || ' ' || speaker)
+                   @@ plainto_tsquery('simple', %s)""", ("三月七",)
+            ).fetchone()["QUERY PLAN"]
+        self.assertIn("chunks_lexical_simple_idx", str(plan))
+
     def test_shared_http_payloads(self):
         def normalize(value):
             if isinstance(value, list):
