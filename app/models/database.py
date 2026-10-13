@@ -607,7 +607,7 @@ class Database:
                 SELECT ec.chunk_id, e.id, e.canonical_name, e.entity_type,
                        ec.matched_text
                 FROM entity_chunks ec JOIN entities e ON e.id = ec.entity_id
-                """ + entity_filter,
+                """ + entity_filter + " ORDER BY ec.chunk_id, e.id",
                 entity_parameters,
             ).fetchall()
         entities: Dict[int, List[Dict[str, Any]]] = {}

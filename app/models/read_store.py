@@ -227,9 +227,9 @@ class PostgresReadStore:
             "raw_sha256": metadata.get("raw_sha256"),
             "content_sha256": row["content_sha256"],
             "raw_byte_count": metadata.get("raw_byte_count"),
-            "discovered_at": str(row["discovered_at"]),
-            "fetched_at": str(row["fetched_at"]) if row["fetched_at"] else None,
-            "parsed_at": str(row["parsed_at"]) if row["parsed_at"] else None,
+            "discovered_at": row["discovered_at"].isoformat(),
+            "fetched_at": row["fetched_at"].isoformat() if row["fetched_at"] else None,
+            "parsed_at": row["parsed_at"].isoformat() if row["parsed_at"] else None,
             "last_error": None,
         }
 
@@ -341,6 +341,8 @@ class PostgresReadStore:
         self, query: str, limit: int = 10,
         source_kinds: Optional[Sequence[str]] = None, version: Optional[str] = None,
     ) -> List[Dict[str, Any]]:
+        if not query.strip():
+            return []
         literal = query.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
         pattern = "%%%s%%" % literal
         filters = ["d.evidence_eligible", "s.status='parsed'"]
@@ -629,7 +631,8 @@ class PostgresReadStore:
                      CASE pf.form_kind WHEN 'base' THEN 0 ELSE 1 END, pf.canonical_name"""
             ).fetchall()
             names = connection.execute(
-                """SELECT owner_kind, owner_key, name, name_type, is_official,
+                """SELECT id, owner_kind, owner_key, name, name_type,
+                          is_official::integer AS is_official,
                           evidence_id, schema_version FROM hksr.identity_names
                    ORDER BY owner_kind, owner_key, name_type, name"""
             ).fetchall()

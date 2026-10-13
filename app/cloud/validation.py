@@ -779,11 +779,11 @@ def import_official_sqlite(
         for row in tables["identity_names"]:
             connection.execute(
                 """INSERT INTO hksr.identity_names(
-                       owner_kind, owner_key, name, name_type, is_official,
+                       id, owner_kind, owner_key, name, name_type, is_official,
                        evidence_id, schema_version
-                   ) VALUES (%s,%s,%s,%s,%s,%s,%s)""",
+                   ) VALUES (%s,%s,%s,%s,%s,%s,%s,%s)""",
                 (
-                    row["owner_kind"], row["owner_key"], row["name"], row["name_type"],
+                    row["id"], row["owner_kind"], row["owner_key"], row["name"], row["name_type"],
                     bool(row["is_official"]), row["evidence_id"], row["schema_version"],
                 ),
             )
