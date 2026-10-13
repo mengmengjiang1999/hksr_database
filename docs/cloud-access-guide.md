@@ -7,7 +7,8 @@
 ## 1. 当前云端环境
 
 - 地域：阿里云华东 2（上海）；
-- ECS：后续开发、测试、真实采集和部署主机；
+- 主开发目录：本机 `~/Projects/mihoyo/hksr_database`；
+- ECS：云端验证、真实采集和部署主机，不作为独立开发目录；
 - ECS 项目目录：`/home/ecs-user/hksr_database`；
 - RDS：PostgreSQL 18 Serverless，与 ECS 位于同一 VPC；
 - OSS：私有 Bucket，用于保存后续采集的原始响应；
@@ -42,7 +43,7 @@ ssh hksr-m6b
 ```bash
 cd /home/ecs-user/hksr_database
 pwd
-git status --short
+test -d app && test -d deploy
 ```
 
 也可以直接进入远端项目目录并打开登录 Shell：
@@ -159,7 +160,7 @@ M7 运行参数保存在 ECS：
 其他窗口开始云端工作时按以下顺序检查：
 
 1. 阅读本文和 `deploy/README.md`；
-2. 在本地与 ECS 分别运行 `git status --short`，避免覆盖其他窗口的未提交修改；
+2. 本地运行 `git status --short`；ECS 当前为无 `.git` 的部署副本，按发布清单校验源码，发现差异先保留再部署；
 3. 使用 `ssh hksr-m6b` 登录，不记录真实主机地址；
 4. 确认远端目录为 `/home/ecs-user/hksr_database`；
 5. 用 systemd 状态和健康接口检查应用；

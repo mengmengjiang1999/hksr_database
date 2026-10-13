@@ -1,5 +1,12 @@
 # 项目协作规则
 
+## 开发目录约定
+
+- 以 `/Users/mmj/Projects/mihoyo/hksr_database` 为唯一主开发目录。
+- 除非用户另行明确要求，不创建或切换到其他 clone 或 Git worktree 开发；旧路径 `/Users/mmj/.codex/worktrees/c998/hksr_database` 已停用。
+- ECS 的 `/home/ecs-user/hksr_database` 用于部署、真实采集和云端验证；代码改动先在主开发目录完成，再按任务授权同步部署。
+- 开始开发或部署前核对本地分支、远端提交和未提交改动；从其他工作区推送成功不代表主开发目录已经同步。
+
 ## Bug 修复后的提交与推送规则
 
 对于每个独立 Bug，当且仅当满足以下条件时，创建一次独立提交并推送：

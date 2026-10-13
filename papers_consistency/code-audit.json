@@ -1,0 +1,554 @@
+{
+  "audit_date": "2026-09-19",
+  "scope": "static only, no execution",
+  "repositories": [
+    {
+      "repo": "cogito233/fact-track",
+      "branch": "main",
+      "commit": "8b09d7fa5a805aa45a0d87a376d255665bd69460",
+      "commit_date": "2024-07-03T15:34:51Z",
+      "tree_sha": "f7a7a800d90e86bcf66992f58c8996b560b71754",
+      "license": null,
+      "audit": {
+        "paper_id": "2025-facttrack",
+        "author_association": "Published PDF page 1 footnote points to repository",
+        "code_license": "not_found_in_recursive_tree_or_metadata",
+        "coverage": [
+          "outline detection/inference",
+          "state tracking",
+          "NLI fine tuning scripts",
+          "evaluation helpers"
+        ],
+        "core_read": [
+          "fact-track/core/state_checker.py",
+          "fact-track/core/contradict_detector.py",
+          "fact-track/operation/outline_detection.py",
+          "fact-track/utils/huggingface_api.py"
+        ],
+        "prerequisites": [
+          "BASE_PATH and expected local layout",
+          "story outline objects",
+          "Contriever and finetuned NLI weights",
+          "selected GPT API or Llama model"
+        ]
+      }
+    },
+    {
+      "repo": "stanford-oval/inconsistency-detection",
+      "branch": "main",
+      "commit": "6164c0c938ab53de026de63e01551f07b503201b",
+      "commit_date": "2025-09-30T07:49:09Z",
+      "tree_sha": "6ff820c2bffb422bdb65cbb6fac7b1832d58d1a8",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "audit": {
+        "paper_id": "2025-claire-wikicollide",
+        "author_association": "Stanford OVAL repository README identifies paper",
+        "code_license": "Apache-2.0",
+        "dataset_license": "CC-BY-SA-4.0",
+        "coverage": [
+          "inference agent",
+          "retrieval",
+          "reporting",
+          "WikiCollide dev/test data",
+          "tests"
+        ],
+        "core_read": [
+          "claire_agent/fact_extraction/extractor.py",
+          "claire_agent/inconsistency/agent.py",
+          "retrieval/wikipedia_search.py"
+        ],
+        "prerequisites": [
+          "Python 3.12/pixi",
+          "LLM provider credentials",
+          "Stanford Wikipedia search service; not live-tested"
+        ]
+      }
+    },
+    {
+      "repo": "peiyu-cn/FoVer",
+      "branch": "main",
+      "commit": "3ffa8f553242dec0894862d5a48457d733aacc7f",
+      "commit_date": "2025-11-05T09:10:51Z",
+      "tree_sha": "2081d8ec9852ab1f4a706f12896c7e10720e3035",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "audit": {
+        "paper_id": "2025-fover",
+        "author_association": "Official repository self-identification and paper citation",
+        "code_license": "Apache-2.0 OR CC-BY-4.0; demos CC-BY-4.0 only; datasets retain original licenses",
+        "coverage": [
+          "LLM requests",
+          "formal verification",
+          "data adapters",
+          "few-shot prompts",
+          "evaluation orchestration"
+        ],
+        "core_read": [
+          "z3_utils.py",
+          "main.py",
+          "llm_utils/execute.py",
+          "requirements.request",
+          "requirements.verifier"
+        ],
+        "prerequisites": [
+          "LLM API for new formalizations",
+          "Z3 4.13.0.0 in listed verifier requirements",
+          "experiment-specific edits and dataset preparation"
+        ]
+      }
+    },
+    {
+      "repo": "Liyan06/MiniCheck",
+      "branch": "main",
+      "commit": "b58b9fa69acbd1015ec970fa65dd752413a053d2",
+      "commit_date": "2025-08-27T20:49:05Z",
+      "tree_sha": "b58b9fa69acbd1015ec970fa65dd752413a053d2",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "audit": {
+        "paper_id": "2024-minicheck",
+        "author_association": "Repository lists paper and authors",
+        "code_license": "Apache-2.0; weight licensing separate",
+        "coverage": [
+          "inference",
+          "evaluation notebook",
+          "synthetic data generation"
+        ],
+        "core_read": [
+          "minicheck/minicheck.py",
+          "minicheck/inference.py",
+          "synthetic_data_gen/README.md"
+        ],
+        "training_note": "No dedicated model-training entry identified in recursive tree",
+        "prerequisites": [
+          "Hugging Face weights",
+          "PyTorch/Transformers",
+          "vLLM for LLM backend",
+          "OpenAI API only for synthetic-data generation path"
+        ]
+      }
+    },
+    {
+      "repo": "MINE-USTC/RRC-DSCD",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+      "previous": {
+        "repo": "MINE-USTC/RRC-DSCD",
+        "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+      },
+      "audit": {
+        "paper_id": "2025-rrc-dscd",
+        "author_association": "Official repository README; license names first author Yuhao Chen",
+        "code_license": "MIT via GitHub web LICENSE",
+        "web_static_verified": true,
+        "fixed_commit": null,
+        "coverage": [
+          "data construction",
+          "SFT",
+          "GRPO/LoRA training",
+          "evaluation"
+        ],
+        "core_read": [
+          "code/model.py",
+          "code/rl/rl.py",
+          "code/rl/rewards.py"
+        ],
+        "critical_note": "get_reward_funcs currently enables format only; coverage rewards defined but not enabled by default",
+        "prerequisites": [
+          "user-specified model checkpoint",
+          "training data",
+          "CUDA/DeepSpeed",
+          "DeepSeek API path for distillation"
+        ],
+        "weights_status": "final paper checkpoint availability not confirmed"
+      }
+    }
+  ],
+  "source_reads": [
+    {
+      "repo": "cogito233/fact-track",
+      "path": "fact-track/operation/outline_detection.py",
+      "url": "https://raw.githubusercontent.com/cogito233/fact-track/8b09d7fa5a805aa45a0d87a376d255665bd69460/fact-track/operation/outline_detection.py",
+      "sha256": "a503be98ed3603b7ee59c4e38950956531247102b60f420031c0784f37a34dd2",
+      "lines": 140
+    },
+    {
+      "repo": "cogito233/fact-track",
+      "path": "fact-track/core/contradict_detector.py",
+      "url": "https://raw.githubusercontent.com/cogito233/fact-track/8b09d7fa5a805aa45a0d87a376d255665bd69460/fact-track/core/contradict_detector.py",
+      "sha256": "a2ffd889e955440af3ef4f39995b3e4a3e06c80b7d8e6d2d59a4212e8282c51f",
+      "lines": 565
+    },
+    {
+      "repo": "cogito233/fact-track",
+      "path": "fact-track/utils/huggingface_api.py",
+      "url": "https://raw.githubusercontent.com/cogito233/fact-track/8b09d7fa5a805aa45a0d87a376d255665bd69460/fact-track/utils/huggingface_api.py",
+      "sha256": "28c826310ed8f6ced27c55669fa13d19934132af25a15f7d88deeb67e53ab383",
+      "lines": 98
+    },
+    {
+      "repo": "cogito233/fact-track",
+      "path": "fact-track/utils/gpt_api.py",
+      "url": "https://raw.githubusercontent.com/cogito233/fact-track/8b09d7fa5a805aa45a0d87a376d255665bd69460/fact-track/utils/gpt_api.py",
+      "sha256": "6a91996668bf23dffe166ceb049fe6d4caa99bccef994273b94698c4776c4c0a",
+      "lines": 318
+    },
+    {
+      "repo": "stanford-oval/inconsistency-detection",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/stanford-oval/inconsistency-detection/6164c0c938ab53de026de63e01551f07b503201b/LICENSE",
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+      "lines": 201
+    },
+    {
+      "repo": "stanford-oval/inconsistency-detection",
+      "path": "wikicollide_dataset/LICENSE",
+      "url": "https://raw.githubusercontent.com/stanford-oval/inconsistency-detection/6164c0c938ab53de026de63e01551f07b503201b/wikicollide_dataset/LICENSE",
+      "sha256": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2",
+      "lines": 427
+    },
+    {
+      "repo": "stanford-oval/inconsistency-detection",
+      "path": "claire_agent/fact_extraction/extractor.py",
+      "url": "https://raw.githubusercontent.com/stanford-oval/inconsistency-detection/6164c0c938ab53de026de63e01551f07b503201b/claire_agent/fact_extraction/extractor.py",
+      "sha256": "5b69db6d7a3234e93114370fc30660a0d6b3c08fcfedb59a79d4309c6f68396b",
+      "lines": 112
+    },
+    {
+      "repo": "peiyu-cn/FoVer",
+      "path": "requirements.request",
+      "url": "https://raw.githubusercontent.com/peiyu-cn/FoVer/3ffa8f553242dec0894862d5a48457d733aacc7f/requirements.request",
+      "sha256": "e13e29ed4942e5e0dab11ff4912bfa0d367bdec91f21fed4db64f0a5e37aba2a",
+      "lines": 14
+    },
+    {
+      "repo": "peiyu-cn/FoVer",
+      "path": "requirements.verifier",
+      "url": "https://raw.githubusercontent.com/peiyu-cn/FoVer/3ffa8f553242dec0894862d5a48457d733aacc7f/requirements.verifier",
+      "sha256": "1a5d41bec9158e2b95b7ac2abae82113b9a5c40cb8b78e44829ee17b8be13d8a",
+      "lines": 4
+    },
+    {
+      "repo": "peiyu-cn/FoVer",
+      "path": "demos/README.md",
+      "url": "https://raw.githubusercontent.com/peiyu-cn/FoVer/3ffa8f553242dec0894862d5a48457d733aacc7f/demos/README.md",
+      "sha256": "4198ff9dc3812b45034d587f9ed7a80ec8c811b62a5a141fc77565e7d5a90263",
+      "lines": 10
+    },
+    {
+      "repo": "peiyu-cn/FoVer",
+      "path": "llm_utils/execute.py",
+      "url": "https://raw.githubusercontent.com/peiyu-cn/FoVer/3ffa8f553242dec0894862d5a48457d733aacc7f/llm_utils/execute.py",
+      "sha256": "d299382edacbff5641aa4e7cb38ac2f1b06b9d5090708ba97169e3a0e1a2d0e2",
+      "lines": 314
+    },
+    {
+      "repo": "Liyan06/MiniCheck",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Liyan06/MiniCheck/b58b9fa69acbd1015ec970fa65dd752413a053d2/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "lines": 201
+    },
+    {
+      "repo": "Liyan06/MiniCheck",
+      "path": "minicheck/minicheck.py",
+      "url": "https://raw.githubusercontent.com/Liyan06/MiniCheck/b58b9fa69acbd1015ec970fa65dd752413a053d2/minicheck/minicheck.py",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+    },
+    {
+      "repo": "Liyan06/MiniCheck",
+      "path": "minicheck/inference.py",
+      "url": "https://raw.githubusercontent.com/Liyan06/MiniCheck/b58b9fa69acbd1015ec970fa65dd752413a053d2/minicheck/inference.py",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+    },
+    {
+      "repo": "Liyan06/MiniCheck",
+      "path": "synthetic_data_gen/README.md",
+      "url": "https://raw.githubusercontent.com/Liyan06/MiniCheck/b58b9fa69acbd1015ec970fa65dd752413a053d2/synthetic_data_gen/README.md",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+    },
+    {
+      "repo": "MINE-USTC/RRC-DSCD",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/MINE-USTC/RRC-DSCD/main/LICENSE",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+    },
+    {
+      "repo": "MINE-USTC/RRC-DSCD",
+      "path": "script/rl.sh",
+      "url": "https://raw.githubusercontent.com/MINE-USTC/RRC-DSCD/main/script/rl.sh",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+    },
+    {
+      "repo": "MINE-USTC/RRC-DSCD",
+      "path": "script/sft.sh",
+      "url": "https://raw.githubusercontent.com/MINE-USTC/RRC-DSCD/main/script/sft.sh",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+    },
+    {
+      "repo": "MINE-USTC/RRC-DSCD",
+      "path": "script/test.sh",
+      "url": "https://raw.githubusercontent.com/MINE-USTC/RRC-DSCD/main/script/test.sh",
+      "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+    },
+    {
+      "repo": "MINE-USTC/RRC-DSCD",
+      "path": "code/model.py",
+      "url": "https://raw.githubusercontent.com/MINE-USTC/RRC-DSCD/main/code/model.py",
+      "sha256": "38838f61fadc550bcdf0e069b4165a8bdbeca1328c71463284b23af446137892",
+      "lines": 83
+    }
+  ],
+  "runtime_status": "not_run",
+  "models_downloaded": false,
+  "repo_cloned": false,
+  "not_found": [
+    {
+      "paper_id": "2025-sc-energy",
+      "status": "author_repository_not_confirmed",
+      "checked": [
+        "https://aclanthology.org/2025.acl-long.1599/",
+        "https://arxiv.org/html/2503.10695v2",
+        "https://leejayyoon.github.io/publication.html",
+        "https://www.skiml.snu.ac.kr/members"
+      ],
+      "queries": [
+        "Introducing Verification Task of Set Consistency github",
+        "SC-Energy github",
+        "Set-SNLI github",
+        "Mooho Song github code"
+      ]
+    },
+    {
+      "paper_id": "2026-gvd",
+      "status": "author_repository_not_confirmed",
+      "queries": [
+        "GVD: Governed Versioning github",
+        "GVD Mohammadreza Sediqin code",
+        "GVD Governed site:github.com"
+      ]
+    }
+  ],
+  "new_papers": [
+    {
+      "id": "2022-cdconv",
+      "source_url": "https://aclanthology.org/2022.emnlp-main.2/",
+      "code_url": "https://github.com/thu-coai/CDConv",
+      "code_status": "training_inference_evaluation_statically_inspected_not_run",
+      "license": "Repository root LICENSE: CC BY-NC 4.0. codes/main.py separately carries an Apache-2.0 header. No independent checkpoint license was found in the checked Hugging Face model card/file tree; do not assume one uniform permissive license.",
+      "entrypoints": {
+        "training": "codes/main.py --do_train; scripts_nli.sh then scripts_nlift.sh or scripts_hierarchical.sh; paper-style fine-tuning expects an NLI checkpoint",
+        "inference": "codes/main.py --do_test --do_infer with --init_from_ckpt; alternatively HF model card uses BertTokenizer and BertForSequenceClassification for binary classification",
+        "evaluation": "codes/main.py --do_test computes accuracy and macro-F1; codes/merge_hierarchical.py merges hierarchical classifier predictions",
+        "dependencies": "Python >=3.8; Paddle/PaddleNLP, numpy, tqdm, sklearn for official code, without pinned versions in codes/README.md. HF alternative requires torch/transformers and checkpoint download. No paid LLM API required.",
+        "data": "CDConv raw/TSV files present under codes/data; CMNLI/OCNLI for NLI pretraining acquired separately",
+        "completeness": "Training, inference and evaluation implementations statically verified; archived 2024-05-15. scripts_hierarchical.sh defaults to BERT only whereas merge_hierarchical.py iterates three model types; configuration alignment needed. Not executed."
+      },
+      "evidence_urls": [
+        "https://aclanthology.org/2022.emnlp-main.2/",
+        "https://aclanthology.org/2022.emnlp-main.2.pdf",
+        "https://github.com/thu-coai/CDConv/blob/main/LICENSE",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/README.md",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/main.py",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/scripts_nlift.sh",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/scripts_hierarchical.sh",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/merge_hierarchical.py",
+        "https://huggingface.co/thu-coai/roberta-base-cdconv",
+        "https://huggingface.co/thu-coai/roberta-base-cdconv/tree/main"
+      ]
+    },
+    {
+      "id": "2021-decode",
+      "source_url": "https://aclanthology.org/2021.acl-long.134/",
+      "code_url": "https://github.com/facebookresearch/ParlAI/tree/main/projects/contradiction",
+      "code_status": "official_data_loader_verified_detector_implementation_not_confirmed",
+      "license": "Verified ParlAI root LICENSE and checked DecodeTeacher source headers: MIT for code. Independent source-data license not verified by unpacking the data archive.",
+      "entrypoints": {
+        "data_loader": "parlai/tasks/decode/agents.py DecodeTeacher; build.py downloads dataset archive",
+        "data_display": "parlai display_data -t decode -dt train; README also documents human-bot/a2t/rct test subsets",
+        "training": "Paper-specific detector training entrypoint not confirmed in checked official project/task directories",
+        "inference": "Paper-specific detector inference entrypoint/checkpoint not confirmed in checked resources",
+        "evaluation": "parlai/tasks/decode/test.py is a dataset Teacher loading test, not paper detector evaluation",
+        "dependencies": "Current ParlAI setup.py: Python >=3.8; full package requirements include PyTorch. First dataset load needs network; no paid LLM API needed for the dataset loader.",
+        "completeness": "Verified data integration only; not a verified complete detector reproduction package. ACL supplementary archive was not downloaded/inspected. No execution."
+      },
+      "evidence_urls": [
+        "https://aclanthology.org/2021.acl-long.134/",
+        "https://aclanthology.org/2021.acl-long.134.pdf",
+        "https://parl.ai/projects/contradiction/",
+        "https://github.com/facebookresearch/ParlAI/blob/main/projects/contradiction/README.md",
+        "https://github.com/facebookresearch/ParlAI/blob/main/projects/contradiction/download_with_raw_format.md",
+        "https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/decode/agents.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/decode/build.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/decode/test.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/setup.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/requirements.txt",
+        "https://github.com/facebookresearch/ParlAI/blob/main/LICENSE"
+      ]
+    },
+    {
+      "id": "2022-qafacteval",
+      "source_url": "https://aclanthology.org/2022.naacl-main.187/",
+      "code_url": "https://github.com/salesforce/QAFactEval",
+      "code_status": "author_repository_and_inference_files_statically_read_not_run",
+      "license": {
+        "identifier": "BSD-3-Clause",
+        "status": "license_file_read",
+        "evidence_url": "https://raw.githubusercontent.com/salesforce/QAFactEval/master/LICENSE.txt",
+        "scope_note": "Repository code; third-party weights and dependencies not audited."
+      },
+      "entrypoints": [
+        {
+          "path": "run.py",
+          "role": "JSONL CLI accepting document.text and claim; emits metrics and QA pairs",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/run.py"
+        },
+        {
+          "path": "qafacteval.py::QAFactEval.score_batch_qafacteval",
+          "role": "Main scoring and question filtering pipeline",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/qafacteval.py"
+        },
+        {
+          "path": "lerc_quip.py::LERCQuipScorer",
+          "role": "Local Transformers answer-overlap scorer",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/lerc_quip.py"
+        },
+        {
+          "path": "download_models.sh",
+          "role": "References model downloads; not executed or checked for current download availability",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/download_models.sh"
+        }
+      ],
+      "training_status": "Complete component-training and QAFactEval-NLI fusion training pipeline not confirmed from inspected files.",
+      "dependencies": [
+        "qaeval",
+        "spaCy en_core_web_sm",
+        "Transformers",
+        "local generation, QA and LERC/QuIP weights"
+      ],
+      "evidence_urls": [
+        "https://aclanthology.org/2022.naacl-main.187/",
+        "https://aclanthology.org/2022.naacl-main.187.pdf",
+        "https://github.com/salesforce/QAFactEval",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/LICENSE.txt",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/run.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/qafacteval.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/lerc_quip.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/setup.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/download_models.sh"
+      ]
+    },
+    {
+      "id": "2025-qc-nli",
+      "source_url": "https://aclanthology.org/2025.findings-acl.765/",
+      "code_url": "https://github.com/amazon-science/Query-Conditioned-NLI",
+      "code_status": "author_repository_and_source_files_statically_read_not_run_requires_adaptation",
+      "license": {
+        "identifier": "CC-BY-4.0",
+        "status": "declared_in_author_README_LICENSE_file_listed_but_body_fetch_failed",
+        "evidence_url": "https://github.com/amazon-science/Query-Conditioned-NLI#license",
+        "license_file_url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/LICENSE.txt"
+      },
+      "entrypoints": [
+        {
+          "path": "src/perform_task.py",
+          "role": "Prompt inference/evaluation CLI",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/perform_task.py"
+        },
+        {
+          "path": "src/task.py::Task.predict",
+          "role": "Zero/few-shot or QA+NLI pipeline and label parsing",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/task.py"
+        },
+        {
+          "path": "src/perform_generations.py",
+          "role": "Generate QC-NLI adaptations of existing datasets",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/perform_generations.py"
+        },
+        {
+          "path": "src/prompt_utils.py::Prompter",
+          "role": "API adapters",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/prompt_utils.py"
+        }
+      ],
+      "training_status": "No model-training entrypoint found in inspected source tree.",
+      "dependencies": [
+        "OpenAI API or Google Generative AI API",
+        "boto3/botocore initialization",
+        "fire",
+        "numpy",
+        "scikit-learn",
+        "transformers"
+      ],
+      "static_findings": [
+        "README RobustQA example sets do_merge=True, but perform_task.py asserts False for RobustQA.",
+        "perform_task.py reads artefacts/ while README describes data/; paths require reconciliation.",
+        "prompt_utils.py imports google.generativeai, which is absent from requirements.txt.",
+        "No runtime test was performed."
+      ],
+      "evidence_urls": [
+        "https://aclanthology.org/2025.findings-acl.765/",
+        "https://aclanthology.org/2025.findings-acl.765.pdf",
+        "https://github.com/amazon-science/Query-Conditioned-NLI",
+        "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/LICENSE.txt",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/perform_task.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/task.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/perform_generations.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/prompt_utils.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/requirements.txt"
+      ]
+    },
+    {
+      "id": "2026-contextcheck",
+      "source_url": "https://aclanthology.org/2026.findings-acl.658/",
+      "code_url": "https://github.com/yinyueqin/ContextCheck-Verifier",
+      "code_status": "paper_link_verified_repository_contents_unavailable",
+      "license": {
+        "identifier": null,
+        "status": "unverified_repository_unreadable",
+        "evidence_url": null
+      },
+      "entrypoints": [],
+      "training_status": "SFT training described in paper; implementation files and released weights not verified.",
+      "dependencies": [
+        "Per paper: Llama-3.1-8B-Instruct",
+        "Per paper: LLaMA-Factory",
+        "Per paper: DeepSpeed"
+      ],
+      "static_findings": [
+        "Repository page failed to load through web tool.",
+        "Raw main/README.md returned HTTP 404; master README also unreadable.",
+        "No verified license, model checkpoint or implementation entrypoint; not counted as verified open-source implementation.",
+        "Do not substitute same-named Addepto tool or IEEE ContextCheck paper."
+      ],
+      "evidence_urls": [
+        "https://aclanthology.org/2026.findings-acl.658/",
+        "https://aclanthology.org/2026.findings-acl.658.pdf",
+        "https://github.com/yinyueqin/ContextCheck-Verifier",
+        "https://raw.githubusercontent.com/yinyueqin/ContextCheck-Verifier/main/README.md",
+        "https://raw.githubusercontent.com/yinyueqin/ContextCheck-Verifier/master/README.md"
+      ]
+    },
+    {
+      "id": "2024-alice",
+      "source_url": "https://link.springer.com/article/10.1007/s10515-024-00452-x",
+      "code_url": null,
+      "code_status": "author_implementation_not_found; publisher provides supplementary CSV data"
+    }
+  ]
+}

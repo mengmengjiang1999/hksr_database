@@ -16,8 +16,9 @@ For temporary access from a trusted workstation, create an SSH tunnel and open
 ssh -N -L 8000:127.0.0.1:8000 hksr-m6b
 ```
 
-The RDS DSN is required only by the `cloud-*` migration and audit commands. It
-must be injected at runtime and must not be committed to this repository.
+The default application backend remains SQLite. PostgreSQL runtime reads use
+the separate protected `rds-runtime.dsn`; migration and audit commands use
+`rds.dsn`. Credentials are injected at runtime and never committed.
 
 Configure it without placing the value in shell history, then finalize the
 idempotent migration:
@@ -146,3 +147,20 @@ systemctl --user is-enabled hksr-m7.timer
 
 预期最后一条输出为 `disabled`。只有初始清单到达 terminal、至少三次人工无变化检查
 通过，并且用户另行明确批准后，才允许启用 `hksr-m7.timer`。
+
+## 发布版本追踪（2026-10-13）
+
+主开发目录固定为 `~/Projects/mihoyo/hksr_database`，所有代码先在该目录完成测试与提交。
+ECS 的 `/home/ecs-user/hksr_database` 是没有 `.git` 的部署目录，不在服务器上创建独立开发历史。
+
+每次发布从本地已提交版本构建白名单源码包，先在服务器临时发布目录完成离线测试。
+部署前把现有源码校验值与上次记录或本次备份比较；若发现额外改动，停止覆盖并先保留差异。
+保留数据库、原始响应、虚拟环境和私密配置，只同步发布清单内的文件。
+
+发布记录位于 ECS 的 `~/.local/state/hksr/release.json`，包含完整 Git commit、
+发布时间与每个发布文件的 SHA-256。该记录不包含凭据，不纳入 Git。
+使用临时发布目录的测试通过后更新部署代码，重启 `hksr`，验证健康、目录、来源、搜索及问答接口，
+并重新核对发布文件哈希；验收失败时恢复本次部署前保存的源码，重新检查服务。
+
+恢复旧工作区的保留分支为本地 `codex/recovery-c998-snapshot`；它仅用于追溯，
+不作为开发目录，也不把未复验的身份特例加分整体合入主分支。

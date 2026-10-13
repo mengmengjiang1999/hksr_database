@@ -4,6 +4,17 @@
 
 这个项目源于个人阅读剧情、梳理设定和创作《崩坏：星穹铁道》同人作品时的娱乐需求：希望随时查清人物、事件、地点与阵营之间的关系，也希望每个答案都能回到原文，而不是依赖模糊记忆或模型自由发挥。它既是一个自用的写作资料助手，也是一次对“有据可查的游戏知识问答”的技术实验。
 
+## 当前进度（2026-10-13）
+
+M7 采集、M8 页面和 M9 基础问答已验收归档；M10 的 RDS 读取质量与切换验收仍在进行。
+当前运行后端是 SQLite，采集定时器关闭。可选 DeepSeek 重排与受约束生成代码已恢复，
+默认关闭，本次仅通过模拟供应商测试，未重跑真实模型实验。
+
+主开发目录固定为 `~/Projects/mihoyo/hksr_database`；ECS 为无 `.git` 的部署副本。
+代码以主目录提交为准，部署记录提交号与源码校验值。阶段状态见
+[M7 后续路线图](docs/post-m7-roadmap.md)，检索复验结果见
+[M10 运行说明](docs/m10-rds-read-runbook.md)。
+
 ## 当前能力
 
 - 采集并解析官方 Wiki、官方文章、PV 与动画资料；
@@ -14,7 +25,7 @@
 
 ## 代码框架
 
-项目采用“采集 → 解析 → 索引 → 检索/问答 → API/页面”的分层结构。默认运行时只依赖本机 SQLite；RDS PostgreSQL 和 OSS 是云端采集、迁移与审计链路的可选组件，并不是 Web 服务启动的前置条件。
+项目采用“采集 → 解析 → 索引 → 检索/问答 → API/页面”的分层结构。默认运行时只依赖本机 SQLite；RDS PostgreSQL 提供可选读取适配及迁移审计，OSS 保存云端采集原始响应；默认 SQLite 服务不依赖它们。
 
 ```mermaid
 flowchart LR
@@ -41,7 +52,7 @@ flowchart LR
 
     subgraph Cloud[可选云端组件]
         OSS[(私有 OSS<br/>原始响应归档)]
-        RDS[(RDS PostgreSQL<br/>迁移与审计镜像)]
+        RDS[(RDS PostgreSQL<br/>迁移审计 / 可选读取)]
     end
 
     Sources --> Collect --> Raw --> Parse --> SQLite
@@ -60,7 +71,7 @@ flowchart LR
 | `app/api/` | FastAPI 应用、健康检查、搜索、问答、实体、关系及管理接口 |
 | `app/collectors/` | 官方 Wiki/账号内容发现、限速采集、断点状态、OSS 上传与报告 |
 | `app/parsers/` | 将不同来源响应规范化为文档和证据片段 |
-| `app/models/` | SQLite 表结构、迁移和数据访问层 |
+| `app/models/` | SQLite 表结构、迁移及 SQLite/PostgreSQL 读取适配 |
 | `app/retrieval.py` | FTS、字符 TF-IDF、实体信号与来源权重的混合检索 |
 | `app/qa/` | 问题意图、实体消歧、抽取式回答、证据校验和可选生成适配层 |
 | `app/knowledge/` | 叙事身份、别名、关系构建、审核与陈旧证据检查 |
@@ -70,7 +81,7 @@ flowchart LR
 | `tests/` | 按里程碑覆盖数据管线、检索、问答、API、云端和部署行为 |
 | `data/` | 本地清单、评估集、原始响应、SQLite 数据库及脱敏运行报告 |
 
-查询请求的核心调用链为：`web/index.html` → `app.api.main` → `app.qa` → `app.retrieval` / `app.knowledge` → `app.models.database`。回答只使用进入证据库且通过约束的片段；证据不足时返回拒答或部分支持结果。
+查询请求的核心调用链为：`web/index.html` → `app.api.main` → `app.qa` → `app.retrieval` / `app.knowledge` → `app.models.read_store` / `app.models.database`。回答只使用进入证据库且通过约束的片段；证据不足时返回拒答或部分支持结果。
 
 ## 项目部署
 
@@ -148,7 +159,7 @@ ssh -N -L 8000:127.0.0.1:8000 hksr-m6b
 
 ### 3. 可选云端数据链路
 
-- RDS DSN 只在 PostgreSQL 迁移、导入和审计命令运行期间注入，保存在 ECS 的 `~/.config/hksr/rds.dsn`，文件权限必须为 `600`；
+- 迁移、导入和审计使用 ECS 的 `~/.config/hksr/rds.dsn`；选择 PostgreSQL 读取时，应用只使用独立的 `~/.config/hksr/rds-runtime.dsn`，文件权限必须为 `600`；
 - M7 采集参数保存在 `~/.config/hksr/m7.env`，私有 OSS 仅通过 ECS RAM 角色的临时凭据访问，不使用静态 AccessKey；
 - `hksr-m7.timer` 默认保持禁用。只有完成初始清单、人工无变化检查并另行批准后才启用；
 - RDS/OSS 的完整初始化、迁移、采集限速和审计步骤见 [ECS 私有部署说明](deploy/README.md)；非敏感的登录与交接约定见 [阿里云与数据库访问指南](docs/cloud-access-guide.md)。

@@ -1,0 +1,1197 @@
+{
+  "survey_date": "2026-09-19",
+  "scope": "Q1 internal consistency; Q2 new text against existing references; set/formal logical consistency",
+  "core_count": 20,
+  "candidate_count": 1,
+  "papers": [
+    {
+      "title": "ContraDoc: Understanding Self-Contradictions in Documents with Large Language Models",
+      "authors": [
+        "Jierui Li",
+        "Vipul Raheja",
+        "Dhruv Kumar"
+      ],
+      "year": 2024,
+      "venue": "NAACL 2024",
+      "source_url": "https://aclanthology.org/2024.naacl-long.362/",
+      "pdf_url": "https://aclanthology.org/2024.naacl-long.362.pdf",
+      "code_url": "https://github.com/ddhruvkr/CONTRADOC",
+      "type": "benchmark and evaluation",
+      "id": "2024-contradoc",
+      "collection_status": "core",
+      "file": "pdfs/2024-contradoc.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 15,
+      "bytes": 1584808,
+      "sha256": "de01457ab54e56e0da7c00f08be219e58b3779af5685bf613e35a91a43e6fbcf",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract, dataset/method section 3, evaluation tasks/metrics section 4.1",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "copied_from_existing_local_archive",
+        "original_file": "references/papers/2024-contradoc.pdf",
+        "original_downloaded_at": "2026-09-11"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "contradoc"
+        ]
+      },
+      "doi": "10.18653/v1/2024.naacl-long.362"
+    },
+    {
+      "title": "FactTrack: Time-Aware World State Tracking in Story Outlines",
+      "authors": [
+        "Zhiheng Lyu",
+        "Kevin Yang",
+        "Lingpeng Kong",
+        "Dan Klein"
+      ],
+      "year": 2025,
+      "venue": "NAACL 2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.144/",
+      "pdf_url": "https://aclanthology.org/2025.naacl-long.144.pdf",
+      "code_url": "https://github.com/cogito233/fact-track",
+      "type": "time-aware state tracking algorithm",
+      "id": "2025-facttrack",
+      "collection_status": "core",
+      "file": "pdfs/2025-facttrack.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 24,
+      "bytes": 1578411,
+      "sha256": "4fb641be18fac75b4b8f2eca1b7cf66735ff948c9243abe3e7c2eeba749a8e6b",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "sections 3-5, Table 1, limitations, Appendix B.3 pseudocode",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "copied_from_existing_local_archive",
+        "original_file": "references/papers/2025-facttrack.pdf",
+        "original_downloaded_at": "2026-09-11"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "facttrack"
+        ]
+      },
+      "doi": "10.18653/v1/2025.naacl-long.144"
+    },
+    {
+      "title": "Detecting Corpus-Level Knowledge Inconsistencies in Wikipedia with Large Language Models",
+      "authors": [
+        "Sina Semnani",
+        "Jirayu Burapacheep",
+        "Arpandeep Khatua",
+        "Thanawan Atchariyachanvanit",
+        "Zheng Wang",
+        "Monica Lam"
+      ],
+      "year": 2025,
+      "venue": "EMNLP 2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.1765/",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.1765.pdf",
+      "code_url": "https://github.com/stanford-oval/inconsistency-detection",
+      "type": "retrieval/verification system, benchmark and user study",
+      "id": "2025-claire-wikicollide",
+      "collection_status": "core",
+      "file": "pdfs/2025-claire-wikicollide.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 28,
+      "bytes": 3840207,
+      "sha256": "b26355b813caa630325b942c99ecee9cb7ef5c71508f545bfb2a3e9f1aeeda3b",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "sections 3-4, 7 and official repository README",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "copied_from_existing_local_archive",
+        "original_file": "references/papers/2025-claire-wikicollide.pdf",
+        "original_downloaded_at": "2026-09-11"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "corpus",
+          "wikipedia"
+        ]
+      },
+      "doi": "10.18653/v1/2025.emnlp-main.1765"
+    },
+    {
+      "title": "Lost in Stories: Consistency Bugs in Long Story Generation by LLMs",
+      "authors": [
+        "Junjie Li",
+        "Xinrui Guo",
+        "Yuhao Wu",
+        "Roy Ka-Wei Lee",
+        "Hongzhi Li",
+        "Yutao Xie"
+      ],
+      "year": 2026,
+      "venue": "Findings of ACL 2026",
+      "source_url": "https://aclanthology.org/2026.findings-acl.410/",
+      "pdf_url": "https://aclanthology.org/2026.findings-acl.410.pdf",
+      "code_url": "https://github.com/Picrew/ConStory-Bench",
+      "project_url": "https://picrew.github.io/constory-bench.github.io/",
+      "type": "benchmark and LLM-as-judge detection pipeline",
+      "id": "2026-constory",
+      "collection_status": "core",
+      "file": "pdfs/2026-constory.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 29,
+      "bytes": 2500129,
+      "sha256": "24cb6e59ea3cf790af8a42612e3ef9b7895e1ed690101957ca095b870efc2284",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "sections 2 and 6, Appendix A.2 and metric definitions; formal ACL version",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "copied_from_existing_local_archive",
+        "original_file": "references/papers/2026-constory.pdf",
+        "original_downloaded_at": "2026-09-11"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "lost",
+          "stories"
+        ]
+      },
+      "doi": "10.18653/v1/2026.findings-acl.410"
+    },
+    {
+      "title": "Think Wider, Detect Sharper: Reinforced Reference Coverage for Document-Level Self-Contradiction Detection",
+      "authors": [
+        "Yuhao Chen",
+        "Yuanjie Lyu",
+        "Shuochen Liu",
+        "Chao Zhang",
+        "Junhui Lv",
+        "Tong Xu"
+      ],
+      "year": 2025,
+      "venue": "EMNLP 2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.67/",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.67.pdf",
+      "code_url": "https://github.com/MINE-USTC/RRC-DSCD",
+      "type": "SFT and GRPO trained contradiction detector",
+      "id": "2025-rrc-dscd",
+      "collection_status": "core",
+      "file": "pdfs/2025-rrc-dscd.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 16,
+      "bytes": 1296067,
+      "sha256": "b372cfade0105bb40011be2ddbf96c3e1ddd8464f8498fda827da6fd7a1930b0",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "section 3, sections 4.1-4.3 including Tables 1-2, limitations",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "thinkwider",
+          "detectsharper"
+        ]
+      },
+      "doi": "10.18653/v1/2025.emnlp-main.67"
+    },
+    {
+      "title": "On Finding Inconsistencies in Documents",
+      "authors": [
+        "Charles J. Lovering",
+        "Seth Ebner",
+        "Brandon Smock",
+        "Michael Krumdick",
+        "Saad Rabbani",
+        "Ahmed Muhammad",
+        "Varshini Reddy",
+        "Chris Tanner"
+      ],
+      "year": 2026,
+      "venue": "Findings of ACL 2026",
+      "source_url": "https://aclanthology.org/2026.findings-acl.1675/",
+      "pdf_url": "https://aclanthology.org/2026.findings-acl.1675.pdf",
+      "code_url": null,
+      "dataset_url": "https://huggingface.co/datasets/kensho/FIND",
+      "type": "expert-annotated long-document benchmark and evaluation methods",
+      "access_note": "Paper is public. Dataset is gated and noncommercial-research licensed; no dataset was requested/downloaded.",
+      "id": "2026-find",
+      "collection_status": "core",
+      "file": "pdfs/2026-find.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 42,
+      "bytes": 4754677,
+      "sha256": "accdcc7ba2720c5cc45d5c20fa41c0fa1d460cc487a4c846f5c2c5849ae789cd",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "sections 1 and 3, dataset/result overview; official dataset card",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "findinginconsistencies"
+        ]
+      },
+      "doi": "10.18653/v1/2026.findings-acl.1675"
+    },
+    {
+      "title": "GVD: Governed Versioning and Deduplication for Document Repositories",
+      "authors": [
+        "Mohammadreza Sediqin",
+        "Shivali Dalmia",
+        "Sumukha Thoppanahalli",
+        "Abhishek Mukherji"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "publication_date": "2026-09-15",
+      "source_url": "https://arxiv.org/abs/2609.17696v1",
+      "pdf_url": "https://arxiv.org/pdf/2609.17696v1",
+      "code_url": null,
+      "type": "version-aware incoming-document consistency candidate",
+      "id": "2026-gvd",
+      "collection_status": "candidate",
+      "file": "pdfs/2026-gvd.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 9,
+      "bytes": 323566,
+      "sha256": "3d64269377e58940fe19940ba05c9165b91140160f0fd065acb733acea591344",
+      "version": "arXiv v1 (2026-09-15)",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract_only",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "gvd"
+        ]
+      }
+    },
+    {
+      "title": "FEVER: a Large-scale Dataset for Fact Extraction and VERification",
+      "authors": [
+        "James Thorne",
+        "Andreas Vlachos",
+        "Christos Christodoulopoulos",
+        "Arpit Mittal"
+      ],
+      "year": 2018,
+      "venue": "Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers)",
+      "pages": "809--819",
+      "doi": "10.18653/v1/N18-1074",
+      "source_url": "https://aclanthology.org/N18-1074/",
+      "pdf_url": "https://aclanthology.org/N18-1074.pdf",
+      "code_url": "https://github.com/sheffieldnlp/naacl2018-fever",
+      "extra_urls": [
+        "https://github.com/awslabs/fever"
+      ],
+      "read_sections": [
+        "Abstract",
+        "4",
+        "5.2",
+        "5.6",
+        "5.7",
+        "5.8"
+      ],
+      "labels": [
+        "SUPPORTED",
+        "REFUTED",
+        "NOT ENOUGH INFO"
+      ],
+      "id": "2018-fever",
+      "collection_status": "core",
+      "file": "pdfs/2018-fever.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 11,
+      "bytes": 460896,
+      "sha256": "5d328bad901f488c4cff1dd073b55e30653b29c9c21c48700b926421cb84c9f7",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract_and_selected_task_method_experiment_sections",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "fever"
+        ]
+      }
+    },
+    {
+      "title": "ContractNLI: A Dataset for Document-level Natural Language Inference for Contracts",
+      "authors": [
+        "Yuta Koreeda",
+        "Christopher D. Manning"
+      ],
+      "authors_anthology": [
+        "Yuta Koreeda",
+        "Christopher Manning"
+      ],
+      "year": 2021,
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2021",
+      "pages": "1907--1919",
+      "doi": "10.18653/v1/2021.findings-emnlp.164",
+      "source_url": "https://aclanthology.org/2021.findings-emnlp.164/",
+      "pdf_url": "https://aclanthology.org/2021.findings-emnlp.164.pdf",
+      "code_url": "https://github.com/stanfordnlp/contract-nli-bert",
+      "extra_urls": [
+        "https://stanfordnlp.github.io/contract-nli/",
+        "https://github.com/stanfordnlp/contract-nli"
+      ],
+      "read_sections": [
+        "Abstract",
+        "2.1",
+        "3",
+        "4 selected",
+        "7 Conclusion"
+      ],
+      "labels": [
+        "ENTAILMENT",
+        "CONTRADICTION",
+        "NOTMENTIONED"
+      ],
+      "id": "2021-contractnli",
+      "collection_status": "core",
+      "file": "pdfs/2021-contractnli.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 13,
+      "bytes": 1118938,
+      "sha256": "a60bfb31fb5d9b5aa7697715380e241a47704049913f0b8dd3c48401fd2bccd3",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract_and_selected_task_method_experiment_sections",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "contractnli"
+        ]
+      }
+    },
+    {
+      "title": "SummaC: Re-Visiting NLI-based Models for Inconsistency Detection in Summarization",
+      "authors": [
+        "Philippe Laban",
+        "Tobias Schnabel",
+        "Paul N. Bennett",
+        "Marti A. Hearst"
+      ],
+      "year": 2022,
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "volume": "10",
+      "pages": "163--177",
+      "doi": "10.1162/tacl_a_00453",
+      "source_url": "https://aclanthology.org/2022.tacl-1.10/",
+      "pdf_url": "https://aclanthology.org/2022.tacl-1.10.pdf",
+      "code_url": "https://github.com/tingofurro/summac",
+      "extra_urls": [],
+      "read_sections": [
+        "Abstract",
+        "3",
+        "5.2",
+        "6"
+      ],
+      "labels": [
+        "consistent",
+        "inconsistent"
+      ],
+      "label_note": "Underlying NLI has entailment, contradiction, neutral; final benchmark is binary and default aggregation uses entailment scores.",
+      "id": "2022-summac",
+      "collection_status": "core",
+      "file": "pdfs/2022-summac.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 15,
+      "bytes": 380922,
+      "sha256": "04e8c19ac0d6b6c75dec6839c37560dd1ccb8a938962db10a9e39d665d268979",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract_and_selected_task_method_experiment_sections",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "summac"
+        ]
+      }
+    },
+    {
+      "title": "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents",
+      "authors": [
+        "Liyan Tang",
+        "Philippe Laban",
+        "Greg Durrett"
+      ],
+      "year": 2024,
+      "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+      "pages": "8818--8847",
+      "doi": "10.18653/v1/2024.emnlp-main.499",
+      "source_url": "https://aclanthology.org/2024.emnlp-main.499/",
+      "pdf_url": "https://aclanthology.org/2024.emnlp-main.499.pdf",
+      "code_url": "https://github.com/Liyan06/MiniCheck",
+      "extra_urls": [],
+      "read_sections": [
+        "Abstract",
+        "2",
+        "3 selected",
+        "4",
+        "6.1",
+        "Limitations"
+      ],
+      "labels": [
+        "supported",
+        "unsupported"
+      ],
+      "label_note": "Contradiction and neutral from ANLI are explicitly merged into unsupported in training.",
+      "id": "2024-minicheck",
+      "collection_status": "core",
+      "file": "pdfs/2024-minicheck.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 30,
+      "bytes": 1545010,
+      "sha256": "f63a76e127c1bceaae4bf0f8985bc15c44596b34d746424b37f91e34f0dacc14",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract_and_selected_task_method_experiment_sections",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "copied_from_existing_local_archive",
+        "original_file": "references/papers/2024-minicheck.pdf",
+        "original_downloaded_at": "2026-09-11"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "minicheck"
+        ]
+      }
+    },
+    {
+      "title": "CHEF: A Pilot Chinese Dataset for Evidence-Based Fact-Checking",
+      "authors": [
+        "Xuming Hu",
+        "Zhijiang Guo",
+        "Guanyu Wu",
+        "Aiwei Liu",
+        "Lijie Wen",
+        "Philip S. Yu"
+      ],
+      "authors_anthology": [
+        "Xuming Hu",
+        "Zhijiang Guo",
+        "GuanYu Wu",
+        "Aiwei Liu",
+        "Lijie Wen",
+        "Philip Yu"
+      ],
+      "year": 2022,
+      "venue": "Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+      "pages": "3362--3376",
+      "doi": "10.18653/v1/2022.naacl-main.246",
+      "source_url": "https://aclanthology.org/2022.naacl-main.246/",
+      "pdf_url": "https://aclanthology.org/2022.naacl-main.246.pdf",
+      "code_url": "https://github.com/THU-BPM/CHEF",
+      "extra_urls": [],
+      "read_sections": [
+        "Abstract",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.2",
+        "5.2",
+        "5.3"
+      ],
+      "labels": [
+        "supported",
+        "refuted",
+        "not enough information"
+      ],
+      "id": "2022-chef",
+      "collection_status": "core",
+      "file": "pdfs/2022-chef.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 15,
+      "bytes": 865721,
+      "sha256": "e10804e06ecf3d21cf76c1d015f2103058c06db7248328ff456afc8b4e7f2a67",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract_and_selected_task_method_experiment_sections",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "copied_from_existing_local_archive",
+        "original_file": "references/papers/2022-chef.pdf",
+        "original_downloaded_at": "2026-09-11"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "chef"
+        ]
+      }
+    },
+    {
+      "title": "Introducing Verification Task of Set Consistency with Set-Consistency Energy Networks",
+      "authors": [
+        "Mooho Song",
+        "Hye Ryung Son",
+        "Jay-Yoon Lee"
+      ],
+      "year": 2025,
+      "venue": "ACL 2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1599/",
+      "pdf_url": "https://aclanthology.org/2025.acl-long.1599.pdf",
+      "code_url": null,
+      "type": "set-consistency energy model",
+      "id": "2025-sc-energy",
+      "collection_status": "core",
+      "file": "pdfs/2025-sc-energy.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 21,
+      "bytes": 681112,
+      "sha256": "db5b7d5eb2b20605b65e3aec6c64c561d7998efa8244d3023afe558f07fc1c3c",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract, sections 3-5, training appendix and D.4.1 Algorithm 1",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "setconsistency"
+        ]
+      },
+      "doi": "10.18653/v1/2025.acl-long.1599"
+    },
+    {
+      "title": "FoVer: First-Order Logic Verification for Natural Language Reasoning",
+      "authors": [
+        "Yu Pei",
+        "Yongping Du",
+        "Xingnan Jin"
+      ],
+      "year": 2025,
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "volume": "13",
+      "pages": "1340--1359",
+      "source_url": "https://aclanthology.org/2025.tacl-1.61/",
+      "pdf_url": "https://aclanthology.org/2025.tacl-1.61.pdf",
+      "doi": "10.1162/tacl.a.41",
+      "code_url": "https://github.com/peiyu-cn/FoVer",
+      "type": "natural language to first-order logic verification pipeline",
+      "id": "2025-fover",
+      "collection_status": "core",
+      "file": "pdfs/2025-fover.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 20,
+      "bytes": 3416438,
+      "sha256": "7646df54e1b5f9bb1613654a348bab770381b2cd1eefadd8455f9df9dafbd6ce",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract, section 3, Algorithm 1, experiment setup and author README",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "fover"
+        ]
+      }
+    },
+    {
+      "title": "Logic-LM: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning",
+      "authors": [
+        "Liangming Pan",
+        "Alon Albalak",
+        "Xinyi Wang",
+        "William Yang Wang"
+      ],
+      "year": 2023,
+      "venue": "Findings of EMNLP 2023",
+      "source_url": "https://aclanthology.org/2023.findings-emnlp.248/",
+      "pdf_url": "https://aclanthology.org/2023.findings-emnlp.248.pdf",
+      "code_url": "https://github.com/teacherpeterpan/Logic-LLM",
+      "type": "neurosymbolic reasoning framework; transferable background",
+      "id": "2023-logic-lm",
+      "collection_status": "core",
+      "file": "pdfs/2023-logic-lm.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 19,
+      "bytes": 768651,
+      "sha256": "9c76e97f3009dac27c830f31c9f126f8650691919b711eab7658f4c1ea9c74b0",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "abstract, Figure 2, section 3 and author README",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_publisher_or_author_preprint",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "first_page_title_keywords": [
+          "logiclm"
+        ]
+      },
+      "doi": "10.18653/v1/2023.findings-emnlp.248"
+    },
+    {
+      "id": "2022-cdconv",
+      "title": "CDConv: A Benchmark for Contradiction Detection in Chinese Conversations",
+      "authors": [
+        "Chujie Zheng",
+        "Jinfeng Zhou",
+        "Yinhe Zheng",
+        "Libiao Peng",
+        "Zhen Guo",
+        "Wenquan Wu",
+        "Zheng-Yu Niu",
+        "Hua Wu",
+        "Minlie Huang"
+      ],
+      "year": 2022,
+      "venue": "EMNLP 2022",
+      "source_url": "https://aclanthology.org/2022.emnlp-main.2/",
+      "pdf_url": "https://aclanthology.org/2022.emnlp-main.2.pdf",
+      "code_url": "https://github.com/thu-coai/CDConv",
+      "model_url": "https://huggingface.co/thu-coai/roberta-base-cdconv",
+      "license": "Repository root LICENSE: CC BY-NC 4.0. codes/main.py separately carries an Apache-2.0 header. No independent checkpoint license was found in the checked Hugging Face model card/file tree; do not assume one uniform permissive license.",
+      "evidence_urls": [
+        "https://aclanthology.org/2022.emnlp-main.2/",
+        "https://aclanthology.org/2022.emnlp-main.2.pdf",
+        "https://github.com/thu-coai/CDConv/blob/main/LICENSE",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/README.md",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/main.py",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/scripts_nlift.sh",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/scripts_hierarchical.sh",
+        "https://github.com/thu-coai/CDConv/blob/main/codes/merge_hierarchical.py",
+        "https://huggingface.co/thu-coai/roberta-base-cdconv",
+        "https://huggingface.co/thu-coai/roberta-base-cdconv/tree/main"
+      ],
+      "entrypoints": {
+        "training": "codes/main.py --do_train; scripts_nli.sh then scripts_nlift.sh or scripts_hierarchical.sh; paper-style fine-tuning expects an NLI checkpoint",
+        "inference": "codes/main.py --do_test --do_infer with --init_from_ckpt; alternatively HF model card uses BertTokenizer and BertForSequenceClassification for binary classification",
+        "evaluation": "codes/main.py --do_test computes accuracy and macro-F1; codes/merge_hierarchical.py merges hierarchical classifier predictions",
+        "dependencies": "Python >=3.8; Paddle/PaddleNLP, numpy, tqdm, sklearn for official code, without pinned versions in codes/README.md. HF alternative requires torch/transformers and checkpoint download. No paid LLM API required.",
+        "data": "CDConv raw/TSV files present under codes/data; CMNLI/OCNLI for NLI pretraining acquired separately",
+        "completeness": "Training, inference and evaluation implementations statically verified; archived 2024-05-15. scripts_hierarchical.sh defaults to BERT only whereas merge_hierarchical.py iterates three model types; configuration alignment needed. Not executed."
+      },
+      "value_vs_existing": "Adds Chinese within-conversation contradiction, role confusion and contextualization beyond CHEF external factuality and ContraDoc English document detection. Directly addresses new reply versus history (Q2); sequential checking transfers to Q1. Short four-utterance task does not establish long Chinese narrative performance.",
+      "collection_status": "core",
+      "collection_round": 2,
+      "file": "pdfs/2022-cdconv.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 12,
+      "bytes": 1888232,
+      "sha256": "10f98c04284d505103758000f1b7a7d03870539bd066587034dbbc622db8b9e7",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "Read formal paper sections 3 and 5, Tables 3–4; inspected actual author repository tree, README, main.py, training/hierarchical scripts, merge code and LICENSE, plus HF model card and file listing. Static audit only; no model download or external-code execution.",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_original_publisher",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "pdfinfo_passed": true,
+        "first_page_title_keywords": [
+          "contradiction detection in chinese conversations"
+        ]
+      },
+      "doi": "10.18653/v1/2022.emnlp-main.2",
+      "pages": "18--29",
+      "type": "Chinese dialogue contradiction benchmark and supervised baselines",
+      "code_status": "training_inference_evaluation_statically_inspected_not_run"
+    },
+    {
+      "id": "2021-decode",
+      "title": "I like fish, especially dolphins: Addressing Contradictions in Dialogue Modeling",
+      "authors": [
+        "Yixin Nie",
+        "Mary Williamson",
+        "Mohit Bansal",
+        "Douwe Kiela",
+        "Jason Weston"
+      ],
+      "year": 2021,
+      "venue": "ACL-IJCNLP 2021",
+      "source_url": "https://aclanthology.org/2021.acl-long.134/",
+      "pdf_url": "https://aclanthology.org/2021.acl-long.134.pdf",
+      "code_url": "https://github.com/facebookresearch/ParlAI/tree/main/projects/contradiction",
+      "license": "Verified ParlAI root LICENSE and checked DecodeTeacher source headers: MIT for code. Independent source-data license not verified by unpacking the data archive.",
+      "evidence_urls": [
+        "https://aclanthology.org/2021.acl-long.134/",
+        "https://aclanthology.org/2021.acl-long.134.pdf",
+        "https://parl.ai/projects/contradiction/",
+        "https://github.com/facebookresearch/ParlAI/blob/main/projects/contradiction/README.md",
+        "https://github.com/facebookresearch/ParlAI/blob/main/projects/contradiction/download_with_raw_format.md",
+        "https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/decode/agents.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/decode/build.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/parlai/tasks/decode/test.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/setup.py",
+        "https://github.com/facebookresearch/ParlAI/blob/main/requirements.txt",
+        "https://github.com/facebookresearch/ParlAI/blob/main/LICENSE"
+      ],
+      "entrypoints": {
+        "data_loader": "parlai/tasks/decode/agents.py DecodeTeacher; build.py downloads dataset archive",
+        "data_display": "parlai display_data -t decode -dt train; README also documents human-bot/a2t/rct test subsets",
+        "training": "Paper-specific detector training entrypoint not confirmed in checked official project/task directories",
+        "inference": "Paper-specific detector inference entrypoint/checkpoint not confirmed in checked resources",
+        "evaluation": "parlai/tasks/decode/test.py is a dataset Teacher loading test, not paper detector evaluation",
+        "dependencies": "Current ParlAI setup.py: Python >=3.8; full package requirements include PyTorch. First dataset load needs network; no paid LLM API needed for the dataset loader.",
+        "completeness": "Verified data integration only; not a verified complete detector reproduction package. ACL supplementary archive was not downloaded/inspected. No execution."
+      },
+      "value_vs_existing": "Adds explicit speaker-aware history selection and evidence indices to new-utterance contradiction checking (Q2), complementing existing document/story detection. Sequential application transfers to Q1; pairwise same-speaker comparisons can miss cross-speaker context or multi-premise contradictions.",
+      "collection_status": "core",
+      "collection_round": 2,
+      "file": "pdfs/2021-decode.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 15,
+      "bytes": 8695562,
+      "sha256": "2637e50aa68d6635db6a6b7cf1cedaed774f7b3ced5de1eeb5d43297a4a4ca9d",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "Read formal paper sections 3–5 and Tables 1–2; inspected project README, recursive repository tree, actual DecodeTeacher/build/test files, setup/requirements and LICENSE. Static audit only; no model download or external-code execution.",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_original_publisher",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "pdfinfo_passed": true,
+        "first_page_title_keywords": [
+          "addressing contradictions in dialogue modeling"
+        ]
+      },
+      "doi": "10.18653/v1/2021.acl-long.134",
+      "pages": "1699--1713",
+      "type": "dialogue contradiction benchmark and structured classifier",
+      "code_status": "official_data_loader_verified_detector_implementation_not_confirmed"
+    },
+    {
+      "id": "2022-qafacteval",
+      "title": "QAFactEval: Improved QA-Based Factual Consistency Evaluation for Summarization",
+      "authors": [
+        "Alexander R. Fabbri",
+        "Chien-Sheng Wu",
+        "Wenhao Liu",
+        "Caiming Xiong"
+      ],
+      "authors_anthology": [
+        "Alexander Fabbri",
+        "Chien-Sheng Wu",
+        "Wenhao Liu",
+        "Caiming Xiong"
+      ],
+      "year": 2022,
+      "venue": "Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+      "pages": "2587--2601",
+      "doi": "10.18653/v1/2022.naacl-main.187",
+      "source_url": "https://aclanthology.org/2022.naacl-main.187/",
+      "pdf_url": "https://aclanthology.org/2022.naacl-main.187.pdf",
+      "code_url": "https://github.com/salesforce/QAFactEval",
+      "license": {
+        "identifier": "BSD-3-Clause",
+        "status": "license_file_read",
+        "evidence_url": "https://raw.githubusercontent.com/salesforce/QAFactEval/master/LICENSE.txt",
+        "scope_note": "Repository code; third-party weights and dependencies not audited."
+      },
+      "code_status": "author_repository_and_inference_files_statically_read_not_run",
+      "code_capabilities": [
+        "inference",
+        "QA-based scoring",
+        "return QA evidence pairs"
+      ],
+      "training_status": "Complete component-training and QAFactEval-NLI fusion training pipeline not confirmed from inspected files.",
+      "entrypoints": [
+        {
+          "path": "run.py",
+          "role": "JSONL CLI accepting document.text and claim; emits metrics and QA pairs",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/run.py"
+        },
+        {
+          "path": "qafacteval.py::QAFactEval.score_batch_qafacteval",
+          "role": "Main scoring and question filtering pipeline",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/qafacteval.py"
+        },
+        {
+          "path": "lerc_quip.py::LERCQuipScorer",
+          "role": "Local Transformers answer-overlap scorer",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/lerc_quip.py"
+        },
+        {
+          "path": "download_models.sh",
+          "role": "References model downloads; not executed or checked for current download availability",
+          "url": "https://github.com/salesforce/QAFactEval/blob/master/download_models.sh"
+        }
+      ],
+      "dependencies": [
+        "qaeval",
+        "spaCy en_core_web_sm",
+        "Transformers",
+        "local generation, QA and LERC/QuIP weights"
+      ],
+      "api_dependency_note": "No paid LLM API call in inspected inference path; model download script references Google Drive and Google Cloud Storage.",
+      "value_vs_existing": "Adds question generation, source-based answering and answer comparison as a complementary route to SummaC/NLI scoring.",
+      "q2_limitations": "Summary-oriented support score; low score can reflect missing evidence or QA errors, not necessarily contradiction.",
+      "evidence_urls": [
+        "https://aclanthology.org/2022.naacl-main.187/",
+        "https://aclanthology.org/2022.naacl-main.187.pdf",
+        "https://github.com/salesforce/QAFactEval",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/LICENSE.txt",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/run.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/qafacteval.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/lerc_quip.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/setup.py",
+        "https://raw.githubusercontent.com/salesforce/QAFactEval/master/download_models.sh"
+      ],
+      "collection_status": "core",
+      "collection_round": 2,
+      "file": "pdfs/2022-qafacteval.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 15,
+      "bytes": 217879,
+      "sha256": "1dfb506e3475d111a658b2e45db3803d7d185fb2665378db4119ece3903541e9",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "Abstract; methods 3.2-3.3; evaluation setup in section 4 and component ablations; README, run.py, qafacteval.py, lerc_quip.py, setup.py, download_models.sh and LICENSE.txt. No execution or reproduction.",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_original_publisher",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "pdfinfo_passed": true,
+        "first_page_title_keywords": [
+          "qafacteval"
+        ]
+      },
+      "type": "question-answering-based factual consistency scoring"
+    },
+    {
+      "id": "2025-qc-nli",
+      "title": "Benchmarking Query-Conditioned Natural Language Inference",
+      "authors": [
+        "Marc E. Canby",
+        "Xinchi Chen",
+        "Xing Niu",
+        "Jifan Chen",
+        "Bonan Min",
+        "Sergul Aydore",
+        "Vittorio Castelli"
+      ],
+      "year": 2025,
+      "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+      "pages": "14808--14835",
+      "doi": "10.18653/v1/2025.findings-acl.765",
+      "source_url": "https://aclanthology.org/2025.findings-acl.765/",
+      "pdf_url": "https://aclanthology.org/2025.findings-acl.765.pdf",
+      "code_url": "https://github.com/amazon-science/Query-Conditioned-NLI",
+      "license": {
+        "identifier": "CC-BY-4.0",
+        "status": "declared_in_author_README_LICENSE_file_listed_but_body_fetch_failed",
+        "evidence_url": "https://github.com/amazon-science/Query-Conditioned-NLI#license",
+        "license_file_url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/LICENSE.txt"
+      },
+      "code_status": "author_repository_and_source_files_statically_read_not_run_requires_adaptation",
+      "code_capabilities": [
+        "dataset",
+        "dataset conversion/generation",
+        "API inference",
+        "evaluation"
+      ],
+      "training_status": "No model-training entrypoint found in inspected source tree.",
+      "entrypoints": [
+        {
+          "path": "src/perform_task.py",
+          "role": "Prompt inference/evaluation CLI",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/perform_task.py"
+        },
+        {
+          "path": "src/task.py::Task.predict",
+          "role": "Zero/few-shot or QA+NLI pipeline and label parsing",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/task.py"
+        },
+        {
+          "path": "src/perform_generations.py",
+          "role": "Generate QC-NLI adaptations of existing datasets",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/perform_generations.py"
+        },
+        {
+          "path": "src/prompt_utils.py::Prompter",
+          "role": "API adapters",
+          "url": "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/src/prompt_utils.py"
+        }
+      ],
+      "dependencies": [
+        "OpenAI API or Google Generative AI API",
+        "boto3/botocore initialization",
+        "fire",
+        "numpy",
+        "scikit-learn",
+        "transformers"
+      ],
+      "api_dependency_note": "Source hardcodes historical GPT-4o/GPT-3.5/GPT-4 and Gemini-1.5 model IDs; availability not checked. Prompter initializes an AWS credential session even before selecting OpenAI/Google branch.",
+      "static_findings": [
+        "README RobustQA example sets do_merge=True, but perform_task.py asserts False for RobustQA.",
+        "perform_task.py reads artefacts/ while README describes data/; paths require reconciliation.",
+        "prompt_utils.py imports google.generativeai, which is absent from requirements.txt.",
+        "No runtime test was performed."
+      ],
+      "value_vs_existing": "Makes the comparison aspect explicit through a query shared by two full documents; changes the task interface instead of adding another generic NLI scorer.",
+      "q2_limitations": "Only query-covered aspects are judged. Different datasets use different binary label sets. QA+NLI may lose document context.",
+      "evidence_urls": [
+        "https://aclanthology.org/2025.findings-acl.765/",
+        "https://aclanthology.org/2025.findings-acl.765.pdf",
+        "https://github.com/amazon-science/Query-Conditioned-NLI",
+        "https://github.com/amazon-science/Query-Conditioned-NLI/blob/main/LICENSE.txt",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/perform_task.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/task.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/perform_generations.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/src/prompt_utils.py",
+        "https://raw.githubusercontent.com/amazon-science/Query-Conditioned-NLI/main/requirements.txt"
+      ],
+      "collection_status": "core",
+      "collection_round": 2,
+      "file": "pdfs/2025-qc-nli.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 28,
+      "bytes": 600160,
+      "sha256": "7f31e7054dceadbd0afd05222696d0a23dce17a9cd255984fac27bc1b4a36657",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "Abstract, task section 3, dataset section 4, baseline section 5, results/discussion sections 6-7; README and perform_task.py, task.py, perform_generations.py, prompt_utils.py, requirements.txt. No execution or reproduction.",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_original_publisher",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "pdfinfo_passed": true,
+        "first_page_title_keywords": [
+          "benchmarking query-conditioned natural language inference"
+        ]
+      },
+      "type": "query-conditioned NLI benchmark and prompting baselines"
+    },
+    {
+      "id": "2026-contextcheck",
+      "title": "ContextCheck: Sentence-Level Faithfulness Verification with Context-Aware Disambiguation",
+      "authors": [
+        "Yueqin Yin",
+        "Yaxi Li",
+        "Xin Liu",
+        "Xun Wang",
+        "Kaiqiang Song",
+        "Simin Ma",
+        "Shujian Liu",
+        "Sathish Reddy Indurthi",
+        "Haoyun Deng",
+        "Pengcheng He",
+        "Mingyuan Zhou",
+        "Song Wang"
+      ],
+      "year": 2026,
+      "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+      "pages": "13419--13468",
+      "doi": "10.18653/v1/2026.findings-acl.658",
+      "source_url": "https://aclanthology.org/2026.findings-acl.658/",
+      "pdf_url": "https://aclanthology.org/2026.findings-acl.658.pdf",
+      "code_url": "https://github.com/yinyueqin/ContextCheck-Verifier",
+      "code_url_provenance": "Official PDF abstract, first page.",
+      "license": {
+        "identifier": null,
+        "status": "unverified_repository_unreadable",
+        "evidence_url": null
+      },
+      "code_status": "paper_link_verified_repository_contents_unavailable",
+      "code_capabilities": [],
+      "training_status": "SFT training described in paper; implementation files and released weights not verified.",
+      "entrypoints": [],
+      "dependencies": [
+        "Per paper: Llama-3.1-8B-Instruct",
+        "Per paper: LLaMA-Factory",
+        "Per paper: DeepSpeed"
+      ],
+      "api_dependency_note": "Paper data curation uses proprietary LLMs; actual repository inference/API requirements unknown.",
+      "static_findings": [
+        "Repository page failed to load through web tool.",
+        "Raw main/README.md returned HTTP 404; master README also unreadable.",
+        "No verified license, model checkpoint or implementation entrypoint; not counted as verified open-source implementation.",
+        "Do not substitute same-named Addepto tool or IEEE ContextCheck paper."
+      ],
+      "value_vs_existing": "Conditions target-sentence checking on preceding response sentences for coreference and contextual disambiguation, addressing isolated-claim limitations.",
+      "q2_limitations": "Grounding-document faithfulness, not global truth. Three-way training outputs are merged to binary for reported evaluation, so binary results do not establish contradiction-only performance.",
+      "evidence_urls": [
+        "https://aclanthology.org/2026.findings-acl.658/",
+        "https://aclanthology.org/2026.findings-acl.658.pdf",
+        "https://github.com/yinyueqin/ContextCheck-Verifier",
+        "https://raw.githubusercontent.com/yinyueqin/ContextCheck-Verifier/main/README.md",
+        "https://raw.githubusercontent.com/yinyueqin/ContextCheck-Verifier/master/README.md"
+      ],
+      "collection_status": "core",
+      "collection_round": 2,
+      "file": "pdfs/2026-contextcheck.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 50,
+      "bytes": 775976,
+      "sha256": "b70979108f307e2f94949048592c53613af5ff8903e767fe10ac46ecc6a47b8c",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "assistant_reading_depth": "Abstract; introduction; methods 3.2-3.6; experimental setup 4.1; context ablation in section 5; limitations; Appendix D.1 label mapping. Repository fetch attempted but code not readable. No execution or reproduction.",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_original_publisher",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "pdfinfo_passed": true,
+        "first_page_title_keywords": [
+          "contextcheck"
+        ]
+      },
+      "type": "context-aware sentence faithfulness verification"
+    },
+    {
+      "id": "2024-alice",
+      "title": "Automated requirement contradiction detection through formal logic and LLMs",
+      "authors": [
+        "Alexander Elenga Gärtner",
+        "Dietmar Göhlich"
+      ],
+      "year": 2024,
+      "venue": "Automated Software Engineering 31, article 49",
+      "source_url": "https://link.springer.com/article/10.1007/s10515-024-00452-x",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10515-024-00452-x.pdf",
+      "code_url": null,
+      "code_status": "author_implementation_not_found; publisher provides supplementary CSV data",
+      "type": "controlled-language requirement-pair contradiction detection",
+      "doi": "10.1007/s10515-024-00452-x",
+      "assistant_reading_depth": "abstract; sections 4, 5.2-5.4, 6 and selected appendix questions; not full result reproduction",
+      "bibtex_type": "article",
+      "journal": "Automated Software Engineering",
+      "volume": "31",
+      "article_number": "49",
+      "collection_status": "core",
+      "collection_round": 2,
+      "file": "pdfs/2024-alice.pdf",
+      "pdf_status": "available",
+      "pdf_pages": 33,
+      "bytes": 1426296,
+      "sha256": "b12c0d34db51e3b16ccda0786f459529234891f6552a2523d9268265bf661d84",
+      "version": "published",
+      "source_verified_at": "2026-09-19",
+      "archived_at": "2026-09-19",
+      "user_reading_status": "not_reported",
+      "experiment_status": "not_reproduced",
+      "provenance": {
+        "method": "downloaded_from_original_publisher",
+        "downloaded_at": "2026-09-19"
+      },
+      "pdf_validation": {
+        "magic_header": true,
+        "parsed_pages": true,
+        "pdfinfo_passed": true,
+        "first_page_title_keywords": [
+          "automated requirement contradiction detection"
+        ]
+      }
+    }
+  ],
+  "last_updated": "2026-09-19"
+}
