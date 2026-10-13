@@ -281,6 +281,11 @@ def evaluate_real_questions(
         "dataset_fingerprint": _canonical_digest(dataset),
         "backend": getattr(database, "backend_name", "unknown"),
         "model_generation_enabled": False,
+        # Legacy direct_answer counts retrieval success (and labelled ambiguity),
+        # while factual_citation_support only checks resolvable IDs. Neither is
+        # a validated measure of answer correctness or semantic claim support.
+        "acceptance_metrics_verified": False,
+        "metric_contract": "legacy_retrieval_and_citation_id_proxies_v1",
         "corpus_snapshot": snapshot,
         "summary": {
             "cases": total,

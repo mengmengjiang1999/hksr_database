@@ -135,6 +135,7 @@ def quality_gates(report: Mapping[str, Any], sqlite_baseline: Optional[Mapping[s
         "factual_citations_fully_supported": citation == 1.0,
         "unanswerable_refusal_accuracy": refusal == 1.0,
         "model_generation_disabled": report.get("model_generation_enabled") is False,
+        "answer_and_citation_metrics_verified": report.get("acceptance_metrics_verified") is True,
     }
     return {"passed": all(checks.values()), "checks": checks}
 

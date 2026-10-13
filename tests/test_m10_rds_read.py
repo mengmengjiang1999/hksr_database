@@ -201,13 +201,22 @@ class AcceptanceReportTests(unittest.TestCase):
         self.assertEqual(comparison["mismatches"][0]["field"], "citation_ids")
 
     def test_quality_thresholds_are_hard_gates(self) -> None:
-        report = {"model_generation_enabled": False, "summary": {
+        report = {"model_generation_enabled": False, "acceptance_metrics_verified": True, "summary": {
             "top5": {"rate": 0.85}, "direct_answer": {"rate": 0.90},
             "factual_citation_support": {"rate": 1.0}, "refusal": {"rate": 1.0},
         }}
         self.assertTrue(quality_gates(report)["passed"])
         report["summary"]["factual_citation_support"]["rate"] = 0.99
         self.assertFalse(quality_gates(report)["passed"])
+
+    def test_legacy_proxy_metrics_cannot_authorize_cutover(self) -> None:
+        report = {"model_generation_enabled": False, "summary": {
+            name: {"rate": 1.0} for name in
+            ("top5", "direct_answer", "factual_citation_support", "refusal")
+        }}
+        gate = quality_gates(report)
+        self.assertFalse(gate["passed"])
+        self.assertFalse(gate["checks"]["answer_and_citation_metrics_verified"])
 
 
 if __name__ == "__main__":
