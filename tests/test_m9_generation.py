@@ -3,10 +3,19 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
+
+import httpx
 
 from app.models.database import Database
-from app.qa.generation import GenerationService, build_evidence_packet, validate_generated_response
+from app.qa.generation import (
+    DeepSeekGenerationAdapter,
+    GenerationService,
+    build_evidence_packet,
+    validate_generated_response,
+)
 from app.qa.grounding import answer_question
+from app.qa.reranking import RerankingService
 from app.retrieval import build_retrieval_index
 
 
@@ -25,6 +34,18 @@ class FakeAdapter:
         if self.error:
             raise self.error
         return self.response
+
+
+class FakeReranker:
+    name = "fake-reranker"
+
+    def rerank(self, question, candidates, *, limit):
+        return {
+            "ranking": [
+                {"evidence_id": candidates[-1]["evidence_id"], "relevance": 100},
+                {"evidence_id": candidates[0]["evidence_id"], "relevance": 10},
+            ]
+        }
 
 
 class M9GenerationTests(unittest.TestCase):
@@ -79,6 +100,72 @@ class M9GenerationTests(unittest.TestCase):
         self.assertTrue(result["claims"][0]["citations"])
         self.assertEqual(adapter.last_packet, self.packet)
         self.assertNotIn("credentials", adapter.last_packet)
+
+    def test_evidence_packet_can_rerank_a_larger_candidate_set(self) -> None:
+        packet = build_evidence_packet(
+            self.database,
+            self.question,
+            limit=2,
+            reranking_service=RerankingService(FakeReranker()),
+            rerank_candidate_limit=8,
+        )
+        self.assertEqual(packet["rerank_outcome"], "reranked")
+        self.assertEqual(packet["evidence"][0]["text"], "三月七与星穹列车的同伴继续开拓旅途。")
+
+    def test_disabled_generation_never_calls_configured_reranker(self) -> None:
+        reranker = mock.Mock()
+        service = GenerationService(None, reranking_service=RerankingService(reranker))
+        with mock.patch("app.qa.generation.build_evidence_packet") as packet:
+            result = service.answer(self.database, self.question, self.deterministic)
+        packet.assert_not_called()
+        reranker.rerank.assert_not_called()
+        self.assertEqual(result["generation_outcome"], "disabled")
+
+    def test_generation_candidates_cannot_exceed_reranker_input_limit(self) -> None:
+        with self.assertRaisesRegex(ValueError, "between 8 and 30"):
+            GenerationService(FakeAdapter(), rerank_candidate_limit=31)
+
+    def test_deepseek_generation_adapter_uses_non_thinking_json_mode(self) -> None:
+        observed = {}
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            observed["authorization"] = request.headers["Authorization"]
+            observed["body"] = json.loads(request.content)
+            observed["timeout"] = request.extensions["timeout"]
+            return httpx.Response(200, json={
+                "model": "deepseek-test",
+                "choices": [{"message": {"content": json.dumps(self._valid_response())}}],
+                "usage": {"prompt_tokens": 30, "completion_tokens": 10},
+            })
+
+        client = httpx.Client(transport=httpx.MockTransport(handler))
+        try:
+            result = DeepSeekGenerationAdapter("test-secret", client=client).generate(
+                self.packet,
+                prompt="只使用证据",
+                response_schema={"required": ["answer", "claims"]},
+                timeout_seconds=1,
+            )
+        finally:
+            client.close()
+        self.assertEqual(result["provider_model"], "deepseek-test")
+        self.assertEqual(result["usage"]["prompt_tokens"], 30)
+        self.assertEqual(result["usage"]["input_tokens"], 30)
+        self.assertEqual(result["usage"]["output_tokens"], 10)
+        self.assertEqual(observed["timeout"]["read"], 1)
+        self.assertEqual(observed["authorization"], "Bearer test-secret")
+        self.assertEqual(observed["body"]["thinking"], {"type": "disabled"})
+        self.assertEqual(observed["body"]["response_format"], {"type": "json_object"})
+
+    def test_provider_timeout_uses_timeout_fallback(self) -> None:
+        def timeout(request):
+            raise httpx.ReadTimeout("private provider detail", request=request)
+        with httpx.Client(transport=httpx.MockTransport(timeout)) as client:
+            service = GenerationService(DeepSeekGenerationAdapter("test-secret", client=client))
+            result = service.answer(self.database, self.question, self.deterministic)
+        self.assertEqual(result["generation_outcome"], "timeout")
+        self.assertEqual(result["answer"], self.deterministic["answer"])
+        self.assertNotIn("private provider detail", json.dumps(result))
 
     def test_validator_rejects_unretrieved_span_and_bad_inference(self) -> None:
         invalid = validate_generated_response(self.packet, {"answer": "x", "claims": [{

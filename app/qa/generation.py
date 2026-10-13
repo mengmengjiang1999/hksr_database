@@ -8,14 +8,23 @@ import time
 from collections import Counter, OrderedDict
 from typing import Any, Dict, List, Mapping, Optional, Protocol, Sequence
 
+import httpx
+
 from app.models.database import Database
 from app.qa.grounding import _citation
+from app.qa.reranking import (
+    DEFAULT_DEEPSEEK_BASE_URL,
+    DEFAULT_DEEPSEEK_MODEL,
+    MAX_RERANK_INPUTS,
+    RerankingService,
+)
 from app.retrieval import intent_search, normalize_text
 
 
 PROMPT_VERSION = "m9-grounded-answer-v1"
 RESPONSE_SCHEMA_VERSION = 1
 DEFAULT_TIMEOUT_SECONDS = 12.0
+DEFAULT_GENERATION_MAX_TOKENS = 1_200
 
 
 class ModelAdapter(Protocol):
@@ -25,6 +34,88 @@ class ModelAdapter(Protocol):
         self, evidence_packet: Mapping[str, Any], *, prompt: str,
         response_schema: Mapping[str, Any], timeout_seconds: float,
     ) -> Mapping[str, Any]: ...
+
+
+class DeepSeekGenerationAdapter:
+    """DeepSeek JSON adapter for evidence-constrained answer generation."""
+
+    name = "deepseek"
+
+    def __init__(
+        self,
+        api_key: str,
+        *,
+        model: str = DEFAULT_DEEPSEEK_MODEL,
+        base_url: str = DEFAULT_DEEPSEEK_BASE_URL,
+        client: Optional[httpx.Client] = None,
+    ) -> None:
+        if not api_key.strip():
+            raise ValueError("DeepSeek API key is required")
+        self._api_key = api_key
+        self.model = model
+        self.base_url = base_url.rstrip("/")
+        self._client = client
+
+    def generate(
+        self,
+        evidence_packet: Mapping[str, Any],
+        *,
+        prompt: str,
+        response_schema: Mapping[str, Any],
+        timeout_seconds: float,
+    ) -> Mapping[str, Any]:
+        user_payload = {
+            "evidence_packet": evidence_packet,
+            "response_schema": response_schema,
+            "json_example": {
+                "answer": "仅依据证据得出的回答。",
+                "claims": [{
+                    "text": "一条事实声明。",
+                    "type": "explicit",
+                    "supports": [{"evidence_id": "证据编号", "span": "证据中的逐字片段"}],
+                }],
+            },
+        }
+        payload = {
+            "model": self.model,
+            "messages": [
+                {"role": "system", "content": prompt + " 只返回 json 对象，不要代码块。"},
+                {"role": "user", "content": json.dumps(user_payload, ensure_ascii=False)},
+            ],
+            "response_format": {"type": "json_object"},
+            "thinking": {"type": "disabled"},
+            "temperature": 0,
+            "max_tokens": DEFAULT_GENERATION_MAX_TOKENS,
+            "stream": False,
+        }
+        client = self._client or httpx.Client(timeout=timeout_seconds)
+        try:
+            response = client.post(
+                self.base_url + "/chat/completions",
+                headers={"Authorization": "Bearer " + self._api_key},
+                json=payload,
+                timeout=timeout_seconds,
+            )
+            response.raise_for_status()
+            body = response.json()
+        except httpx.TimeoutException:
+            raise TimeoutError("Generation provider timed out") from None
+        finally:
+            if self._client is None:
+                client.close()
+        content = body["choices"][0]["message"]["content"]
+        if not isinstance(content, str) or not content.strip():
+            raise ValueError("DeepSeek returned empty generation content")
+        generated = json.loads(content)
+        if not isinstance(generated, Mapping):
+            raise ValueError("DeepSeek returned a non-object response")
+        result = dict(generated)
+        usage = body.get("usage") if isinstance(body, Mapping) else None
+        result["usage"] = dict(usage) if isinstance(usage, Mapping) else {}
+        result["usage"]["input_tokens"] = result["usage"].get("prompt_tokens", 0)
+        result["usage"]["output_tokens"] = result["usage"].get("completion_tokens", 0)
+        result["provider_model"] = str(body.get("model") or self.model)
+        return result
 
 
 def response_schema() -> Dict[str, Any]:
@@ -38,10 +129,27 @@ def response_schema() -> Dict[str, Any]:
 
 
 def build_evidence_packet(
-    database: Database, question: str, *, limit: int = 8,
+    database: Database,
+    question: str,
+    *,
+    limit: int = 8,
+    reranking_service: Optional[RerankingService] = None,
+    rerank_candidate_limit: int = 30,
 ) -> Dict[str, Any]:
-    search = intent_search(database, question, limit=limit)
+    use_reranking = bool(
+        reranking_service is not None and reranking_service.adapter is not None
+    )
+    search = intent_search(
+        database,
+        question,
+        limit=rerank_candidate_limit if use_reranking else limit,
+    )
     rows = search["answerable_results"]
+    rerank_outcome = "disabled"
+    if use_reranking and rows:
+        reranked = reranking_service.rerank(question, rows, limit=limit)
+        rows = reranked["results"]
+        rerank_outcome = str(reranked["outcome"])
     return {
         "schema_version": 1,
         "question": question,
@@ -58,6 +166,7 @@ def build_evidence_packet(
             for row in rows
         ],
         "retrieval_status": search["status"],
+        "rerank_outcome": rerank_outcome,
     }
 
 
@@ -159,15 +268,20 @@ def _character_bigram_overlap(left: str, right: str) -> float:
 class GenerationService:
     def __init__(
         self, adapter: Optional[ModelAdapter] = None, *, timeout_seconds: float = DEFAULT_TIMEOUT_SECONDS,
-        cache_size: int = 128,
+        cache_size: int = 128, reranking_service: Optional[RerankingService] = None,
+        rerank_candidate_limit: int = 30,
     ) -> None:
         if timeout_seconds <= 0:
             raise ValueError("timeout_seconds must be positive")
         if cache_size < 0 or cache_size > 10_000:
             raise ValueError("cache_size must be between 0 and 10000")
+        if not 8 <= rerank_candidate_limit <= MAX_RERANK_INPUTS:
+            raise ValueError("rerank_candidate_limit must be between 8 and %s" % MAX_RERANK_INPUTS)
         self.adapter = adapter
         self.timeout_seconds = timeout_seconds
         self.cache_size = cache_size
+        self.reranking_service = reranking_service
+        self.rerank_candidate_limit = rerank_candidate_limit
         self._cache: OrderedDict[str, Dict[str, Any]] = OrderedDict()
         self._outcomes: Counter[str] = Counter()
         self._requests = 0
@@ -193,10 +307,16 @@ class GenerationService:
     def answer(
         self, database: Database, question: str, deterministic: Mapping[str, Any], *, limit: int = 8,
     ) -> Dict[str, Any]:
-        packet = build_evidence_packet(database, question, limit=limit)
         fallback = dict(deterministic)
         if self.adapter is None:
             return self._fallback(fallback, "disabled")
+        packet = build_evidence_packet(
+            database,
+            question,
+            limit=limit,
+            reranking_service=self.reranking_service,
+            rerank_candidate_limit=self.rerank_candidate_limit,
+        )
         if not packet["evidence"] or packet["retrieval_status"] != "ready":
             return self._fallback(fallback, "insufficient_evidence")
         key = self._cache_key(packet)
