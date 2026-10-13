@@ -75,6 +75,16 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(hybrid_search(self.database, "列车", contexts=["promotional"]), [])
         self.assertEqual(hybrid_search(self.database, "列车", version="999"), [])
 
+    def test_short_literal_search_preserves_source_and_version_filters(self) -> None:
+        for filters in ({"source_kinds": ["wiki_character"]}, {"version": "1"},
+                        {"source_kinds": ["wiki_character"], "version": "1"}):
+            with self.subTest(filters=filters):
+                results = self.database.search("纯真", **filters)
+                self.assertEqual(len(results), 1)
+                self.assertIn("独属于她的纯真", results[0]["text"])
+        self.assertEqual(self.database.search("纯真", source_kinds=["official_article"]), [])
+        self.assertEqual(self.database.search("纯真", version="999"), [])
+
     def test_entity_links_and_vectors_are_idempotent(self) -> None:
         first = self.database.statistics()["counts"]
         build_retrieval_index(self.database, self.entities)

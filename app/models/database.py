@@ -1709,7 +1709,7 @@ class Database:
                     ORDER BY c.id
                     LIMIT ?
                     """ % " AND ".join(filters),
-                    (pattern, pattern, pattern, *filter_parameters, limit),
+                    (*filter_parameters, pattern, pattern, pattern, limit),
                 ).fetchall()
             return [dict(row) for row in rows]
 
