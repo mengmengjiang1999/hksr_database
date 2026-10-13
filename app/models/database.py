@@ -1674,11 +1674,15 @@ class Database:
                     """
                     SELECT
                         f.chunk_id, f.source_id, f.section_path, f.speaker, f.text,
+                        s.provider || ':' || s.external_id || ':' ||
+                        d.document_key || ':' || c.chunk_key AS evidence_id,
                         bm25(chunks_fts) AS score, s.title, s.page_url, s.source_kind
                     FROM chunks_fts f
+                    JOIN chunks c ON c.id = f.chunk_id
+                    JOIN documents d ON d.id = c.document_id
                     JOIN sources s ON s.id = f.source_id
                     WHERE chunks_fts MATCH ? AND %s
-                    ORDER BY score
+                    ORDER BY score, evidence_id
                     LIMIT ?
                     """ % " AND ".join(filters),
                     (fts_query, *filter_parameters, limit),
@@ -1695,6 +1699,8 @@ class Database:
                     """
                     SELECT
                         c.id AS chunk_id, d.source_id, c.section_path, c.speaker, c.text,
+                        s.provider || ':' || s.external_id || ':' ||
+                        d.document_key || ':' || c.chunk_key AS evidence_id,
                         0.0 AS score, s.title, s.page_url, s.source_kind
                     FROM chunks c
                     JOIN documents d ON d.id = c.document_id
@@ -1706,7 +1712,7 @@ class Database:
                           OR c.section_path LIKE ? ESCAPE '\\'
                           OR COALESCE(c.speaker, '') LIKE ? ESCAPE '\\'
                       )
-                    ORDER BY c.id
+                    ORDER BY evidence_id
                     LIMIT ?
                     """ % " AND ".join(filters),
                     (*filter_parameters, pattern, pattern, pattern, limit),

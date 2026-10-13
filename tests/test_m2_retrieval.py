@@ -93,6 +93,30 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(first["entity_chunk_links"], second["entity_chunk_links"])
         self.assertEqual(first["semantic_vectors"], second["semantic_vectors"])
 
+    def test_equal_scores_follow_evidence_keys_not_physical_rows(self) -> None:
+        with self.database.connect() as connection:
+            connection.execute("UPDATE chunks SET chunk_key = 'tie-' || (100 - id), text = '三月七保有纯真'")
+        self.database.rebuild_fts()
+        build_retrieval_index(self.database, self.entities)
+        evidence = {row["chunk_id"]: row["evidence_id"] for row in self.database.retrieval_rows()}
+        expected = sorted(evidence.values())
+        for query in ("纯真", "三月七"):
+            with self.subTest(query=query):
+                self.assertEqual([evidence[row["chunk_id"]] for row in self.database.search(query)], expected)
+        results = hybrid_search(self.database, "三月七", mode="semantic", limit=3)
+        self.assertEqual([row["evidence_id"] for row in results], expected)
+
+    def test_candidate_limit_uses_stable_keys_for_equal_reciprocal_ranks(self) -> None:
+        candidates = [{"chunk_id": 1, "evidence_id": "z"},
+                      {"chunk_id": 2, "evidence_id": "a"}]
+        with mock.patch("app.retrieval.MAX_RERANK_CANDIDATES", 1), \
+                mock.patch("app.retrieval._lexical_search_terms", return_value=["one", "two"]), \
+                mock.patch.object(self.database, "entity_chunk_ids", return_value=[]), \
+                mock.patch.object(self.database, "search", side_effect=[candidates, candidates[::-1]]), \
+                mock.patch.object(self.database, "retrieval_rows", return_value=[]) as rows:
+            hybrid_search(self.database, "unknown")
+        rows.assert_called_once_with([2])
+
     def test_index_build_does_not_load_existing_vectors_or_all_rows(self) -> None:
         with mock.patch.object(
             self.database,

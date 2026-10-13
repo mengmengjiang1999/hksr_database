@@ -353,7 +353,7 @@ class PostgresReadStore:
                 """SELECT COALESCE(c.sqlite_id, c.id) AS chunk_id,
                           COALESCE(d.sqlite_id, d.id) AS document_id,
                           COALESCE(s.sqlite_id, s.id) AS source_id,
-                          c.section_path, c.speaker, c.text, 0.0 AS score,
+                          c.section_path, c.speaker, c.text, c.evidence_id, 0.0 AS score,
                           s.title, s.page_url, s.source_kind
                    FROM hksr.chunks c
                    JOIN hksr.documents d ON d.id=c.document_id
@@ -370,7 +370,7 @@ class PostgresReadStore:
                            plainto_tsquery('simple', %s),
                            16
                        ) DESC,
-                       COALESCE(c.sqlite_id, c.id)
+                       c.evidence_id COLLATE "C"
                    LIMIT %s""",
                 [query, *filter_parameters, query, int(limit)],
             ).fetchall()
@@ -379,7 +379,7 @@ class PostgresReadStore:
                     """SELECT COALESCE(c.sqlite_id, c.id) AS chunk_id,
                               COALESCE(d.sqlite_id, d.id) AS document_id,
                               COALESCE(s.sqlite_id, s.id) AS source_id,
-                              c.section_path, c.speaker, c.text, 0.0 AS score,
+                              c.section_path, c.speaker, c.text, c.evidence_id, 0.0 AS score,
                               s.title, s.page_url, s.source_kind
                        FROM hksr.chunks c
                        JOIN hksr.documents d ON d.id=c.document_id
@@ -388,7 +388,7 @@ class PostgresReadStore:
                               OR c.section_path ILIKE %s ESCAPE '\\'
                               OR COALESCE(c.speaker, '') ILIKE %s ESCAPE '\\') AND """
                     + " AND ".join(filters)
-                    + " ORDER BY COALESCE(c.sqlite_id, c.id) LIMIT %s",
+                    + ' ORDER BY c.evidence_id COLLATE "C" LIMIT %s',
                     [pattern, pattern, pattern, *filter_parameters, int(limit)],
                 ).fetchall()
         return [dict(row) for row in rows]
@@ -430,7 +430,7 @@ class PostgresReadStore:
                                WHEN s.source_kind = 'official_video' THEN 4
                                ELSE 5
                              END,
-                             c.evidence_id LIMIT %s""",
+                             c.evidence_id COLLATE "C" LIMIT %s""",
                 parameters,
             ).fetchall()
         return [int(row["chunk_id"]) for row in rows]
