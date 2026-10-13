@@ -7,10 +7,30 @@ from app.knowledge.identity import replace_identity_catalog
 from app.models.database import Database
 from app.qa.intent import build_query_plan, detect_intent, resolve_query_entities
 from app.qa.grounding import answer_question
-from app.retrieval import build_retrieval_index, hybrid_search, intent_search
+from app.retrieval import (
+    _lexical_search_terms, build_retrieval_index, hybrid_search, intent_search,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+class LexicalSearchTermTests(unittest.TestCase):
+    def test_bounded_terms_keep_query_phrases_and_entity_substrings(self) -> None:
+        lexical = ["词项%02d" % index for index in range(40)]
+        entities = [{
+            "aliases": [
+                {"text": "阿格莱雅", "alias_type": "canonical"},
+                {"text": "不在问题里", "alias_type": "alias"},
+            ]
+        }]
+        selected = _lexical_search_terms("阿格莱雅送的饰品有没有神性", entities, lexical)
+        self.assertEqual(selected[:16], lexical[:16])
+        self.assertIn("阿格莱", selected)
+        self.assertIn("格莱雅", selected)
+        self.assertIn("阿格", selected)
+        self.assertNotIn("不在问题里", selected)
+        self.assertLessEqual(len(selected), 24)
 
 
 class IntentDetectionTests(unittest.TestCase):

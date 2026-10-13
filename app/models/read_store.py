@@ -341,14 +341,13 @@ class PostgresReadStore:
         literal = query.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
         pattern = "%%%s%%" % literal
         filters = ["d.evidence_eligible", "s.status='parsed'"]
-        parameters: List[Any] = [pattern, pattern, pattern]
+        filter_parameters: List[Any] = []
         if source_kinds:
             filters.append("s.source_kind = ANY(%s)")
-            parameters.append(list(source_kinds))
+            filter_parameters.append(list(source_kinds))
         if version is not None:
             filters.append("COALESCE(s.version, '') = %s")
-            parameters.append(str(version))
-        parameters.append(int(limit))
+            filter_parameters.append(str(version))
         with self._connection() as connection:
             rows = connection.execute(
                 """SELECT COALESCE(c.sqlite_id, c.id) AS chunk_id,
@@ -359,12 +358,39 @@ class PostgresReadStore:
                    FROM hksr.chunks c
                    JOIN hksr.documents d ON d.id=c.document_id
                    JOIN hksr.sources s ON s.id=d.source_id
-                   WHERE (c.text ILIKE %s ESCAPE '\\' OR c.section_path ILIKE %s ESCAPE '\\'
-                          OR COALESCE(c.speaker, '') ILIKE %s ESCAPE '\\') AND """
+                   WHERE to_tsvector(
+                             'simple', c.text || ' ' || c.section_path || ' ' || c.speaker
+                         ) @@ plainto_tsquery('simple', %s) AND """
                 + " AND ".join(filters)
-                + " ORDER BY ((length(lower(c.text))-length(replace(lower(c.text),lower(%s),''))) / greatest(length(%s),1)) DESC, c.evidence_id LIMIT %s",
-                [*parameters[:-1], query, query, parameters[-1]],
+                + """ ORDER BY
+                       ts_rank(
+                           to_tsvector(
+                               'simple', c.text || ' ' || c.section_path || ' ' || c.speaker
+                           ),
+                           plainto_tsquery('simple', %s),
+                           16
+                       ) DESC,
+                       COALESCE(c.sqlite_id, c.id)
+                   LIMIT %s""",
+                [query, *filter_parameters, query, int(limit)],
             ).fetchall()
+            if not rows:
+                rows = connection.execute(
+                    """SELECT COALESCE(c.sqlite_id, c.id) AS chunk_id,
+                              COALESCE(d.sqlite_id, d.id) AS document_id,
+                              COALESCE(s.sqlite_id, s.id) AS source_id,
+                              c.section_path, c.speaker, c.text, 0.0 AS score,
+                              s.title, s.page_url, s.source_kind
+                       FROM hksr.chunks c
+                       JOIN hksr.documents d ON d.id=c.document_id
+                       JOIN hksr.sources s ON s.id=d.source_id
+                       WHERE (c.text ILIKE %s ESCAPE '\\'
+                              OR c.section_path ILIKE %s ESCAPE '\\'
+                              OR COALESCE(c.speaker, '') ILIKE %s ESCAPE '\\') AND """
+                    + " AND ".join(filters)
+                    + " ORDER BY COALESCE(c.sqlite_id, c.id) LIMIT %s",
+                    [pattern, pattern, pattern, *filter_parameters, int(limit)],
+                ).fetchall()
         return [dict(row) for row in rows]
 
     def entity_chunk_ids(

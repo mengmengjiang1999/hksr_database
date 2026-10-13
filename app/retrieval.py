@@ -16,6 +16,13 @@ from app.models.database import Database
 
 MAX_RERANK_CANDIDATES = 500
 MAX_ENTITY_CANDIDATES = 200
+MAX_BASE_LEXICAL_SEARCH_TERMS = 16
+MAX_LEXICAL_SEARCH_TERMS = 24
+SOURCE_DIVERSITY_PENALTY = 0.015
+CHARACTER_SOURCE_DIVERSITY_PENALTY = 0.0
+LEXICAL_SYNONYMS = {
+    "分开": ("离开",),
+}
 
 SOURCE_WEIGHTS = {
     "wiki_quest": 1.0,
@@ -173,6 +180,9 @@ def _lexical_terms(query: str, entities: Sequence[Mapping[str, Any]]) -> List[st
         cleaned = cleaned.replace(word, " ")
     terms.extend(re.findall(r"[\u3400-\u9fffA-Za-z0-9·•「」]{2,}", cleaned))
     normalized_query = normalize_text(query)
+    for phrase, synonyms in LEXICAL_SYNONYMS.items():
+        if phrase in normalized_query:
+            terms.extend(synonyms)
     # Character n-grams make Chinese questions useful to lexical retrieval even
     # when they contain no spaces. Longer terms still receive a larger weight.
     for size in (2, 3, 4):
@@ -191,6 +201,47 @@ def _lexical_terms(query: str, entities: Sequence[Mapping[str, Any]]) -> List[st
     return output
 
 
+def _lexical_search_terms(
+    query: str,
+    entities: Sequence[Mapping[str, Any]],
+    lexical_terms: Sequence[str],
+) -> List[str]:
+    """Select a bounded mix of query phrases and entity surface n-grams."""
+    selected: List[str] = []
+    seen: Set[str] = set()
+
+    def append(term: str) -> None:
+        normalized = normalize_text(term)
+        if len(normalized) >= 2 and normalized not in seen:
+            seen.add(normalized)
+            selected.append(normalized)
+
+    for term in lexical_terms[:MAX_BASE_LEXICAL_SEARCH_TERMS]:
+        append(term)
+    normalized_query = normalize_text(query)
+    for phrase, synonyms in LEXICAL_SYNONYMS.items():
+        if phrase in normalized_query:
+            for synonym in synonyms:
+                append(synonym)
+    for entity in entities:
+        surfaces = sorted(
+            {
+                normalize_text(str(alias["text"]))
+                for alias in entity["aliases"]
+                if alias.get("text")
+                and normalize_text(str(alias["text"])) in normalized_query
+            },
+            key=lambda item: (-len(item), item),
+        )
+        for surface in surfaces:
+            append(surface)
+            for size in (3, 2):
+                if len(surface) >= size:
+                    for offset in range(len(surface) - size + 1):
+                        append(surface[offset : offset + size])
+    return selected[:MAX_LEXICAL_SEARCH_TERMS]
+
+
 def hybrid_search(
     database: Database,
     query: str,
@@ -200,6 +251,8 @@ def hybrid_search(
     contexts: Optional[Sequence[str]] = None,
     mode: str = "hybrid",
 ) -> List[Dict[str, Any]]:
+    from app.qa.intent import detect_intent
+
     if not query.strip():
         return []
     if mode not in {"hybrid", "lexical", "semantic"}:
@@ -210,6 +263,7 @@ def hybrid_search(
     idf = metadata.get("idf", {})
     catalog = database.entity_catalog()
     matched_entities = _query_entities(query, catalog)
+    query_intent = detect_intent(query)
     matched_entity_ids: Set[int] = {int(item["id"]) for item in matched_entities}
     expanded_query = query + " " + " ".join(
         alias["text"]
@@ -231,7 +285,7 @@ def hybrid_search(
         )
     lexical_denominator = float(sum(len(term) ** 2 for term in lexical_terms)) or 1.0
     fts_scores: Dict[int, float] = {}
-    for term in [item for item in lexical_terms if len(item) >= 2][:12]:
+    for term in _lexical_search_terms(query, matched_entities, lexical_terms):
         fts_results = database.search(
             term, limit=100, source_kinds=candidate_source_kinds or None, version=version
         )
@@ -314,7 +368,20 @@ def hybrid_search(
         elif mode == "semantic":
             score = semantic
         else:
-            score = 0.15 * lexical + 0.55 * semantic + 0.20 * entity + 0.05 * section + 0.05 * source
+            if item["source_kind"] == "wiki_quest":
+                score = (
+                    0.18 * lexical + 0.55 * semantic + 0.20 * entity
+                    + 0.02 * section + 0.05 * source
+                )
+            else:
+                score = (
+                    0.15 * lexical + 0.55 * semantic + 0.20 * entity
+                    + 0.05 * section + 0.05 * source
+                )
+            if item["source_kind"] == "official_article" and query_intent == "temporal":
+                score += 0.15 * (lexical - semantic)
+            if query_intent == "relation":
+                score += 0.10 * (lexical - semantic)
         item["score"] = round(score, 6)
         item["score_components"] = {
             "lexical": round(lexical, 6),
@@ -332,12 +399,22 @@ def hybrid_search(
     while remaining and len(selected) < limit:
         def adjusted(candidate: Mapping[str, Any]) -> tuple[float, int]:
             source_key = (str(candidate["provider"]), str(candidate["external_id"]))
-            penalty = 0.015 * source_counts[source_key]
+            rate = (
+                CHARACTER_SOURCE_DIVERSITY_PENALTY
+                if candidate["source_kind"] == "wiki_character"
+                else SOURCE_DIVERSITY_PENALTY
+            )
+            penalty = rate * source_counts[source_key]
             return float(candidate["score"]) - penalty, -int(candidate["chunk_id"])
         best = max(remaining, key=adjusted)
         remaining.remove(best)
         source_key = (str(best["provider"]), str(best["external_id"]))
-        penalty = round(0.015 * source_counts[source_key], 6)
+        rate = (
+            CHARACTER_SOURCE_DIVERSITY_PENALTY
+            if best["source_kind"] == "wiki_character"
+            else SOURCE_DIVERSITY_PENALTY
+        )
+        penalty = round(rate * source_counts[source_key], 6)
         best["retrieval_diagnostics"].update({
             "diversified_rank": len(selected) + 1,
             "source_diversity_penalty": penalty,

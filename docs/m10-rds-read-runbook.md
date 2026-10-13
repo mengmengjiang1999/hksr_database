@@ -51,3 +51,27 @@ ALTER TABLE hksr.chunks DROP COLUMN IF EXISTS sqlite_id;
 ALTER TABLE hksr.entities DROP COLUMN IF EXISTS sqlite_id;
 ALTER TABLE hksr.relations DROP COLUMN IF EXISTS sqlite_id;
 ```
+
+## 2026-10-13：恢复 ECS 检索基线
+
+从 ECS 保留了 `app/models/read_store.py`、`app/retrieval.py` 和
+`tests/test_m9_retrieval.py` 的部署版本，并在主开发目录恢复。未恢复旧工作区中
+额外的身份问题加分规则，未改动固定问题集，也未切换运行后端。
+
+本地执行完整离线测试：141 项，1 项因 SQLite 构建不支持兼容修复而跳过，其余通过。
+同一源码在 ECS 使用强制只读 SQLite 连接复跑 `m9-real-questions-v1`：
+
+| 指标 | 结果 |
+| --- | --- |
+| 总体判定 | 57/60 |
+| 直接回答指标（沿用既有评测定义） | 37/40 |
+| Top-5 证据命中 | 29/33 |
+| 引用有效性检查 | 34/34 |
+| 应拒答问题 | 3/3 |
+
+7,845 个来源、6,709 篇文档、20,291 条证据的清单通过，评测前后语料指纹相同。
+SQLite 质量门槛通过；以上引用指标是既有程序检查，不是新增的人工语义审核。
+完整报告保存在仓库外恢复备份目录，不纳入 Git。
+
+本次没有重跑 PostgreSQL 全量验收或双库对照，不能据此宣告 M10 完成。
+RDS 检索差异、稳定排序、隔离 PostgreSQL 测试以及切换/回滚任务继续保留未完成状态。
