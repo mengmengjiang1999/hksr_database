@@ -4,6 +4,7 @@ Set HKSR_TEST_POSTGRES_DSN to a loopback database named hksr_fixture.
 The fixture is disposable: its hksr schemas are reset when this suite starts.
 """
 
+import json
 import os
 import unittest
 import uuid
@@ -30,6 +31,7 @@ class PostgresApiTests(api_suite.ApiTests):
             raise ValueError("Integration tests require loopback hksr_fixture database")
         cls.config = CloudDatabaseConfig(dsn)
         with psycopg.connect(dsn) as connection:
+            connection.execute("ALTER DATABASE hksr_fixture SET timezone TO 'Asia/Shanghai'")
             for schema in ("hksr", "hksr_validation", "hksr_meta"):
                 connection.execute("DROP SCHEMA IF EXISTS " + schema + " CASCADE")
             connection.execute("CREATE EXTENSION IF NOT EXISTS vector")
@@ -115,7 +117,8 @@ class PostgresApiTests(api_suite.ApiTests):
                 left = self.sqlite_client.get(path)
                 right = self.client.get(path)
                 self.assertEqual(left.status_code, right.status_code)
-                self.assertEqual(normalize(left.json()), normalize(right.json()))
+                self.assertEqual(json.dumps(normalize(left.json()), sort_keys=True),
+                                 json.dumps(normalize(right.json()), sort_keys=True))
         for question in ("小三月保持了什么？", "三月七属于谁？", "这段资料没有的问题？"):
             with self.subTest(question=question):
                 body = {"question": question}

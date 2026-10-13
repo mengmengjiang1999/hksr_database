@@ -7,6 +7,7 @@ import hashlib
 import json
 import sqlite3
 from contextlib import contextmanager
+from datetime import timezone
 from typing import Any, Dict, Iterator, List, Mapping, Optional, Protocol, Sequence
 
 from app.models.database import Database
@@ -227,9 +228,9 @@ class PostgresReadStore:
             "raw_sha256": metadata.get("raw_sha256"),
             "content_sha256": row["content_sha256"],
             "raw_byte_count": metadata.get("raw_byte_count"),
-            "discovered_at": row["discovered_at"].isoformat(),
-            "fetched_at": row["fetched_at"].isoformat() if row["fetched_at"] else None,
-            "parsed_at": row["parsed_at"].isoformat() if row["parsed_at"] else None,
+            "discovered_at": row["discovered_at"].astimezone(timezone.utc).isoformat(),
+            "fetched_at": row["fetched_at"].astimezone(timezone.utc).isoformat() if row["fetched_at"] else None,
+            "parsed_at": row["parsed_at"].astimezone(timezone.utc).isoformat() if row["parsed_at"] else None,
             "last_error": None,
         }
 
@@ -679,7 +680,8 @@ class PostgresReadStore:
                 """SELECT COALESCE(r.sqlite_id, r.id) AS id,
                           COALESCE(se.sqlite_id, se.id) AS subject_id, r.predicate,
                           COALESCE(oe.sqlite_id, oe.id) AS object_id, r.evidence_level,
-                          r.review_status, r.confidence, r.reasoning, r.origin, r.is_stale,
+                          r.review_status, r.confidence, r.reasoning, r.origin,
+                          r.is_stale::integer AS is_stale,
                           se.canonical_name AS subject_name, se.entity_type AS subject_type,
                           oe.canonical_name AS object_name, oe.entity_type AS object_type,
                           array_remove(array_agg(re.evidence_id ORDER BY re.evidence_id), NULL)
