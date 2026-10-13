@@ -51,7 +51,15 @@ from app.knowledge import (
     replace_identity_catalog,
     review_relation,
 )
-from app.qa import answer_question, evaluate_answers, evaluate_real_questions
+from app.qa import (
+    DeepSeekReranker,
+    RerankingService,
+    answer_question,
+    deepseek_api_key,
+    evaluate_answers,
+    evaluate_model_reranking,
+    evaluate_real_questions,
+)
 from app.retrieval import build_retrieval_index, evaluate_retrieval, hybrid_search, intent_search
 
 
@@ -149,6 +157,20 @@ def build_parser() -> argparse.ArgumentParser:
     m9_baseline.add_argument("--taxonomy", type=Path, default=DEFAULT_M9_TAXONOMY)
     m9_baseline.add_argument("--limit", type=int, default=8)
     m9_baseline.add_argument("--output", type=Path)
+
+    model_rerank = subparsers.add_parser(
+        "model-rerank-evaluate",
+        help="Run an offline DeepSeek reranking experiment without answer generation",
+    )
+    model_rerank.add_argument("--dataset", type=Path, default=DEFAULT_M9_EVALUATION)
+    model_rerank.add_argument("--taxonomy", type=Path, default=DEFAULT_M9_TAXONOMY)
+    model_rerank.add_argument("--case-id", action="append", dest="case_ids")
+    model_rerank.add_argument("--candidate-limit", type=int, default=30)
+    model_rerank.add_argument("--result-limit", type=int, default=8)
+    model_rerank.add_argument("--env-file", type=Path, default=Path(".env"))
+    model_rerank.add_argument("--model", default="deepseek-v4-flash")
+    model_rerank.add_argument("--output", type=Path)
+    model_rerank.add_argument("--allow-api-call", action="store_true")
 
     m9_identities = subparsers.add_parser(
         "m9-build-identities", help="Apply the versioned narrative identity catalogue"
@@ -476,6 +498,23 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     elif arguments.command == "m9-baseline":
         result = evaluate_real_questions(
             database, arguments.dataset, arguments.taxonomy, limit=arguments.limit
+        )
+        if arguments.output:
+            write_json_report(arguments.output, result)
+    elif arguments.command == "model-rerank-evaluate":
+        if not arguments.allow_api_call:
+            raise ValueError("model reranking requires --allow-api-call")
+        api_key = deepseek_api_key(arguments.env_file)
+        if not api_key:
+            raise ValueError("DeepSeek API key is unavailable")
+        result = evaluate_model_reranking(
+            database,
+            arguments.dataset,
+            arguments.taxonomy,
+            RerankingService(DeepSeekReranker(api_key, model=arguments.model)),
+            case_ids=arguments.case_ids,
+            candidate_limit=arguments.candidate_limit,
+            result_limit=arguments.result_limit,
         )
         if arguments.output:
             write_json_report(arguments.output, result)
