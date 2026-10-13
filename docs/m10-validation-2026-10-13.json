@@ -1,0 +1,1123 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-13",
+  "status": "blocked_before_cutover",
+  "acceptance_gate_revision": "0d1a94f7d6b19d24b6c4e2ab4ed94626cfbb0de7",
+  "postgres_quality_code_revision": "25048379d7af8436c09e3d670a99b9e3d1e82f9b",
+  "sqlite_quality_code_revision": "2504837",
+  "api_contract_code_revision": "9ca6c46",
+  "dataset_version": "m9-real-questions-v1",
+  "dataset_fingerprint": "862813401e5b5e867ed90894148fad0a720aa1afd0a2e85274f239d8a8833981",
+  "taxonomy_fingerprint": "f4a1122d595a9093ede58da03141e55815614434d3a69fe59b967cc2300461b5",
+  "corpus": {
+    "schema_version": 1,
+    "fingerprint": "df3013318466fab0b4dafa0366de4edd0b818d960e3eb91236893c5f1b644917",
+    "counts": {
+      "sources": 7845,
+      "documents": 6709,
+      "chunks": 20291,
+      "eligible_evidence": 20291,
+      "semantic_vectors": 20291,
+      "entities": 36,
+      "aliases": 47,
+      "relations": 486
+    },
+    "source_statuses": {
+      "fetched": 11,
+      "parsed": 5661,
+      "skipped": 2173
+    },
+    "source_providers": {
+      "mihoyo_wiki": 5306,
+      "miyoushe": 2539
+    },
+    "source_kinds": {
+      "official_article": 1902,
+      "official_video": 637,
+      "wiki_achievement": 682,
+      "wiki_character": 98,
+      "wiki_collectible": 8,
+      "wiki_consumable": 292,
+      "wiki_dreamscape_pass": 18,
+      "wiki_endgame": 650,
+      "wiki_enemy": 226,
+      "wiki_event": 137,
+      "wiki_furniture": 64,
+      "wiki_light_cone": 168,
+      "wiki_material": 195,
+      "wiki_outfit": 166,
+      "wiki_periodical": 93,
+      "wiki_quest": 686,
+      "wiki_quest_item": 509,
+      "wiki_readable": 652,
+      "wiki_relic": 60,
+      "wiki_shop": 17,
+      "wiki_simulated_universe": 128,
+      "wiki_special_item": 137,
+      "wiki_valuable": 320
+    },
+    "evidence_fingerprint": "4dcd3de750f76a4cdbd7e990d9bff92d6395efca31faf5d8f413bca9eea1da9d"
+  },
+  "sqlite": {
+    "top5": {
+      "numerator": 29,
+      "denominator": 33,
+      "rate": 0.8788
+    },
+    "refusal": {
+      "numerator": 3,
+      "denominator": 3,
+      "rate": 1.0
+    },
+    "legacy_retrieval_proxy": {
+      "numerator": 37,
+      "denominator": 40,
+      "rate": 0.925
+    },
+    "citation_id_validity_only": {
+      "numerator": 34,
+      "denominator": 34,
+      "rate": 1.0
+    },
+    "expected_evidence_cited": {
+      "numerator": 11,
+      "denominator": 33,
+      "semantic_accuracy": false
+    },
+    "corpus_unchanged": true,
+    "acceptance": {
+      "passed": false,
+      "checks": {
+        "top5_at_least_85_percent": true,
+        "direct_answer_at_least_90_percent": true,
+        "within_two_points_of_sqlite": true,
+        "factual_citations_fully_supported": true,
+        "unanswerable_refusal_accuracy": true,
+        "model_generation_disabled": true,
+        "answer_and_citation_metrics_verified": false
+      }
+    }
+  },
+  "postgres": {
+    "top5": {
+      "numerator": 28,
+      "denominator": 33,
+      "rate": 0.8485
+    },
+    "refusal": {
+      "numerator": 3,
+      "denominator": 3,
+      "rate": 1.0
+    },
+    "legacy_retrieval_proxy": {
+      "numerator": 37,
+      "denominator": 40,
+      "rate": 0.925
+    },
+    "citation_id_validity_only": {
+      "numerator": 34,
+      "denominator": 34,
+      "rate": 1.0
+    },
+    "expected_evidence_cited": {
+      "numerator": 10,
+      "denominator": 33,
+      "semantic_accuracy": false
+    },
+    "corpus_unchanged": true,
+    "acceptance": {
+      "passed": false,
+      "checks": {
+        "top5_at_least_85_percent": false,
+        "direct_answer_at_least_90_percent": true,
+        "within_two_points_of_sqlite": true,
+        "factual_citations_fully_supported": true,
+        "unanswerable_refusal_accuracy": true,
+        "model_generation_disabled": true,
+        "answer_and_citation_metrics_verified": false
+      }
+    }
+  },
+  "shadow": {
+    "corpus_equal": true,
+    "mismatch_fields": 23,
+    "mismatch_cases": 22,
+    "by_field": {
+      "top5_evidence_ids": 20,
+      "citation_ids": 3
+    },
+    "passed": false
+  },
+  "api_shadow": {
+    "requests": 66,
+    "passed": true,
+    "details": [
+      {
+        "path": "/api/catalog",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "688992959b14ebc95129d8b4997d6b64848d113998d85e3a08c921f135626969",
+          "688992959b14ebc95129d8b4997d6b64848d113998d85e3a08c921f135626969"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/identities",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "fdfe48d7b07830b9c7621260a7d808bc3aa1a7dc366c985754b3f2b483f81272",
+          "fdfe48d7b07830b9c7621260a7d808bc3aa1a7dc366c985754b3f2b483f81272"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/relations",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "bd547f8c54c2f19fca6e220725842f695da4a951b8d4e814442b699b205ad955",
+          "bd547f8c54c2f19fca6e220725842f695da4a951b8d4e814442b699b205ad955"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/admin/status",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "83e0113ee3e11403d9fd3ca7a3baf476440d69322db316c496c78ccfabf9977b",
+          "83e0113ee3e11403d9fd3ca7a3baf476440d69322db316c496c78ccfabf9977b"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/1",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "2cad5392329fb11ec2dab448de9529b994b4a6317f9330fa72ee08329fc9842c",
+          "2cad5392329fb11ec2dab448de9529b994b4a6317f9330fa72ee08329fc9842c"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "515a187a257789ba6a3fb0c789e4a8d9d528d00a9831eb64dd2e4249231bd5c7",
+          "515a187a257789ba6a3fb0c789e4a8d9d528d00a9831eb64dd2e4249231bd5c7"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/3",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "2eb891c51275841d72ab34bde6c403e4c06cd14526909e6142682a10c38f87ec",
+          "2eb891c51275841d72ab34bde6c403e4c06cd14526909e6142682a10c38f87ec"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/4",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "a8b1026474ffd8f2945eb3944ab1f3f14d937d3621e851788b4b967f2d4acecd",
+          "a8b1026474ffd8f2945eb3944ab1f3f14d937d3621e851788b4b967f2d4acecd"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/5",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "62eb707149eb149d9f2e046667c4c28e6d923b6a08becb180f05511212a4b9da",
+          "62eb707149eb149d9f2e046667c4c28e6d923b6a08becb180f05511212a4b9da"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/11",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "771f4e952bcd3343dbf083c7e3f269ea51c5cf33d9c7a173e16ca27f0708cbf7",
+          "771f4e952bcd3343dbf083c7e3f269ea51c5cf33d9c7a173e16ca27f0708cbf7"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/206",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "57c17e50206df2c0de2a599b2ba5f91b1ce33659e3c0e6c3211451b1bbaf46dd",
+          "57c17e50206df2c0de2a599b2ba5f91b1ce33659e3c0e6c3211451b1bbaf46dd"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/207",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "d865351133053f53a8273e3080aba6631026b8a8d4a1eabf1b0c4a5ab830a454",
+          "d865351133053f53a8273e3080aba6631026b8a8d4a1eabf1b0c4a5ab830a454"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2044",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "8295379c277116209d92e14630e01043cb758aad85a88818361ee9aca48f973d",
+          "8295379c277116209d92e14630e01043cb758aad85a88818361ee9aca48f973d"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2050",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "ba19879c95134c90af310e0954f0cc2a62d657fc0782ee34a70bcb120cd8db1c",
+          "ba19879c95134c90af310e0954f0cc2a62d657fc0782ee34a70bcb120cd8db1c"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2057",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "7cee4857aa8e9e4a3e2f401a6450000daa507b3db92b36ecc0ef7c23c19386f0",
+          "7cee4857aa8e9e4a3e2f401a6450000daa507b3db92b36ecc0ef7c23c19386f0"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2065",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "78d63f871c71666a029e469f968981094d2c26e19f126bfe92da24bf34c05100",
+          "78d63f871c71666a029e469f968981094d2c26e19f126bfe92da24bf34c05100"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2075",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "580852be3a4fa6bb32558ef4c752ec1a1956e5d9e6bf451cdebd89b2e175514e",
+          "580852be3a4fa6bb32558ef4c752ec1a1956e5d9e6bf451cdebd89b2e175514e"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2144",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "53fd431b467c65f88d56eca7b8330eb53cbe6efb5f74e94c23fc72f0be584e43",
+          "53fd431b467c65f88d56eca7b8330eb53cbe6efb5f74e94c23fc72f0be584e43"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2169",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "75352f791f6454b01ba6b7a9450541ae60fbaffe0a2196dc6d47d3b3cc0a4866",
+          "75352f791f6454b01ba6b7a9450541ae60fbaffe0a2196dc6d47d3b3cc0a4866"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2409",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "0bd7a1889242c2c7b182432c2d15f7575948c58b8037fa5cf9a9ff8c7c729d41",
+          "0bd7a1889242c2c7b182432c2d15f7575948c58b8037fa5cf9a9ff8c7c729d41"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2496",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "f37afc56a1e4772cf624eec3159f635c3f3707cf10ddf5df4a58fc339b0f017f",
+          "f37afc56a1e4772cf624eec3159f635c3f3707cf10ddf5df4a58fc339b0f017f"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2504",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "f5bd490decbe9187adf7bb5ded1f83eb1d3396f7f9a2cac0735253d1df2fab1a",
+          "f5bd490decbe9187adf7bb5ded1f83eb1d3396f7f9a2cac0735253d1df2fab1a"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/2580",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "52c5c94288c41c9542a23df43f7258a0c7398a286c3ad4203e9b44b4b3322e14",
+          "52c5c94288c41c9542a23df43f7258a0c7398a286c3ad4203e9b44b4b3322e14"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/3552",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "d96ae7e53ccc8c28dc4253c5d3ff66c4f2d0cdb3c8cbd81af9d1686047b520af",
+          "d96ae7e53ccc8c28dc4253c5d3ff66c4f2d0cdb3c8cbd81af9d1686047b520af"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/3602",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "7db98c04847d562813c9948ff95a505abfd9e7670607a69677dc0f819041f8cf",
+          "7db98c04847d562813c9948ff95a505abfd9e7670607a69677dc0f819041f8cf"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/4290",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "368d9a4e2a1499ccb43a85fe75ea30f5eb3819ab3b17432303d509a9e373647b",
+          "368d9a4e2a1499ccb43a85fe75ea30f5eb3819ab3b17432303d509a9e373647b"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/4296",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "f24ff9ecb1008d9d1438d25a23d4022c36289f97c8e71a39f0066e934a2d8d76",
+          "f24ff9ecb1008d9d1438d25a23d4022c36289f97c8e71a39f0066e934a2d8d76"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/4955",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "fba14865247e40e5db3e94a8aef96852916facbaf08f569b3a1576a6fbb0df6f",
+          "fba14865247e40e5db3e94a8aef96852916facbaf08f569b3a1576a6fbb0df6f"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/6705",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "13bc582bbe584bddc703ef8d2c9555f1504bb0fdcbe861527d796f9adb65ca74",
+          "13bc582bbe584bddc703ef8d2c9555f1504bb0fdcbe861527d796f9adb65ca74"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/sources/6935",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "5e0a2c60d3b5302c68b1ba39612208b4ee43a01be09c94e51e8a9f7a9819d6ef",
+          "5e0a2c60d3b5302c68b1ba39612208b4ee43a01be09c94e51e8a9f7a9819d6ef"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/1",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "9b45d9427901e4847b6c7c89f16319dc297218eaadb41cf0b5f49bf823b738a4",
+          "9b45d9427901e4847b6c7c89f16319dc297218eaadb41cf0b5f49bf823b738a4"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/2",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "099f9abf384dbfc627d700bfb62d05825a35fa830d52c5120f0f3c3fe4c243ee",
+          "099f9abf384dbfc627d700bfb62d05825a35fa830d52c5120f0f3c3fe4c243ee"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/3",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "ede21ca7ff12f4a5db4753fbf2bb4853f5971b49d6c996d5e1cddba11dd4ead5",
+          "ede21ca7ff12f4a5db4753fbf2bb4853f5971b49d6c996d5e1cddba11dd4ead5"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/4",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "75c966c0631011ce070202d549ac09fc694645875babf9bd46ecdb1cd88e1401",
+          "75c966c0631011ce070202d549ac09fc694645875babf9bd46ecdb1cd88e1401"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/5",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "31dbbfb7629e480749c4b91f65d8e359c34fa59f1ec8054e19642b5f5ae4acce",
+          "31dbbfb7629e480749c4b91f65d8e359c34fa59f1ec8054e19642b5f5ae4acce"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/6",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "76e0a63669bcc2b7d73c23665c040298be8f45fffa9cb69cd9e43fe41091f6fd",
+          "76e0a63669bcc2b7d73c23665c040298be8f45fffa9cb69cd9e43fe41091f6fd"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/7",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "4c75a0663b08db2249d09cd1633dddce0b89ee8a538dbd934ed26f54aa5e036d",
+          "4c75a0663b08db2249d09cd1633dddce0b89ee8a538dbd934ed26f54aa5e036d"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/8",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "b8102289d723f2506927839fca50ec99135af3414a654315c355a074b2c20aae",
+          "b8102289d723f2506927839fca50ec99135af3414a654315c355a074b2c20aae"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/9",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "33085172392ac719c5d22d0b746c24ca76fdfe55820ee041491b40f0f95b6f3d",
+          "33085172392ac719c5d22d0b746c24ca76fdfe55820ee041491b40f0f95b6f3d"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/10",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "32782b5766532c85ec8f8b252e23c6b1d5ce3994533cc51966515066929f23c3",
+          "32782b5766532c85ec8f8b252e23c6b1d5ce3994533cc51966515066929f23c3"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/11",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "54ebba8134bd984224d6e6881b71265769e85f27c84086353f551d7060f35647",
+          "54ebba8134bd984224d6e6881b71265769e85f27c84086353f551d7060f35647"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/12",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "589e3b67f89582c45989228020b40ae87831fd704b5bd6faa14590c5d4bc3d81",
+          "589e3b67f89582c45989228020b40ae87831fd704b5bd6faa14590c5d4bc3d81"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/13",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "9e3e83d7fa734fde098dcb2b6072bb75cb0fd9eb84bda8630bde68d41387a744",
+          "9e3e83d7fa734fde098dcb2b6072bb75cb0fd9eb84bda8630bde68d41387a744"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/14",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "aa2b0ec3ac0b9e46330dff3c9deb66792e9e0f3c422f1f2a960cb39ad761e840",
+          "aa2b0ec3ac0b9e46330dff3c9deb66792e9e0f3c422f1f2a960cb39ad761e840"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/15",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "86d6aede3939d97059f45512d39b8409cae355281bc8e3b301a28c872e8c6bf9",
+          "86d6aede3939d97059f45512d39b8409cae355281bc8e3b301a28c872e8c6bf9"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/16",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "04151781de836c58619fdc656aa3a01526ed335bd462e88ee760abab80103e87",
+          "04151781de836c58619fdc656aa3a01526ed335bd462e88ee760abab80103e87"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/17",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "aa70192be2ef9846dedb9da243bf34e1167be55a6010c12eb60da7bd3be36c08",
+          "aa70192be2ef9846dedb9da243bf34e1167be55a6010c12eb60da7bd3be36c08"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/18",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "29c50fa3772635b1814a6b2373302724f03c142c46033986fe0bdd1e1667ba17",
+          "29c50fa3772635b1814a6b2373302724f03c142c46033986fe0bdd1e1667ba17"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/19",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "8a415c599bc4dabc8f81ef31c739c9fec55163b113e8e6ae3ce17a9f34f9dadd",
+          "8a415c599bc4dabc8f81ef31c739c9fec55163b113e8e6ae3ce17a9f34f9dadd"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/20",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "d42fe2e71489ad186a36ad6db7326cd72db3d7f7428fe59dea3116e5163832c8",
+          "d42fe2e71489ad186a36ad6db7326cd72db3d7f7428fe59dea3116e5163832c8"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/21",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "ca1019faa4c2fa241d73f3e099e2b31a5c3deb7ff6ea3d3755a3dec8427f8064",
+          "ca1019faa4c2fa241d73f3e099e2b31a5c3deb7ff6ea3d3755a3dec8427f8064"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/22",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "d14ba57b8401dac05c2397772758fa147ab56763e4451dccaace2d5a9f1b3002",
+          "d14ba57b8401dac05c2397772758fa147ab56763e4451dccaace2d5a9f1b3002"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/23",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "6c4d8d0bb1cd9c4c74f02915d38b546987e616e0aac7fe3bea76f7861b0b2914",
+          "6c4d8d0bb1cd9c4c74f02915d38b546987e616e0aac7fe3bea76f7861b0b2914"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/24",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "163c09fac59d14330b376db9e59828382a0106adc1405feac1997dcec8e3a24a",
+          "163c09fac59d14330b376db9e59828382a0106adc1405feac1997dcec8e3a24a"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/25",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "38dabdf4f20b55fbaeaacc06c3232de9106f40ab731dbedd5d6f9ef903cdaab2",
+          "38dabdf4f20b55fbaeaacc06c3232de9106f40ab731dbedd5d6f9ef903cdaab2"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/26",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "62939ba559ae0f2a5de2ab3ad2f996ebe20af85da8fb2ed3d942ff5faab550b5",
+          "62939ba559ae0f2a5de2ab3ad2f996ebe20af85da8fb2ed3d942ff5faab550b5"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/27",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "61436fcc95a34e95324139a7c6f3564af0f66a92e5e269cbe814ab0f4ffc3bc4",
+          "61436fcc95a34e95324139a7c6f3564af0f66a92e5e269cbe814ab0f4ffc3bc4"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/28",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "8f73dbeb193bd103fd3cdb89472955bd41fc38fac853d409ef7e63fdd93882f5",
+          "8f73dbeb193bd103fd3cdb89472955bd41fc38fac853d409ef7e63fdd93882f5"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/29",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "c9af37b35518a5ae6b28431b85341aa23ce54f9abfbed48cf3f4aa7d68d20cf3",
+          "c9af37b35518a5ae6b28431b85341aa23ce54f9abfbed48cf3f4aa7d68d20cf3"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/30",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "7f7e68c5c56098dc970c684bc6c43b9b7b7166c34fd2a01f2608a3dc07ece4b6",
+          "7f7e68c5c56098dc970c684bc6c43b9b7b7166c34fd2a01f2608a3dc07ece4b6"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/31",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "d43085a5b3c4133ff8f467ed8304bc62880d1af857c98ee80ddb43261f4ea9a8",
+          "d43085a5b3c4133ff8f467ed8304bc62880d1af857c98ee80ddb43261f4ea9a8"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/32",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "4edcc2a5bbdd54c2826d5e3d05a0594b860b05adfdd6783b80168fdef81d8837",
+          "4edcc2a5bbdd54c2826d5e3d05a0594b860b05adfdd6783b80168fdef81d8837"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/33",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "348612b8493078a07527a3a316cbabac6701c0b46a216b7a6f2259dec81df0b0",
+          "348612b8493078a07527a3a316cbabac6701c0b46a216b7a6f2259dec81df0b0"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/34",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "80bfaf81f9d133236ff144e28fbd2202c0227e0789e8d8649d9d426b5ba25084",
+          "80bfaf81f9d133236ff144e28fbd2202c0227e0789e8d8649d9d426b5ba25084"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/35",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "6c583fa1fdee410887acda036301de11a2539a158cdb9d4987b5ce058764ef34",
+          "6c583fa1fdee410887acda036301de11a2539a158cdb9d4987b5ce058764ef34"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      },
+      {
+        "path": "/api/entities/36",
+        "status_codes": [
+          200,
+          200
+        ],
+        "fingerprints": [
+          "4d4ef10fa030a510bdacbcc1b127734c8c91b75e8f1c92b91281d30bb6a2b013",
+          "4d4ef10fa030a510bdacbcc1b127734c8c91b75e8f1c92b91281d30bb6a2b013"
+        ],
+        "mismatch_fields": [],
+        "mismatch_count": 0,
+        "passed": true
+      }
+    ]
+  },
+  "index_migration": {
+    "migration": {
+      "applied": [
+        "007_m10_lexical_index.sql"
+      ],
+      "total_known": 7,
+      "status": "ok"
+    },
+    "runtime_read_role_index_plan": true,
+    "corpus_unchanged": true,
+    "fingerprint": "df3013318466fab0b4dafa0366de4edd0b818d960e3eb91236893c5f1b644917"
+  },
+  "identity_audit": {
+    "rows": 6,
+    "semantic_equal": true,
+    "exposed_ids_equal": true
+  },
+  "tests": {
+    "local_total": 177,
+    "local_passed": 176,
+    "local_skipped": 1,
+    "isolated_postgres_passed": 18,
+    "openspec_passed": 12
+  },
+  "active_backend": "sqlite",
+  "generation_enabled": false,
+  "collection_timer": "disabled",
+  "cutover_approved": false,
+  "rds_switch_and_rollback_drill": "not_performed_quality_gate_failed",
+  "failed_ranking_trial": {
+    "stable_sort_top5": "24/33",
+    "stable_sort_refusal": "2/3",
+    "equal_score_group_top5": "23/33",
+    "reverted": true
+  },
+  "blockers": [
+    "RDS Top-5 28/33 is below 85%",
+    "22 cases have normalized ranking or citation differences",
+    "Stable candidate ordering regressed the fixed corpus and was reverted",
+    "Legacy answer/citation metrics do not prove actual correctness or semantic support",
+    "Complete claim/filter shadow coverage and cutover/rollback drill remain pending"
+  ]
+}

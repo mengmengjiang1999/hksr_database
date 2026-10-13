@@ -8,7 +8,7 @@
 
 ## 2. Backend-neutral read boundary
 
-- [ ] 2.1 Inventory every application, API, retrieval, grounding, identity, relation, catalog, status, and citation-context read plus direct SQLite SQL and side effect.
+- [x] 2.1 Inventory every application, API, retrieval, grounding, identity, relation, catalog, status, and citation-context read plus direct SQLite SQL and side effect.
 - [x] 2.2 Define the typed read-store protocol and normalized row/result models for all current user-facing read operations.
 - [x] 2.3 Implement `SQLiteReadStore` as a behavior-preserving wrapper and keep mutable SQLite ingestion/index operations outside the read contract.
 - [x] 2.4 Refactor API and domain read paths to use the protocol, including relation audits in non-mutating mode, without changing HTTP fields or browser behavior.
@@ -30,7 +30,7 @@
 - [x] 4.3 Configure a lazy zero-minimum pool, provisional maximum of two connections, bounded acquisition/connect/statement timeouts, read-only transactions, recycling, and clean shutdown.
 - [x] 4.4 Add secret-safe readiness and status fields for backend, schema/fingerprint compatibility, pool counts, and categorized bounded errors.
 - [x] 4.5 Reject administrative sync/index mutation through the PostgreSQL runtime store and prove all normal endpoints remain side-effect free.
-- [ ] 4.6 Run the shared adapter contract and full API suites against SQLite and an isolated PostgreSQL fixture before accessing production RDS.
+- [x] 4.6 Run the shared adapter contract and full API suites against SQLite and an isolated PostgreSQL fixture before accessing production RDS.
 - [x] 4.7 Create and validate the same-VPC ECS runtime privilege matrix: required reads pass; evidence, ingestion-state and schema writes plus role and unrelated-schema access fail.
 
 ## 5. Bounded RDS retrieval
@@ -44,7 +44,7 @@
 ## 6. SQLite/RDS shadow comparison
 
 - [x] 6.1 Implement an operator-invoked, read-only shadow command that runs the fixed manifest workload against both backends and emits sanitized JSON and Markdown reports.
-- [x] 6.2 Normalize backend-native numeric scores while comparing intent, stable entity keys, classification, expected Top 5 evidence, claims, citations, filters, source navigation, catalog counts, and relation visibility.
+- [ ] 6.2 Normalize backend-native numeric scores while comparing intent, stable entity keys, classification, expected Top 5 evidence, claims, citations, filters, source navigation, catalog counts, and relation visibility.
 - [x] 6.3 Add field-level mismatch diagnostics, explicit harmless-score-difference rules, nonzero exit status on blockers, and unchanged before/after corpus fingerprints.
 - [ ] 6.4 Run the complete shadow suite and resolve every cutover-blocking data or behavior mismatch without silently changing the frozen dataset.
 
@@ -52,7 +52,7 @@
 
 - [x] 7.1 Extend the evaluation report with backend, full manifest, per-case expected/retrieved stable evidence, direct-answer result, refusal, ambiguity, partial support, citation validation, and failure owner.
 - [x] 7.2 Run the frozen 60 questions on SQLite and RDS with model generation disabled and no infrastructure failures.
-- [x] 7.3 Report Top 5 numerator/denominator and source breakdown, direct-answer correctness, refusal accuracy, ambiguity, factual citation coverage/support, and all failure classifications.
+- [ ] 7.3 Report Top 5 numerator/denominator and source breakdown, direct-answer correctness, refusal accuracy, ambiguity, factual citation coverage/support, and all failure classifications.
 - [x] 7.4 Diagnose failures in corpus, parsing/chunking, entity/version, intent, retrieval, answer, and citation order before tuning ranking parameters.
 - [ ] 7.5 Correct justified defects with regression cases; if any label correction is required, version the dataset and rerun untouched baselines for both backends.
 - [ ] 7.6 Pass the hard gates: Top 5 at least 85%, direct-answer correctness at least 90% and within two points of SQLite, factual citation coverage/support 100%, and all labelled unanswerable cases correctly refused.

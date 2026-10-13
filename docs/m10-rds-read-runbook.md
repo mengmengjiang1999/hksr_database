@@ -1,5 +1,8 @@
 # M10 RDS 读取、核对与回滚
 
+最新结论见 [2026-10-13 验证记录](m10-validation-2026-10-13.md)：RDS Top-5 未过线，
+旧答案/引用代理指标已禁止作为正式验收；当前保持 SQLite，不得按旧分数切库。
+
 应用只接受 `sqlite` 或 `postgres` 两种显式后端。ECS 上由权限为 `0600` 的
 `~/.config/hksr/read-backend` 保存当前值；只有选择 `postgres` 时，启动脚本才读取既有的
 `~/.config/hksr/rds-runtime.dsn`。高权限迁移连接仍保存在 `rds.dsn`，应用启动脚本不得读取它。
