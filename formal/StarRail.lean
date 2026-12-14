@@ -492,3 +492,7 @@ import StarRail.AmphoreusTomb5950
 import StarRail.AmphoreusTomb5950Extra
 import StarRail.AmphoreusTombGraph
 import StarRail.AmphoreusTombChecks
+import StarRail.AmphoreusRendezvous5949
+import StarRail.AmphoreusRendezvous5949Extra
+import StarRail.AmphoreusRendezvousGraph
+import StarRail.AmphoreusRendezvousChecks
