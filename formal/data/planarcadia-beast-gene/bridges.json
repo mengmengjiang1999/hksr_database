@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "successive_estimates_differ_by_twenty_seven_per_thousand",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.successive_estimates_differ_by_twenty_seven_per_thousand",
+      "source_refs": [
+        "bw105710L16Ref0",
+        "bw105710L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次预测相差千分之二十七",
+      "assumptions": [
+        "换算为千分单位，仅比较真珠的两次模型预测。"
+      ]
+    },
+    {
+      "id": "the_estimates_cannot_refer_to_a_single_unchanged_input",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.the_estimates_cannot_refer_to_a_single_unchanged_input",
+      "source_refs": [
+        "bw105710L16Ref0",
+        "bw105710L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次读数不能指向同一组不变输入",
+      "assumptions": [
+        "给定同一个模型和场景，若输入完全相同，则函数值必须相同。"
+      ]
+    },
+    {
+      "id": "updated_estimate_leaves_forty_six_per_thousand",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.updated_estimate_leaves_forty_six_per_thousand",
+      "source_refs": [
+        "bw105710L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二次预测的余量为千分之四十六",
+      "assumptions": [
+        "采用百分比归一至千分制，不推断实际死亡。"
+      ]
+    },
+    {
+      "id": "unique_predictable_seeker_in_pearls_account",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.unique_predictable_seeker_in_pearls_account",
+      "source_refs": [
+        "bw105710L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "说法中两名可预测的谒者必须是同一人",
+      "assumptions": [
+        "限真珠所称的谒者集合。"
+      ]
+    },
+    {
+      "id": "split_question_keeps_its_condition",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.split_question_keeps_its_condition",
+      "source_refs": [
+        "bw105710L71Ref0",
+        "bw105710L72Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段为同一问句",
+      "assumptions": [
+        "仅比对疑问结构，不采纳疑问内容。"
+      ]
+    },
+    {
+      "id": "expected_duration_normalizes_to_seconds",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.expected_duration_normalizes_to_seconds",
+      "source_refs": [
+        "bw105710L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预计耗时为两分五十二秒",
+      "assumptions": [
+        "采用预测，未当完成计时。"
+      ]
+    },
+    {
+      "id": "removing_the_mask_preserves_the_professed_affiliation",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.removing_the_mask_preserves_the_professed_affiliation",
+      "source_refs": [
+        "bw105710L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "摘下面具的条件下仍自认游侠",
+      "assumptions": [
+        "采用不死途自述并给定条件。"
+      ]
+    },
+    {
+      "id": "counts_match_without_identifying_their_objects",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.counts_match_without_identifying_their_objects",
+      "source_refs": [
+        "bw105710L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个七十八相同",
+      "assumptions": [
+        "比较本次产线调查的两个计数，不推断对象同一。"
+      ]
+    },
+    {
+      "id": "prerequisite_for_the_call_to_help",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.prerequisite_for_the_call_to_help",
+      "source_refs": [
+        "bw105710L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谈及帮助他人的先决条件",
+      "assumptions": [
+        "只采用朽叶的规范说法。"
+      ]
+    },
+    {
+      "id": "analysis_in_progress_does_not_establish_the_proposed_result",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.analysis_in_progress_does_not_establish_the_proposed_result",
+      "source_refs": [
+        "bw105710L112Ref0",
+        "bw105710L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "解析日志不保证已得到论文期望的结论",
+      "assumptions": [
+        "模型中正在解析 2329 篇，论文中的假设仍未满足。"
+      ]
+    },
+    {
+      "id": "survival_blocks_the_conclusion_about_apoli_under_the_local_rule",
+      "lean_definition": "StarRail.PlanarcadiaBeast3Checks.survival_blocks_the_conclusion_about_apoli_under_the_local_rule",
+      "source_refs": [
+        "bw105710L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一时点有本地幸存者会排除所述前件",
+      "assumptions": [
+        "采纳不死途的因果规则，限定同一时点与千星城本地幻造种。"
+      ]
+    }
+  ]
+}
