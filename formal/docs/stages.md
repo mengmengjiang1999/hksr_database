@@ -192,7 +192,8 @@
 | 狐斋志异·游园惊梦 | 1 篇，898 条组合记录，14 条剧情定理 | `273d2a7` | [#186](https://github.com/mengmengjiang1999/hksr_database/pull/186)，基于 #185 | [132 项测试、83001 条声明审计通过](continuance-fox-garden-acceptance.md) |
 | 狐斋志异·绥园聚首·其一 | 1 篇，199 条组合记录，12 条剧情定理 | `f661ebd` | [#187](https://github.com/mengmengjiang1999/hksr_database/pull/187)，基于 #186 | [132 项测试、83221 条声明审计通过](continuance-fox-reunion-one-acceptance.md) |
 | 狐斋志异·双生 | 1 篇，384 条组合记录，14 条剧情定理 | `7b5a555` | [#188](https://github.com/mengmengjiang1999/hksr_database/pull/188)，基于 #187 | [132 项测试、83634 条声明审计通过](continuance-fox-twins-acceptance.md) |
-| 狐斋志异·绥园聚首·其二 | 1 篇，39 条组合记录，6 条剧情定理 | `lean/06-02-04-reunion-two` | 基于 #188 单独交付 | [132 项测试、83686 条声明审计通过](continuance-fox-reunion-two-acceptance.md) |
+| 狐斋志异·绥园聚首·其二 | 1 篇，39 条组合记录，6 条剧情定理 | `164f2f9` | [#189](https://github.com/mengmengjiang1999/hksr_database/pull/189)，基于 #188 | [132 项测试、83686 条声明审计通过](continuance-fox-reunion-two-acceptance.md) |
+| 狐斋志异·犀照 | 1 篇，351 条组合记录，12 条剧情定理 | `lean/06-02-05-flame` | 基于 #189 单独交付 | [132 项测试、84064 条声明审计通过](continuance-fox-flame-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
