@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "battle_conflict_under_shared_reading",
+      "lean_definition": "StarRail.LuofuFarewellChecks.battle_conflict_under_shared_reading",
+      "source_refs": [
+        "q1906L11Ref0",
+        "q1903L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一时段内，若交战就算军团对联盟出手，景元和符玄的两句发生冲突。",
+      "assumptions": [
+        "两位说话者的相关陈述均被采纳，历史区间对齐，且交战蕴含出手。"
+      ]
+    },
+    {
+      "id": "battle_without_initiating",
+      "lean_definition": "StarRail.LuofuFarewellChecks.battle_without_initiating",
+      "source_refs": [
+        "q1906L11Ref0",
+        "q1903L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一历史区间内，交战与未主动进攻可以共存。",
+      "assumptions": [
+        "只比较两句相关分句。将出手限于主动进攻，模型不认定实际由谁先发起。"
+      ]
+    },
+    {
+      "id": "battle_in_a_later_interval",
+      "lean_definition": "StarRail.LuofuFarewellChecks.battle_in_a_later_interval",
+      "source_refs": [
+        "q1906L11Ref0",
+        "q1903L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若回顾区间扩展到本次事件，未曾出手与曾经交战可以分别成立。",
+      "assumptions": [
+        "允许符玄的回顾包含本次事件。保留交战蕴含出手的强读法。"
+      ]
+    },
+    {
+      "id": "knowing_someone_delivered_without_knowing_who",
+      "lean_definition": "StarRail.LuofuFarewellChecks.knowing_someone_delivered_without_knowing_who",
+      "source_refs": [
+        "q1903L51Ref0",
+        "q1903L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "交给药王秘传与送入鳞渊境可由不同人承担。知道有人送入仍可不知道具体人选。",
+      "assumptions": [
+        "两个可及状态中交付者固定，运送者、方法、数量均不同。甲乙为逻辑占位符。"
+      ]
+    },
+    {
+      "id": "possibility_and_promise_leave_fate_open",
+      "lean_definition": "StarRail.LuofuFarewellChecks.possibility_and_promise_leave_fate_open",
+      "source_refs": [
+        "q1903L68Ref0",
+        "q1903L75Ref0",
+        "q1903L269Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使驭空信守有条件的复仇承诺，凶多吉少和可能遭遇不测仍不确定是否罹难。",
+      "assumptions": [
+        "驭空指真正停云，可能状态有实际罹难的例子。承诺本身不推出其前件。"
+      ]
+    },
+    {
+      "id": "alternative_inventory_tests",
+      "lean_definition": "StarRail.LuofuFarewellChecks.alternative_inventory_tests",
+      "source_refs": [
+        "q1903LO40Ref0",
+        "q1903LO41Ref0",
+        "q1903LO43Ref0",
+        "q1903LO44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已用与未用是各自物品的相反分支条件。",
+      "assumptions": [
+        "每对指向同一份物品且在同一时刻判断，未把四项同时采纳。"
+      ]
+    },
+    {
+      "id": "drinking_excludes_unused_tea",
+      "lean_definition": "StarRail.LuofuFarewellChecks.drinking_excludes_unused_tea",
+      "source_refs": [
+        "q1903LO40Ref0",
+        "q1903LO41Ref0",
+        "q1903L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "喝掉那杯茶后不能再走同一杯茶未使用的分支。",
+      "assumptions": [
+        "喝掉蕴含已使用，同一物品且没有重置。"
+      ]
+    },
+    {
+      "id": "eating_excludes_unused_dish",
+      "lean_definition": "StarRail.LuofuFarewellChecks.eating_excludes_unused_dish",
+      "source_refs": [
+        "q1903LO43Ref0",
+        "q1903LO44Ref0",
+        "q1903L267Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "吃完菜后不能再走同一份菜未使用的分支。",
+      "assumptions": [
+        "吃完蕴含已使用，同一物品且没有重置。"
+      ]
+    },
+    {
+      "id": "a_signal_is_sent",
+      "lean_definition": "StarRail.LuofuFarewellChecks.a_signal_is_sent",
+      "source_refs": [
+        "q1903L292Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "握紧所赠玉兆可推出向配对玉兆发信。",
+      "assumptions": [
+        "采纳信标说明且实际握紧。发信的结论没有指定内容。"
+      ]
+    },
+    {
+      "id": "aid_given_a_call_and_fulfillment",
+      "lean_definition": "StarRail.LuofuFarewellChecks.aid_given_a_call_and_fulfillment",
+      "source_refs": [
+        "q1903L293Ref0",
+        "q1903L295Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在求援、履行承诺和遵守请求的前提下可推出汇合、完成所托及未擅用。",
+      "assumptions": [
+        "以盟信求援，与单纯握紧发信分开。请求和承诺分别采纳。"
+      ]
+    },
+    {
+      "id": "pardon_meets_revocation_clause",
+      "lean_definition": "StarRail.LuofuFarewellChecks.pardon_meets_revocation_clause",
+      "source_refs": [
+        "q1907L196Ref0",
+        "q1903L300Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赦免流放令对应较早承诺中的撤令子句。",
+      "assumptions": [
+        "两种称呼指同一个命令，赦免的效力是撤销。未推断其他承诺已兑现。"
+      ]
+    },
+    {
+      "id": "freedom_cannot_be_upgraded_to_guaranteed_safety",
+      "lean_definition": "StarRail.LuofuFarewellChecks.freedom_cannot_be_upgraded_to_guaranteed_safety",
+      "source_refs": [
+        "q1903L300Ref0",
+        "q1903L303Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若将自由通行直接提升为保证安全，就会与景元的警告冲突。",
+      "assumptions": [
+        "采纳许可内容和履约，另试加安全保证的推论。不保证安全没有否定实际安全。"
+      ]
+    }
+  ]
+}

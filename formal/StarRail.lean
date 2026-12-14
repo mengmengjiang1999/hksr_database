@@ -116,3 +116,7 @@ import StarRail.LuofuTower1905
 import StarRail.LuofuTower1905Extra
 import StarRail.LuofuTowerGraph
 import StarRail.LuofuTowerChecks
+import StarRail.LuofuFarewell1903
+import StarRail.LuofuFarewell1903Extra
+import StarRail.LuofuFarewellGraph
+import StarRail.LuofuFarewellChecks
