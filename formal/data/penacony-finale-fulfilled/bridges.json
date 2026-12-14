@@ -195,6 +195,18 @@
       "assumptions": [
         "显式模型，避免扩大银狼短信范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
       ]
+    },
+    {
+      "id": "each_permitted_action_has_an_accessible_witness",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.each_permitted_action_has_an_accessible_witness",
+      "source_refs": [
+        "q7346L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每项梦想地相关行为都有可能发生的情形",
+      "assumptions": [
+        "采用流萤在烟花回忆中的话。每项行为可各有见证，未断言实际发生或同时实现。"
+      ]
     }
   ]
 }

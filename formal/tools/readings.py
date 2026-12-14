@@ -32,6 +32,11 @@ def atom(tokens, pack):
     if not tokens:
         raise ValueError("missing proposition")
     name, *args = tokens
+    # Y directly followed by Han characters in predicate position is
+    # reserved for possibility syntax. The missing colon used to change
+    # the modal operator silently into a relation name.
+    if re.match(r"Y[\u3400-\u9fff]", name):
+        raise ValueError("missing colon in possibility prefix: use Y: or Yspeaker:")
     if name.startswith("玩家形象="):
         if args:
             raise ValueError("player avatar guard takes no entity arguments")

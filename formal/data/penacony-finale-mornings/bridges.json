@@ -193,6 +193,42 @@
       "assumptions": [
         "C修订施事流萤，非独立自己角色 提取言语内容须显式Holds前提；不从发言推出世界真值。"
       ]
+    },
+    {
+      "id": "denied_swarm_revival_excludes_each_accessible_case",
+      "lean_definition": "StarRail.PenaconyFinale7Checks.denied_swarm_revival_excludes_each_accessible_case",
+      "source_refs": [
+        "q7119L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否认真正复兴蝗灾的可能",
+      "assumptions": [
+        "采纳大丽花的限定说法，只排除她在该场景可及的情形。"
+      ]
+    },
+    {
+      "id": "swan_counterfactual_selects_a_possibility",
+      "lean_definition": "StarRail.PenaconyFinale7Checks.swan_counterfactual_selects_a_possibility",
+      "source_refs": [
+        "q7119L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未提前布局的反事实后件仍是可能性",
+      "assumptions": [
+        "采纳黑天鹅完整推测，在所选反事实状态下寻找进一步的可能情形。"
+      ]
+    },
+    {
+      "id": "robins_possible_last_song_does_not_qualify_the_world_clause",
+      "lean_definition": "StarRail.PenaconyFinale7Checks.robins_possible_last_song_does_not_qualify_the_world_clause",
+      "source_refs": [
+        "q7119L230Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可能只限定知更鸟个人的最后乐章",
+      "assumptions": [
+        "采纳该预言及两个前件。后半关于世界的断言在原场景内。"
+      ]
     }
   ]
 }

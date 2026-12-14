@@ -17,6 +17,34 @@ def fixture():
 
 
 class ReadingTests(unittest.TestCase):
+    def test_missing_possibility_colon_cannot_create_a_predicate(self):
+        for expr in ("Y发生 甲", "!Y复兴 甲", "甲~Y沉梦 众人", "S甲:(允许&Y发生 乙)"):
+            with self.subTest(expr=expr), self.assertRaisesRegex(ValueError, "possibility prefix"):
+                readings.parse(expr, "甲", readings.empty_pack())
+        for expr in ("Y:发生 乙", "Y甲:发生 乙"):
+            body = readings.parse(expr, "甲", readings.empty_pack())
+            self.assertEqual((body["op"], body["agent"]), ("possible", {"const": "甲"}))
+        self.assertEqual(readings.parse("看见 Y形路口", "甲", readings.empty_pack())["op"], "pred")
+
+    def test_penacony_possibility_keeps_voice_and_scope(self):
+        base = Path(__file__).resolve().parents[1] / "data"
+        def formula(stage, task, key):
+            path = base / ("penacony-finale-" + stage) / (task + ".txt")
+            expr = readings.annotations(path.read_text())[key][0]
+            return readings.parse(expr, "无署名", readings.empty_pack())
+
+        denied = formula("mornings", "7119", "6")["body"]["body"]["left"]["right"]
+        self.assertEqual(denied["op"], "not")
+        swan = formula("mornings", "7119", "41")
+        self.assertEqual((swan["force"], swan["body"]["op"]), ("conjecture", "counterfactual"))
+        robin = formula("mornings", "7119", "230")["body"]["body"]["right"]
+        self.assertEqual(robin["right"]["op"], "pred")
+        firefly = formula("fulfilled", "7346", "168")["body"]["body"]["body"]["right"]
+        self.assertEqual(firefly["body"]["args"], [{"var": "a"}])
+        for body, who in [(denied["arg"], "大丽花"), (swan["body"]["right"], "黑天鹅"),
+                          (robin["left"], "知更鸟"), (firefly, "流萤")]:
+            self.assertEqual((body["op"], body["agent"]), ("possible", {"const": who}))
+
     def test_reject_unresolved_reflexive_constants(self):
         # Source speakers, reported agents and object positions all pass
         # through term(). None can be resolved just from the outer speaker.

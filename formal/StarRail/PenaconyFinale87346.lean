@@ -2037,7 +2037,7 @@ def q7346L167Record : SourceReading :=
 theorem q7346L167_contents_closed : q7346L167Record.ContentsClosed := by decide
 
 def q7346L168 : StarRail.Rich.Formula :=
-  .at "烟花回忆" (.ascription .assertion (.const "流萤") (none) (.forallE "梦想地相关行为" "a" (.conj (.pred "允许/1" [(.var "a")]) (.pred "Y发生/1" [(.var "a")]))))
+  .at "烟花回忆" (.ascription .assertion (.const "流萤") (none) (.forallE "梦想地相关行为" "a" (.conj (.pred "允许/1" [(.var "a")]) (.possible (.const "流萤") (.pred "发生/1" [(.var "a")])))))
 
 def q7346L168Record : SourceReading :=
   { id := "q7346L168",
