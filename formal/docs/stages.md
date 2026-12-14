@@ -180,7 +180,8 @@
 | 宇宙均衡·「均衡」的试炼·壹 | 1 篇，24 条组合记录，11 条剧情定理 | `b75db13` | [#174](https://github.com/mengmengjiang1999/hksr_database/pull/174)，基于 #173 | [132 项测试、80619 条声明审计通过](equilibrium-first-acceptance.md) |
 | 宇宙均衡·「均衡」的试炼·贰 | 1 篇，4 条组合记录，8 条剧情定理 | `5b5b9c1` | [#175](https://github.com/mengmengjiang1999/hksr_database/pull/175)，基于 #174 | [132 项测试、80641 条声明审计通过](equilibrium-second-acceptance.md) |
 | 宇宙均衡·「均衡」的试炼·叁 | 1 篇，4 条组合记录，8 条剧情定理 | `6e352aa` | [#176](https://github.com/mengmengjiang1999/hksr_database/pull/176)，基于 #175 | [132 项测试、80663 条声明审计通过](equilibrium-third-acceptance.md) |
-| 宇宙均衡·「均衡」的试炼·肆 | 1 篇，4 条组合记录，8 条剧情定理 | `lean/00-01-04-fourth` | 基于 #176 单独交付 | [132 项测试、80685 条声明审计通过](equilibrium-fourth-acceptance.md) |
+| 宇宙均衡·「均衡」的试炼·肆 | 1 篇，4 条组合记录，8 条剧情定理 | `fce7e54` | [#177](https://github.com/mengmengjiang1999/hksr_database/pull/177)，基于 #176 | [132 项测试、80685 条声明审计通过](equilibrium-fourth-acceptance.md) |
+| 宇宙均衡·「均衡」的试炼·伍 | 1 篇，4 条组合记录，8 条剧情定理 | `lean/00-01-05-fifth` | 基于 #177 单独交付 | [132 项测试、80707 条声明审计通过](equilibrium-fifth-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
