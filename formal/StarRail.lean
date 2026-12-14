@@ -1041,3 +1041,7 @@ import StarRail.GrailNight7101648
 import StarRail.GrailNight7101648Extra
 import StarRail.GrailNight7Graph
 import StarRail.GrailNight7Checks
+import StarRail.CityChallenge1102144
+import StarRail.CityChallenge1102144Extra
+import StarRail.CityChallenge1Graph
+import StarRail.CityChallenge1Checks
