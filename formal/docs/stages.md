@@ -28,7 +28,8 @@
 | 在我们的时代里·公敌与游侠 | 2 篇，452 条组合记录，12 条剧情定理 | `3d78036` | [#22](https://github.com/mengmengjiang1999/hksr_database/pull/22)，基于 #21 | [94 项测试、17287 条声明审计通过](penacony-enemy-acceptance.md) |
 | 量化时刻校正 | 2737 第 54 段，逐时刻的留宿要求与解析回归测试 | `b41f435` | [#23](https://github.com/mengmengjiang1999/hksr_database/pull/23)，基于 #22 | 96 项测试、17287 条声明审计通过 |
 | 在我们的时代里·告解与海选 | 2 篇，686 条组合记录，11 条剧情定理 | `ab93119` | [#24](https://github.com/mengmengjiang1999/hksr_database/pull/24)，基于 #23 | [96 项测试、18000 条声明审计通过](penacony-stage-acceptance.md) |
-| 在我们的时代里·选择与遗产 | 2 篇，483 条组合记录，13 条剧情定理 | `lean/03-03-04-watchmaker` | 基于 #24 单独交付 | [96 项测试、18513 条声明审计通过](penacony-watchmaker-acceptance.md) |
+| 在我们的时代里·选择与遗产 | 2 篇，483 条组合记录，13 条剧情定理 | `0c5bf1c` | [#25](https://github.com/mengmengjiang1999/hksr_database/pull/25)，基于 #24 | [96 项测试、18513 条声明审计通过](penacony-watchmaker-acceptance.md) |
+| 在我们的时代里·上升的一切必将汇合 | 1 篇，376 条组合记录，10 条剧情定理 | `lean/03-03-05-ascent` | 基于 #25 单独交付 | [96 项测试、18913 条声明审计通过](penacony-ascent-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

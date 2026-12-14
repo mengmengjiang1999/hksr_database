@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "three_counts_agree",
+      "lean_definition": "StarRail.PenaconyAscentChecks.three_counts_agree",
+      "source_refs": [
+        "q2882L79Ref0",
+        "q2803L4Ref0",
+        "q2803L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "橡木家系孩子、同胞和灵魂三处数值均为107336。",
+      "assumptions": [
+        "并列各场景的数字，不推出三者所指集合相等。"
+      ]
+    },
+    {
+      "id": "either_outcome_requires_victory",
+      "lean_definition": "StarRail.PenaconyAscentChecks.either_outcome_requires_victory",
+      "source_refs": [
+        "q2803L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有未来或第三次死亡避免最坏形式，任一项都需本方获胜。",
+      "assumptions": [
+        "采用流萤条件，不反推胜利足以实现两项目标。"
+      ]
+    },
+    {
+      "id": "exposure_of_a_fiction",
+      "lean_definition": "StarRail.PenaconyAscentChecks.exposure_of_a_fiction",
+      "source_refs": [
+        "q2803L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按加拉赫说法，虚构事物若被看穿就相当于不存在。",
+      "assumptions": [
+        "仅取其限定的虚构事物，不等同物理死亡。"
+      ]
+    },
+    {
+      "id": "countdown",
+      "lean_definition": "StarRail.PenaconyAscentChecks.countdown",
+      "source_refs": [
+        "q2803L112Ref0",
+        "q2803L138Ref0",
+        "q2803L170Ref0",
+        "q2803L338Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四个场景标出的剩余系统时依次相差一。",
+      "assumptions": [
+        "比较距开幕标记，不断言各段演出时长。"
+      ]
+    },
+    {
+      "id": "last_two_markers_are_distinct",
+      "lean_definition": "StarRail.PenaconyAscentChecks.last_two_markers_are_distinct",
+      "source_refs": [
+        "q2803L170Ref0",
+        "q2803L338Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后两个倒计时标签不能指向同一状态。",
+      "assumptions": [
+        "相同计量、对象与开幕基准。"
+      ]
+    },
+    {
+      "id": "celestial_motif",
+      "lean_definition": "StarRail.PenaconyAscentChecks.celestial_motif",
+      "source_refs": [
+        "q2803L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寓言中敲白键或黑键会带来对应日月升起。",
+      "assumptions": [
+        "只在创世叙述内采用该规则。"
+      ]
+    },
+    {
+      "id": "three_conditions_of_the_parable",
+      "lean_definition": "StarRail.PenaconyAscentChecks.three_conditions_of_the_parable",
+      "source_refs": [
+        "q2803L273Ref0",
+        "q2803L278Ref0",
+        "q2803L283Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三项脱困结果各自要求镇定、宁静和理性。",
+      "assumptions": [
+        "同一寓言仆人满足三项结果，不将必要方向倒置。"
+      ]
+    },
+    {
+      "id": "artist_after_masters_departure",
+      "lean_definition": "StarRail.PenaconyAscentChecks.artist_after_masters_departure",
+      "source_refs": [
+        "q2803L287Ref0",
+        "q2803L292Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二幕所述旧主不再归来，满足艺人自述的自由条件。",
+      "assumptions": [
+        "在同一幕内采纳两项转述。"
+      ]
+    },
+    {
+      "id": "access_requires_conviction",
+      "lean_definition": "StarRail.PenaconyAscentChecks.access_requires_conviction",
+      "source_refs": [
+        "q2803L358Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未展现相称信念则不能见到星核。",
+      "assumptions": [
+        "采纳星期日提出的条件。"
+      ]
+    },
+    {
+      "id": "order_without_aeons",
+      "lean_definition": "StarRail.PenaconyAscentChecks.order_without_aeons",
+      "source_refs": [
+        "q2803L365Ref0",
+        "q2803L366Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星期日否认复活星神和飞升，意图中存在无星神而有秩序的人类乐园。",
+      "assumptions": [
+        "只分析意图的内容，不把它当实际已存在的世界。"
+      ]
+    }
+  ]
+}
