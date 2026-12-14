@@ -198,3 +198,9 @@ import StarRail.PenaconyStage2781
 import StarRail.PenaconyStage2781Extra
 import StarRail.PenaconyStageGraph
 import StarRail.PenaconyStageChecks
+import StarRail.PenaconyWatchmaker2801
+import StarRail.PenaconyWatchmaker2801Extra
+import StarRail.PenaconyWatchmaker2802
+import StarRail.PenaconyWatchmaker2802Extra
+import StarRail.PenaconyWatchmakerGraph
+import StarRail.PenaconyWatchmakerChecks
