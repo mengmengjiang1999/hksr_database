@@ -380,3 +380,7 @@ import StarRail.AmphoreusMirror5185
 import StarRail.AmphoreusMirror5185Extra
 import StarRail.AmphoreusMirrorGraph
 import StarRail.AmphoreusMirrorChecks
+import StarRail.AmphoreusStarlight5419
+import StarRail.AmphoreusStarlight5419Extra
+import StarRail.AmphoreusStarlightGraph
+import StarRail.AmphoreusStarlightChecks
