@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "prayer_limit",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.prayer_limit",
+      "source_refs": [
+        "q4885L9Ref0",
+        "q4885L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次祷言限制相同，在条件满足且清醒时可反推有共鸣力",
+      "assumptions": [
+        "采纳白厄规则，限定普通人和少量祷言"
+      ]
+    },
+    {
+      "id": "victory_boast",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.victory_boast",
+      "source_refs": [
+        "q4885L28Ref0",
+        "q4885L29Ref0",
+        "q4885L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "百战百胜的说法与三次败绩记忆可能冲突",
+      "assumptions": [
+        "须将黄金战争失利计入相同战事，并信任记忆"
+      ]
+    },
+    {
+      "id": "shared_credit",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.shared_credit",
+      "source_refs": [
+        "q4885L50Ref0",
+        "q4885L51Ref0",
+        "q4885L61Ref0",
+        "q4885L62Ref0",
+        "q4885L63Ref0",
+        "q4885L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两人合力击败四名眷属，白厄计两名，符合折半",
+      "assumptions": [
+        "只核对首次交战的计数"
+      ]
+    },
+    {
+      "id": "running_counts",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.running_counts",
+      "source_refs": [
+        "q4885L79Ref0",
+        "q4885L80Ref0",
+        "q4885L210Ref0",
+        "q4885L211Ref0",
+        "q4885L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌两次报数相差二十四，第二次数值等于展示的徽记数",
+      "assumptions": [
+        "按累计战果解读两个时点，仅比数量"
+      ]
+    },
+    {
+      "id": "literal_exclusion",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.literal_exclusion",
+      "source_refs": [
+        "q4885L42Ref0",
+        "q4885L53Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "字面承诺对已解决者排除计入白厄名下",
+      "assumptions": [
+        "原句没有给出是谁解决的，暂不缩窄范围"
+      ]
+    },
+    {
+      "id": "draw_under_lower_branch",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.draw_under_lower_branch",
+      "source_refs": [
+        "q4885L243Ref0",
+        "q4885LO39Ref0",
+        "q4885LO40Ref0",
+        "q4885L244Ref0",
+        "q4885L253Ref0",
+        "q4885L260Ref0",
+        "q4885L264Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条比较分支中，小于三十的节点还包含平手片段",
+      "assumptions": [
+        "按来源节点和后继核验"
+      ]
+    },
+    {
+      "id": "missing_guard",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.missing_guard",
+      "source_refs": [
+        "q4885L242Ref0",
+        "q4885L243Ref0",
+        "q4885LO39Ref0",
+        "q4885LO40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "严格大小两条件都不成立当且仅当双方徽记数相等",
+      "assumptions": [
+        "万敌展示三十枚"
+      ]
+    },
+    {
+      "id": "draw_conflict",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.draw_conflict",
+      "source_refs": [
+        "q4885L242Ref0",
+        "q4885LO40Ref0",
+        "q4885L260Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "平手内容若属同场同分，则不可能满足小于三十",
+      "assumptions": [
+        "额外假定该片段与节点条件属于同一次比较"
+      ]
+    },
+    {
+      "id": "opposite_concessions",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.opposite_concessions",
+      "source_refs": [
+        "q4885L244Ref0",
+        "q4885L246Ref0",
+        "q4885L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两边的认输回应不能直接合并",
+      "assumptions": [
+        "同一场次且胜方不同时认输"
+      ]
+    },
+    {
+      "id": "stationed",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.stationed",
+      "source_refs": [
+        "q4889L237Ref0",
+        "q4885L300Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次驻守半神数目相同",
+      "assumptions": [
+        "比较圣城与奥赫玛的数值"
+      ]
+    },
+    {
+      "id": "less_than_a_tenth",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.less_than_a_tenth",
+      "source_refs": [
+        "q4885L357Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "残余力量严格不足过去十分之一",
+      "assumptions": [
+        "过去取一万基点"
+      ]
+    },
+    {
+      "id": "proposed_terms",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.proposed_terms",
+      "source_refs": [
+        "q4885L439Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "决斗提议两项数值为十比一",
+      "assumptions": [
+        "仅限提议的修辞数目"
+      ]
+    },
+    {
+      "id": "two_immortals",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.two_immortals",
+      "source_refs": [
+        "q4885L450Ref0",
+        "q4885L464Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双方被形容为被死亡拒绝，另有对泰坦不死的断言",
+      "assumptions": [
+        "取万敌陈述，不推导二者机制相同"
+      ]
+    },
+    {
+      "id": "blessing_and_curse",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.blessing_and_curse",
+      "source_refs": [
+        "q4885L471Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "与生俱来的赐福同时被评价为诅咒",
+      "assumptions": [
+        "评价与事实分开"
+      ]
+    },
+    {
+      "id": "return_without_duration",
+      "lean_definition": "StarRail.AmphoreusRuinsChecks.return_without_duration",
+      "source_refs": [
+        "q4885L467Ref0",
+        "q4885LO50Ref0",
+        "q4885L475Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二人已返奥赫玛，白厄预测万敌能坚持到回援，但开拓者不知具体时长",
+      "assumptions": [
+        "第一次返回与将来的回援有别"
+      ]
+    }
+  ]
+}

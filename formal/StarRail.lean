@@ -264,3 +264,7 @@ import StarRail.AmphoreusEvening4889
 import StarRail.AmphoreusEvening4889Extra
 import StarRail.AmphoreusEveningGraph
 import StarRail.AmphoreusEveningChecks
+import StarRail.AmphoreusRuins4885
+import StarRail.AmphoreusRuins4885Extra
+import StarRail.AmphoreusRuinsGraph
+import StarRail.AmphoreusRuinsChecks
