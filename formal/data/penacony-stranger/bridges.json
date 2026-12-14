@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "one_more_bouquet",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.one_more_bouquet",
+      "source_refs": [
+        "q3699L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离世后的花束数比米哈伊尔在世时每年放的多一束。",
+      "assumptions": [
+        "取在世时任一适用年份，只比较数量，不补献花人。"
+      ]
+    },
+    {
+      "id": "gallagher_repeats_self_report",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.gallagher_repeats_self_report",
+      "source_refs": [
+        "q2739L232Ref0",
+        "q3699L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "加拉赫的十三岁自述与三月七回忆的数字相同。",
+      "assumptions": [
+        "比较自述内容，不推出真实生理年龄。"
+      ]
+    },
+    {
+      "id": "memory_is_not_prior_acquaintance",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.memory_is_not_prior_acquaintance",
+      "source_refs": [
+        "q2676L72Ref0",
+        "q3699L96Ref0",
+        "q3699L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黄泉的故人联想在初见与告别时相合，回忆画面取决于已选载体。",
+      "assumptions": [
+        "初遇和告别属于同一局，载体已固定。保留黄泉对初次相见的确认，不把故人等同开拓者。"
+      ]
+    },
+    {
+      "id": "sobbing_and_verbal_denial",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.sobbing_and_verbal_denial",
+      "source_refs": [
+        "q3699L127Ref0",
+        "q3699L133Ref0",
+        "q3699L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "呜咽与口头否认可以同时出现。",
+      "assumptions": [
+        "以三月七的解释理解呜咽，模型只记录帕姆说了否认的话。"
+      ]
+    },
+    {
+      "id": "literal_denial_conflicts",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.literal_denial_conflicts",
+      "source_refs": [
+        "q3699L127Ref0",
+        "q3699L133Ref0",
+        "q3699L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把否认内容作为同一时刻的事实才会与哭泣冲突。",
+      "assumptions": [
+        "反设当场否认属实，且所指哭泣事件相同。"
+      ]
+    },
+    {
+      "id": "nobody_knows_the_boarding_time",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.nobody_knows_the_boarding_time",
+      "source_refs": [
+        "q3699L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任一人都不知道帕姆登车的具体时刻。",
+      "assumptions": [
+        "取任意候选时刻，不否定帕姆曾登车。"
+      ]
+    },
+    {
+      "id": "later_stops_overrun",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.later_stops_overrun",
+      "source_refs": [
+        "q3699L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每站超时的范围以开拓者加入列车为界。",
+      "assumptions": [
+        "仅实例化加入后的停靠站。"
+      ]
+    },
+    {
+      "id": "ideal_supply_and_possible_limit",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.ideal_supply_and_possible_limit",
+      "source_refs": [
+        "q3699L154Ref0",
+        "q3699L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "理想状态持续开拓可持续获取动力，瓦尔特认为仍可能只够两次。",
+      "assumptions": [
+        "开拓未间断只在理想状态中假设，两次只在某个认知可及状态中成立。"
+      ]
+    },
+    {
+      "id": "limit_not_fixed",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.limit_not_fixed",
+      "source_refs": [
+        "q3699L154Ref0",
+        "q3699L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "理想规则与两次的可能性不能固定当前上限。",
+      "assumptions": [
+        "两状态反例中当前上限任取三次，仅用于展示非蕴含，不作剧情断言。"
+      ]
+    },
+    {
+      "id": "rails_lead_to_conjecture",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.rails_lead_to_conjecture",
+      "source_refs": [
+        "q3699LT1Ref10",
+        "q3699L172Ref0",
+        "q3699L173Ref0",
+        "q3699L174Ref0",
+        "q3699L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把提议的目的地对齐后，铺新银轨能导出黑天鹅的推测。",
+      "assumptions": [
+        "采信任务概要所述阿基维利未到过该地，另假设铺设新轨，结论仍为推测。"
+      ]
+    },
+    {
+      "id": "mirror_and_three_paths",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.mirror_and_three_paths",
+      "source_refs": [
+        "q3699L178Ref0",
+        "q3699L179Ref0",
+        "q3699L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所提地点由三重命途缠绕，映照须经忆庭之镜。",
+      "assumptions": [
+        "采纳黑天鹅的说明，只限定能映照该地的观测方式。"
+      ]
+    },
+    {
+      "id": "free_to_defer",
+      "lean_definition": "StarRail.PenaconyStrangerChecks.free_to_defer",
+      "source_refs": [
+        "q3699L191Ref0",
+        "q3699L197Ref0",
+        "q3699L199Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星期日已自由，是否接受交易由他决定，无需立即答复。",
+      "assumptions": [
+        "采信会面内容，不推定已接受交易。"
+      ]
+    }
+  ]
+}
