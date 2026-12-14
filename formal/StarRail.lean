@@ -340,3 +340,7 @@ import StarRail.AmphoreusPapyrus5175
 import StarRail.AmphoreusPapyrus5175Extra
 import StarRail.AmphoreusPapyrusGraph
 import StarRail.AmphoreusPapyrusChecks
+import StarRail.AmphoreusDebate5176
+import StarRail.AmphoreusDebate5176Extra
+import StarRail.AmphoreusDebateGraph
+import StarRail.AmphoreusDebateChecks
