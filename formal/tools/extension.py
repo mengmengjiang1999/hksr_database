@@ -11,6 +11,7 @@ import assemble
 import chapter_graph
 import clauses
 import corpus
+import readings
 import rich_model
 import semantic_bridges
 import supplement
@@ -42,7 +43,12 @@ def validate_config(config, config_path=None):
         if not re.fullmatch(r"mihoyo_wiki:\d+", part["source_key"]) or part["source_key"] in sources:
             raise ValueError("invalid or duplicate stage source")
         sources.add(part["source_key"])
-        for field in ("pack", "ledger", "extra_pack", "extra_ledger"):
+        fields = ("pack", "ledger", "extra_pack", "extra_ledger")
+        if "readings" in part:
+            if any(field in part for field in fields) or not re.fullmatch(r"[0-9a-f]{64}", part["raw_sha256"]):
+                raise ValueError("numbered readings require a pinned source and no competing packs")
+            fields = ("readings",)
+        for field in fields:
             path = safe_data_path(part[field])
             if path in inputs: raise ValueError("stage input file used for multiple parts or roles")
             inputs.add(path)
@@ -68,14 +74,28 @@ def main():
     config = json.loads(args.config.read_text())
     validate_config(config, args.config)
     def read(relative): return json.loads(safe_data_path(relative).read_text())
-    packs = [read(p["pack"]) for p in config["parts"]]
-    ledgers = [read(p["ledger"]) for p in config["parts"]]
-    extras = [read(p["extra_pack"]) for p in config["parts"]]
-    extra_ledgers = [read(p["extra_ledger"]) for p in config["parts"]]
+    def load(part):
+        if "readings" not in part:
+            return tuple(read(part[k]) for k in ("pack", "ledger", "extra_pack", "extra_ledger"))
+        number = part["source_key"].split(":")[1]
+        snapshot = json.loads((OUTPUTS / "quests" / (number + ".json")).read_text())
+        source = snapshot["source"]
+        if source["key"] != part["source_key"] or source["raw_sha256"] != part["raw_sha256"]:
+            raise ValueError("numbered reading source changed: " + part["source_key"])
+        return readings.compile_task(snapshot, safe_data_path(part["readings"]).read_text(),
+                                     "q" + number + "L", ",".join(source["game_versions"]) or "undated",
+                                     part.get("label_readings"), part.get("inline_choices", []))
+    packs, ledgers, extras, extra_ledgers = map(list, zip(*(load(p) for p in config["parts"])))
     base = assemble.assemble(); base["deferred"] = []
     known_packs = [json.loads((ROOT / "data/semantic-cases.json").read_text())]
     known_packs += [json.loads(path.read_text()) for pattern in ("pack-rich-?.json", "pack-extra-?.json")
                    for path in sorted((ROOT / "data").glob(pattern))]
+    for relative in config.get("inherit", []):
+        prior = read(relative)
+        validate_config(prior, safe_data_path(relative))
+        for part in prior["parts"]:
+            previous, _, previous_extra, _ = load(part)
+            known_packs.extend((previous, previous_extra))
     base["references"] = list(clauses.reference_index(base, known_packs).values())
     signatures = rich_model.validate_family(known_packs + packs + extras)
     refs = clauses.reference_index(base, packs + extras)
@@ -108,8 +128,8 @@ def main():
                            "exported_graph_sha256": chapter_graph.digest(graph), "roots": graph["roots"],
                            "nodes": [{k: n[k] for k in ("id", "successors", "reselect_marker")} for n in graph["nodes"]],
                            "audit": audit})
-    dialogue = clauses.validate(ledgers, packs, snapshots, base, [], require_complete=True)
     evidence = {**base, "references": list(refs.values())}
+    dialogue = clauses.validate(ledgers, packs, snapshots, evidence, [], require_complete=True)
     extra_report = supplement.validate(extra_ledgers, extras, snapshots, evidence)
     generated = []
     for part, pack, extra in zip(config["parts"], packs, extras):
@@ -142,6 +162,11 @@ def main():
         else:
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(text)
+    if any("readings" in part for part in config["parts"]):
+        # Local review copy includes exact quotes. Git tracks the pinned
+        # annotation files and Lean output, not the full source archive.
+        index = {"main": packs, "dialogue": ledgers, "extra": extras, "additional": extra_ledgers}
+        (OUTPUTS / (config["id"] + "-review.json")).write_text(json.dumps(index, ensure_ascii=False, indent=2))
     report = {"stage": config["id"], "sources": [p["source_key"] for p in config["parts"]],
               "dialogue": dialogue, "supplement": extra_report, "graph_totals": graph_data["totals"],
               "shared_signatures": signatures, "scope": config["scope"],
