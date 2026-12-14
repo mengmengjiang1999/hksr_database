@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "same_arrival",
+      "lean_definition": "StarRail.AmphoreusWindChecks.same_arrival",
+      "source_refs": [
+        "q5779L229Ref0",
+        "q5774L1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相邻任务的抵达字幕相同",
+      "assumptions": [
+        "同一轮次和光历标记不另计一次回归"
+      ]
+    },
+    {
+      "id": "partial_change",
+      "lean_definition": "StarRail.AmphoreusWindChecks.partial_change",
+      "source_refs": [
+        "q5774L13Ref0",
+        "q5774L14Ref0",
+        "q5774L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预录影像称已获权限并修改小段逻辑",
+      "assumptions": [
+        "在录影时点取黑塔说法，不推整段完成覆写"
+      ]
+    },
+    {
+      "id": "conservative_estimate",
+      "lean_definition": "StarRail.AmphoreusWindChecks.conservative_estimate",
+      "source_refs": [
+        "q5757L118Ref0",
+        "q5774L17Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "类比的起始值相同，保守回退量为2.98个百分点",
+      "assumptions": [
+        "取改口后97%作为估计，96%不作同时实测值"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "lean_definition": "StarRail.AmphoreusWindChecks.prerequisites",
+      "source_refs": [
+        "q5774L19Ref0",
+        "q5774L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "节点最脆弱和天才能介入各有必要前提",
+      "assumptions": [
+        "分别采纳黑塔猜测与断言，不从重启推出成功"
+      ]
+    },
+    {
+      "id": "succession",
+      "lean_definition": "StarRail.AmphoreusWindChecks.succession",
+      "source_refs": [
+        "q5774L51Ref0",
+        "q5774L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "献祭五百人与遇刺继任同年",
+      "assumptions": [
+        "按史书插叙的光历纪年"
+      ]
+    },
+    {
+      "id": "first_anchor",
+      "lean_definition": "StarRail.AmphoreusWindChecks.first_anchor",
+      "source_refs": [
+        "q5774L51Ref0",
+        "q5774L52Ref0",
+        "q5774L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若从凯撒遇刺算起则第三围城在4010年",
+      "assumptions": [
+        "仅采纳第一种承接读法"
+      ]
+    },
+    {
+      "id": "second_anchor",
+      "lean_definition": "StarRail.AmphoreusWindChecks.second_anchor",
+      "source_refs": [
+        "q5757L378Ref0",
+        "q5774L32Ref0",
+        "q5774L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若从谈话再推五十年且隔离始于3960年则为4210年",
+      "assumptions": [
+        "明确隔离年份与抵达相同为附加前提"
+      ]
+    },
+    {
+      "id": "not_a_cause",
+      "lean_definition": "StarRail.AmphoreusWindChecks.not_a_cause",
+      "source_refs": [
+        "q5774L60Ref0",
+        "q5774L61Ref0",
+        "q5774L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "律法的杀害限制与围城牺牲名单并列",
+      "assumptions": [
+        "显式给出阿格莱雅属于预言黄金裔，名单没有指认直接致死者"
+      ]
+    },
+    {
+      "id": "passage_plan",
+      "lean_definition": "StarRail.AmphoreusWindChecks.passage_plan",
+      "source_refs": [
+        "q5774L84Ref0",
+        "q5774L87Ref0",
+        "q5774L90Ref0",
+        "q5774L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三人密道方案无需迁都，结合两权能才按该方案取洋流结论",
+      "assumptions": [
+        "城邦条件包含在前件中，守护至归来"
+      ]
+    },
+    {
+      "id": "division",
+      "lean_definition": "StarRail.AmphoreusWindChecks.division",
+      "source_refs": [
+        "q5774L117Ref0",
+        "q5774L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "裂魂请求与史书记载均为五份",
+      "assumptions": [
+        "限万敌这一次仪式"
+      ]
+    },
+    {
+      "id": "equal_durations",
+      "lean_definition": "StarRail.AmphoreusWindChecks.equal_durations",
+      "source_refs": [
+        "q5774L32Ref0",
+        "q5774L130Ref0",
+        "q5774L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段二百年数值相同，和平期是空城时长的四倍",
+      "assumptions": [
+        "只比长度，不设同一时间段，葬礼另按日"
+      ]
+    },
+    {
+      "id": "irony",
+      "lean_definition": "StarRail.AmphoreusWindChecks.irony",
+      "source_refs": [
+        "q5774L142Ref0",
+        "q5774L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若按字面否认可行性并将后说法认作同一技术则冲突",
+      "assumptions": [
+        "需用桥接前提认定目标与手段一致，讽刺读法未被排除"
+      ]
+    },
+    {
+      "id": "historic_result",
+      "lean_definition": "StarRail.AmphoreusWindChecks.historic_result",
+      "source_refs": [
+        "q5774L147Ref0",
+        "q5774L166Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两项附加条件与后来的封印结果分列",
+      "assumptions": [
+        "史书未在此给出术式机制"
+      ]
+    },
+    {
+      "id": "two_accounts",
+      "lean_definition": "StarRail.AmphoreusWindChecks.two_accounts",
+      "source_refs": [
+        "q5779L222Ref0",
+        "q5774L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若礼物同指负世火种，可把记忆祝福与跨时心愿关联",
+      "assumptions": [
+        "火种同一为显式假设，愿望不作已实现"
+      ]
+    },
+    {
+      "id": "assistance",
+      "lean_definition": "StarRail.AmphoreusWindChecks.assistance",
+      "source_refs": [
+        "q5774L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本世没有岁月半神仍可有岁月相助",
+      "assumptions": [
+        "限定留声所说的本世，不推出泰坦不存在"
+      ]
+    },
+    {
+      "id": "guarantee",
+      "lean_definition": "StarRail.AmphoreusWindChecks.guarantee",
+      "source_refs": [
+        "q5774L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缺少相应手段则无法确保回归前不再创世",
+      "assumptions": [
+        "只是否定保证，不推出实际发生"
+      ]
+    },
+    {
+      "id": "carried_not_recalled",
+      "lean_definition": "StarRail.AmphoreusWindChecks.carried_not_recalled",
+      "source_refs": [
+        "q5757L6Ref0",
+        "q5774L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "携全部过往与醒后回忆片段并列",
+      "assumptions": [
+        "没有预设携带与即时回忆等价"
+      ]
+    },
+    {
+      "id": "return_expected",
+      "lean_definition": "StarRail.AmphoreusWindChecks.return_expected",
+      "source_refs": [
+        "q5774L207Ref0",
+        "q5774L209Ref0",
+        "q5774L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "等待多久都相信开拓者会归来",
+      "assumptions": [
+        "仅采纳昔涟的表态，不以预言确定等待时长"
+      ]
+    },
+    {
+      "id": "pending_fire",
+      "lean_definition": "StarRail.AmphoreusWindChecks.pending_fire",
+      "source_refs": [
+        "q5774L33Ref0",
+        "q5774L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归还三枚火种仍有危机且负世传递另有指示",
+      "assumptions": [
+        "指示不视为交接完成"
+      ]
+    }
+  ]
+}
