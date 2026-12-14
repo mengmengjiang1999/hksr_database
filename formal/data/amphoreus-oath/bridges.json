@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "previous_death",
+      "lean_definition": "StarRail.AmphoreusOathChecks.previous_death",
+      "source_refs": [
+        "q5579L798Ref0",
+        "q5643L5Ref0",
+        "q5643L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回顾补充死亡归因及事先交付",
+      "assumptions": [
+        "采用本章前情回顾，前章证词本身未给出全部详情"
+      ]
+    },
+    {
+      "id": "daylight",
+      "lean_definition": "StarRail.AmphoreusOathChecks.daylight",
+      "source_refs": [
+        "q5579L13Ref0",
+        "q5579L490Ref0",
+        "q5643L6Ref0",
+        "q5643L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "千年黎明结束与风堇提前归火",
+      "assumptions": [
+        "按回顾时序保留区别于此前收火的归还"
+      ]
+    },
+    {
+      "id": "temporary",
+      "lean_definition": "StarRail.AmphoreusOathChecks.temporary",
+      "source_refs": [
+        "q5643L24Ref0",
+        "q5643L37Ref0",
+        "q5643L44Ref0",
+        "q5643L45Ref0",
+        "q5643L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "冻结主体与时限",
+      "assumptions": [
+        "身份揭示不追溯到卫士先前认知"
+      ]
+    },
+    {
+      "id": "experiment",
+      "lean_definition": "StarRail.AmphoreusOathChecks.experiment",
+      "source_refs": [
+        "q5643L53Ref0",
+        "q5643L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实验场构成与第三命途",
+      "assumptions": [
+        "采纳螺丝咕姆报告，不据存在量词填入某位星神"
+      ]
+    },
+    {
+      "id": "warning",
+      "lean_definition": "StarRail.AmphoreusOathChecks.warning",
+      "source_refs": [
+        "q5579L867Ref0",
+        "q5643L56Ref0",
+        "q5643L57Ref0",
+        "q5643L59Ref0",
+        "q5643L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑塔的摇篮判断与螺丝咕姆的条件预警",
+      "assumptions": [
+        "以进程不受约束为前提得到预测，非灾变已经发生"
+      ]
+    },
+    {
+      "id": "witness",
+      "lean_definition": "StarRail.AmphoreusOathChecks.witness",
+      "source_refs": [
+        "q5643L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿意留下见证即可提供帮助",
+      "assumptions": [
+        "析取的见证一支"
+      ]
+    },
+    {
+      "id": "intervene",
+      "lean_definition": "StarRail.AmphoreusOathChecks.intervene",
+      "source_refs": [
+        "q5643L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "必要时推动也是帮助",
+      "assumptions": [
+        "推动一支保留必要性条件"
+      ]
+    },
+    {
+      "id": "anchor_effects",
+      "lean_definition": "StarRail.AmphoreusOathChecks.anchor_effects",
+      "source_refs": [
+        "q5579L988Ref0",
+        "q5643L69Ref0",
+        "q5643L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "锚对数据的保护与必要时通信",
+      "assumptions": [
+        "携带和有必要分别为前件，通信不保证每次送达"
+      ]
+    },
+    {
+      "id": "single_holder",
+      "lean_definition": "StarRail.AmphoreusOathChecks.single_holder",
+      "source_refs": [
+        "q5643L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一时刻最多一名持有人",
+      "assumptions": [
+        "使用受限不推出具体次数，不排除无人持有"
+      ]
+    },
+    {
+      "id": "changed_force",
+      "lean_definition": "StarRail.AmphoreusOathChecks.changed_force",
+      "source_refs": [
+        "q5643L74Ref0",
+        "q5643LO20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一指控从猜测转述为断言",
+      "assumptions": [
+        "仅当选中此话轮才出现语气变化，不能由此确认元凶"
+      ]
+    },
+    {
+      "id": "march",
+      "lean_definition": "StarRail.AmphoreusOathChecks.march",
+      "source_refs": [
+        "q5579L858Ref0",
+        "q5643L75Ref0",
+        "q5643L76Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "困于内部的猜测和已卷入的转述",
+      "assumptions": [
+        "保留两层消息来源，不推出三月七精确位置"
+      ]
+    },
+    {
+      "id": "requests",
+      "lean_definition": "StarRail.AmphoreusOathChecks.requests",
+      "source_refs": [
+        "q5643L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "希望至少一位无名客留驻",
+      "assumptions": [
+        "请求不推出实际人数"
+      ]
+    },
+    {
+      "id": "assignments",
+      "lean_definition": "StarRail.AmphoreusOathChecks.assignments",
+      "source_refs": [
+        "q5643LO11Ref0",
+        "q5643LO12Ref0",
+        "q5643LO13Ref0",
+        "q5643L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者留驻与丹恒计划返车",
+      "assumptions": [
+        "使用丹恒视角后续说明，不合并初始选项"
+      ]
+    },
+    {
+      "id": "company",
+      "lean_definition": "StarRail.AmphoreusOathChecks.company",
+      "source_refs": [
+        "q5643L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迷迷陪伴的承诺",
+      "assumptions": [
+        "在预言所述毁灭命运成立的条件下"
+      ]
+    },
+    {
+      "id": "endless",
+      "lean_definition": "StarRail.AmphoreusOathChecks.endless",
+      "source_refs": [
+        "q5643L119Ref0",
+        "q5643L120Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "负世试炼是神职本身",
+      "assumptions": [
+        "零成功可能归于来古士，持续还以负世者未倒下为条件"
+      ]
+    },
+    {
+      "id": "handover",
+      "lean_definition": "StarRail.AmphoreusOathChecks.handover",
+      "source_refs": [
+        "q5643L120Ref0",
+        "q5643L122Ref0",
+        "q5643L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "终止条件与交接例外",
+      "assumptions": [
+        "只有另把交接解释成负世者未倒下时即可结束同一试炼才冲突"
+      ]
+    },
+    {
+      "id": "restoration",
+      "lean_definition": "StarRail.AmphoreusOathChecks.restoration",
+      "source_refs": [
+        "q5643L130Ref0",
+        "q5643L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重生为最初人类与成为新生泰坦",
+      "assumptions": [
+        "若同时属于两个集合且采纳请求内容，则两个结果并存，未额外假定互斥"
+      ]
+    },
+    {
+      "id": "two_requests",
+      "lean_definition": "StarRail.AmphoreusOathChecks.two_requests",
+      "source_refs": [
+        "q5643L130Ref0",
+        "q5643L132Ref0",
+        "q5643L134Ref0",
+        "q5643L135Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "声称可以证明与拒作返家保证",
+      "assumptions": [
+        "拒绝承诺不推出不能返家"
+      ]
+    },
+    {
+      "id": "counterfactual_help",
+      "lean_definition": "StarRail.AmphoreusOathChecks.counterfactual_help",
+      "source_refs": [
+        "q5643L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者帮助的反事实",
+      "assumptions": [
+        "仅限无帮助的反事实世界"
+      ]
+    },
+    {
+      "id": "observer",
+      "lean_definition": "StarRail.AmphoreusOathChecks.observer",
+      "source_refs": [
+        "q5643L147Ref0",
+        "q5643L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "吕枯耳戈斯自报身份和观测目的",
+      "assumptions": [
+        "不由自称确认真实动机"
+      ]
+    },
+    {
+      "id": "brothers",
+      "lean_definition": "StarRail.AmphoreusOathChecks.brothers",
+      "source_refs": [
+        "q5643L49Ref0",
+        "q5643L154Ref0",
+        "q5643L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "数学同源与兄弟的说法",
+      "assumptions": [
+        "限来古士信念和非血肉生命，不推血亲"
+      ]
+    },
+    {
+      "id": "scholar",
+      "lean_definition": "StarRail.AmphoreusOathChecks.scholar",
+      "source_refs": [
+        "q5643L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "解明本体问题的唯一性",
+      "assumptions": [
+        "只作来古士主张，不倒推已解明"
+      ]
+    },
+    {
+      "id": "abandoned_work",
+      "lean_definition": "StarRail.AmphoreusOathChecks.abandoned_work",
+      "source_refs": [
+        "q5643L189Ref0",
+        "q5643L190Ref0",
+        "q5643L191Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被弃广为人知，仍在求解未广为人知",
+      "assumptions": [
+        "不同知识对象，不相互否定"
+      ]
+    },
+    {
+      "id": "ancient",
+      "lean_definition": "StarRail.AmphoreusOathChecks.ancient",
+      "source_refs": [
+        "q5643L196Ref0",
+        "q5643L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "久远过去的升格与星神瞥视",
+      "assumptions": [
+        "仅据来古士证词，不为另一星神命名"
+      ]
+    },
+    {
+      "id": "narrator_exception",
+      "lean_definition": "StarRail.AmphoreusOathChecks.narrator_exception",
+      "source_refs": [
+        "q5643L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人知晓的量词范围",
+      "assumptions": [
+        "若把讲述者也划入人且认为讲述必知情，会与强读法冲突"
+      ]
+    },
+    {
+      "id": "first_cause",
+      "lean_definition": "StarRail.AmphoreusOathChecks.first_cause",
+      "source_refs": [
+        "q5643L198Ref0",
+        "q5643L199Ref0",
+        "q5643L200Ref0",
+        "q5643L201Ref0",
+        "q5643L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "答案曾相伴并在终点之后等待",
+      "assumptions": [
+        "不据熟悉和相伴判为任何指定角色"
+      ]
+    }
+  ]
+}

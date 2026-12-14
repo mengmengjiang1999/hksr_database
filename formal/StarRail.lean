@@ -416,3 +416,7 @@ import StarRail.AmphoreusSunrise5579
 import StarRail.AmphoreusSunrise5579Extra
 import StarRail.AmphoreusSunriseGraph
 import StarRail.AmphoreusSunriseChecks
+import StarRail.AmphoreusOath5643
+import StarRail.AmphoreusOath5643Extra
+import StarRail.AmphoreusOathGraph
+import StarRail.AmphoreusOathChecks
