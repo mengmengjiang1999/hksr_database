@@ -269,7 +269,7 @@ def cbExtra2197Option02Record : SourceReading :=
 theorem cbExtra2197Option02_contents_closed : cbExtra2197Option02Record.ContentsClosed := by decide
 
 def cbExtra2197Option04 : StarRail.Rich.Formula :=
-  .ascription .question (.const "开拓者") (none) (.pred "won" [(.const "当前队伍")])
+  .conj (.avatarIs .xing) (.ascription .question (.const "开拓者") (none) (.pred "won" [(.const "当前队伍")]))
 
 def cbExtra2197Option04Record : SourceReading :=
   { id := "cbExtra2197Option04",
@@ -282,7 +282,7 @@ def cbExtra2197Option04Record : SourceReading :=
 theorem cbExtra2197Option04_contents_closed : cbExtra2197Option04Record.ContentsClosed := by decide
 
 def cbExtra2197Option05 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.pred "defeated" [(.const "末日兽")])
+  .conj (.avatarIs .xing) (.ascription .assertion (.const "开拓者") (none) (.pred "defeated" [(.const "末日兽")]))
 
 def cbExtra2197Option05Record : SourceReading :=
   { id := "cbExtra2197Option05",
@@ -295,7 +295,7 @@ def cbExtra2197Option05Record : SourceReading :=
 theorem cbExtra2197Option05_contents_closed : cbExtra2197Option05Record.ContentsClosed := by decide
 
 def cbExtra2197Option06 : StarRail.Rich.Formula :=
-  .conj (.ascription .question (.const "开拓者") (none) (.existsE "Identity" "identity" (.pred "identityOf" [(.const "开拓者"), (.var "identity")]))) (.ascription .question (.const "开拓者") (none) (.existsE "Place" "place" (.pred "locatedAt" [(.const "开拓者"), (.var "place")])))
+  .conj (.avatarIs .xing) (.conj (.ascription .question (.const "开拓者") (none) (.existsE "Identity" "identity" (.pred "identityOf" [(.const "开拓者"), (.var "identity")]))) (.ascription .question (.const "开拓者") (none) (.existsE "Place" "place" (.pred "locatedAt" [(.const "开拓者"), (.var "place")]))))
 
 def cbExtra2197Option06Record : SourceReading :=
   { id := "cbExtra2197Option06",
@@ -308,7 +308,7 @@ def cbExtra2197Option06Record : SourceReading :=
 theorem cbExtra2197Option06_contents_closed : cbExtra2197Option06Record.ContentsClosed := by decide
 
 def cbExtra2197Option08 : StarRail.Rich.Formula :=
-  .ascription .question (.const "开拓者") (none) (.pred "won" [(.const "当前队伍")])
+  .conj (.avatarIs .qiong) (.ascription .question (.const "开拓者") (none) (.pred "won" [(.const "当前队伍")]))
 
 def cbExtra2197Option08Record : SourceReading :=
   { id := "cbExtra2197Option08",
@@ -321,7 +321,7 @@ def cbExtra2197Option08Record : SourceReading :=
 theorem cbExtra2197Option08_contents_closed : cbExtra2197Option08Record.ContentsClosed := by decide
 
 def cbExtra2197Option09 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.pred "defeated" [(.const "末日兽")])
+  .conj (.avatarIs .qiong) (.ascription .assertion (.const "开拓者") (none) (.pred "defeated" [(.const "末日兽")]))
 
 def cbExtra2197Option09Record : SourceReading :=
   { id := "cbExtra2197Option09",
@@ -334,7 +334,7 @@ def cbExtra2197Option09Record : SourceReading :=
 theorem cbExtra2197Option09_contents_closed : cbExtra2197Option09Record.ContentsClosed := by decide
 
 def cbExtra2197Option10 : StarRail.Rich.Formula :=
-  .conj (.ascription .question (.const "开拓者") (none) (.existsE "Identity" "identity" (.pred "identityOf" [(.const "开拓者"), (.var "identity")]))) (.ascription .question (.const "开拓者") (none) (.existsE "Place" "place" (.pred "locatedAt" [(.const "开拓者"), (.var "place")])))
+  .conj (.avatarIs .qiong) (.conj (.ascription .question (.const "开拓者") (none) (.existsE "Identity" "identity" (.pred "identityOf" [(.const "开拓者"), (.var "identity")]))) (.ascription .question (.const "开拓者") (none) (.existsE "Place" "place" (.pred "locatedAt" [(.const "开拓者"), (.var "place")]))))
 
 def cbExtra2197Option10Record : SourceReading :=
   { id := "cbExtra2197Option10",

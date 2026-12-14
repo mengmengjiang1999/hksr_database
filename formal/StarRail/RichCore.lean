@@ -69,7 +69,14 @@ inductive Force where
   | wish | invitation | command
   deriving DecidableEq, Repr
 
+/-- The girl (星) and boy (穹) vessel options are presentation choices
+for the Trailblazer. Neither constructor denotes a character. -/
+inductive PlayerAvatar where
+  | xing | qiong
+  deriving DecidableEq, Repr
+
 inductive Formula where
+  | avatarIs (choice : PlayerAvatar)
   | pred (relation : String) (args : List Term)
   | eq (left right : Term)
   | neg (body : Formula)
@@ -91,6 +98,7 @@ inductive Formula where
   deriving DecidableEq, Repr
 
 def Formula.freeVars : Formula → List String
+  | .avatarIs _ => []
   | .pred _ args => args.flatMap Term.freeVars
   | .eq left right => left.freeVars ++ right.freeVars
   | .neg body | .at _ body => body.freeVars
@@ -145,6 +153,25 @@ structure Model (Entity : Type u) (State : Type v) where
   receive the already evaluated speaker entity as a fixed fallback. -/
   ascribe : State → Force → Entity → Option Entity → Formula → Assignment Entity → Prop
   counterfactualFrame : CounterfactualFrame State
+  /-- Unconfigured models select neither variant. Scenes, quotes and memories
+  do not change the player's setting or the denotation of the Trailblazer. -/
+  playerAvatar : Option PlayerAvatar := none
+
+/-- The player activates one vessel. Replaying the choice after activation
+cannot change that playthrough's appearance or its character identities. -/
+def Model.chooseVessel (m : Model Entity State) (choice : PlayerAvatar) : Model Entity State :=
+  match m.playerAvatar with
+  | none => { m with playerAvatar := some choice }
+  | some _ => m
+
+theorem Model.avatar_locked (m : Model Entity State) (choice : PlayerAvatar)
+    (active : m.playerAvatar = some choice) (attempts : List PlayerAvatar) :
+    attempts.foldl Model.chooseVessel m = m := by
+  induction attempts with
+  | nil => rfl
+  | cons next rest ih =>
+    have held : m.chooseVessel next = m := by simp [Model.chooseVessel, active]
+    rw [List.foldl_cons, held, ih]
 
 def IntExpr.eval (m : Model Entity State) (env : Assignment Entity) (state : State) :
     IntExpr → Int
@@ -155,6 +182,7 @@ def IntExpr.eval (m : Model Entity State) (env : Assignment Entity) (state : Sta
 
 def Formula.Holds (m : Model Entity State) (env : Assignment Entity) (state : State) :
     Formula → Prop
+  | .avatarIs choice => m.playerAvatar = some choice
   | .pred relation args => m.relation state relation (args.map (Term.eval m.denote (m.describe state) env))
   | .eq left right => left.eval m.denote (m.describe state) env = right.eval m.denote (m.describe state) env
   | .neg body => ¬ body.Holds m env state

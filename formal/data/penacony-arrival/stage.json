@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "penacony-arrival",
+  "scope": "喧哗与骚动·跃迁与初梦",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2677",
+      "raw_sha256": "4120c75eb50e8cf273fb178e4126b5c74ca56d4876f5971ec08a57715d9bbdc2",
+      "readings": "penacony-arrival/2677.txt",
+      "namespace": "StarRail.PenaconyArrival2677",
+      "extra_namespace": "StarRail.PenaconyArrival2677Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2676",
+      "raw_sha256": "8856014f743e8e2a65abf1a466074b688373e4594ec209088aa0f676c480e3e7",
+      "readings": "penacony-arrival/2676.txt",
+      "namespace": "StarRail.PenaconyArrival2676",
+      "extra_namespace": "StarRail.PenaconyArrival2676Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json"
+  ],
+  "graph_data": "penacony-arrival/graphs.json",
+  "graph_namespace": "StarRail.PenaconyArrivalGraph",
+  "bridge_data": "penacony-arrival/bridges.json"
+}

@@ -1092,20 +1092,27 @@
       "status": "formalized",
       "reading": "胜利问句，回应在丹恒分支。",
       "formula": {
-        "op": "ascription",
-        "force": "question",
-        "speaker": {
-          "const": "开拓者"
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "星"
         },
-        "addressee": null,
-        "body": {
-          "op": "pred",
-          "name": "won",
-          "args": [
-            {
-              "const": "当前队伍"
-            }
-          ]
+        "right": {
+          "op": "ascription",
+          "force": "question",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "won",
+            "args": [
+              {
+                "const": "当前队伍"
+              }
+            ]
+          }
         }
       },
       "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
@@ -1124,20 +1131,27 @@
       "status": "formalized",
       "reading": "手下败的省略式自夸按该分支后续有限接受解释为末日兽被击败，不把夸口当独立客观证据。",
       "formula": {
-        "op": "ascription",
-        "force": "assertion",
-        "speaker": {
-          "const": "开拓者"
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "星"
         },
-        "addressee": null,
-        "body": {
-          "op": "pred",
-          "name": "defeated",
-          "args": [
-            {
-              "const": "末日兽"
-            }
-          ]
+        "right": {
+          "op": "ascription",
+          "force": "assertion",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "defeated",
+            "args": [
+              {
+                "const": "末日兽"
+              }
+            ]
+          }
         }
       },
       "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
@@ -1158,52 +1172,59 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "question",
-          "speaker": {
-            "const": "开拓者"
-          },
-          "addressee": null,
-          "body": {
-            "op": "exists",
-            "sort": "Identity",
-            "var": "identity",
-            "body": {
-              "op": "pred",
-              "name": "identityOf",
-              "args": [
-                {
-                  "const": "开拓者"
-                },
-                {
-                  "var": "identity"
-                }
-              ]
-            }
-          }
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
-          "op": "ascription",
-          "force": "question",
-          "speaker": {
-            "const": "开拓者"
-          },
-          "addressee": null,
-          "body": {
-            "op": "exists",
-            "sort": "Place",
-            "var": "place",
+          "op": "and",
+          "left": {
+            "op": "ascription",
+            "force": "question",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
             "body": {
-              "op": "pred",
-              "name": "locatedAt",
-              "args": [
-                {
-                  "const": "开拓者"
-                },
-                {
-                  "var": "place"
-                }
-              ]
+              "op": "exists",
+              "sort": "Identity",
+              "var": "identity",
+              "body": {
+                "op": "pred",
+                "name": "identityOf",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "var": "identity"
+                  }
+                ]
+              }
+            }
+          },
+          "right": {
+            "op": "ascription",
+            "force": "question",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
+            "body": {
+              "op": "exists",
+              "sort": "Place",
+              "var": "place",
+              "body": {
+                "op": "pred",
+                "name": "locatedAt",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "var": "place"
+                  }
+                ]
+              }
             }
           }
         }
@@ -1224,20 +1245,27 @@
       "status": "formalized",
       "reading": "男性主角路径重复胜利问句，保留独立分支来源。",
       "formula": {
-        "op": "ascription",
-        "force": "question",
-        "speaker": {
-          "const": "开拓者"
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "穹"
         },
-        "addressee": null,
-        "body": {
-          "op": "pred",
-          "name": "won",
-          "args": [
-            {
-              "const": "当前队伍"
-            }
-          ]
+        "right": {
+          "op": "ascription",
+          "force": "question",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "won",
+            "args": [
+              {
+                "const": "当前队伍"
+              }
+            ]
+          }
         }
       },
       "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
@@ -1256,20 +1284,27 @@
       "status": "formalized",
       "reading": "另一分支的相同省略自夸，不作为第二次独立击败事件。",
       "formula": {
-        "op": "ascription",
-        "force": "assertion",
-        "speaker": {
-          "const": "开拓者"
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "穹"
         },
-        "addressee": null,
-        "body": {
-          "op": "pred",
-          "name": "defeated",
-          "args": [
-            {
-              "const": "末日兽"
-            }
-          ]
+        "right": {
+          "op": "ascription",
+          "force": "assertion",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "defeated",
+            "args": [
+              {
+                "const": "末日兽"
+              }
+            ]
+          }
         }
       },
       "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
@@ -1290,52 +1325,59 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "question",
-          "speaker": {
-            "const": "开拓者"
-          },
-          "addressee": null,
-          "body": {
-            "op": "exists",
-            "sort": "Identity",
-            "var": "identity",
-            "body": {
-              "op": "pred",
-              "name": "identityOf",
-              "args": [
-                {
-                  "const": "开拓者"
-                },
-                {
-                  "var": "identity"
-                }
-              ]
-            }
-          }
+          "op": "avatar_is",
+          "avatar": "穹"
         },
         "right": {
-          "op": "ascription",
-          "force": "question",
-          "speaker": {
-            "const": "开拓者"
-          },
-          "addressee": null,
-          "body": {
-            "op": "exists",
-            "sort": "Place",
-            "var": "place",
+          "op": "and",
+          "left": {
+            "op": "ascription",
+            "force": "question",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
             "body": {
-              "op": "pred",
-              "name": "locatedAt",
-              "args": [
-                {
-                  "const": "开拓者"
-                },
-                {
-                  "var": "place"
-                }
-              ]
+              "op": "exists",
+              "sort": "Identity",
+              "var": "identity",
+              "body": {
+                "op": "pred",
+                "name": "identityOf",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "var": "identity"
+                  }
+                ]
+              }
+            }
+          },
+          "right": {
+            "op": "ascription",
+            "force": "question",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
+            "body": {
+              "op": "exists",
+              "sort": "Place",
+              "var": "place",
+              "body": {
+                "op": "pred",
+                "name": "locatedAt",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "var": "place"
+                  }
+                ]
+              }
             }
           }
         }

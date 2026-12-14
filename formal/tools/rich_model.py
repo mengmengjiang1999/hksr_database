@@ -60,6 +60,13 @@ def arguments(values, bound):
     return "[" + ", ".join("(" + term(v, bound) + ")" for v in values) + "]"
 
 
+def participant(value, bound):
+    """Avatar labels can occur in the source but cannot replace the actor."""
+    if isinstance(value, dict) and value.get("const") in ("星", "穹", "少女载体", "少年载体"):
+        raise ValueError("use 开拓者 for the participant and a player avatar guard for the variant")
+    return term(value, bound)
+
+
 def signature(table, name, args):
     if not isinstance(args, list):
         raise ValueError("symbol arguments must be a list")
@@ -89,6 +96,11 @@ def formula(value, data, bound=frozenset()):
     if not isinstance(value, dict):
         raise ValueError("semantic formula must be an object")
     op = value.get("op")
+    if op == "avatar_is":
+        fields(value, {"op", "avatar"})
+        if value["avatar"] not in ("星", "穹"):
+            raise ValueError("unknown player avatar")
+        return ".avatarIs ." + ("xing" if value["avatar"] == "星" else "qiong")
     if op == "pred":
         fields(value, {"op", "name", "args"})
         signature(data["relations"], value["name"], value["args"])
@@ -121,14 +133,14 @@ def formula(value, data, bound=frozenset()):
         return ".at %s (%s)" % (model.literal(value["label"]), formula(value["body"], data, bound))
     if op in {"possible", "believes", "knows"}:
         fields(value, {"op", "agent", "body"})
-        return ".%s (%s) (%s)" % (op, term(value["agent"], bound), formula(value["body"], data, bound))
+        return ".%s (%s) (%s)" % (op, participant(value["agent"], bound), formula(value["body"], data, bound))
     if op == "ascription":
         fields(value, {"op", "force", "speaker", "addressee", "body"})
         if value["force"] not in FORCES:
             raise ValueError("unrecognized speech force")
-        recipient = "none" if value["addressee"] is None else "some (" + term(value["addressee"], bound) + ")"
+        recipient = "none" if value["addressee"] is None else "some (" + participant(value["addressee"], bound) + ")"
         return ".ascription .%s (%s) (%s) (%s)" % (
-            value["force"], term(value["speaker"], bound), recipient, formula(value["body"], data, bound))
+            value["force"], participant(value["speaker"], bound), recipient, formula(value["body"], data, bound))
     raise ValueError("unsupported semantic formula operator: " + str(op))
 
 

@@ -2146,19 +2146,16 @@ def q1909L185Record : SourceReading :=
 
 theorem q1909L185_contents_closed : q1909L185Record.ContentsClosed := by decide
 
-def q1909L186_reading1 : StarRail.Rich.Formula :=
-  .ascription .obligation (.const "开拓者") (none) (.forallE "人" "x" (.implies (.pred "男人/1" [(.var "x")]) (.pred "对过去守口如瓶/1" [(.var "x")])))
-
-def q1909L186_reading2 : StarRail.Rich.Formula :=
-  .ascription .obligation (.const "开拓者") (none) (.neg (.pred "背后讨论/2" [(.const "开拓者"), (.const "女孩子")]))
+def q1909L186 : StarRail.Rich.Formula :=
+  .disj (.conj (.avatarIs .qiong) (.ascription .obligation (.const "开拓者") (none) (.forallE "人" "x" (.implies (.pred "男人/1" [(.var "x")]) (.pred "对过去守口如瓶/1" [(.var "x")]))))) (.conj (.avatarIs .xing) (.ascription .obligation (.const "开拓者") (none) (.neg (.pred "背后讨论/2" [(.const "开拓者"), (.const "女孩子")]))))
 
 def q1909L186Record : SourceReading :=
   { id := "q1909L186",
     sourceRefs := ["q1909L186Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1909L:node:sq11z4jowtoT1702867030286", "interpretation:player-option", "inline:sq11z4jowtoT1702867030286:186"⟩,
-    reading := "来源以斜杠并列的性别分支，不能同时作为所有路径发言", status := .candidateReadings,
+    reading := "按「男人」的自述语境推定该句对应少年载体，另一句对应少女载体。原文未标形象名。", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "reading1", reason := "D开拓者:F人,x:(男人 $x>对过去守口如瓶 $x)", content := q1909L186_reading1 }, { id := "reading2", reason := "D开拓者:!背后讨论 开拓者 女孩子", content := q1909L186_reading2 }] }
+    alternatives := [{ id := "selected", reason := "按「男人」的自述语境推定该句对应少年载体，另一句对应少女载体。原文未标形象名。", content := q1909L186 }] }
 
 theorem q1909L186_contents_closed : q1909L186Record.ContentsClosed := by decide
 

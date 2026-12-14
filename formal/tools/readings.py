@@ -28,6 +28,10 @@ def atom(tokens, pack):
     if not tokens:
         raise ValueError("missing proposition")
     name, *args = tokens
+    if name.startswith("玩家形象="):
+        if args:
+            raise ValueError("player avatar guard takes no entity arguments")
+        return dict(op="avatar_is", avatar=name.removeprefix("玩家形象="))
     if name == "=":
         if len(args) != 2:
             raise ValueError("equality requires exactly two terms")

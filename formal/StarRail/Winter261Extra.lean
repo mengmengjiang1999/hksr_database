@@ -490,15 +490,15 @@ def q261LO43Record : SourceReading :=
 theorem q261LO43_contents_closed : q261LO43Record.ContentsClosed := by decide
 
 def q261LO44 : StarRail.Rich.Formula :=
-  .ascription .question (.const "开拓者") (none) (.at "今晚" (.pred "履行/2" [(.const "开拓小队"), (.const "枕头大战约定")]))
+  .conj (.avatarIs .xing) (.ascription .question (.const "开拓者") (none) (.at "今晚" (.pred "履行/2" [(.const "开拓小队"), (.const "枕头大战约定")])))
 
 def q261LO44Record : SourceReading :=
   { id := "q261LO44",
     sourceRefs := ["q261LO44Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q261L:node:689qw94pwlT1704871477255", "interpretation:player-option", "selected:689qw94pwlT1704871477255"⟩,
-    reading := "女性主角选项门槛由源选项scope保留", status := .formalized,
+    reading := "该选项仅向选用星形象的玩家显示", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "女性主角选项门槛由源选项scope保留", content := q261LO44 }] }
+    alternatives := [{ id := "selected", reason := "该选项仅向选用星形象的玩家显示", content := q261LO44 }] }
 
 theorem q261LO44_contents_closed : q261LO44Record.ContentsClosed := by decide
 

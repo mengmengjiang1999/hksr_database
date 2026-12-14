@@ -6234,63 +6234,38 @@
         "branch": "shared"
       },
       "status": "formalized",
-      "reading": "斜线作为本次启用载体的两个不同候选指称；同一当前载体无法同时等于两个不同候选，不宣称世界里另一性别角色从未存在。",
+      "reading": "本次启用的载体指开拓者。少女与少年是玩家形象对应的两种文案，同一次游玩只选一种。",
       "formula": {
         "op": "and",
         "left": {
-          "op": "not",
-          "arg": {
-            "op": "eq",
-            "left": {
-              "const": "少女载体"
-            },
-            "right": {
-              "const": "少年载体"
-            }
+          "op": "eq",
+          "left": {
+            "description": "本次启用载体"
+          },
+          "right": {
+            "const": "开拓者"
           }
         },
         "right": {
-          "op": "or",
+          "op": "and",
           "left": {
-            "op": "and",
-            "left": {
-              "op": "eq",
-              "left": {
-                "description": "本次启用载体"
-              },
-              "right": {
-                "const": "少女载体"
+            "op": "pred",
+            "name": "appears",
+            "args": [
+              {
+                "const": "开拓者"
               }
-            },
-            "right": {
-              "op": "pred",
-              "name": "appears",
-              "args": [
-                {
-                  "const": "少女载体"
-                }
-              ]
-            }
+            ]
           },
           "right": {
-            "op": "and",
+            "op": "or",
             "left": {
-              "op": "eq",
-              "left": {
-                "description": "本次启用载体"
-              },
-              "right": {
-                "const": "少年载体"
-              }
+              "op": "avatar_is",
+              "avatar": "星"
             },
             "right": {
-              "op": "pred",
-              "name": "appears",
-              "args": [
-                {
-                  "const": "少年载体"
-                }
-              ]
+              "op": "avatar_is",
+              "avatar": "穹"
             }
           }
         }

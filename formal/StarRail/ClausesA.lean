@@ -1439,15 +1439,15 @@ def ca2200n04n047Record : SourceReading :=
 theorem ca2200n04n047_contents_closed : ca2200n04n047Record.ContentsClosed := by decide
 
 def ca2200n04n050 : StarRail.Rich.Formula :=
-  .conj (.neg (.eq (.const "少女载体") (.const "少年载体"))) (.disj (.conj (.eq (.description "本次启用载体") (.const "少女载体")) (.pred "appears" [(.const "少女载体")])) (.conj (.eq (.description "本次启用载体") (.const "少年载体")) (.pred "appears" [(.const "少年载体")])))
+  .conj (.eq (.description "本次启用载体") (.const "开拓者")) (.conj (.pred "appears" [(.const "开拓者")]) (.disj (.avatarIs .xing) (.avatarIs .qiong)))
 
 def ca2200n04n050Record : SourceReading :=
   { id := "ca2200n04n050",
     sourceRefs := ["ca2200n04n050Ref"],
     scope := ⟨"hsr-mainline-1.0", "q2200:vessel-activation", "narrator", "shared"⟩,
-    reading := "斜线作为本次启用载体的两个不同候选指称；同一当前载体无法同时等于两个不同候选，不宣称世界里另一性别角色从未存在。", status := .formalized,
+    reading := "本次启用的载体指开拓者。少女与少年是玩家形象对应的两种文案，同一次游玩只选一种。", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "斜线作为本次启用载体的两个不同候选指称；同一当前载体无法同时等于两个不同候选，不宣称世界里另一性别角色从未存在。", content := ca2200n04n050 }] }
+    alternatives := [{ id := "selected", reason := "本次启用的载体指开拓者。少女与少年是玩家形象对应的两种文案，同一次游玩只选一种。", content := ca2200n04n050 }] }
 
 theorem ca2200n04n050_contents_closed : ca2200n04n050Record.ContentsClosed := by decide
 

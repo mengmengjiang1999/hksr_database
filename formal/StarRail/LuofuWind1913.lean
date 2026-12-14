@@ -945,15 +945,15 @@ def q1913L79Record : SourceReading :=
 theorem q1913L79_contents_closed : q1913L79Record.ContentsClosed := by decide
 
 def q1913L80 : StarRail.Rich.Formula :=
-  .conj (.ascription .evaluation (.const "阿来") (none) (.pred "白日做梦/1" [(.const "阿往")])) (.ascription .question (.const "阿来") (none) (.pred "理解/1" [(.const "开拓小队")]))
+  .conj (.conj (.ascription .evaluation (.const "阿来") (none) (.pred "白日做梦/1" [(.const "阿往")])) (.ascription .question (.const "阿来") (none) (.pred "理解/1" [(.const "开拓者")]))) (.disj (.conj (.avatarIs .xing) (.pred "称呼/3" [(.const "阿来"), (.const "开拓者"), (.const "姑娘")])) (.conj (.avatarIs .qiong) (.pred "称呼/3" [(.const "阿来"), (.const "开拓者"), (.const "小哥")])))
 
 def q1913L80Record : SourceReading :=
   { id := "q1913L80",
     sourceRefs := ["q1913L80Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1913L:node:kembmvp3cnT1703060541969", "reported:阿来", "node:kembmvp3cnT1703060541969"⟩,
-    reading := "V:白日做梦 阿往&Q:理解 开拓小队", status := .formalized,
+    reading := "两种称呼的受话人均为开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "V:白日做梦 阿往&Q:理解 开拓小队", content := q1913L80 }] }
+    alternatives := [{ id := "selected", reason := "两种称呼的受话人均为开拓者", content := q1913L80 }] }
 
 theorem q1913L80_contents_closed : q1913L80Record.ContentsClosed := by decide
 
@@ -1049,15 +1049,15 @@ def q1913L87Record : SourceReading :=
 theorem q1913L87_contents_closed : q1913L87Record.ContentsClosed := by decide
 
 def q1913L88 : StarRail.Rich.Formula :=
-  .conj (.conj (.ascription .evaluation (.const "清越") (none) (.pred "俊俏/1" [(.const "当前女性顾客")])) (.ascription .invitation (.const "清越") (none) (.pred "试戴/2" [(.const "当前女性顾客"), (.const "琢月系列")]))) (.pred "最新推出/1" [(.const "琢月系列")])
+  .conj (.pred "最新推出/1" [(.const "琢月系列")]) (.disj (.conj (.conj (.avatarIs .xing) (.ascription .evaluation (.const "清越") (none) (.pred "俊俏/1" [(.const "开拓者")]))) (.ascription .invitation (.const "清越") (none) (.pred "试戴/2" [(.const "开拓者"), (.const "琢月系列")]))) (.conj (.conj (.avatarIs .qiong) (.ascription .evaluation (.const "清越") (none) (.pred "俊俏/1" [(.description "开拓者身边的女士")]))) (.ascription .invitation (.const "清越") (none) (.pred "试戴/2" [(.description "开拓者身边的女士"), (.const "琢月系列")]))))
 
 def q1913L88Record : SourceReading :=
   { id := "q1913L88",
     sourceRefs := ["q1913L88Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1913L:node:xb6q3wk1xodT1703060597174", "reported:清越", "node:xb6q3wk1xodT1703060597174"⟩,
-    reading := "女性开拓者或三月七依源性别分支，身份不硬填", status := .formalized,
+    reading := "按「小姐您」和「您身边这位」区分所指，后者不擅自定名。", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "女性开拓者或三月七依源性别分支，身份不硬填", content := q1913L88 }] }
+    alternatives := [{ id := "selected", reason := "按「小姐您」和「您身边这位」区分所指，后者不擅自定名。", content := q1913L88 }] }
 
 theorem q1913L88_contents_closed : q1913L88Record.ContentsClosed := by decide
 
