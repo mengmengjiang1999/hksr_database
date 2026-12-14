@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "arrival",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.arrival",
+      "source_refs": [
+        "q5486LT1Ref9",
+        "q5486L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任务说明复述登天",
+      "assumptions": [
+        "相同内容不另计为另一次行动"
+      ]
+    },
+    {
+      "id": "journey_home",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.journey_home",
+      "source_refs": [
+        "q5486L18Ref0",
+        "q5486LO5Ref0",
+        "q5486L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "返家预测连到修车条件",
+      "assumptions": [
+        "须接受白厄的条件预测并把今日后可返家视为具备返家能力，来古士能帮忙仍是转述"
+      ]
+    },
+    {
+      "id": "time_joke",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.time_joke",
+      "source_refs": [
+        "q5486LO4Ref0",
+        "q5486L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十年之比只在玩笑内",
+      "assumptions": [
+        "假设选中该句，不作为客观时间流速"
+      ]
+    },
+    {
+      "id": "calendar_alignment",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.calendar_alignment",
+      "source_refs": [
+        "q5058L400Ref0",
+        "q5055L273Ref0",
+        "q5486L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "纪年差等于1062，首尾俱计则多一",
+      "assumptions": [
+        "三处采用同一光历，4931纪事和4932对话是相邻年号，未给足月日"
+      ]
+    },
+    {
+      "id": "witness_counts",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.witness_counts",
+      "source_refs": [
+        "q5419L5Ref0",
+        "q5419L6Ref0",
+        "q5486L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旁观四次和亲历四次数量相同，少于归还总数",
+      "assumptions": [
+        "不据数量相等认定经历相同"
+      ]
+    },
+    {
+      "id": "old_weather",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.old_weather",
+      "source_refs": [
+        "q5486L93Ref0",
+        "q5486L94Ref0",
+        "q5486L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "画壁原有功能与后来失效猜测分时",
+      "assumptions": [
+        "风堇关于现状的推测需要另行采信"
+      ]
+    },
+    {
+      "id": "cautionary",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.cautionary",
+      "source_refs": [
+        "q5486L184Ref0",
+        "q5486L187Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有敌意猜测仍可与戒备请求并存",
+      "assumptions": [
+        "分开白厄判断和行动要求"
+      ]
+    },
+    {
+      "id": "soul",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.soul",
+      "source_refs": [
+        "q5486L218Ref0",
+        "q5486L219Ref0",
+        "q5486L375Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灵魂可治与缺少万全把握",
+      "assumptions": [
+        "承诺唤醒与身体复原分开"
+      ]
+    },
+    {
+      "id": "awakening",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.awakening",
+      "source_refs": [
+        "q5486L229Ref0",
+        "q5486L235Ref0",
+        "q5486L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战后苏醒与意识脱离黑潮",
+      "assumptions": [
+        "以两位当事人证词为前提"
+      ]
+    },
+    {
+      "id": "unknown_degree",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.unknown_degree",
+      "source_refs": [
+        "q5486LO33Ref0",
+        "q5486L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知听懂的程度仍可有人确信听懂",
+      "assumptions": [
+        "存在理解与已知精确程度不同"
+      ]
+    },
+    {
+      "id": "clouds_and_shadows",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.clouds_and_shadows",
+      "source_refs": [
+        "q5486L260Ref0",
+        "q5486L261Ref0",
+        "q5486L270Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "畏惧阴云的现象和暗影的解释",
+      "assumptions": [
+        "两位翼兽讲述同一恐惧表现"
+      ]
+    },
+    {
+      "id": "no_universal_cure",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.no_universal_cure",
+      "source_refs": [
+        "q5486L436Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不存在包治一切的医者",
+      "assumptions": [
+        "量词只遍历模型中的医者和疾病"
+      ]
+    },
+    {
+      "id": "lineage",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.lineage",
+      "source_refs": [
+        "q5486L215Ref0",
+        "q5486L238Ref0",
+        "q5486L239Ref0",
+        "q5486L241Ref0",
+        "q5486L513Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自称祖先与另一半的存在预设",
+      "assumptions": [
+        "采纳当时风堇说法，未指定配偶身份"
+      ]
+    },
+    {
+      "id": "recognized",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.recognized",
+      "source_refs": [
+        "q5486L415Ref0",
+        "q5486L416Ref0",
+        "q5486L420Ref0",
+        "q5486L422Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "翼兽身份与遗留后代猜测",
+      "assumptions": [
+        "不补全省略句，不推亲子关系"
+      ]
+    },
+    {
+      "id": "testimony",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.testimony",
+      "source_refs": [
+        "q5486L403Ref0",
+        "q5486L525Ref0",
+        "q5486L529Ref0",
+        "q5486L531Ref0",
+        "q5486L532Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "恐惧与信仰崩溃的见证",
+      "assumptions": [
+        "仅接受翼兽证词，量词限当时目击拼杀者"
+      ]
+    },
+    {
+      "id": "expectations",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.expectations",
+      "source_refs": [
+        "q5486L533Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒推测英雄对人子的期盼",
+      "assumptions": [
+        "觉醒只在相应信念世界且满足前件时成立"
+      ]
+    },
+    {
+      "id": "sources",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.sources",
+      "source_refs": [
+        "q5486L134Ref0",
+        "q5486L535Ref0",
+        "q5486L536Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧时关于浑象仪的说法与神话来源",
+      "assumptions": [
+        "回忆、神话和当下评论分开"
+      ]
+    },
+    {
+      "id": "tension",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.tension",
+      "source_refs": [
+        "q5486L539Ref0",
+        "q5486L597Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "信念动摇的预测与使命承诺",
+      "assumptions": [
+        "仅当同一时点同一信念且动摇与坚持互斥，两个内容才冲突"
+      ]
+    },
+    {
+      "id": "waiting",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.waiting",
+      "source_refs": [
+        "q5486L572Ref0",
+        "q5486L573Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "约定使命和未立约的反事实",
+      "assumptions": [
+        "须在未立约的反事实中选取可能世界"
+      ]
+    },
+    {
+      "id": "reading_right",
+      "lean_definition": "StarRail.AmphoreusAscentChecks.reading_right",
+      "source_refs": [
+        "q5486L581Ref0",
+        "q5486L601Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "约定者才有权阅读和历史重现预告",
+      "assumptions": [
+        "权限不等同物理能力，预测尚待履行"
+      ]
+    }
+  ]
+}

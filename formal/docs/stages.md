@@ -75,7 +75,8 @@
 | 在黎明升起时坠落·书卷啊，可曾令锋刃回眸 | 1 篇，334 条组合记录，22 条剧情定理 | `2fe0d99` | [#69](https://github.com/mengmengjiang1999/hksr_database/pull/69)，基于 #68 | [100 项测试、38266 条声明审计通过](amphoreus-scroll-acceptance.md) |
 | 在黎明升起时坠落·宝箱啊，兀自承装下前尘 | 1 篇，289 条组合记录，23 条剧情定理 | `7650a0a` | [#70](https://github.com/mengmengjiang1999/hksr_database/pull/70)，基于 #69 | [100 项测试、38622 条声明审计通过](amphoreus-chest-acceptance.md) |
 | 在黎明升起时坠落·金丝啊，请喻救世者谶语 | 1 篇，687 条组合记录，20 条剧情定理 | `f54f9dc` | [#71](https://github.com/mengmengjiang1999/hksr_database/pull/71)，基于 #70 | [100 项测试、39373 条声明审计通过](amphoreus-oracle-acceptance.md) |
-| 在黎明升起时坠落·识院啊，悠扬间评定今昔 | 1 篇，278 条组合记录，21 条剧情定理 | `lean/04-04-05-academy` | 基于 #71 单独交付 | [100 项测试、39731 条声明审计通过](amphoreus-academy-acceptance.md) |
+| 在黎明升起时坠落·识院啊，悠扬间评定今昔 | 1 篇，278 条组合记录，21 条剧情定理 | `07a9873` | [#72](https://github.com/mengmengjiang1999/hksr_database/pull/72)，基于 #71 | [100 项测试、39731 条声明审计通过](amphoreus-academy-acceptance.md) |
+| 在黎明升起时坠落·诗者啊，从我处诉说天空·上 | 1 篇，609 条组合记录，20 条剧情定理 | `lean/04-04-06-ascent` | 基于 #72 单独交付 | [100 项测试、40410 条声明审计通过](amphoreus-ascent-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

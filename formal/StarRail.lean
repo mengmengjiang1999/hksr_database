@@ -400,3 +400,7 @@ import StarRail.AmphoreusAcademy5436
 import StarRail.AmphoreusAcademy5436Extra
 import StarRail.AmphoreusAcademyGraph
 import StarRail.AmphoreusAcademyChecks
+import StarRail.AmphoreusAscent5486
+import StarRail.AmphoreusAscent5486Extra
+import StarRail.AmphoreusAscentGraph
+import StarRail.AmphoreusAscentChecks
