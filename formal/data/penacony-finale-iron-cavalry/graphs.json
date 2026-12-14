@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "stage": "penacony-finale-iron-cavalry",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:6748",
+      "title": "不存在的铁骑",
+      "raw_sha256": "bca754357e9b81241bbcb514053d0a8a5a643e66b9ebc0de0b0f765f7802ad93",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "ff8ca502079db499f2efa7959937756201e95c23e7c26e922c0887950ee1403b",
+      "roots": [
+        "9xxxok1h5cuT1722431822236"
+      ],
+      "nodes": [
+        {
+          "id": "9xxxok1h5cuT1722431822236",
+          "successors": [
+            "myw9rxnr409T1767276666635",
+            "rheekfmc3soT1767276666789",
+            "ka00g6wgikcT1767276667332"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "myw9rxnr409T1767276666635",
+          "successors": [
+            "7zxzs3iu3w6T1767276747539",
+            "3wv3n7giv5yT1767276747697"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "rheekfmc3soT1767276666789",
+          "successors": [],
+          "reselect_marker": true
+        },
+        {
+          "id": "ka00g6wgikcT1767276667332",
+          "successors": [],
+          "reselect_marker": true
+        },
+        {
+          "id": "7zxzs3iu3w6T1767276747539",
+          "successors": [
+            "0rua4jg0lm6T1767276859674"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "3wv3n7giv5yT1767276747697",
+          "successors": [
+            "0rua4jg0lm6T1767276859674"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "0rua4jg0lm6T1767276859674",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 7,
+        "edge_count": 7,
+        "roots": [
+          "9xxxok1h5cuT1722431822236"
+        ],
+        "terminals": [
+          "rheekfmc3soT1767276666789",
+          "ka00g6wgikcT1767276667332",
+          "0rua4jg0lm6T1767276859674"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 2,
+        "source_gaps": [
+          {
+            "kind": "reselect_without_explicit_return_edge",
+            "node": "rheekfmc3soT1767276666789",
+            "source_successors": [],
+            "source_predecessors": [
+              "9xxxok1h5cuT1722431822236"
+            ],
+            "disposition": "preserve_source_edges; do_not_invent_retry_target"
+          },
+          {
+            "kind": "reselect_without_explicit_return_edge",
+            "node": "ka00g6wgikcT1767276667332",
+            "source_successors": [],
+            "source_predecessors": [
+              "9xxxok1h5cuT1722431822236"
+            ],
+            "disposition": "preserve_source_edges; do_not_invent_retry_target"
+          }
+        ],
+        "paths": {
+          "9xxxok1h5cuT1722431822236": [
+            "9xxxok1h5cuT1722431822236"
+          ],
+          "myw9rxnr409T1767276666635": [
+            "9xxxok1h5cuT1722431822236",
+            "myw9rxnr409T1767276666635"
+          ],
+          "rheekfmc3soT1767276666789": [
+            "9xxxok1h5cuT1722431822236",
+            "rheekfmc3soT1767276666789"
+          ],
+          "ka00g6wgikcT1767276667332": [
+            "9xxxok1h5cuT1722431822236",
+            "ka00g6wgikcT1767276667332"
+          ],
+          "7zxzs3iu3w6T1767276747539": [
+            "9xxxok1h5cuT1722431822236",
+            "myw9rxnr409T1767276666635",
+            "7zxzs3iu3w6T1767276747539"
+          ],
+          "3wv3n7giv5yT1767276747697": [
+            "9xxxok1h5cuT1722431822236",
+            "myw9rxnr409T1767276666635",
+            "3wv3n7giv5yT1767276747697"
+          ],
+          "0rua4jg0lm6T1767276859674": [
+            "9xxxok1h5cuT1722431822236",
+            "myw9rxnr409T1767276666635",
+            "7zxzs3iu3w6T1767276747539",
+            "0rua4jg0lm6T1767276859674"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 7,
+    "edges": 7
+  }
+}

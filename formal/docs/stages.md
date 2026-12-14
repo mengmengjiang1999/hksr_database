@@ -111,7 +111,8 @@
 | 成为昨日的明天·银辇啊，挽别那人间史诗 | 1 篇，803 条组合记录，14 条剧情定理 | `641604f` | [#105](https://github.com/mengmengjiang1999/hksr_database/pull/105)，基于 #104 | [107 项测试、55328 条声明审计通过](amphoreus-chariot-acceptance.md) |
 | 成为昨日的明天·落英啊，残芳纷飞留归躅 | 1 篇，421 条组合记录，13 条剧情定理 | `afcfc4d` | [#106](https://github.com/mengmengjiang1999/hksr_database/pull/106)，基于 #105 | [107 项测试、55784 条声明审计通过](amphoreus-petals-acceptance.md) |
 | 成为昨日的明天·故事啊，完篇于初遇之时 | 1 篇，35 条组合记录，12 条剧情定理 | `5b7c68f` | [#107](https://github.com/mengmengjiang1999/hksr_database/pull/107)，基于 #106 | [107 项测试、55841 条声明审计通过](amphoreus-encounter-acceptance.md) |
-| 记忆是梦的开场白·另一个，同一个 | 1 篇，209 条组合记录，12 条剧情定理 | `lean/03-06-01-another` | 基于 #107 单独交付 | [107 项测试、56083 条声明审计通过](penacony-finale-another-acceptance.md) |
+| 记忆是梦的开场白·另一个，同一个 | 1 篇，209 条组合记录，12 条剧情定理 | `8695cf3` | [#108](https://github.com/mengmengjiang1999/hksr_database/pull/108)，基于 #107 | [107 项测试、56083 条声明审计通过](penacony-finale-another-acceptance.md) |
+| 记忆是梦的开场白·不存在的铁骑 | 1 篇，174 条组合记录，12 条剧情定理 | `lean/03-06-02-iron-cavalry` | 基于 #108 单独交付 | [107 项测试、56287 条声明审计通过](penacony-finale-iron-cavalry-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
