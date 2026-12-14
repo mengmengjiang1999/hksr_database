@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "time_underdetermined",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.time_underdetermined",
+      "source_refs": [
+        "q5053L2Ref0",
+        "q5053LO3Ref0",
+        "q5053L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "叙述确认久候，四十二天是可选的主观感受，无法唯一确定经过天数",
+      "assumptions": [
+        "局部模型采用选项内容，未设定久候的日数阈值"
+      ]
+    },
+    {
+      "id": "unclear_voice",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.unclear_voice",
+      "source_refs": [
+        "q5053L11Ref0",
+        "q5053L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有听清白厄的声音，无法确认声源",
+      "assumptions": [
+        "未认定声源必非白厄"
+      ]
+    },
+    {
+      "id": "enact_plan",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.enact_plan",
+      "source_refs": [
+        "q5053L21Ref0",
+        "q5053L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "试炼变故触发预定救援",
+      "assumptions": [
+        "将两处变故认定为同一事件"
+      ]
+    },
+    {
+      "id": "rescue_scope",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.rescue_scope",
+      "source_refs": [
+        "q5054L61Ref0",
+        "q5053L24Ref0",
+        "q5053L25Ref0",
+        "q5053L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "独自取胜、介入救人和外部接应的对象不同",
+      "assumptions": [
+        "分别取规则、意向与义务内容，不预设已经获胜"
+      ]
+    },
+    {
+      "id": "risk_converse",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.risk_converse",
+      "source_refs": [
+        "q5053L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若没有严重后果，则三类干预失误必须都被排除",
+      "assumptions": [
+        "采纳遐蝶关于后果的条件判断"
+      ]
+    },
+    {
+      "id": "return_conditions",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.return_conditions",
+      "source_refs": [
+        "q5053L33Ref0",
+        "q5053L34Ref0",
+        "q5053L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "返回现实需要保全自我，出变数时优先保护二人",
+      "assumptions": [
+        "分别假设成功返回与发生变数，保护属命令"
+      ]
+    },
+    {
+      "id": "conditional_release",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.conditional_release",
+      "source_refs": [
+        "q5053L174Ref0",
+        "q5053L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "准许带走与要求证明信念分属许可和命令",
+      "assumptions": [
+        "限定试炼内，不推出现实行动"
+      ]
+    },
+    {
+      "id": "incompatible_only_if_linked",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.incompatible_only_if_linked",
+      "source_refs": [
+        "q5053L174Ref0",
+        "q5053L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若同一状态身陨与魂息平稳互斥，采信两句须区分状态",
+      "assumptions": [
+        "额外给出互斥假设，文本没有直接规定该规则"
+      ]
+    },
+    {
+      "id": "scene_witness",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.scene_witness",
+      "source_refs": [
+        "q5053L174Ref0",
+        "q5053L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幻境身陨与现实魂息平稳可以同时被记录",
+      "assumptions": [
+        "两状态局部模型满足同一状态下的互斥约束"
+      ]
+    },
+    {
+      "id": "trial_outcome",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.trial_outcome",
+      "source_refs": [
+        "q5054L82Ref0",
+        "q5053L228Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次落败使上篇条件成立，白厄需时恢复",
+      "assumptions": [
+        "采纳阿格莱雅的条件判断并同指本次试炼"
+      ]
+    },
+    {
+      "id": "origin_not_known",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.origin_not_known",
+      "source_refs": [
+        "q5053L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑潮来源未知",
+      "assumptions": [
+        "只检验阿格莱雅的知识，不断言不存在来源"
+      ]
+    },
+    {
+      "id": "tide_effect",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.tide_effect",
+      "source_refs": [
+        "q5053L214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受影响者丧失理性与人性，泰坦亦可受影响",
+      "assumptions": [
+        "必须已受影响才能实例化全称规则"
+      ]
+    },
+    {
+      "id": "competing_explanations",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.competing_explanations",
+      "source_refs": [
+        "q5053LO33Ref0",
+        "q5053L230Ref0",
+        "q5053LO34Ref0",
+        "q5053L231Ref0",
+        "q5053L233Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星核与星神两答的共同观察相同，假设的原因有别",
+      "assumptions": [
+        "比较分支公式，未合并互斥选项"
+      ]
+    },
+    {
+      "id": "evidence_gap",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.evidence_gap",
+      "source_refs": [
+        "q5053L235Ref0",
+        "q5053L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星核假说下仍有待证迹象，当前未见共鸣",
+      "assumptions": [
+        "无迹象不等于否定假说"
+      ]
+    },
+    {
+      "id": "hunter_test",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.hunter_test",
+      "source_refs": [
+        "q5053L238Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若严格排除猎手出没，采用丹恒的经验规则才可排除星核",
+      "assumptions": [
+        "排除出没强于暂未观察到"
+      ]
+    },
+    {
+      "id": "only_two",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.only_two",
+      "source_refs": [
+        "q5053L264Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "另一个若尚有理智的泰坦不能同时愿与人类共存",
+      "assumptions": [
+        "唯二的范围是两属性的交集"
+      ]
+    },
+    {
+      "id": "paired_threat",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.paired_threat",
+      "source_refs": [
+        "q5053L263Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两位泰坦都受影响触发严重后果的预测",
+      "assumptions": [
+        "不把且改成或"
+      ]
+    },
+    {
+      "id": "personal_and_collective",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.personal_and_collective",
+      "source_refs": [
+        "q5053L265Ref0",
+        "q5053L267Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "个人承担试炼与战胜恐惧需要族人帮助并列",
+      "assumptions": [
+        "不把必要条件当充分条件"
+      ]
+    },
+    {
+      "id": "reluctant_heir",
+      "lean_definition": "StarRail.AmphoreusStrifeChecks.reluctant_heir",
+      "source_refs": [
+        "q5053L260Ref0",
+        "q5053L261Ref0",
+        "q5053L269Ref0",
+        "q5053L271Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "存在递补安排，族人追随仍以万敌接过神权为条件",
+      "assumptions": [
+        "采纳万敌对恐惧的说明和缇宝的预测"
+      ]
+    }
+  ]
+}
