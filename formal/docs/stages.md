@@ -86,7 +86,9 @@
 | 因为太阳将要毁伤·英雄啊，点燃那最初的骄阳 | 1 篇，574 条组合记录，22 条剧情定理 | `67d765e` | [#80](https://github.com/mengmengjiang1999/hksr_database/pull/80)，基于 #79 | [100 项测试、44292 条声明审计通过](amphoreus-first-sun-acceptance.md) |
 | 因为太阳将要毁伤·英雄啊，将创世的凯歌奏响 | 1 篇，182 条组合记录，22 条剧情定理 | `17c4f68` | [#81](https://github.com/mengmengjiang1999/hksr_database/pull/81)，基于 #80 | [100 项测试、44541 条声明审计通过](amphoreus-creation-acceptance.md) |
 | 英雄未死之前·流年啊，渡我漂游千百载 | 1 篇，464 条组合记录，25 条剧情定理 | `6ba77bf` | [#82](https://github.com/mengmengjiang1999/hksr_database/pull/82)，基于 #81 | [100 项测试、45076 条声明审计通过](amphoreus-years-acceptance.md) |
-| 英雄未死之前·初日啊，逐退群星与残月 | 1 篇，1334 条组合记录，25 条剧情定理 | `lean/04-06-02-first-day` | 基于 #82 单独交付 | [100 项测试、46488 条声明审计通过](amphoreus-first-day-acceptance.md) |
+| 英雄未死之前·初日啊，逐退群星与残月 | 1 篇，1334 条组合记录，25 条剧情定理 | `1ae0326` | [#83](https://github.com/mengmengjiang1999/hksr_database/pull/83)，基于 #82 | [100 项测试、46488 条声明审计通过](amphoreus-first-day-acceptance.md) |
+| 反身指代修正 | 25 份任务解读、32 份 Lean 来源模块、10 份检查 | `0d95222` | [#84](https://github.com/mengmengjiang1999/hksr_database/pull/84)，基于 #83 | 102 项测试、46488 条声明审计通过 |
+| 英雄未死之前·游子啊，审谛蜡板的印痕 | 1 篇，263 条组合记录，18 条剧情定理 | `lean/04-06-03-wax` | 基于 #84 单独交付 | [102 项测试、46798 条声明审计通过](amphoreus-wax-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

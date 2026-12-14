@@ -444,3 +444,7 @@ import StarRail.AmphoreusFirstDay5772
 import StarRail.AmphoreusFirstDay5772Extra
 import StarRail.AmphoreusFirstDayGraph
 import StarRail.AmphoreusFirstDayChecks
+import StarRail.AmphoreusWax5779
+import StarRail.AmphoreusWax5779Extra
+import StarRail.AmphoreusWaxGraph
+import StarRail.AmphoreusWaxChecks
