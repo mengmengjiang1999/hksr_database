@@ -173,7 +173,8 @@
 | 月升之前，与兽共舞·人造天堂，脑髓地狱 | 1 篇，285 条组合记录，15 条剧情定理 | `378131a` | [#167](https://github.com/mengmengjiang1999/hksr_database/pull/167)，基于 #166 | [132 项测试、77738 条声明审计通过](planarcadia-beast-heaven-acceptance.md) |
 | 月升之前，与兽共舞·狩猎愉快 | 1 篇，340 条组合记录，19 条剧情定理 | `a29021b` | [#168](https://github.com/mengmengjiang1999/hksr_database/pull/168)，基于 #167 | [132 项测试、78125 条声明审计通过](planarcadia-beast-hunt-acceptance.md) |
 | 此刻，将群星付之一笑·月与魔术师，王与马戏团 | 1 篇，86 条组合记录，15 条剧情定理 | `92dced1` | [#169](https://github.com/mengmengjiang1999/hksr_database/pull/169)，基于 #168 | [132 项测试、78248 条声明审计通过](planarcadia-circus-moon-acceptance.md) |
-| 此刻，将群星付之一笑·世界图像的时代 | 1 篇，299 条组合记录，16 条剧情定理 | `lean/05-08-02-pictures` | 基于 #169 单独交付 | [132 项测试、78588 条声明审计通过](planarcadia-circus-pictures-acceptance.md) |
+| 此刻，将群星付之一笑·世界图像的时代 | 1 篇，299 条组合记录，16 条剧情定理 | `47761db` | [#170](https://github.com/mengmengjiang1999/hksr_database/pull/170)，基于 #169 | [132 项测试、78588 条声明审计通过](planarcadia-circus-pictures-acceptance.md) |
+| 此刻，将群星付之一笑·普尔奇内拉的奇妙冒险 | 1 篇，480 条组合记录，18 条剧情定理 | `lean/05-08-03-adventure` | 基于 #170 单独交付 | [132 项测试、79122 条声明审计通过](planarcadia-circus-adventure-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

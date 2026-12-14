@@ -776,3 +776,7 @@ import StarRail.PlanarcadiaCircus2109049
 import StarRail.PlanarcadiaCircus2109049Extra
 import StarRail.PlanarcadiaCircus2Graph
 import StarRail.PlanarcadiaCircus2Checks
+import StarRail.PlanarcadiaCircus3107639
+import StarRail.PlanarcadiaCircus3107639Extra
+import StarRail.PlanarcadiaCircus3Graph
+import StarRail.PlanarcadiaCircus3Checks
