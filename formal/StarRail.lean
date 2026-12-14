@@ -178,3 +178,11 @@ import StarRail.PenaconyShadow2742
 import StarRail.PenaconyShadow2742Extra
 import StarRail.PenaconyShadowGraph
 import StarRail.PenaconyShadowChecks
+import StarRail.PenaconyRobbery2882
+import StarRail.PenaconyRobbery2882Extra
+import StarRail.PenaconyRobbery2881
+import StarRail.PenaconyRobbery2881Extra
+import StarRail.PenaconyRobbery2880
+import StarRail.PenaconyRobbery2880Extra
+import StarRail.PenaconyRobberyGraph
+import StarRail.PenaconyRobberyChecks

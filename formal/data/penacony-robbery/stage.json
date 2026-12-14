@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "penacony-robbery",
+  "scope": "在我们的时代里·列车与归途",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2882",
+      "raw_sha256": "ff505165c9657991f3896fa9d0c06be6d4d2d261797f578559a749d004358cc2",
+      "readings": "penacony-robbery/2882.txt",
+      "namespace": "StarRail.PenaconyRobbery2882",
+      "extra_namespace": "StarRail.PenaconyRobbery2882Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2881",
+      "raw_sha256": "53af979bd4ffab7f81d31b493d9996b6193e62d91e85051e81f6b512381d41da",
+      "readings": "penacony-robbery/2881.txt",
+      "namespace": "StarRail.PenaconyRobbery2881",
+      "extra_namespace": "StarRail.PenaconyRobbery2881Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2880",
+      "raw_sha256": "60d0f7e1383696c95a42b3ddb85aeaf64ee4386ade42530973343b49e167b743",
+      "readings": "penacony-robbery/2880.txt",
+      "namespace": "StarRail.PenaconyRobbery2880",
+      "extra_namespace": "StarRail.PenaconyRobbery2880Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json"
+  ],
+  "graph_data": "penacony-robbery/graphs.json",
+  "graph_namespace": "StarRail.PenaconyRobberyGraph",
+  "bridge_data": "penacony-robbery/bridges.json"
+}
