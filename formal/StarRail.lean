@@ -680,3 +680,7 @@ import StarRail.PlanarcadiaLaugh127992
 import StarRail.PlanarcadiaLaugh127992Extra
 import StarRail.PlanarcadiaLaugh12Graph
 import StarRail.PlanarcadiaLaugh12Checks
+import StarRail.PlanarcadiaRiver17656
+import StarRail.PlanarcadiaRiver17656Extra
+import StarRail.PlanarcadiaRiver1Graph
+import StarRail.PlanarcadiaRiver1Checks

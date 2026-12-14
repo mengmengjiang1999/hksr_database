@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "two_lords_is_reported_count",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.two_lords_is_reported_count",
+      "source_refs": [
+        "q7656L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姬子所述已击败大君数为二",
+      "assumptions": [
+        "只采用该计数，不等于全部大君总数 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "invasion_implies_accidental_ruin",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.invasion_implies_accidental_ruin",
+      "source_refs": [
+        "q7656L76Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最终入侵的星球被描述为意外覆灭",
+      "assumptions": [
+        "调查转述且保留入侵前件和星球sort 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "invasion_implies_mark",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.invasion_implies_mark",
+      "source_refs": [
+        "q7656L76Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同范围星球有笑脸印记",
+      "assumptions": [
+        "不能反推任何带印者必是归寂入侵 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_person_knows_painting_size",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.no_person_knows_painting_size",
+      "source_refs": [
+        "q7656L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有已知画域大小的人",
+      "assumptions": [
+        "未知不等于没有实际大小；无需空人域 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "care_promise_requires_absence",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.care_promise_requires_absence",
+      "source_refs": [
+        "q7656L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离车期间帕姆照料承诺",
+      "assumptions": [
+        "显式采用承诺内容及离车前件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rested_yields_permission_only",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.rested_yields_permission_only",
+      "source_refs": [
+        "q7656L204Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "休息好后给出启程许可",
+      "assumptions": [
+        "结论仍为permission，不自动已出发 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ordinary_sword_not_enough",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.ordinary_sword_not_enough",
+      "source_refs": [
+        "q7656L227Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凡铁不能解除不死",
+      "assumptions": [
+        "刃的判断，不推广任何手段皆不能 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "formation_keeps_three_requirements",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.formation_keeps_three_requirements",
+      "source_refs": [
+        "q7656L277Ref0",
+        "q7656L278Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "布阵具备三条件后预测完成",
+      "assumptions": [
+        "保持prediction，并不宣布实际完成 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shuhu_statement_does_not_cancel_omen",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.shuhu_statement_does_not_cancel_omen",
+      "source_refs": [
+        "q7656L280Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已诛除与死兆不退并存",
+      "assumptions": [
+        "不加已诛除便所有血肉消失的额外公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "formation_targets_lord",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.formation_targets_lord",
+      "source_refs": [
+        "q7656L286Ref0",
+        "q7656L287Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "法界针对归寂",
+      "assumptions": [
+        "不与贪饕兽蜕强行合一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "listed_group_counts_sum_to_nine",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.listed_group_counts_sum_to_nine",
+      "source_refs": [
+        "q7656L300Ref0",
+        "q7656L301Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四类嫌疑计数合计九",
+      "assumptions": [
+        "算术相加，不未经互斥和脚印一对一桥接就宣称九名独立自然人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "surveillance_still_a_conditional_prediction",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.surveillance_still_a_conditional_prediction",
+      "source_refs": [
+        "q7656L306Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "防备及全星纳算后预测法眼可观可能",
+      "assumptions": [
+        "不是已经全知全部未来 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "acceptance_report_does_not_prove_completed_journey",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.acceptance_report_does_not_prove_completed_journey",
+      "source_refs": [
+        "q7656L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接受提案及寻找意图不推出已完成寻找",
+      "assumptions": [
+        "String实体与Unit状态非空，sort全真；只是非蕴含反例非实际未完成 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dangerous_intention_does_not_prove_death",
+      "lean_definition": "StarRail.PlanarcadiaRiver1Checks.dangerous_intention_does_not_prove_death",
+      "source_refs": [
+        "q7656L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "危险旅程意向不推出刃已死",
+      "assumptions": [
+        "非空解释下只设话语成立，未补生死世界公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
