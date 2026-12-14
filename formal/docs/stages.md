@@ -1,13 +1,13 @@
 # 阶段提交记录
 
-用户在2026-12-14要求每个已完成阶段单独commit和MR。远端为GitHub，因此以PR交付；依赖阶段尚未合并时使用堆叠PR，不自动合并。
+每个建模小节单独提交并创建 GitHub PR，验证通过后按依赖顺序合入 `main`，保留小节提交。表中“基于”表示建模顺序，合入状态以 PR 链接为准。
 
 | 阶段 | 范围 | commit | PR | 验证 |
 | --- | --- | --- | --- | --- |
-| 基础模型 | 529条约束、1422段审读；保留未决 | `6dda8f4` | [#1](https://github.com/mengmengjiang1999/hksr_database/pull/1)，base `main` | 来源/Lean/179声明公理审计/44测试通过；无配置的远端CI检查 |
-| 组合语义与跨句案例 | 变量量词、模态、言语行为、反事实、实际规则和实例桥接 | `234d71c` | [#2](https://github.com/mengmengjiang1999/hksr_database/pull/2)，草稿，base为基础分支 | [677声明公理审计、57测试与来源验证通过](semantic-core-validation.md)；远端无CI检查 |
-| 六任务语义回填 | 1422段对白、1615覆盖单元、1026组合记录 | `2b8ff62` | [#3](https://github.com/mengmengjiang1999/hksr_database/pull/3)，草稿，base为组合语义分支 | [来源、1719声明审计与66测试通过](clause-validation.md)；远端无CI检查 |
-| 空间站六任务验收 | 全部源文本块、图审核、共享规则与解释检查 | `7f9a30d` | [#4](https://github.com/mengmengjiang1999/hksr_database/pull/4)，草稿，base为对白回填分支 | [76测试、1995声明审计通过](chapter-acceptance.md) |
+| 基础模型 | 529条约束、1422段审读；保留未决 | `6dda8f4` | [#1](https://github.com/mengmengjiang1999/hksr_database/pull/1) | 来源/Lean/179声明公理审计/44测试通过；无配置的远端CI检查 |
+| 组合语义与跨句案例 | 变量量词、模态、言语行为、反事实、实际规则和实例桥接 | `234d71c` | [#2](https://github.com/mengmengjiang1999/hksr_database/pull/2) | [677声明公理审计、57测试与来源验证通过](semantic-core-validation.md)；远端无CI检查 |
+| 六任务语义回填 | 1422段对白、1615覆盖单元、1026组合记录 | `2b8ff62` | [#3](https://github.com/mengmengjiang1999/hksr_database/pull/3) | [来源、1719声明审计与66测试通过](clause-validation.md)；远端无CI检查 |
+| 空间站六任务验收 | 全部源文本块、图审核、共享规则与解释检查 | `7f9a30d` | [#4](https://github.com/mengmengjiang1999/hksr_database/pull/4) | [76测试、1995声明审计通过](chapter-acceptance.md) |
 | 列车过渡与雅利洛开章 | 完整2587与238：196段对白、41个附加块、282覆盖单元、212组合记录；其余12雅利洛任务仅盘点 | `0311afc` | [#5](https://github.com/mengmengjiang1999/hksr_database/pull/5)，草稿，base 为 PR #4 分支 | [来源、覆盖、84测试及2259声明审计通过](jarilo-opening-acceptance.md) |
 | 于枯索的冬夜里 | 251 至 1929 共 12 篇，2786 条组合记录，10 条剧情定理 | `b089b9c` | [#6](https://github.com/mengmengjiang1999/hksr_database/pull/6)，基于 #5 | [89 测试、5116 声明审计通过](jarilo-winter-acceptance.md) |
 | 冬夜问话角色校正 | 两篇共四处发言人，附回归测试 | `679bebb` | [#7](https://github.com/mengmengjiang1999/hksr_database/pull/7)，基于 #6 | 90 项测试、5116 条声明审计通过 |
@@ -18,7 +18,8 @@
 | 喧哗与骚动·跃迁与初梦 | 2 篇，250 条组合记录，14 条剧情定理 | `020734b` | [#12](https://github.com/mengmengjiang1999/hksr_database/pull/12)，基于 #11 | [94 项测试、11074 条声明审计通过](penacony-arrival-acceptance.md) |
 | 喧哗与骚动·酒店与入梦 | 2 篇，682 条组合记录，12 条剧情定理 | `89c933f` | [#13](https://github.com/mengmengjiang1999/hksr_database/pull/13)，基于 #12 | [94 项测试、11796 条声明审计通过](penacony-reverie-acceptance.md) |
 | 喧哗与骚动·黄金的时刻 | 3 篇，593 条组合记录，12 条剧情定理 | `c8e8834` | [#14](https://github.com/mengmengjiang1999/hksr_database/pull/14)，基于 #13 | [94 项测试、12421 条声明审计通过](penacony-golden-acceptance.md) |
-| 喧哗与骚动·夜色名为温柔 | 1 篇，564 条组合记录，9 条剧情定理 | `lean/03-01-04-tender-is-the-night` | 基于 #14 单独交付 | [94 项测试、13007 条声明审计通过](penacony-tender-acceptance.md) |
+| 喧哗与骚动·夜色名为温柔 | 1 篇，564 条组合记录，9 条剧情定理 | `3ce1701` | [#15](https://github.com/mengmengjiang1999/hksr_database/pull/15)，基于 #14 | [94 项测试、13007 条声明审计通过](penacony-tender-acceptance.md) |
+| 喧哗与骚动·午夜与疑案 | 3 篇，786 条组合记录，11 条剧情定理 | `lean/03-01-05-midnight` | 基于 #15 单独交付 | [94 项测试、13822 条声明审计通过](penacony-midnight-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

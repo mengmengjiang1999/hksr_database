@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "penacony-midnight",
+  "scope": "喧哗与骚动·午夜与疑案",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2689",
+      "raw_sha256": "be3df3b3a712d1dee3fcef72518194bfa9ef4d2f35c8629fb4fefc30373ec6e3",
+      "readings": "penacony-midnight/2689.txt",
+      "namespace": "StarRail.PenaconyMidnight2689",
+      "extra_namespace": "StarRail.PenaconyMidnight2689Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2690",
+      "raw_sha256": "ffbf2364c4e1472bc684a1dd96ad43648d6dcabc030a52437cc46661f4803ff0",
+      "readings": "penacony-midnight/2690.txt",
+      "namespace": "StarRail.PenaconyMidnight2690",
+      "extra_namespace": "StarRail.PenaconyMidnight2690Extra",
+      "inline_choices": [
+        [
+          104,
+          105
+        ],
+        [
+          106,
+          107
+        ],
+        [
+          108,
+          111
+        ],
+        [
+          112,
+          113
+        ],
+        [
+          114,
+          115
+        ],
+        [
+          296,
+          297
+        ]
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2691",
+      "raw_sha256": "e8cc420d2a537a4d4a29864f644fcdf54780db42330efbb58ae889626e419431",
+      "readings": "penacony-midnight/2691.txt",
+      "namespace": "StarRail.PenaconyMidnight2691",
+      "extra_namespace": "StarRail.PenaconyMidnight2691Extra",
+      "label_readings": {
+        "《崩坏": "呈现层作品标题"
+      }
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json"
+  ],
+  "graph_data": "penacony-midnight/graphs.json",
+  "graph_namespace": "StarRail.PenaconyMidnightGraph",
+  "bridge_data": "penacony-midnight/bridges.json"
+}

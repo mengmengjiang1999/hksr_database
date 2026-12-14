@@ -144,3 +144,11 @@ import StarRail.PenaconyTender2684
 import StarRail.PenaconyTender2684Extra
 import StarRail.PenaconyTenderGraph
 import StarRail.PenaconyTenderChecks
+import StarRail.PenaconyMidnight2689
+import StarRail.PenaconyMidnight2689Extra
+import StarRail.PenaconyMidnight2690
+import StarRail.PenaconyMidnight2690Extra
+import StarRail.PenaconyMidnight2691
+import StarRail.PenaconyMidnight2691Extra
+import StarRail.PenaconyMidnightGraph
+import StarRail.PenaconyMidnightChecks

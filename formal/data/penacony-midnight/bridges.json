@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "echo_matches_firefly",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.echo_matches_firefly",
+      "source_refs": [
+        "q2684L427Ref0",
+        "q2690L240Ref0",
+        "q2690L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦境声音复现流萤对人们选择沉睡的解释。",
+      "assumptions": [
+        "比较内层公式，保留流萤的猜测和梦中转述层。"
+      ]
+    },
+    {
+      "id": "unrestricted_safety_conflicts_with_attack",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.unrestricted_safety_conflicts_with_attack",
+      "source_refs": [
+        "q2689L115Ref0",
+        "q2690L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若绝对安全涵盖这次遇袭且承诺实际兑现，就与遇袭相冲突。",
+      "assumptions": [
+        "将家族承诺适用范围扩展至当时所处梦域并采纳其内容。"
+      ]
+    },
+    {
+      "id": "method_is_necessary",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.method_is_necessary",
+      "source_refs": [
+        "q2689L217Ref0",
+        "q2689L218Ref0",
+        "q2689L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若能全身而退则须掌握正确方法。",
+      "assumptions": [
+        "采纳三句组成的规则，不推出掌握方法就能全身而退。"
+      ]
+    },
+    {
+      "id": "awakening_needs_no_refusal_in_fact",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.awakening_needs_no_refusal_in_fact",
+      "source_refs": [
+        "q2690L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "使用通道且确实没有强烈拒醒意愿时，可推出醒来。",
+      "assumptions": [
+        "使用者身份和实际意愿另给，不能仅凭黑天鹅的信念得出。"
+      ]
+    },
+    {
+      "id": "exit_and_later_dream_presence",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.exit_and_later_dream_presence",
+      "source_refs": [
+        "q2690L107Ref0",
+        "q2690L251Ref0",
+        "q2690L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通过单向门醒来与稍后梦中再现可以并存。",
+      "assumptions": [
+        "局部模型有两个时刻。没有添加从此不得入梦的限制，也没有认定实际再次入梦的机制。"
+      ]
+    },
+    {
+      "id": "trust_conflicts_only_with_a_strong_report_rule",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.trust_conflicts_only_with_a_strong_report_rule",
+      "source_refs": [
+        "q2691L209Ref0",
+        "q2691L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若把叙述中的表达不信任解作不相信同一意义的可信，就与先前看法冲突。",
+      "assumptions": [
+        "额外假设表达、信念和可信的范围完全对齐。"
+      ]
+    },
+    {
+      "id": "contract_trust_with_distrust_outside",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.contract_trust_with_distrust_outside",
+      "source_refs": [
+        "q2691L209Ref0",
+        "q2691L210Ref0",
+        "q2691L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相信商人重视履约与在契约之外保持警惕相容。",
+      "assumptions": [
+        "把可信限于履约，不把表达不信任解为全盘否定履约。"
+      ]
+    },
+    {
+      "id": "disguise_does_not_add_a_third_victim",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.disguise_does_not_add_a_third_victim",
+      "source_refs": [
+        "q2691L266Ref0",
+        "q2691L267Ref0",
+        "q2691L268Ref0",
+        "q2691L269Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星期日面前具有知更鸟外观的花火不由称呼列入两位受害者。",
+      "assumptions": [
+        "采纳名单将第二人读作知更鸟，花火与名单中两人不同，且属于人。"
+      ]
+    },
+    {
+      "id": "report_applies_to_two_distinct_victims",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.report_applies_to_two_distinct_victims",
+      "source_refs": [
+        "q2691L263Ref0",
+        "q2691L266Ref0",
+        "q2691L267Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次报告有两名不同受害者，按迷因规则可推出精神死亡。",
+      "assumptions": [
+        "采纳星期日的说法，将所报名单纳入该迷因受害者范围。"
+      ]
+    },
+    {
+      "id": "dream_observations_leave_physical_death_open",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.dream_observations_leave_physical_death_open",
+      "source_refs": [
+        "q2684L403Ref0",
+        "q2690L255Ref0",
+        "q2690L292Ref0",
+        "q2690L293Ref0",
+        "q2691L245Ref0",
+        "q2691L248Ref0",
+        "q2691L263Ref0",
+        "q2691L266Ref0",
+        "q2691L267Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤消散、黄泉愿辞、知更鸟尸体和精神死亡报告没有确定清醒世界的肉身生死。",
+      "assumptions": [
+        "示例中将偷渡犯指作流萤，各人的清醒世界死亡谓词可分别变化。"
+      ]
+    },
+    {
+      "id": "hidden_ending_finding_stays_local",
+      "lean_definition": "StarRail.PenaconyMidnightChecks.hidden_ending_finding_stays_local",
+      "source_refs": [
+        "q2691L181Ref0",
+        "q2691L182Ref0",
+        "q2691L183Ref0",
+        "q2691L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "隐藏结局查明的案情不能直接作为继续调查分支的结论。",
+      "assumptions": [
+        "令拒绝与继续调查处于不同状态，仅比较隐藏结局所称发现。"
+      ]
+    }
+  ]
+}
