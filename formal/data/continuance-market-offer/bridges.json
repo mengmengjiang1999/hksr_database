@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "loss_of_contact_precedes_stated_due_date",
+      "lean_definition": "StarRail.Market2Checks.loss_of_contact_precedes_stated_due_date",
+      "source_refs": [
+        "q1901L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不到百年断联早于280年到期",
+      "assumptions": [
+        "两时间以同借款起点解释；不算额外利息或法定时效 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_writeoff_is_part_of_report",
+      "lean_definition": "StarRail.Market2Checks.old_writeoff_is_part_of_report",
+      "source_refs": [
+        "q1901L34Ref0",
+        "q1901L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧文明灭绝判断与烂账认定属先前阶段",
+      "assumptions": [
+        "后来发现存续不必是同时信念矛盾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "overdue_warning_yields_permission_only",
+      "lean_definition": "StarRail.Market2Checks.overdue_warning_yields_permission_only",
+      "source_refs": [
+        "q1901L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拖欠过久才声称公司允许强硬措施",
+      "assumptions": [
+        "许可仍言语层，不证明实际采取或现实合法性 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "artwork_estimate_is_hypothetical",
+      "lean_definition": "StarRail.Market2Checks.artwork_estimate_is_hypothetical",
+      "source_refs": [
+        "q1901L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若估20万则附加价值达约十五六万",
+      "assumptions": [
+        "没有真实成交20万或精确15万/16万 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "promised_welfare_covers_each_proposed_plan",
+      "lean_definition": "StarRail.Market2Checks.promised_welfare_covers_each_proposed_plan",
+      "source_refs": [
+        "q1901L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "提出方案均承诺考虑居民福祉",
+      "assumptions": [
+        "考虑不等于实际福利结果有保证 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "finishing_project_promise_survives_obstacle",
+      "lean_definition": "StarRail.Market2Checks.finishing_project_promise_survives_obstacle",
+      "source_refs": [
+        "q1901L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遇阻仍完成项目的承诺",
+      "assumptions": [
+        "人物当前承诺，非不能改变的客观未来 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "long_term_interests_require_showing_value",
+      "lean_definition": "StarRail.Market2Checks.long_term_interests_require_showing_value",
+      "source_refs": [
+        "q1901L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "长期利益需展示价值",
+      "assumptions": [
+        "必要条件不反转 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "stated_goal_requires_svarog_assistance",
+      "lean_definition": "StarRail.Market2Checks.stated_goal_requires_svarog_assistance",
+      "source_refs": [
+        "q1901L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "达到该目标需史瓦罗协助",
+      "assumptions": [
+        "未擅将两个措辞目标等同后自动串联 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "code_claim_covers_each_scoped_mechanical_unit",
+      "lean_definition": "StarRail.Market2Checks.code_claim_covers_each_scoped_mechanical_unit",
+      "source_refs": [
+        "q1901L247Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "源代码持有者声称可控制机械单元",
+      "assumptions": [
+        "能力不是已控制，sort不自动含任何后来提及引擎 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "local_engineer_has_no_conceived_replacement_reason",
+      "lean_definition": "StarRail.Market2Checks.local_engineer_has_no_conceived_replacement_reason",
+      "source_refs": [
+        "q1901L248Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本地工程师未想到替换理由",
+      "assumptions": [
+        "认知不存在理由不等于客观无可替换理由 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "coercion_probability_requires_refusal",
+      "lean_definition": "StarRail.Market2Checks.coercion_probability_requires_refusal",
+      "source_refs": [
+        "q1901L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝时964‰计算",
+      "assumptions": [
+        "不能作为同意后的实际强制事件，未改校准概率或必然 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "non_disruption_order_is_for_assessment_phase",
+      "lean_definition": "StarRail.Market2Checks.non_disruption_order_is_for_assessment_phase",
+      "source_refs": [
+        "q1901L329Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "项目组评估期不得扰乱居民秩序",
+      "assumptions": [
+        "义务言语保留变量绑定与阶段，不承诺员工已遵守 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "penalty_has_some_group_and_all_its_members",
+      "lean_definition": "StarRail.Market2Checks.penalty_has_some_group_and_all_its_members",
+      "source_refs": [
+        "q1901L330Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "部分受罚组全体成员扣60%",
+      "assumptions": [
+        "∃组∀其成员，非所有项目组或全公司；没由空成员域造实际员工 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ammo_empty_is_actual_named_group_count",
+      "lean_definition": "StarRail.Market2Checks.ammo_empty_is_actual_named_group_count",
+      "source_refs": [
+        "q1901L326Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本组长弹药计数为0",
+      "assumptions": [
+        "不扩大为整个公司无装备 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "navigation_failure_matches_dialogue_stage",
+      "lean_definition": "StarRail.Market2Checks.navigation_failure_matches_dialogue_stage",
+      "source_refs": [
+        "q1901LT2Ref4",
+        "q1901L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "模板与正文的交涉失败保持相同阶段限定",
+      "assumptions": [
+        "正文和模板为同一阶段提示或同一追忆话语；仅证明结构同一和显式内容前提的后果。 任务目标和祈使动作仍未认定完成；转述不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "navigation_reports_failed_negotiation",
+      "lean_definition": "StarRail.Market2Checks.navigation_reports_failed_negotiation",
+      "source_refs": [
+        "q1901LT2Ref4"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只认定当前交涉已失败；未认定总结行动已完成",
+      "assumptions": [
+        "正文和模板为同一阶段提示或同一追忆话语；仅证明结构同一和显式内容前提的后果。 任务目标和祈使动作仍未认定完成；转述不自动成为现实事实。"
+      ]
+    }
+  ]
+}
