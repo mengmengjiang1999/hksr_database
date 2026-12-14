@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "full_report_reading_and_alliance_questions_can_coexist",
+      "lean_definition": "StarRail.WardanceA5Checks.full_report_reading_and_alliance_questions_can_coexist",
+      "source_refs": [
+        "q3852L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "读全部报告仍可有疑虑",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feixiao_is_actual_questioner_in_huaiyans_role_description",
+      "lean_definition": "StarRail.WardanceA5Checks.feixiao_is_actual_questioner_in_huaiyans_role_description",
+      "source_refs": [
+        "q3852L17Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旁听与主问角色区分",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "bailu_youth_and_nonmartial_background_are_reported_together",
+      "lean_definition": "StarRail.WardanceA5Checks.bailu_youth_and_nonmartial_background_are_reported_together",
+      "source_refs": [
+        "q3852L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白露背景不合并丹恒身份",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "empty_box_now_and_sword_days_later_use_different_times",
+      "lean_definition": "StarRail.WardanceA5Checks.empty_box_now_and_sword_days_later_use_different_times",
+      "source_refs": [
+        "q3852L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "空匣现在与未来入剑不冲突",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prize_requires_joint_teaching_and_at_least_one_apprentice_victory",
+      "lean_definition": "StarRail.WardanceA5Checks.prize_requires_joint_teaching_and_at_least_one_apprentice_victory",
+      "source_refs": [
+        "q3852L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "授徒至少一胜是必要门槛非获奖保证",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "secret_techniques_require_long_practice_not_exact_year_count",
+      "lean_definition": "StarRail.WardanceA5Checks.secret_techniques_require_long_practice_not_exact_year_count",
+      "source_refs": [
+        "q3852L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十来年为模糊实践要求非精确下界",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "instructor_agreement_leaves_marchs_consent_separate",
+      "lean_definition": "StarRail.WardanceA5Checks.instructor_agreement_leaves_marchs_consent_separate",
+      "source_refs": [
+        "q3852L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "教师同意不代替三月自主同意",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "daily_teaching_commitment_starts_tomorrow",
+      "lean_definition": "StarRail.WardanceA5Checks.daily_teaching_commitment_starts_tomorrow",
+      "source_refs": [
+        "q3852L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "明日起每日为承诺时域",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "jingyuan_admits_witness_purpose_and_previous_nondisclosure",
+      "lean_definition": "StarRail.WardanceA5Checks.jingyuan_admits_witness_purpose_and_previous_nondisclosure",
+      "source_refs": [
+        "q3852L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "景元承认取证意图不证实丹恒所有猜测",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_military_roles_and_present_roles_have_explicit_time_separation",
+      "lean_definition": "StarRail.WardanceA5Checks.old_military_roles_and_present_roles_have_explicit_time_separation",
+      "source_refs": [
+        "q3852L105Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三十年前与现在军职不同",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "daily_remote_war_news_is_not_personal_meeting",
+      "lean_definition": "StarRail.WardanceA5Checks.daily_remote_war_news_is_not_personal_meeting",
+      "source_refs": [
+        "q3852L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "远程战报不等于三十年间面见",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ongoing_therapy_and_survival_do_not_state_cure",
+      "lean_definition": "StarRail.WardanceA5Checks.ongoing_therapy_and_survival_do_not_state_cure",
+      "source_refs": [
+        "q3852L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "持续控病与生存不等于治愈",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "report_missing_details_does_not_deny_presented_report",
+      "lean_definition": "StarRail.WardanceA5Checks.report_missing_details_does_not_deny_presented_report",
+      "source_refs": [
+        "q3852L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缺细节不构成入侵事件否定",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "century_visit_statement_is_custom_not_elapsed_detention",
+      "lean_definition": "StarRail.WardanceA5Checks.century_visit_statement_is_custom_not_elapsed_detention",
+      "source_refs": [
+        "q3852L125Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "百年探视惯例不等于拘禁总时长",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "earlier_wreck_visitor_is_existential_and_temporally_prior",
+      "lean_definition": "StarRail.WardanceA5Checks.earlier_wreck_visitor_is_existential_and_temporally_prior",
+      "source_refs": [
+        "q3852L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先来者存在但未定身份",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "excluded_visitor_affiliations_do_not_name_ruan_mei",
+      "lean_definition": "StarRail.WardanceA5Checks.excluded_visitor_affiliations_do_not_name_ruan_mei",
+      "source_refs": [
+        "q3852L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "排除两方不等于证实阮梅",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_survivors_at_wreck_does_not_imply_every_passenger_dead",
+      "lean_definition": "StarRail.WardanceA5Checks.no_survivors_at_wreck_does_not_imply_every_passenger_dead",
+      "source_refs": [
+        "q3852L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遗骸处无人不推所有乘员死亡",
+      "assumptions": [
+        "报告、猜测、规范与实际分开；时间、地点、人物范围均沿原文。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
