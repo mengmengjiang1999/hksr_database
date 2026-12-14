@@ -116,6 +116,8 @@
 
 [《走过安眠地的花丛·摇船啊，请载我横渡冥流》](docs/amphoreus-ferryman-acceptance.md)覆盖 1 篇、1052 段对白、60 个选项和 2 个模板块。新增 25 条剧情定理。
 
+[《走过安眠地的花丛·花海啊，只为死之神垂怜》](docs/amphoreus-meadows-acceptance.md)覆盖 1 篇、122 段对白、0 个选项和 2 个模板块。新增 17 条剧情定理。
+
 ## 空间站基础范围
 
 用户确认先处理开篇空间站的六个任务：
@@ -131,7 +133,7 @@
 
 六任务文本已由助手通读并交叉复核，保存审核记录；尚未经用户或领域专家逐条复核，不能当作人工标注金标准。对白账本的open_work已为0，旧coverage/deferred文件保留前阶段状态，不应再用作当前工作缺口计数。**覆盖检查和AST编译不等于自然语言忠实性的证明。** 当前基础相容见证只针对上述529条所选约束，不证明新增解释可同时采用，更不证明整个崩铁世界观没有冲突。
 
-来源层另外索引、导出了既有下载中的 **263 篇主线：214 篇开拓任务、49 篇开拓续闻**。已验收 120 篇，其余 **143 篇仅完成来源整理或边界盘点**，未计入语义完成度。快照中的游戏版本标签范围为 1.0～4.4；它不是对当前最新版本完整性的承诺。数量、地区、缺口和原始指纹见[来源审计](docs/corpus-audit.md)与[脱敏清单](data/corpus-inventory.json)。
+来源层另外索引、导出了既有下载中的 **263 篇主线：214 篇开拓任务、49 篇开拓续闻**。已验收 121 篇，其余 **142 篇仅完成来源整理或边界盘点**，未计入语义完成度。快照中的游戏版本标签范围为 1.0～4.4；它不是对当前最新版本完整性的承诺。数量、地区、缺口和原始指纹见[来源审计](docs/corpus-audit.md)与[脱敏清单](data/corpus-inventory.json)。
 
 这些来源是**米游社 Wiki 转录快照**，未经本项目独立逐字核对游戏原始脚本。采集数据库中的 `wiki/verified` 是来源处理状态，`verified` 不表示说话者说的都是真的，也不表示翻译成 Lean 的解释已经得到官方确认。
 
@@ -254,6 +256,7 @@ python3 formal/tools/extension.py --config formal/data/amphoreus-slumber/stage.j
 python3 formal/tools/extension.py --config formal/data/amphoreus-voyage/stage.json --check
 python3 formal/tools/extension.py --config formal/data/amphoreus-dewdrop/stage.json --check
 python3 formal/tools/extension.py --config formal/data/amphoreus-ferryman/stage.json --check
+python3 formal/tools/extension.py --config formal/data/amphoreus-meadows/stage.json --check
 python3 -m unittest discover -s formal/tests -v
 ```
 

@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "shared_summary",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.shared_summary",
+      "source_refs": [
+        "q5180LT1Ref9",
+        "q5182LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本任务与父任务共享剧情概述",
+      "assumptions": [
+        "只比较概述的公式，不计第二次经历"
+      ]
+    },
+    {
+      "id": "recognition",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.recognition",
+      "source_refs": [
+        "q5182L19Ref0",
+        "q5182L21Ref0",
+        "q5182L23Ref0",
+        "q5182L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知道来历不蕴涵恢复前世亲历记忆",
+      "assumptions": [
+        "称呼请求中的对方按玻吕茜亚理解，不以名字推出全知"
+      ]
+    },
+    {
+      "id": "original_order",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.original_order",
+      "source_refs": [
+        "q5182L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原初秩序下每位生者死后面对裁决",
+      "assumptions": [
+        "量化仅限该秩序运行期间"
+      ]
+    },
+    {
+      "id": "judgement",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.judgement",
+      "source_refs": [
+        "q5182L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "左右手的裁决导致两种去向",
+      "assumptions": [
+        "分别需要对应手势，不先行指定裁决结果"
+      ]
+    },
+    {
+      "id": "two_halves",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.two_halves",
+      "source_refs": [
+        "q5182L44Ref0",
+        "q5182L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "生之半身赐死，死之半身拒死",
+      "assumptions": [
+        "妹妹即死限定诞生人间瞬间"
+      ]
+    },
+    {
+      "id": "interrupted_order",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.interrupted_order",
+      "source_refs": [
+        "q5182L47Ref0",
+        "q5182L53Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双掌分离后流转中断，残存理智独留冥界",
+      "assumptions": [
+        "区分世间泰坦与冥界中的残存理智"
+      ]
+    },
+    {
+      "id": "hands_and_reunion",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.hands_and_reunion",
+      "source_refs": [
+        "q5182L43Ref0",
+        "q5182L51Ref0",
+        "q5182L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曾经无法互触的双掌相会，双子相拥",
+      "assumptions": [
+        "不把双掌分离后的限制无条件投射到重逢时刻"
+      ]
+    },
+    {
+      "id": "norms",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.norms",
+      "source_refs": [
+        "q5182L69Ref0",
+        "q5182L70Ref0",
+        "q5182L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "区分能力受限与不应支配的规范",
+      "assumptions": [
+        "第一读与第二读分别作为条件使用"
+      ]
+    },
+    {
+      "id": "authority_tension",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.authority_tension",
+      "source_refs": [
+        "q5182L84Ref0",
+        "q5182L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双手共同举起与神权至多一人执掌何时冲突",
+      "assumptions": [
+        "仅在双子相异且倡议按同时在任理解时推出矛盾，单一执掌来自塞纳托斯解读"
+      ]
+    },
+    {
+      "id": "shared_care",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.shared_care",
+      "source_refs": [
+        "q5182L72Ref0",
+        "q5182L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人可独力承担与共同照料众魂的邀请",
+      "assumptions": [
+        "将负担与法定执掌身份分开"
+      ]
+    },
+    {
+      "id": "old_oracle",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.old_oracle",
+      "source_refs": [
+        "q5176L171Ref0",
+        "q5182L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前复述的神谕与先前引文一致",
+      "assumptions": [
+        "只检查引文的语义相等"
+      ]
+    },
+    {
+      "id": "newly_ready",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.newly_ready",
+      "source_refs": [
+        "q5176L177Ref0",
+        "q5182L96Ref0",
+        "q5182L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前次犹豫与当下准备就绪",
+      "assumptions": [
+        "不再害怕以有遐蝶在旁为条件"
+      ]
+    },
+    {
+      "id": "flowering",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.flowering",
+      "source_refs": [
+        "q5182L2Ref0",
+        "q5182L100Ref0",
+        "q5182L120Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "花已遍开与将带来生机",
+      "assumptions": [
+        "按经历生死锤炼后恢复流转解读，预告保留时态"
+      ]
+    },
+    {
+      "id": "plans",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.plans",
+      "source_refs": [
+        "q5182L85Ref0",
+        "q5182L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "由开拓者带回火种与遐蝶留下的承诺",
+      "assumptions": [
+        "意向和承诺并列，不断言已经履行"
+      ]
+    },
+    {
+      "id": "next_life",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.next_life",
+      "source_refs": [
+        "q5182L110Ref0",
+        "q5182L111Ref0",
+        "q5182L112Ref0",
+        "q5182L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记忆与来世的拥抱之约",
+      "assumptions": [
+        "再次相见作为条件，不证明必有下一次重逢"
+      ]
+    },
+    {
+      "id": "failed_expectation",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.failed_expectation",
+      "source_refs": [
+        "q5182L77Ref0",
+        "q5182L78Ref0",
+        "q5182L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拥抱与早先预期相反",
+      "assumptions": [
+        "须将实际拥抱与当时猜测指向同一次重逢且接受猜测内容"
+      ]
+    },
+    {
+      "id": "embrace",
+      "lean_definition": "StarRail.AmphoreusMeadowsChecks.embrace",
+      "source_refs": [
+        "q5182L118Ref0",
+        "q5182L121Ref0",
+        "q5182L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双子相拥后死龙将她们护在怀里",
+      "assumptions": [
+        "只类比初生情景，不认作同一次事件"
+      ]
+    }
+  ]
+}
