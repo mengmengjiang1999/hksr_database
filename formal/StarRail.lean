@@ -344,3 +344,7 @@ import StarRail.AmphoreusDebate5176
 import StarRail.AmphoreusDebate5176Extra
 import StarRail.AmphoreusDebateGraph
 import StarRail.AmphoreusDebateChecks
+import StarRail.AmphoreusSlumber5163
+import StarRail.AmphoreusSlumber5163Extra
+import StarRail.AmphoreusSlumberGraph
+import StarRail.AmphoreusSlumberChecks
