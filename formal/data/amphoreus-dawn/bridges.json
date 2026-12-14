@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "no_black_tide_here",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.no_black_tide_here",
+      "source_refs": [
+        "q6106L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新世界海对面无黑潮",
+      "assumptions": [
+        "仅采用昔涟当前局部描述，不推广至宇宙其他地方。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "mountain_perception",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.mountain_perception",
+      "source_refs": [
+        "q6106L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒可感知此世每座山脉",
+      "assumptions": [
+        "须给山脉sort和位于此世的实例，不能推广外部宇宙。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "companion_promise",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.companion_promise",
+      "source_refs": [
+        "q6106L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任何列车伙伴都在共同前行承诺范围内",
+      "assumptions": [
+        "显式采纳三月七承诺内容；不是从承诺发言推实际兑现。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "burden_not_same_as_solitary",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.burden_not_same_as_solitary",
+      "source_refs": [
+        "q6106L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非独自负世与独自负世候选不能同真",
+      "assumptions": [
+        "同一时点同一负世含义，不能把负世本身误当独自负世。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "sole_absent_companion",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.sole_absent_companion",
+      "source_refs": [
+        "q6106L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未抵达的逐火同伴只能是白厄",
+      "assumptions": [
+        "人物sort、逐火同伴范围和未抵达前提均显式。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "other_companions_arrive",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.other_companions_arrive",
+      "source_refs": [
+        "q6106L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若接受唯一缺席说，则其他逐火同伴已抵达",
+      "assumptions": [
+        "须同范围并与白厄不同，采用经典逻辑。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "absolute_unknown_conflict",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.absolute_unknown_conflict",
+      "source_refs": [
+        "q6106L188Ref0",
+        "q6106L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人知晓强读法与昔涟知道德谬歌的桥接冲突",
+      "assumptions": [
+        "另需昔涟属于人以及指认位置意味着知晓；后者不是发言真实性公理，诗性无人知晓可不采用此强读法。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "only_luofu_authorized",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.only_luofu_authorized",
+      "source_refs": [
+        "q6106L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "获准出兵的仙舟唯一为罗浮",
+      "assumptions": [
+        "限定当时联盟正式出兵授权，不否定其他仙舟部署或间接支援。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "first_volunteer_with_authorization",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.first_volunteer_with_authorization",
+      "source_refs": [
+        "q6106L194Ref0",
+        "q6106L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "率先请缨者若获元帅选派且选派即授权，则只能罗浮",
+      "assumptions": [
+        "明确增加选派意味着授权的制度桥接。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "mortal_cannot_see_all",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.mortal_cannot_see_all",
+      "source_refs": [
+        "q6106L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凡人不能窥全此件涉星神事件",
+      "assumptions": [
+        "仅指定此事，凡人身份和人物sort均需要。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "lord_is_emissary_and_costly",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.lord_is_emissary_and_costly",
+      "source_refs": [
+        "q6106L219Ref0",
+        "q6106L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大君的令使身份与彻底击落所需代价",
+      "assumptions": [
+        "采纳飞霄判断；不把承受代价当成获胜充分条件。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "defeat_requires_cost",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.defeat_requires_cost",
+      "source_refs": [
+        "q6106L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在该判断下不愿付代价就不能彻底击落大君",
+      "assumptions": [
+        "只对满足大君范围的对象取必要条件的逆否。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "two_front_attack_conditional",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.two_front_attack_conditional",
+      "source_refs": [
+        "q6106L321Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双管齐下成立时才可用报废权杖预测",
+      "assumptions": [
+        "采用黑塔预测并另给联合行动前件，未声称已报废。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "victory_is_necessary",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.victory_is_necessary",
+      "source_refs": [
+        "q6106L345Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未得胜时无法推出已经驱散铁墓阴影",
+      "assumptions": [
+        "只保留原文唯有方向。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "not_fatal_currently",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.not_fatal_currently",
+      "source_refs": [
+        "q6106L350Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前已知神经病变非致命与相反候选冲突",
+      "assumptions": [
+        "相同症状、当前知识范围和时点；不否定未来更严重感染。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "network_coverage_deadline",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.network_coverage_deadline",
+      "source_refs": [
+        "q6106L351Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "体系内任一星域在48系统时承诺覆盖范围内",
+      "assumptions": [
+        "显式采纳承诺；不是全部世界免费或已经覆盖。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "outside_purchase_policy",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.outside_purchase_policy",
+      "source_refs": [
+        "q6106L354Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "世界类对象享购买许可与人道折扣",
+      "assumptions": [
+        "明文是购买与折扣，不自动变成免费救援。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "cooperation_precondition",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.cooperation_precondition",
+      "source_refs": [
+        "q6106L361Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若无无条件灾区援助则不满足罗浮合作前提",
+      "assumptions": [
+        "采用符玄前提，不将采购权限或折扣误当同一义务。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "acceptance_not_delivery",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.acceptance_not_delivery",
+      "source_refs": [
+        "q6106L362Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "满足真实承诺话轮但援助未执行的显式反例模型",
+      "assumptions": [
+        "单元素模型只证明非事实性；不描述实际世界未执行援助。"
+      ]
+    },
+    {
+      "id": "old_exclusivity_cannot_transfer",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.old_exclusivity_cannot_transfer",
+      "source_refs": [
+        "q6106L21Ref0",
+        "q5778L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能无条件把旧世界唯二自由意志域搬至新世界",
+      "assumptions": [
+        "额外假设新世界意志可输送到旧轮的同一自由意志谓词，且第三人不同于来古士及开拓者。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    },
+    {
+      "id": "strict_literal_count_conflicts",
+      "lean_definition": "StarRail.AmphoreusDawnChecks.strict_literal_count_conflicts",
+      "source_refs": [
+        "q6106L4Ref0",
+        "q5778L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把三千万世强读为同对象精确30000000会与旧轮数冲突",
+      "assumptions": [
+        "强读与同一计数对象均是待检验假设，原文数量量级本身不产生矛盾。 所有抽取的S/M/P/G/A内容均需显式Holds假设，未从ascription直接提升世界真值。"
+      ]
+    }
+  ]
+}
