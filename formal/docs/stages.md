@@ -204,7 +204,8 @@
 | 明霄竞武试锋芒•上·衔令来使，真意难识 | 1 篇，177 条组合记录，14 条剧情定理 | `6db5385` | [#198](https://github.com/mengmengjiang1999/hksr_database/pull/198)，基于 #197 | [132 项测试、86966 条声明审计通过](wardance-first-envoys-acceptance.md) |
 | 明霄竞武试锋芒•上·狴犴吠狂，妙语生香 | 1 篇，311 条组合记录，16 条剧情定理 | `9208a32` | [#199](https://github.com/mengmengjiang1999/hksr_database/pull/199)，基于 #198 | [132 项测试、87318 条声明审计通过](wardance-first-prison-acceptance.md) |
 | 明霄竞武试锋芒•上·锷击刃鸣，止戈罢兵 | 1 篇，190 条组合记录，16 条剧情定理 | `d430e3d` | [#200](https://github.com/mengmengjiang1999/hksr_database/pull/200)，基于 #199 | [132 项测试、87546 条声明审计通过](wardance-first-truce-acceptance.md) |
-| 明霄竞武试锋芒•上·神锋有归，众意难违 | 1 篇，152 条组合记录，17 条剧情定理 | `lean/06-04-05-vows` | 基于 #200 单独交付 | [132 项测试、87741 条声明审计通过](wardance-first-vows-acceptance.md) |
+| 明霄竞武试锋芒•上·神锋有归，众意难违 | 1 篇，152 条组合记录，17 条剧情定理 | `4b2fc5d` | [#201](https://github.com/mengmengjiang1999/hksr_database/pull/201)，基于 #200 | [132 项测试、87741 条声明审计通过](wardance-first-vows-acceptance.md) |
+| 明霄竞武试锋芒•上·授剑传行，腾然流星 | 1 篇，229 条组合记录，17 条剧情定理 | `lean/06-04-06-training` | 基于 #201 单独交付 | [132 项测试、88010 条声明审计通过](wardance-first-training-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

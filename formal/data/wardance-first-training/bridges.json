@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "deciding_teaching_start_requires_knowing_limb_habits",
+      "lean_definition": "StarRail.WardanceA6Checks.deciding_teaching_start_requires_knowing_limb_habits",
+      "source_refs": [
+        "q3853L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "确定教学起点需了解肢体习惯",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "joint_label_keeps_distinct_instructors_next_lesson_intentions",
+      "lean_definition": "StarRail.WardanceA6Checks.joint_label_keeps_distinct_instructors_next_lesson_intentions",
+      "source_refs": [
+        "q3853L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双标签回答保持各自教学意图",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "letter_showcase_promise_depends_on_return_to_train",
+      "lean_definition": "StarRail.WardanceA6Checks.letter_showcase_promise_depends_on_return_to_train",
+      "source_refs": [
+        "q3853L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "返车后展示承诺不等于已收信",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "decades_of_practice_offer_only_possible_victory_over_yunli",
+      "lean_definition": "StarRail.WardanceA6Checks.decades_of_practice_offer_only_possible_victory_over_yunli",
+      "source_refs": [
+        "q3853L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "几十年后也只是可能胜云璃",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_drop_preoperative_dose_implies_analgesia_in_claim",
+      "lean_definition": "StarRail.WardanceA6Checks.one_drop_preoperative_dose_implies_analgesia_in_claim",
+      "source_refs": [
+        "q3853L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "术前一滴药效条件",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "higher_dose_and_concentration_have_reported_metabolic_effects",
+      "lean_definition": "StarRail.WardanceA6Checks.higher_dose_and_concentration_have_reported_metabolic_effects",
+      "source_refs": [
+        "q3853L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "高剂高浓代谢及血流影响",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "five_sense_loss_is_possible_escalation_not_every_dose",
+      "lean_definition": "StarRail.WardanceA6Checks.five_sense_loss_is_possible_escalation_not_every_dose",
+      "source_refs": [
+        "q3853L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五感尽失保留可能递进",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "long_lived_healthy_consumers_are_not_exempt_at_high_dose",
+      "lean_definition": "StarRail.WardanceA6Checks.long_lived_healthy_consumers_are_not_exempt_at_high_dose",
+      "source_refs": [
+        "q3853L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "长生老病不侵不免高剂药效",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "public_boarding_requires_event_opening",
+      "lean_definition": "StarRail.WardanceA6Checks.public_boarding_requires_event_opening",
+      "source_refs": [
+        "q3853L183Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开幕为公众登舰必要条件",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "harbor_restricted_entry_is_not_ship_boarding",
+      "lean_definition": "StarRail.WardanceA6Checks.harbor_restricted_entry_is_not_ship_boarding",
+      "source_refs": [
+        "q3853L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "港区邀客不等于提前公众登舰",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "daily_training_counts_two_distinct_actions",
+      "lean_definition": "StarRail.WardanceA6Checks.daily_training_counts_two_distinct_actions",
+      "source_refs": [
+        "q3853L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "挥斩刺击每日各一万不同类别",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_reported_daily_action_counts_sum_to_twenty_thousand",
+      "lean_definition": "StarRail.WardanceA6Checks.two_reported_daily_action_counts_sum_to_twenty_thousand",
+      "source_refs": [
+        "q3853L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两类动作之和非所有活动次数",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "past_fearlessness_precedes_later_first_fear",
+      "lean_definition": "StarRail.WardanceA6Checks.past_fearlessness_precedes_later_first_fear",
+      "source_refs": [
+        "q3853L189Ref0",
+        "q3853L187Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔日无惧与后来首次恐惧时间不同",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feeling_unburdened_requires_sword_swinging",
+      "lean_definition": "StarRail.WardanceA6Checks.feeling_unburdened_requires_sword_swinging",
+      "source_refs": [
+        "q3853L195Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯挥剑可放下是必要方向",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "father_story_identifies_forging_and_reported_deaths",
+      "lean_definition": "StarRail.WardanceA6Checks.father_story_identifies_forging_and_reported_deaths",
+      "source_refs": [
+        "q3853L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "父亲造剑责任是云璃证言",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pharmacological_conditional_does_not_establish_actual_dosing",
+      "lean_definition": "StarRail.WardanceA6Checks.pharmacological_conditional_does_not_establish_actual_dosing",
+      "source_refs": [
+        "q3853L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "药理规则不推出实际投药",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rival_victory_statements_do_not_force_world_outcome",
+      "lean_definition": "StarRail.WardanceA6Checks.rival_victory_statements_do_not_force_world_outcome",
+      "source_refs": [
+        "q3853L120Ref0",
+        "q3853L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两剑士互称胜利不提升为世界真值",
+      "assumptions": [
+        "保留授课/私谈/书信视角；采信内容和已发生行为独立；未补未知剑手身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
