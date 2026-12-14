@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "unchanged_queue_accounting_requires_four_completions",
+      "lean_definition": "StarRail.DreamGrail3Checks.unchanged_queue_accounting_requires_four_completions",
+      "source_refs": [
+        "q5738L334Ref0",
+        "q5738L339Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "899后新增2再剩897的有条件账本",
+      "assumptions": [
+        "只有同队列且无取消/其它变化，完成数才为4；不是剧情已明说完成4 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "a_single_completed_meeting_not_forced_by_two_readings",
+      "lean_definition": "StarRail.DreamGrail3Checks.a_single_completed_meeting_not_forced_by_two_readings",
+      "source_refs": [
+        "q5738L334Ref0",
+        "q5738L339Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能误读成只少一项会议",
+      "assumptions": [
+        "同账本假设下排除1，缺桥不填完成数 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "differing_queue_readings_need_different_states",
+      "lean_definition": "StarRail.DreamGrail3Checks.differing_queue_readings_need_different_states",
+      "source_refs": [
+        "q5738L334Ref0",
+        "q5738L339Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "顺序读数必须保留不同状态",
+      "assumptions": [
+        "共享幻境名称不等两时刻完全相同 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dream_minor_label_not_actual_age",
+      "lean_definition": "StarRail.DreamGrail3Checks.dream_minor_label_not_actual_age",
+      "source_refs": [
+        "q5738L462Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幻境科员未成年标签不定现实年龄",
+      "assumptions": [
+        "发言与梦层均保留 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mysterious_staff_question_not_identity_confirmation",
+      "lean_definition": "StarRail.DreamGrail3Checks.mysterious_staff_question_not_identity_confirmation",
+      "source_refs": [
+        "q5738L566Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "问Archer真假不确认谜之科员身份",
+      "assumptions": [
+        "未强认同人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "defeat_and_destroy_command_alone_not_completed_destruction",
+      "lean_definition": "StarRail.DreamGrail3Checks.defeat_and_destroy_command_alone_not_completed_destruction",
+      "source_refs": [
+        "q5738L675Ref0",
+        "q5738L679Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "毁杯命令和击败历史从者尚不足完成结果",
+      "assumptions": [
+        "明确反例，另61提供实际完成证据 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "memory_report_does_not_make_induced_grief_real_history",
+      "lean_definition": "StarRail.DreamGrail3Checks.memory_report_does_not_make_induced_grief_real_history",
+      "source_refs": [
+        "q5738L206Ref0",
+        "q5697L504Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "异常报表记忆理论不把幻觉变经历",
+      "assumptions": [
+        "不存在事物与没亲历事件不同，报表本身非世界真理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "self_as_catalyst_not_identity_with_historical_servant",
+      "lean_definition": "StarRail.DreamGrail3Checks.self_as_catalyst_not_identity_with_historical_servant",
+      "source_refs": [
+        "q5738L639Ref0",
+        "q5738L640Ref0",
+        "q5738L657Ref0",
+        "q5738L662Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自己作触媒不使本体等于历史投影",
+      "assumptions": [
+        "String实体模型区分两者；未规定全部英灵身份规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_masters_command_sets_can_coexist",
+      "lean_definition": "StarRail.DreamGrail3Checks.two_masters_command_sets_can_coexist",
+      "source_refs": [
+        "q5738L539Ref0",
+        "q5738L542Ref0",
+        "q5738L546Ref0",
+        "q5738L667Ref0",
+        "q5738L669Ref0",
+        "q5738L674Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知更鸟和主角各自令咒不用同一池",
+      "assumptions": [
+        "两个明确主体实例，未自动将主角与知更鸟标成同一个御主 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "redacted_report_does_not_identify_an_actual_purchase",
+      "lean_definition": "StarRail.DreamGrail3Checks.redacted_report_does_not_identify_an_actual_purchase",
+      "source_refs": [
+        "q5738L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "删节报表保留未知购入物，转述本身不证实实际购入",
+      "assumptions": [
+        "不猜未显示物名，不把异常报表传闻直接真值化 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unspecified_work_duration_does_not_force_ninety_days",
+      "lean_definition": "StarRail.DreamGrail3Checks.unspecified_work_duration_does_not_force_ninety_days",
+      "source_refs": [
+        "q5738L436Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未显示工作时长不强填九十天",
+      "assumptions": [
+        "30作为显式候选模型见证，不声称原文明说30或现实工作了30天 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "winning_local_battle_does_not_establish_entire_ritual_winner",
+      "lean_definition": "StarRail.DreamGrail3Checks.winning_local_battle_does_not_establish_entire_ritual_winner",
+      "source_refs": [
+        "q5738L594Ref0",
+        "q5738L679Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "局部合作胜利与唯一胜者规则不推出整场战争赢家",
+      "assumptions": [
+        "采纳Archer所称规则仍未指定同盟就是唯一胜者，不把击败历史从者当整个仪式结束 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
