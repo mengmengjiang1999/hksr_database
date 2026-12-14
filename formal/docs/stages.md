@@ -213,7 +213,8 @@
 | 明霄竞武试锋芒•下·缕析条分，故事重问 | 1 篇，199 条组合记录，17 条剧情定理 | `62cd46c` | [#207](https://github.com/mengmengjiang1999/hksr_database/pull/207)，基于 #206 | [132 项测试、89201 条声明审计通过](wardance-second-review-acceptance.md) |
 | 明霄竞武试锋芒•下·刀俎横陈，掌中孤魂 | 1 篇，258 条组合记录，21 条剧情定理 | `4410626` | [#208](https://github.com/mengmengjiang1999/hksr_database/pull/208)，基于 #207 | [132 项测试、89507 条声明审计通过](wardance-second-hostage-acceptance.md) |
 | 明霄竞武试锋芒•下·围三阙一，赤血传檄 | 1 篇，201 条组合记录，18 条剧情定理 | `c3b87bd` | [#209](https://github.com/mengmengjiang1999/hksr_database/pull/209)，基于 #208 | [132 项测试、89755 条声明审计通过](wardance-second-siege-acceptance.md) |
-| 明霄竞武试锋芒•下·竞武云巅，孺子问剑 | 1 篇，281 条组合记录，15 条剧情定理 | `lean/06-05-05-youth` | 基于 #209 单独交付 | [132 项测试、90073 条声明审计通过](wardance-second-youth-acceptance.md) |
+| 明霄竞武试锋芒•下·竞武云巅，孺子问剑 | 1 篇，281 条组合记录，15 条剧情定理 | `f94e805` | [#210](https://github.com/mengmengjiang1999/hksr_database/pull/210)，基于 #209 | [132 项测试、90073 条声明审计通过](wardance-second-youth-acceptance.md) |
+| 明霄竞武试锋芒•下·敛魂血轮，率兽食人 | 1 篇，75 条组合记录，13 条剧情定理 | `lean/06-05-06-hunt` | 基于 #210 单独交付 | [132 项测试、90178 条声明审计通过](wardance-second-hunt-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

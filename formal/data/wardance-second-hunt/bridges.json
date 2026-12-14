@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "suspicious_activity_triggers_fast_suppression_order",
+      "lean_definition": "StarRail.WardanceB6Checks.suspicious_activity_triggers_fast_suppression_order",
+      "source_refs": [
+        "q4244L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "发现异动才触发镇压条件",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "signal_was_nearby_and_lost_one_ke_ago",
+      "lean_definition": "StarRail.WardanceB6Checks.signal_was_nearby_and_lost_one_ke_ago",
+      "source_refs": [
+        "q4244L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一刻前失联非始终失联",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rescue_failure_is_reported_without_claiming_jiaoqiu_dead",
+      "lean_definition": "StarRail.WardanceB6Checks.rescue_failure_is_reported_without_claiming_jiaoqiu_dead",
+      "source_refs": [
+        "q4244L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未救回不等于已经死亡",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "moze_reports_one_witnessed_foxian_transformation",
+      "lean_definition": "StarRail.WardanceB6Checks.moze_reports_one_witnessed_foxian_transformation",
+      "source_refs": [
+        "q4244L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见证一狐转化与前叙述可桥接",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blood_potency_claim_and_distribution_report_are_separate",
+      "lean_definition": "StarRail.WardanceB6Checks.blood_potency_claim_and_distribution_report_are_separate",
+      "source_refs": [
+        "q4244L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能力宣称和实际分血报告不同",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "escape_requires_a_ship_inside_feixiaos_belief",
+      "lean_definition": "StarRail.WardanceB6Checks.escape_requires_a_ship_inside_feixiaos_belief",
+      "source_refs": [
+        "q4244L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "船是逃离必要条件非有船就能逃",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "deciding_and_facing_regret_are_sequential_norms",
+      "lean_definition": "StarRail.WardanceB6Checks.deciding_and_facing_regret_are_sequential_norms",
+      "source_refs": [
+        "q4244L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "决定前后义务时间分开",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feixiaos_plan_keeps_ground_defense_as_well_as_evacuating_crowds",
+      "lean_definition": "StarRail.WardanceB6Checks.feixiaos_plan_keeps_ground_defense_as_well_as_evacuating_crowds",
+      "source_refs": [
+        "q4244L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "猜舰为目标仍部署地面安全",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "best_effort_hold_request_is_conditional_on_ship_attack",
+      "lean_definition": "StarRail.WardanceB6Checks.best_effort_hold_request_is_conditional_on_ship_attack",
+      "source_refs": [
+        "q4244L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尽力困至援军是条件请求",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yanqings_stronger_promise_is_conditional_on_boarding",
+      "lean_definition": "StarRail.WardanceB6Checks.yanqings_stronger_promise_is_conditional_on_boarding",
+      "source_refs": [
+        "q4244L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "彦卿绝不让逃是更强条件承诺",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "actual_blockade_follows_dispatch_after_public_threat",
+      "lean_definition": "StarRail.WardanceB6Checks.actual_blockade_follows_dispatch_after_public_threat",
+      "source_refs": [
+        "q4244L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后来的物理封锁不否先前秘而不封",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wolf_shape_report_does_not_assign_every_creatures_original_species",
+      "lean_definition": "StarRail.WardanceB6Checks.wolf_shape_report_does_not_assign_every_creatures_original_species",
+      "source_refs": [
+        "q4244L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "狼形不分原步离或变狐",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_possible_mistakes_need_not_occur_in_same_world",
+      "lean_definition": "StarRail.WardanceB6Checks.two_possible_mistakes_need_not_occur_in_same_world",
+      "source_refs": [
+        "q4244L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种可能失败可属不同世界不合取成一次必败",
+      "assumptions": [
+        "目击、能力判断、决策和行动分层；疑问和反事实未被直接采信。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
