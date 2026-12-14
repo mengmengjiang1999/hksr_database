@@ -218,7 +218,8 @@
 | 明霄竞武试锋芒•下·天击长驱，镇绥无虞 | 1 篇，17 条组合记录，12 条剧情定理 | `cc25db1` | [#212](https://github.com/mengmengjiang1999/hksr_database/pull/212)，基于 #211 | [132 项测试、90220 条声明审计通过](wardance-second-assault-acceptance.md) |
 | 明霄竞武试锋芒•下·解裂残躯，独狼负隅 | 1 篇，68 条组合记录，14 条剧情定理 | `b5039b2` | [#213](https://github.com/mengmengjiang1999/hksr_database/pull/213)，基于 #212 | [132 项测试、90319 条声明审计通过](wardance-second-wolf-acceptance.md) |
 | 明霄竞武试锋芒•下·挽澜扶危，舍我其谁 | 1 篇，118 条组合记录，14 条剧情定理 | `9f25ecc` | [#214](https://github.com/mengmengjiang1999/hksr_database/pull/214)，基于 #213 | [132 项测试、90469 条声明审计通过](wardance-second-rescue-acceptance.md) |
-| 明霄竞武试锋芒•下·岂曰无持，同气连枝 | 1 篇，101 条组合记录，15 条剧情定理 | `lean/06-05-10-allies` | 基于 #214 单独交付 | [132 项测试、90608 条声明审计通过](wardance-second-allies-acceptance.md) |
+| 明霄竞武试锋芒•下·岂曰无持，同气连枝 | 1 篇，101 条组合记录，15 条剧情定理 | `1ba5a8b` | [#215](https://github.com/mengmengjiang1999/hksr_database/pull/215)，基于 #214 | [132 项测试、90608 条声明审计通过](wardance-second-allies-acceptance.md) |
+| 明霄竞武试锋芒•下·霜刃飞光，天狐迷狂 | 1 篇，73 条组合记录，16 条剧情定理 | `lean/06-05-11-fury` | 基于 #215 单独交付 | [132 项测试、90717 条声明审计通过](wardance-second-fury-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
