@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "seven_day_contract_not_an_eighth_day",
+      "lean_definition": "StarRail.GrailNight1Checks.seven_day_contract_not_an_eighth_day",
+      "source_refs": [
+        "bw107885L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前愿力维系七天的明确边界",
+      "assumptions": [
+        "只当前契约/储备，不推今后不能补充"
+      ]
+    },
+    {
+      "id": "catalyst_response_requires_one_of_two_links",
+      "lean_definition": "StarRail.GrailNight1Checks.catalyst_response_requires_one_of_two_links",
+      "source_refs": [
+        "bw107885L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无触媒应召后两种关联的析取",
+      "assumptions": [
+        "采纳凛解释，排除性质相近才推出与杯深关联；不强合两项"
+      ]
+    },
+    {
+      "id": "usual_competitors_are_twice_the_pairs",
+      "lean_definition": "StarRail.GrailNight1Checks.usual_competitors_are_twice_the_pairs",
+      "source_refs": [
+        "bw107885L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通常七组与十四人的计数一致",
+      "assumptions": [
+        "通常仪式传述，不将其直接当新战已确认实际人数"
+      ]
+    },
+    {
+      "id": "full_treasury_only_opens_a_possible_power_state",
+      "lean_definition": "StarRail.GrailNight1Checks.full_treasury_only_opens_a_possible_power_state",
+      "source_refs": [
+        "bw107885L311Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "填满财宝后继续旅行魔力只是可能状态",
+      "assumptions": [
+        "采用Lancer猜测且实际填满，不能丢前件或提升可能为当前"
+      ]
+    },
+    {
+      "id": "filling_does_not_assert_power_already_actual",
+      "lean_definition": "StarRail.GrailNight1Checks.filling_does_not_assert_power_already_actual",
+      "source_refs": [
+        "bw107885L311Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "填满为真仍可当前无魔力",
+      "assumptions": [
+        "非空可达替代状态有魔力，共同模型检验模态差异"
+      ]
+    },
+    {
+      "id": "old_memory_loss_and_new_wish_conversion_are_compatible",
+      "lean_definition": "StarRail.GrailNight1Checks.old_memory_loss_and_new_wish_conversion_are_compatible",
+      "source_refs": [
+        "bw107885L44Ref0",
+        "bw107885L310Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忆质响应失效与愿力转化仍运转相容",
+      "assumptions": [
+        "两机制谓词不同，未无依据视为永久所有能源功能失效"
+      ]
+    },
+    {
+      "id": "conversion_cannot_be_identified_with_soul_recycling",
+      "lean_definition": "StarRail.GrailNight1Checks.conversion_cannot_be_identified_with_soul_recycling",
+      "source_refs": [
+        "bw107885L310Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "转愿力为魔力不等回收从者灵魂",
+      "assumptions": [
+        "只有强加该功能桥才冲突，Lancer明确区分两者"
+      ]
+    },
+    {
+      "id": "solving_energy_problem_requires_each_public_treasure",
+      "lean_definition": "StarRail.GrailNight1Checks.solving_energy_problem_requires_each_public_treasure",
+      "source_refs": [
+        "bw107885L341Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凛所称全回收必要目标",
+      "assumptions": [
+        "显式采纳规范内容并假定能源已解决；不是只回收一件就足够"
+      ]
+    },
+    {
+      "id": "per_gem_reading_yields_hundred_only_with_additive_bridge",
+      "lean_definition": "StarRail.GrailNight1Checks.per_gem_reading_yields_hundred_only_with_additive_bridge",
+      "source_refs": [
+        "bw107885L487Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每枚十年读法的百年合计",
+      "assumptions": [
+        "选择reading1、具体非空宝石见证、十枚同容量且可相加；没有声称原文唯一读法"
+      ]
+    },
+    {
+      "id": "aggregate_reading_excludes_hundred",
+      "lean_definition": "StarRail.GrailNight1Checks.aggregate_reading_excludes_hundred",
+      "source_refs": [
+        "bw107885L487Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "整组十年读法不等百年",
+      "assumptions": [
+        "明确选择reading2，不同时默认采用互斥候选"
+      ]
+    },
+    {
+      "id": "capacity_readings_conflict_only_if_same_total_is_forced",
+      "lean_definition": "StarRail.GrailNight1Checks.capacity_readings_conflict_only_if_same_total_is_forced",
+      "source_refs": [
+        "bw107885L487Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两候选在同总量桥下不同",
+      "assumptions": [
+        "这是解读竞争而非人物自相矛盾，必须额外同单位可加总桥"
+      ]
+    },
+    {
+      "id": "never_and_secret_use_conflict_only_when_both_displayed_and_adopted",
+      "lean_definition": "StarRail.GrailNight1Checks.never_and_secret_use_conflict_only_when_both_displayed_and_adopted",
+      "source_refs": [
+        "bw107885L488Ref0",
+        "bw107885L491Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从未使用和承认偷偷用的可审候选矛盾",
+      "assumptions": [
+        "两个独立展示guard都需满足，采用同一人物同一必杀技同此前使用谓词；不直接判真正设定错误"
+      ]
+    },
+    {
+      "id": "three_denial_branches_share_content_not_evidence",
+      "lean_definition": "StarRail.GrailNight1Checks.three_denial_branches_share_content_not_evidence",
+      "source_refs": [
+        "bw107885L488Ref0",
+        "bw107885L489Ref0",
+        "bw107885L490Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三种回答下同一否认内容",
+      "assumptions": [
+        "内容相同不意味着三个独立证言，也不省略各自路径"
+      ]
+    },
+    {
+      "id": "missing_followup_does_not_adopt_secret_use",
+      "lean_definition": "StarRail.GrailNight1Checks.missing_followup_does_not_adopt_secret_use",
+      "source_refs": [
+        "bw107885L491Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未选追问分支时不能取得偷偷用内容",
+      "assumptions": [
+        "Adopt是条件性，guard缺失使其空真而非已发生证明"
+      ]
+    },
+    {
+      "id": "phantom_servant_and_other_fuel_are_compatible",
+      "lean_definition": "StarRail.GrailNight1Checks.phantom_servant_and_other_fuel_are_compatible",
+      "source_refs": [
+        "bw107885L310Ref0",
+        "bw107885L321Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "Lancer自身不能供魔仍可由圣杯转换愿力",
+      "assumptions": [
+        "展示内容有条件采用；String实体区分杯、从者、魔力和愿力"
+      ]
+    },
+    {
+      "id": "sufficient_consent_is_not_a_necessity_rule",
+      "lean_definition": "StarRail.GrailNight1Checks.sufficient_consent_is_not_a_necessity_rule",
+      "source_refs": [
+        "bw107885L480Ref0",
+        "bw107885L491Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同意则可用未规定唯同意才能用",
+      "assumptions": [
+        "共同模型显示前件假不排除能力，不能把偷偷用直接与480造矛盾"
+      ]
+    }
+  ]
+}

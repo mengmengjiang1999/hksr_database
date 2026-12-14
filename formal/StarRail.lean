@@ -1013,3 +1013,7 @@ import StarRail.DreamGrail45696
 import StarRail.DreamGrail45696Extra
 import StarRail.DreamGrail4Graph
 import StarRail.DreamGrail4Checks
+import StarRail.GrailNight1107885
+import StarRail.GrailNight1107885Extra
+import StarRail.GrailNight1Graph
+import StarRail.GrailNight1Checks
