@@ -186,3 +186,9 @@ import StarRail.PenaconyRobbery2880
 import StarRail.PenaconyRobbery2880Extra
 import StarRail.PenaconyRobberyGraph
 import StarRail.PenaconyRobberyChecks
+import StarRail.PenaconyEnemy2879
+import StarRail.PenaconyEnemy2879Extra
+import StarRail.PenaconyEnemy2878
+import StarRail.PenaconyEnemy2878Extra
+import StarRail.PenaconyEnemyGraph
+import StarRail.PenaconyEnemyChecks
