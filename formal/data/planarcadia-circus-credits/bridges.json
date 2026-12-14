@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "the_farewell_repeats_under_a_different_guard",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_farewell_repeats_under_a_different_guard",
+      "source_refs": [
+        "bw108848L195Ref0",
+        "bw108848L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离别理由在不同展示条件下保持一致。",
+      "assumptions": [
+        "比较条件和内容，未共用展示范围。"
+      ]
+    },
+    {
+      "id": "pearl_promises_to_seek_cancellation_if_cooperation_is_arranged",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.pearl_promises_to_seek_cancellation_if_cooperation_is_arranged",
+      "source_refs": [
+        "bw108848L224Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "促成合作触发撤销悬赏的承诺。",
+      "assumptions": [
+        "采纳承诺并给出合作条件，不推已撤销。"
+      ]
+    },
+    {
+      "id": "the_request_in_return_depends_on_respect",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_request_in_return_depends_on_respect",
+      "source_refs": [
+        "bw108848L227Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尊重游侠时提出相信年轻人的要求。",
+      "assumptions": [
+        "采纳对应请求并给出前件。"
+      ]
+    },
+    {
+      "id": "post_gift_mobility_does_not_apply_to_the_earlier_crisis",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.post_gift_mobility_does_not_apply_to_the_earlier_crisis",
+      "source_refs": [
+        "bw108848L270Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "得到礼物后的幻造种获生命且可以往来群星。",
+      "assumptions": [
+        "采用相应分支下绯英的说法，取新状态中的成员，不倒推至之前。"
+      ]
+    },
+    {
+      "id": "the_invitation_remains_conditional",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_invitation_remains_conditional",
+      "source_refs": [
+        "bw108848L344Ref0",
+        "bw108848L346Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分开的邀约两句都保留前件。",
+      "assumptions": [
+        "比较分支内和后续内容，不抹去展示条件。"
+      ]
+    },
+    {
+      "id": "interest_in_the_next_act_triggers_the_prediction",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.interest_in_the_next_act_triggers_the_prediction",
+      "source_refs": [
+        "bw108848L346Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若想知剧本，按银狼说法开拓者会来。",
+      "assumptions": [
+        "采纳预测并给出意愿。"
+      ]
+    },
+    {
+      "id": "the_first_reading_needs_a_link_from_depletion_to_death",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_first_reading_needs_a_link_from_depletion_to_death",
+      "source_refs": [
+        "bw108848L359Ref0",
+        "bw108848L381Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若耗尽必不再活且还能听到愿望，指星核的读法会冲突。",
+      "assumptions": [
+        "选择它的读法并采纳耗尽说法，另给听到与耗尽蕴含死亡的解释。"
+      ]
+    },
+    {
+      "id": "the_second_reading_concerns_the_player",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_second_reading_concerns_the_player",
+      "source_refs": [
+        "bw108848L381Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "指你的读法只推出开拓者仍活。",
+      "assumptions": [
+        "采用第二候选并满足听到的条件。"
+      ]
+    },
+    {
+      "id": "the_two_ruby_readings_are_not_equivalent",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_two_ruby_readings_are_not_equivalent",
+      "source_refs": [
+        "bw108848L359Ref0",
+        "bw108848L381Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种指代不等价。",
+      "assumptions": [
+        "给出耗尽、听到、开拓者仍活而星核不再活的模型，不将两个对象等同。"
+      ]
+    },
+    {
+      "id": "the_two_letters_have_the_same_default_prediction",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_two_letters_have_the_same_default_prediction",
+      "source_refs": [
+        "bw108848L432Ref0",
+        "bw108848L461Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处信件有相同的逾期预告。",
+      "assumptions": [
+        "只比较预告内容，未推逾期。"
+      ]
+    },
+    {
+      "id": "both_requests_depend_on_meeting_the_friend",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.both_requests_depend_on_meeting_the_friend",
+      "source_refs": [
+        "bw108848L513Ref0",
+        "bw108848L514Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遇见旧友同时触发两项请求。",
+      "assumptions": [
+        "采纳两句并给出共同条件。"
+      ]
+    },
+    {
+      "id": "step_pairs_are_complementary_in_one_state",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.step_pairs_are_complementary_in_one_state",
+      "source_refs": [
+        "bw108848LO116Ref0",
+        "bw108848LO117Ref0",
+        "bw108848LO122Ref0",
+        "bw108848LO123Ref0",
+        "bw108848LO131Ref0",
+        "bw108848LO132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个步骤各自的完成和未完成标签互补。",
+      "assumptions": [
+        "比较同状态下的标签内容，不断言页面展示具有游戏控制流语义。"
+      ]
+    },
+    {
+      "id": "a_representative_can_invite_in_anothers_name",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.a_representative_can_invite_in_anothers_name",
+      "source_refs": [
+        "bw108848LO134Ref0",
+        "bw108848L619Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者代表阿基维利发出邀请可以与两者不同指相容。",
+      "assumptions": [
+        "给出展示成立、内容可采纳且两个常元分离的模型。"
+      ]
+    },
+    {
+      "id": "the_invitation_covers_eligible_forces",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_invitation_covers_eligible_forces",
+      "source_refs": [
+        "bw108848L620Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "邀请涵盖矢志对抗毁灭的力量。",
+      "assumptions": [
+        "采用该分支邀请内容并满足资格，未推结盟已成。"
+      ]
+    },
+    {
+      "id": "the_unsigned_letter_is_the_same_request_under_two_displays",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_unsigned_letter_is_the_same_request_under_two_displays",
+      "source_refs": [
+        "bw108848L625Ref0",
+        "bw108848L628Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未署名信重复要求准备好再找访客。",
+      "assumptions": [
+        "展示条件不同，未据此确认作者或访客。"
+      ]
+    },
+    {
+      "id": "the_curtain_call_retains_its_condition",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_curtain_call_retains_its_condition",
+      "source_refs": [
+        "bw108848L656Ref0",
+        "bw108848L657Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谢幕对观众的建议是完整的条件句。",
+      "assumptions": [
+        "按完整上下句比较。"
+      ]
+    },
+    {
+      "id": "looking_outside_is_requested_under_the_negative_condition",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.looking_outside_is_requested_under_the_negative_condition",
+      "source_refs": [
+        "bw108848L656Ref0",
+        "bw108848L657Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未得到欢愉时提出观察窗外的建议。",
+      "assumptions": [
+        "采纳请求并给出否定前件。"
+      ]
+    },
+    {
+      "id": "the_reporter_finishes_the_same_question",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_reporter_finishes_the_same_question",
+      "source_refs": [
+        "bw108848L722Ref0",
+        "bw108848L723Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记者跨句追问同一内容。",
+      "assumptions": [
+        "把六个系统时前锚定于追问，未与另一处时间锚自动等同。"
+      ]
+    },
+    {
+      "id": "the_report_and_question_do_not_establish_responsibility",
+      "lean_definition": "StarRail.PlanarcadiaCircus5Checks.the_report_and_question_do_not_establish_responsibility",
+      "source_refs": [
+        "bw108848LT1Ref0",
+        "bw108848L722Ref0",
+        "bw108848L723Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "存在消息和追问不推出开拓者导致光逝死亡。",
+      "assumptions": [
+        "构造消息与发言成立、追问内命题为假的模型。"
+      ]
+    }
+  ]
+}
