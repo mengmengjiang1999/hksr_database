@@ -104,3 +104,15 @@ import StarRail.LuofuWind1919
 import StarRail.LuofuWind1919Extra
 import StarRail.LuofuWindGraph
 import StarRail.LuofuWindChecks
+import StarRail.LuofuTower1908
+import StarRail.LuofuTower1908Extra
+import StarRail.LuofuTower1907
+import StarRail.LuofuTower1907Extra
+import StarRail.LuofuTower1906
+import StarRail.LuofuTower1906Extra
+import StarRail.LuofuTower1904
+import StarRail.LuofuTower1904Extra
+import StarRail.LuofuTower1905
+import StarRail.LuofuTower1905Extra
+import StarRail.LuofuTowerGraph
+import StarRail.LuofuTowerChecks

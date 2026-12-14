@@ -12,7 +12,8 @@
 | 于枯索的冬夜里 | 251 至 1929 共 12 篇，2786 条组合记录，10 条剧情定理 | `b089b9c` | [#6](https://github.com/mengmengjiang1999/hksr_database/pull/6)，基于 #5 | [89 测试、5116 声明审计通过](jarilo-winter-acceptance.md) |
 | 冬夜问话角色校正 | 两篇共四处发言人，附回归测试 | `679bebb` | [#7](https://github.com/mengmengjiang1999/hksr_database/pull/7)，基于 #6 | 90 项测试、5116 条声明审计通过 |
 | 于曈昽的骄阳下 | 11 篇，1859 条组合记录，13 条剧情定理 | `06cae2c` | [#8](https://github.com/mengmengjiang1999/hksr_database/pull/8)，基于 #7 | [90 项测试、7043 条声明审计通过](jarilo-sun-acceptance.md) |
-| 乘槎驭风仙窟游 | 11 篇，2176 条组合记录，12 条剧情定理 | `lean/02-01-windswept-wanderlust` | 基于 #8 单独交付 | [90 项测试、9300 条声明审计通过](luofu-windswept-acceptance.md) |
+| 乘槎驭风仙窟游 | 11 篇，2176 条组合记录，12 条剧情定理 | `76449c3` | [#9](https://github.com/mengmengjiang1999/hksr_database/pull/9)，基于 #8 | [90 项测试、9300 条声明审计通过](luofu-windswept-acceptance.md) |
+| 云树百丈蔽重楼 | 5 篇，840 条组合记录，12 条剧情定理 | `lean/02-02-topclouded-towerthrust` | 基于 #9 单独交付 | [90 项测试、10192 条声明审计通过](luofu-tower-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "luofu-tower",
+  "scope": "云树百丈蔽重楼",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:1908",
+      "raw_sha256": "ad76449d8820efa23263422e89ee9b10d91a54f9de8aa893538745f1d4d1580b",
+      "readings": "luofu-tower/1908.txt",
+      "namespace": "StarRail.LuofuTower1908",
+      "extra_namespace": "StarRail.LuofuTower1908Extra",
+      "inline_choices": [
+        [
+          70,
+          78
+        ],
+        [
+          79,
+          82
+        ],
+        [
+          100,
+          101
+        ],
+        [
+          155,
+          157
+        ],
+        [
+          158,
+          160
+        ],
+        [
+          161,
+          165
+        ],
+        [
+          182,
+          184
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          240,
+          242
+        ],
+        [
+          243,
+          244
+        ],
+        [
+          245,
+          247
+        ],
+        [
+          248,
+          250
+        ],
+        [
+          251,
+          252
+        ],
+        [
+          253,
+          254
+        ],
+        [
+          262,
+          264
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          281,
+          283
+        ],
+        [
+          284,
+          287
+        ]
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:1907",
+      "raw_sha256": "07953cb6260b84defbf696132d587001b94a6ab95cf0a77931e4a3b8f4d54051",
+      "readings": "luofu-tower/1907.txt",
+      "namespace": "StarRail.LuofuTower1907",
+      "extra_namespace": "StarRail.LuofuTower1907Extra",
+      "inline_choices": [
+        [
+          43,
+          45
+        ],
+        [
+          46,
+          47
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          52,
+          53
+        ]
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:1906",
+      "raw_sha256": "1515af3b7a579bcacb863e67fcc0c62fadaed0ee2113d6eb00269e470cfd2f4c",
+      "readings": "luofu-tower/1906.txt",
+      "namespace": "StarRail.LuofuTower1906",
+      "extra_namespace": "StarRail.LuofuTower1906Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:1904",
+      "raw_sha256": "7ef040e21b4ef56becdd2f1b92cea37bf5e8bd208b1c21b13eaac0c162cd49d4",
+      "readings": "luofu-tower/1904.txt",
+      "namespace": "StarRail.LuofuTower1904",
+      "extra_namespace": "StarRail.LuofuTower1904Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:1905",
+      "raw_sha256": "73b7262f2f31a0075e2f5d8b13da553bbebbad0dc1f4e87bf24d3294fd647439",
+      "readings": "luofu-tower/1905.txt",
+      "namespace": "StarRail.LuofuTower1905",
+      "extra_namespace": "StarRail.LuofuTower1905Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json"
+  ],
+  "graph_data": "luofu-tower/graphs.json",
+  "graph_namespace": "StarRail.LuofuTowerGraph",
+  "bridge_data": "luofu-tower/bridges.json"
+}
