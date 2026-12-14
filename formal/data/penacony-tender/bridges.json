@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "criterion_only_applies_to_observers",
+      "lean_definition": "StarRail.PenaconyTenderChecks.criterion_only_applies_to_observers",
+      "source_refs": [
+        "q2684L23Ref0",
+        "q2684L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳钟表小子的猜测，能看见他者须满足列举的四个条件。",
+      "assumptions": [
+        "开拓者属于人，确实能看见对方。未将猜测变为定律。"
+      ]
+    },
+    {
+      "id": "missing_the_clock_does_not_imply_missing_a_trait",
+      "lean_definition": "StarRail.PenaconyTenderChecks.missing_the_clock_does_not_imply_missing_a_trait",
+      "source_refs": [
+        "q2684L22Ref0",
+        "q2684L23Ref0",
+        "q2684L26Ref0",
+        "q2684LO13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤没看见钟表小子，不能推断她欠缺童心等特质。",
+      "assumptions": [
+        "构造反例，双方均具备所有条件，只有开拓者能看见。没有采纳选项转述的额外判断。"
+      ]
+    },
+    {
+      "id": "knowledge_option_matches_admission",
+      "lean_definition": "StarRail.PenaconyTenderChecks.knowledge_option_matches_admission",
+      "source_refs": [
+        "q2684L403Ref0",
+        "q2684LO101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳玩家已经知道的选项，知识内容与流萤自认偷渡犯的一句相符。",
+      "assumptions": [
+        "知识具备事实性且选了该答复。"
+      ]
+    },
+    {
+      "id": "irregular_entry_and_status_require_a_bridge",
+      "lean_definition": "StarRail.PenaconyTenderChecks.irregular_entry_and_status_require_a_bridge",
+      "source_refs": [
+        "q2679L146Ref0",
+        "q2684L403Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若偷渡犯身份排斥先前所说的当前合法身份，两次证言才会在该假设下冲突。",
+      "assumptions": [
+        "将两句内容当真，另加跨时的互斥条件。"
+      ]
+    },
+    {
+      "id": "reported_symptoms_at_the_early_stage",
+      "lean_definition": "StarRail.PenaconyTenderChecks.reported_symptoms_at_the_early_stage",
+      "source_refs": [
+        "q2684L411Ref0",
+        "q2684L412Ref0",
+        "q2684L413Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "早期仍能活动与行动稍慢是流萤叙述中同一阶段的特征。",
+      "assumptions": [
+        "只检查故事内设定，任给该阶段属于患者范围的对象，不靠规则反推个体诊断。"
+      ]
+    },
+    {
+      "id": "collapsing_dream_and_reality_would_conflict",
+      "lean_definition": "StarRail.PenaconyTenderChecks.collapsing_dream_and_reality_would_conflict",
+      "source_refs": [
+        "q2684L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采用医疗舱对照解释，梦中和现实不能合并为同一状态。",
+      "assumptions": [
+        "把现实需要医疗舱作为语境解释，梦中不用与现实需要使用相同谓词。"
+      ]
+    },
+    {
+      "id": "separate_readings_of_status_and_care",
+      "lean_definition": "StarRail.PenaconyTenderChecks.separate_readings_of_status_and_care",
+      "source_refs": [
+        "q2679L146Ref0",
+        "q2684L403Ref0",
+        "q2684L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在入境方式和当前身份独立、梦与现实分开的局部模型下，三段内容相容。",
+      "assumptions": [
+        "该模型不补入任何取得身份的情节，也不把设定当作现实中的规则。"
+      ]
+    },
+    {
+      "id": "photo_uses_existing_avatar",
+      "lean_definition": "StarRail.PenaconyTenderChecks.photo_uses_existing_avatar",
+      "source_refs": [
+        "q2200Ref53",
+        "q2684LO118Ref0",
+        "q2684LO119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "照片两种版本由空间站已确定的玩家形象控制，不可能同时选中。",
+      "assumptions": [
+        "同一次游玩中比较不同场景，固定形象设置。"
+      ]
+    },
+    {
+      "id": "both_photos_and_refusal_rejoin_at_message",
+      "lean_definition": "StarRail.PenaconyTenderChecks.both_photos_and_refusal_rejoin_at_message",
+      "source_refs": [
+        "q2684LO117Ref0",
+        "q2684LO118Ref0",
+        "q2684LO119Ref0",
+        "q2684L450Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝合影和两个合影版本在同一个列车短信节点合流。",
+      "assumptions": [
+        "只比较来源图后继和各条来源位置，不主张三条分支在一次游玩同时发生。"
+      ]
+    }
+  ]
+}
