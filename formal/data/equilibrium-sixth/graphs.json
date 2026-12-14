@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "equilibrium-sixth",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:2101",
+      "title": "「均衡」的试炼·陆",
+      "raw_sha256": "de9dc435a589d47bcff0b071b6ea20cf06eaec584f598d23769e5afa2333ab95",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "ac740be086036be28ebac6bfd8fa2b5fe5590b2ce94a5228347ad8376fbacda5",
+      "roots": [
+        "unjwkdfkrrT1703236364335"
+      ],
+      "nodes": [
+        {
+          "id": "unjwkdfkrrT1703236364335",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "unjwkdfkrrT1703236364335"
+        ],
+        "terminals": [
+          "unjwkdfkrrT1703236364335"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "unjwkdfkrrT1703236364335": [
+            "unjwkdfkrrT1703236364335"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
