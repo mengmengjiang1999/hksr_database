@@ -320,3 +320,7 @@ import StarRail.AmphoreusRivals5007
 import StarRail.AmphoreusRivals5007Extra
 import StarRail.AmphoreusRivalsGraph
 import StarRail.AmphoreusRivalsChecks
+import StarRail.AmphoreusThrone5055
+import StarRail.AmphoreusThrone5055Extra
+import StarRail.AmphoreusThroneGraph
+import StarRail.AmphoreusThroneChecks

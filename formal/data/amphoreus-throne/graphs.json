@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-throne",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5055",
+      "title": "王座啊，终了那数载索寞",
+      "raw_sha256": "d1819d99a4ec8b1dcd2129e8df028649ab16d13a90075f917f5f6c3c32030fae",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "5f503483e9ece6822c84e4164fc0e66f68e0bb30bd467066c51074bb8a25789d",
+      "roots": [
+        "kl1bdq0woaT1741345272110"
+      ],
+      "nodes": [
+        {
+          "id": "kl1bdq0woaT1741345272110",
+          "successors": [
+            "b372p76j1foT1741345319723",
+            "6zkrfhbby7bT1741345326766",
+            "lve1buejvaT1741345327698"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "b372p76j1foT1741345319723",
+          "successors": [
+            "y7p8hcxkqiT1741345360250"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "6zkrfhbby7bT1741345326766",
+          "successors": [
+            "y7p8hcxkqiT1741345360250"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "lve1buejvaT1741345327698",
+          "successors": [
+            "y7p8hcxkqiT1741345360250"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "y7p8hcxkqiT1741345360250",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 5,
+        "edge_count": 6,
+        "roots": [
+          "kl1bdq0woaT1741345272110"
+        ],
+        "terminals": [
+          "y7p8hcxkqiT1741345360250"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "kl1bdq0woaT1741345272110": [
+            "kl1bdq0woaT1741345272110"
+          ],
+          "b372p76j1foT1741345319723": [
+            "kl1bdq0woaT1741345272110",
+            "b372p76j1foT1741345319723"
+          ],
+          "6zkrfhbby7bT1741345326766": [
+            "kl1bdq0woaT1741345272110",
+            "6zkrfhbby7bT1741345326766"
+          ],
+          "lve1buejvaT1741345327698": [
+            "kl1bdq0woaT1741345272110",
+            "lve1buejvaT1741345327698"
+          ],
+          "y7p8hcxkqiT1741345360250": [
+            "kl1bdq0woaT1741345272110",
+            "b372p76j1foT1741345319723",
+            "y7p8hcxkqiT1741345360250"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 5,
+    "edges": 6
+  }
+}

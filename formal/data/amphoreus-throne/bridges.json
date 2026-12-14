@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "rescue_scope",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.rescue_scope",
+      "source_refs": [
+        "q5055LT1Ref9",
+        "q5055L42Ref0",
+        "q5055L43Ref0",
+        "q5055L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "夺回缇安与未能救下并存，不能将夺回推成救活",
+      "assumptions": [
+        "按语境把那孩子理解为缇安，救下按挽回生命读"
+      ]
+    },
+    {
+      "id": "returning_alone",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.returning_alone",
+      "source_refs": [
+        "q5055LT1Ref9",
+        "q5055L12Ref0",
+        "q5055L13Ref0",
+        "q5055L35Ref0",
+        "q5055L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有能力带族人返乡与决定自己独行不同",
+      "assumptions": [
+        "分别取老师判断、万敌意向和对族人的要求"
+      ]
+    },
+    {
+      "id": "dated_end",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.dated_end",
+      "source_refs": [
+        "q5055L27Ref0",
+        "q5055L273Ref0",
+        "q5055L275Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "起止光历年相差二千四百二十五，首尾都计共二千四百二十六个年份，终年吻合",
+      "assumptions": [
+        "只比较年号，不推算精确年数及天数"
+      ]
+    },
+    {
+      "id": "succession",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.succession",
+      "source_refs": [
+        "q5007L229Ref0",
+        "q5055L28Ref0",
+        "q5055L257Ref0",
+        "q5055L274Ref0",
+        "q5055L275Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前继任宣言与平衡月旧神陨落、新神诞生及王朝终结相接",
+      "assumptions": [
+        "限定纪事时段，神位继承不令两任身份相等"
+      ]
+    },
+    {
+      "id": "new_mandate",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.new_mandate",
+      "source_refs": [
+        "q5055L24Ref0",
+        "q5055L33Ref0",
+        "q5055L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "印戒曾证明王权，老师现受托传达万敌决定",
+      "assumptions": [
+        "每位悬锋人均是传话对象，不断言已经送达"
+      ]
+    },
+    {
+      "id": "strongest",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.strongest",
+      "source_refs": [
+        "q5055L72Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌与任一现世半神相比力量不低",
+      "assumptions": [
+        "最强按允许并列处理，采纳阿格莱雅评价"
+      ]
+    },
+    {
+      "id": "service_horizon",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.service_horizon",
+      "source_refs": [
+        "q5055L49Ref0",
+        "q5055L74Ref0",
+        "q5055L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "奉献及争取时间的承诺与未必亲自带人到终点并列",
+      "assumptions": [
+        "不推定角色一定活到创世"
+      ]
+    },
+    {
+      "id": "underworld",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.underworld",
+      "source_refs": [
+        "q5055L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被送至冥界才引出遣返时寻线索的可能性",
+      "assumptions": [
+        "不将可能当作必然"
+      ]
+    },
+    {
+      "id": "conditional_future",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.conditional_future",
+      "source_refs": [
+        "q5055L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "风堇承诺若命运选中便做好准备",
+      "assumptions": [
+        "未断言已经选中"
+      ]
+    },
+    {
+      "id": "last_meeting",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.last_meeting",
+      "source_refs": [
+        "q5055L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万事顺利时仍有不再相见的可能",
+      "assumptions": [
+        "不推出本次必为最后一面"
+      ]
+    },
+    {
+      "id": "player_as_addressee",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.player_as_addressee",
+      "source_refs": [
+        "q5055LO1Ref0",
+        "q5055LO2Ref0",
+        "q5055LO3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个猜测均归万敌，开拓者是他猜测的对象",
+      "assumptions": [
+        "本节操控视角为万敌"
+      ]
+    },
+    {
+      "id": "farewell_host",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.farewell_host",
+      "source_refs": [
+        "q5055L181Ref0",
+        "q5055L182Ref0",
+        "q5055L183Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌以为白厄组织送别，白厄否认并说是孩子们聚集众人",
+      "assumptions": [
+        "信念与对话中的陈述分处不同层次"
+      ]
+    },
+    {
+      "id": "unresolved_fate",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.unresolved_fate",
+      "source_refs": [
+        "q5055L207Ref0",
+        "q5055L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄仍不知敌人来历且不确定其死亡",
+      "assumptions": [
+        "不从复仇致谢推敌已死，也不由不确定推出尚存"
+      ]
+    },
+    {
+      "id": "satisfaction",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.satisfaction",
+      "source_refs": [
+        "q5055L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌认为无人能因复仇而满足",
+      "assumptions": [
+        "仅检验万敌表达的观点"
+      ]
+    },
+    {
+      "id": "dream_not_encounter",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.dream_not_encounter",
+      "source_refs": [
+        "q5055L237Ref0",
+        "q5055L251Ref0",
+        "q5055L252Ref0",
+        "q5055L253Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "反复做梦中的训练不能用来推出母子在现实中见面",
+      "assumptions": [
+        "采信万敌说现实中素未谋面"
+      ]
+    },
+    {
+      "id": "mothers_challenge",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.mothers_challenge",
+      "source_refs": [
+        "q5000L128Ref0",
+        "q5000L133Ref0",
+        "q5055L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "母亲发起挑战另有转述，万敌无须亲历",
+      "assumptions": [
+        "前节将沉入海的预告不定位实际坠海时刻，后述时间依老师转述"
+      ]
+    },
+    {
+      "id": "visions",
+      "lean_definition": "StarRail.AmphoreusThroneChecks.visions",
+      "source_refs": [
+        "q5055L259Ref0",
+        "q5055L260Ref0",
+        "q5055L263Ref0",
+        "q5055L265Ref0",
+        "q5055L269Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归乡途中往昔景象消失又重现，最后切回现实",
+      "assumptions": [
+        "仅将幻景中伙伴的欢迎限定在往昔景象内"
+      ]
+    }
+  ]
+}
