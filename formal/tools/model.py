@@ -98,6 +98,10 @@ def validate(data):
         ids.add(name)
         if assertion["source_ref"] not in ref_ids:
             raise ValueError("assertion has no evidence reference: " + name)
+        supporting = assertion.get("supporting_refs", [])
+        if (not isinstance(supporting, list) or len(supporting) != len(set(supporting))
+                or any(ref not in ref_ids for ref in supporting)):
+            raise ValueError("invalid supplementary evidence references: " + name)
         scope = scopes[assertion["scope"]]
         kind = assertion["kind"]
         if kind not in KINDS:
@@ -119,6 +123,10 @@ def validate(data):
         literal(deferred["reason"])
         if deferred["source_ref"] not in ref_ids:
             raise ValueError("deferred item has no evidence reference")
+        supporting = deferred.get("supporting_refs", [])
+        if (not isinstance(supporting, list) or len(supporting) != len(set(supporting))
+                or any(ref not in ref_ids for ref in supporting)):
+            raise ValueError("invalid supplementary evidence on a deferred reading")
 
 
 def render(data):

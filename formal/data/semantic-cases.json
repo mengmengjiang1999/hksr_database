@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "relations": {
+    "authorizedTechnology": 3,
+    "evacuated": 1,
+    "aeonNow": 1,
+    "human": 1,
+    "summonsVirtualAeon": 1,
+    "connectedToPath": 1,
+    "after": 2,
+    "interferesAt": 3,
+    "birthOpensPath": 2,
+    "pathOpenAt": 2,
+    "notBefore": 2,
+    "explainsContainment": 3,
+    "withinRun": 2
+  },
+  "measures": {
+    "predictedWaveCount": 1
+  },
+  "sorts": [
+    "Entity",
+    "Researcher",
+    "Being",
+    "Tester",
+    "Time",
+    "Path",
+    "Aeon",
+    "Cause"
+  ],
+  "records": [
+    {
+      "id": "ipcUniqueLicense",
+      "source_refs": [
+        "q2198ref013"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "空间站入侵-主控舱段安抚期间",
+        "perspective": "reported:姬子",
+        "branch": "node:wahtovnwd98T1704289072367/investigation:姬子:光锥"
+      },
+      "status": "formalized",
+      "reading": "只在姬子据其所知的证言语境中采用授权规则；关系仅涉及光锥化技术授权，不涉及物品持有。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "authorizedTechnology",
+          "args": [
+            {
+              "const": "流光忆庭"
+            },
+            {
+              "const": "星际和平公司"
+            },
+            {
+              "const": "光锥化技术"
+            }
+          ]
+        },
+        "right": {
+          "op": "forall",
+          "sort": "Entity",
+          "var": "recipient",
+          "body": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "authorizedTechnology",
+              "args": [
+                {
+                  "const": "流光忆庭"
+                },
+                {
+                  "var": "recipient"
+                },
+                {
+                  "const": "光锥化技术"
+                }
+              ]
+            },
+            "right": {
+              "op": "eq",
+              "left": {
+                "var": "recipient"
+              },
+              "right": {
+                "const": "星际和平公司"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "allResearchersEvacuated",
+      "source_refs": [
+        "q2198ref023"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "空间站入侵-主控舱段安抚期间",
+        "perspective": "reported:艾丝妲",
+        "branch": "node:wahtovnwd98T1704289072367/investigation:艾丝妲:阿兰"
+      },
+      "status": "formalized",
+      "reading": "量词域为该阶段科员，不扩大到所有生命；域由解释给定，不等同当前具名角色表。",
+      "formula": {
+        "op": "forall",
+        "sort": "Researcher",
+        "var": "person",
+        "body": {
+          "op": "pred",
+          "name": "evacuated",
+          "args": [
+            {
+              "var": "person"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "someAeonsFormerlyHuman",
+      "source_refs": [
+        "q2197ref065"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "空间站入侵-黑塔办公室邀约",
+        "perspective": "reported:黑塔",
+        "branch": "shared"
+      },
+      "status": "formalized",
+      "reading": "匿名存在、同一对象的过去人类身份与当前星神身份；不指定具名星神。",
+      "formula": {
+        "op": "exists",
+        "sort": "Being",
+        "var": "being",
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "aeonNow",
+            "args": [
+              {
+                "var": "being"
+              }
+            ]
+          },
+          "right": {
+            "op": "at",
+            "label": "before-ascension",
+            "body": {
+              "op": "pred",
+              "name": "human",
+              "args": [
+                {
+                  "var": "being"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "predictedLegionWaves",
+      "source_refs": [
+        "q2198ref026"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "source:q2198ref026",
+        "perspective": "reported:艾丝妲",
+        "branch": "tab:0000/part:0002/node:wahtovnwd98T1704289072367"
+      },
+      "status": "formalized",
+      "reading": "艾丝妲转述预测内容；以上取至少10，不作为已发生波次数。未给预测来源姓名，不另造预测者。",
+      "formula": {
+        "op": "ascription",
+        "force": "prediction",
+        "speaker": {
+          "const": "艾丝妲"
+        },
+        "addressee": null,
+        "body": {
+          "op": "int_le",
+          "left": {
+            "op": "lit",
+            "value": 10
+          },
+          "right": {
+            "op": "measure",
+            "name": "predictedWaveCount",
+            "args": [
+              {
+                "const": "即将到来的军团连续袭击"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "summoningNeedsPathConnection",
+      "source_refs": [
+        "q2241Ref0_21"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "alpha-introduction",
+        "perspective": "reported:黑塔",
+        "branch": "4cph2qux8qzT1704366895419"
+      },
+      "status": "formalized",
+      "reading": "只有通过命途连接才能召唤虚拟星神是必要条件，不能推出有连接就必然召唤。",
+      "formula": {
+        "op": "forall",
+        "sort": "Tester",
+        "var": "tester",
+        "body": {
+          "op": "implies",
+          "left": {
+            "op": "pred",
+            "name": "summonsVirtualAeon",
+            "args": [
+              {
+                "var": "tester"
+              }
+            ]
+          },
+          "right": {
+            "op": "pred",
+            "name": "connectedToPath",
+            "args": [
+              {
+                "var": "tester"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "hertaNoninterventionPromise",
+      "source_refs": [
+        "q2241Ref1_15"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "alpha-intervention",
+        "perspective": "reported:黑塔",
+        "branch": "bc5ylnxh1ubT1704367258040"
+      },
+      "status": "formalized",
+      "reading": "以本次Alpha测试接下来的时间表达承诺内容，不扩成黑塔永远不干预；记录承诺不保证履约或内容必可行。",
+      "formula": {
+        "op": "ascription",
+        "force": "promise",
+        "speaker": {
+          "const": "黑塔"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "Time",
+          "var": "time",
+          "body": {
+            "op": "implies",
+            "left": {
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "after",
+                "args": [
+                  {
+                    "var": "time"
+                  },
+                  {
+                    "const": "本次不干预承诺"
+                  }
+                ]
+              },
+              "right": {
+                "op": "pred",
+                "name": "withinRun",
+                "args": [
+                  {
+                    "var": "time"
+                  },
+                  {
+                    "const": "本次Alpha测试"
+                  }
+                ]
+              }
+            },
+            "right": {
+              "op": "not",
+              "arg": {
+                "op": "pred",
+                "name": "interferesAt",
+                "args": [
+                  {
+                    "const": "黑塔"
+                  },
+                  {
+                    "const": "模拟宇宙"
+                  },
+                  {
+                    "var": "time"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "birthOpensSomePath",
+      "source_refs": [
+        "q2240Ref36P041"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "source:q2240Ref36P041",
+        "perspective": "reported:姬子",
+        "branch": "tab:0000/part:0002/node:70gz7e4lvyxT1705126769842"
+      },
+      "status": "formalized",
+      "reading": "每位星神诞生对应一道开启命途，不额外声明严格一一对应或所有命途都有不同星神。",
+      "formula": {
+        "op": "forall",
+        "sort": "Aeon",
+        "var": "aeon",
+        "body": {
+          "op": "exists",
+          "sort": "Path",
+          "var": "path",
+          "body": {
+            "op": "pred",
+            "name": "birthOpensPath",
+            "args": [
+              {
+                "var": "aeon"
+              },
+              {
+                "var": "path"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "pathPersistenceReading",
+      "source_refs": [
+        "q2240Ref36P044"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "跃迁前/阿基维利陨落后",
+        "perspective": "reported:姬子",
+        "branch": "q2240:board_train/node36"
+      },
+      "status": "formalized",
+      "reading": "开启后的非逆序时点保持开放；不要求执掌星神存活，时间值不由页面呈现顺序决定。",
+      "formula": {
+        "op": "forall",
+        "sort": "Path",
+        "var": "path",
+        "body": {
+          "op": "forall",
+          "sort": "Time",
+          "var": "earlier",
+          "body": {
+            "op": "forall",
+            "sort": "Time",
+            "var": "later",
+            "body": {
+              "op": "implies",
+              "left": {
+                "op": "and",
+                "left": {
+                  "op": "pred",
+                  "name": "pathOpenAt",
+                  "args": [
+                    {
+                      "var": "path"
+                    },
+                    {
+                      "var": "earlier"
+                    }
+                  ]
+                },
+                "right": {
+                  "op": "pred",
+                  "name": "notBefore",
+                  "args": [
+                    {
+                      "var": "later"
+                    },
+                    {
+                      "var": "earlier"
+                    }
+                  ]
+                }
+              },
+              "right": {
+                "op": "pred",
+                "name": "pathOpenAt",
+                "args": [
+                  {
+                    "var": "path"
+                  },
+                  {
+                    "var": "later"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "hertaUnknownContainmentCause",
+      "source_refs": [
+        "q2240Ref00P080",
+        "q2240Ref00P079"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "source:q2240Ref00P080",
+        "perspective": "reported:黑塔",
+        "branch": "tab:0000/part:0002/node:2cjt3dmyia4T1704442109472"
+      },
+      "status": "modeled_unknown",
+      "reading": "表达不知道是哪一个容纳原因；不是否认存在原因，也不是不知道体内有星核。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "exists",
+          "sort": "Cause",
+          "var": "cause",
+          "body": {
+            "op": "knows",
+            "agent": {
+              "const": "黑塔"
+            },
+            "body": {
+              "op": "pred",
+              "name": "explainsContainment",
+              "args": [
+                {
+                  "var": "cause"
+                },
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "const": "星核"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fuliIdentityAscription",
+      "source_refs": [
+        "q2241Ref2_17"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "later-encounter",
+        "perspective": "reported:黑塔",
+        "branch": "9lzdgu7o10vT1704367342696"
+      },
+      "status": "formalized",
+      "reading": "黑塔解释来者把会面对象认作阿基维利；非刚性描述在信念情形中可指不同对象。串接实际身份须额外共指依据，不能用刚性姓名等号把误认自动提升为现实同一。",
+      "formula": {
+        "op": "believes",
+        "agent": {
+          "const": "本次浮黎会面者"
+        },
+        "body": {
+          "op": "eq",
+          "left": {
+            "description": "当前会面的测试者"
+          },
+          "right": {
+            "const": "阿基维利"
+          }
+        }
+      }
+    }
+  ]
+}

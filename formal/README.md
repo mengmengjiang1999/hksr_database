@@ -2,7 +2,9 @@
 
 本目录把选定主线文本中的主张、语境和规则写成可追溯的约束，再用 Lean 检查这些**明确选择的形式化表达**。每条约束关联原文、来源指纹、说话者和解读说明。原文主张是待检查的数据，不是全局逻辑公理。
 
-当前章节统计为 **529 条约束、562 个来源引用、177 个未决记录**，另有 **4 条参数化世界规则的候选解读**。统计对应 `data/space-station-{a,b,c,d}.json` 与 `data/world-rules.json`；最终构建、证明审计和测试结果以[验证记录](docs/validation.md)为准。本页不以文件存在、生成器成功或候选模型搜索成功代替 Lean 验证结果。
+基础约束层现为 **529 条约束、563 个来源引用、177 个正式未决记录**（PR #1提交时为562引用；本阶段补入未知原因问句的上下文引用），另有 **4 条参数化世界规则的候选解读**。统计对应 `data/space-station-{a,b,c,d}.json` 与 `data/world-rules.json`；最终构建、证明审计和测试结果以[验证记录](docs/validation.md)为准。本页不以文件存在、生成器成功或候选模型搜索成功代替 Lean 验证结果。
+
+组合语义与跨句推理的阶段进展见 [阶段提交记录](docs/stages.md)、[A：唯一性/评分](docs/semantic-stage-a.md)、[B：操作/授权](docs/semantic-stage-b.md)、[C：共享解释](docs/semantic-stage-c.md)。新增RichCore/RichRecords保留量词、模态、话语内容、来源和候选分组；新算子或局部案例通过不表示全章补齐。
 
 ## 本轮范围
 
@@ -83,6 +85,8 @@ python3 formal/tools/corpus.py export-all --database outputs/formal/cloud/source
 ```bash
 python3 formal/tools/assemble.py --check
 python3 formal/tools/coverage.py
+python3 formal/tools/rich_model.py --check
+python3 formal/tools/semantic_bridges.py --check
 python3 -m unittest discover -s formal/tests -v
 ```
 
@@ -114,7 +118,7 @@ python3 formal/tools/verify_lean.py
 python3 formal/tools/verify_lean.py --lean-bin /absolute/path/to/lean-4.36.0/bin
 ```
 
-检查器核对编译器版本，运行 Lake 构建，再执行动态公理审计；拒绝未证明占位符、未允许的公理依赖，以及缺失或不完整的审计输出。允许的依赖仅为 Lean 标准逻辑公理 `propext`、`Classical.choice`、`Quot.sound`，不是剧情事实公理。实际运行结果和局限统一记录在[验证记录](docs/validation.md)。
+检查器核对编译器版本，运行 Lake 构建，核对桥接目标声明，再执行动态公理审计；拒绝未证明占位符、未允许的公理依赖，以及缺失或不完整的审计输出。允许的依赖仅为 Lean 标准逻辑公理 `propext`、`Classical.choice`、`Quot.sound`，不是剧情事实公理。实际运行结果和局限统一记录在[验证记录](docs/validation.md)。
 
 ## 审核与扩展下一章
 

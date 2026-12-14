@@ -91,6 +91,16 @@ class ModelValidationTests(unittest.TestCase):
         result = MODULE.literal('a"\nend StarRail')
         self.assertEqual(result, '"a\\"\\nend StarRail"')
 
+    def test_supplementary_context_cannot_reference_missing_evidence(self):
+        data = sample()
+        data["assertions"][0]["supporting_refs"] = ["missing"]
+        with self.assertRaises(ValueError):
+            MODULE.validate(data)
+        data = sample()
+        data["deferred"] = [{"source_ref": "ref", "reason": "Unknown context.", "supporting_refs": ["missing"]}]
+        with self.assertRaises(ValueError):
+            MODULE.validate(data)
+
 
 if __name__ == "__main__":
     unittest.main()

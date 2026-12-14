@@ -2526,6 +2526,16 @@
       "quote": "三月七：嘿嘿，我第一次经历跃迁的时候，也很激动。但现在我可就稳重多啦！",
       "start": 0,
       "end": 35
+    },
+    {
+      "id": "q2240Ref00P079",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:2cjt3dmyia4T1704442109472/dialogue/p:0079",
+      "quote": "为什么我能容纳「星核」？",
+      "start": 0,
+      "end": 12
     }
   ],
   "assertions": [
@@ -4220,7 +4230,10 @@
           "predicate": "专注目标",
           "object": "使确定信息混沌"
         }
-      }
+      },
+      "supporting_refs": [
+        "q2240Ref36P085"
+      ]
     },
     {
       "id": "q2240IPCAndPreservation",
@@ -5064,7 +5077,10 @@
     {
       "id": "q2240Deferred00P080",
       "source_ref": "q2240Ref00P080",
-      "reason": "为何开拓者能够容纳星核，黑塔明确不知道。"
+      "reason": "为何开拓者能够容纳星核，黑塔明确不知道。",
+      "supporting_refs": [
+        "q2240Ref00P079"
+      ]
     },
     {
       "id": "q2240Deferred00P112",

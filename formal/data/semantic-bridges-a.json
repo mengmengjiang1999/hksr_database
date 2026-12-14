@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "q2199OnlyTopExitActionBridge",
+      "source_refs": [
+        "q2199Ref121",
+        "q2199Ref122",
+        "q2199Ref123"
+      ],
+      "lean_definition": "StarRail.StationA.OnlyTopExit",
+      "reading": "在阿兰本次电梯解锁后的证言范围内，最上层电梯口属于当前讨论的电梯、由此次操作开启且当时可通行；任一属于同一电梯且由此次阿兰操作开启的出口都与该出口为同一对象。此规则不声称其他出口当前一定关闭。",
+      "assumptions": [
+        "候选解释只针对 timeline=hsr-mainline-1.0、phase=q2199:after-elevator-unlock、perspective=reported:阿兰、branch=shared；不会自动成为全世界无条件事实。",
+        "q2199Ref121 的解锁操作、q2199Ref122 的电梯至最上层和 q2199Ref123 的最上层电梯口视为同一局部电梯事件；不由对白顺序推定其他事件的全序。",
+        "将“最上层的电梯口”在此语境中解析为一个指定出口对象；未断言整座空间站或最上层只有一个出口。",
+        "“开启了……从那里走”按该报告时点出口已开解释；后续时间的持续开放不由本规则给出。",
+        "Exit 为任意类型，inThisElevator 单独限定相关电梯；文字别名无自动不同对象假设。",
+        "若检验两个当前开放出口的冲突，必须另给 OpenStatesExplainedByAction，即该电梯当前开放出口均来自本次阿兰操作；原句未提供这一额外历史完整性前提。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "q2200UniqueUnaffectedTerminalBridge",
+      "source_refs": [
+        "q2200Ref37"
+      ],
+      "lean_definition": "StarRail.StationA.UniqueUnaffectedTerminal",
+      "reading": "在银狼本次监控调查纳入比较的终端范围内，存在被银狼定位且未受本次黑入影响的终端；所有同范围未受影响的终端均与该被定位终端相同。唯一性直接约束 unaffectedByThisHack 谓词。",
+      "assumptions": [
+        "候选解释只针对 timeline=hsr-mainline-1.0、phase=q2200:monitor-after-hack、perspective=narrator、branch=shared；保留 Wiki 叙事来源而非新增全局公理。",
+        "“没有受影响”在相邻的黑入事件中解析为没有受本次黑入影响，而非没有受军团入侵或宇宙所有事件影响。",
+        "“唯一一台”的比较域是本次监控调查纳入比较的终端，由 inThisInspection 给定；被调查不意味着属于被黑入系统，因此允许收藏独立于系统之外。不把所有可能终端或姓名清单当比较域。",
+        "found 参数指同一句“找到了”的终端；不凭本规则把它与其他未明确共指的终端或奇物身份合并。",
+        "Terminal 为任意类型；两个字符串标签只有在另有证据证明其指称不等时才满足冲突定理的 different 前提。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "q2200RatingGunRangeBridge",
+      "source_refs": [
+        "q2200Ref21"
+      ],
+      "lean_definition": "StarRail.StationA.RatingGunRule",
+      "reading": "在银狼对该枪的报告解释中，对准星中的生物具有评分能力；若枪实际为这样的目标产生评分，该结果落在 0 到 100 的闭区间。能力、进入准星与实际发生评分分别建模。",
+      "assumptions": [
+        "候选解释只针对 timeline=hsr-mainline-1.0、phase=q2200:reception-after-combat、perspective=reported:银狼、branch=shared；未自动采纳为全世界真值。",
+        "0 与 100 作为包含边界的允许范围解释；不声称所有中间数值都可达到，也不声称该场景已有输出。",
+        "Target、Score 均为任意类型，评分的比较关系及两个端点由解释提供；Int 仅用于数值 101、-1、50 的人工验证模型，并非原句保证整数输出。",
+        "范围约束作用于 isCreature 与 inCrosshair 都成立且 actuallyRates 有证据的目标；不凭原句断言对其他对象的所有行为。",
+        "canRate 不蕴含实际评分存在；actuallyRates 为关系，未额外假定不同时间同一对象只能得到固定分数。",
+        "这里的评分枪仅指此段描述的枪，不自动与其他名字或奇物编号的对象等同。"
+      ],
+      "status": "candidate_interpretation"
+    }
+  ]
+}
