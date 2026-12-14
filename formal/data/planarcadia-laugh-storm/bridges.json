@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "remembered_clarity_condition_is_not_reversed",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.remembered_clarity_condition_is_not_reversed",
+      "source_refs": [
+        "q7992L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "刃个人当前办法必要方向",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "split_quotation_repeats_one_necessary_condition",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.split_quotation_repeats_one_necessary_condition",
+      "source_refs": [
+        "q7992L22Ref0",
+        "q7992L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相邻拆句同条件不计独立规则",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "facing_duel_has_same_local_prerequisite",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.facing_duel_has_same_local_prerequisite",
+      "source_refs": [
+        "q7992L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "面对死斗同必要手段不泛化他人",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "joining_funeral_discussion_is_conditional_invitation",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.joining_funeral_discussion_is_conditional_invitation",
+      "source_refs": [
+        "q7992L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "邀请以同意为前提",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sealed_revenge_enabler_remains_unnamed",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.sealed_revenge_enabler_remains_unnamed",
+      "source_refs": [
+        "q7992L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "封印存在不擅填奥博洛斯身份",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reawakened_bloodline_cause_is_still_unknown",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.reawakened_bloodline_cause_is_still_unknown",
+      "source_refs": [
+        "q7992L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "血脉再动已述而原因仍未知",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_actual_restraint_participant_exerted_effort",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.every_actual_restraint_participant_exerted_effort",
+      "source_refs": [
+        "q7992L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所有参与控刃者不指全宇宙",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "linked_thoughts_are_limited_to_this_tuning",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.linked_thoughts_are_limited_to_this_tuning",
+      "source_refs": [
+        "q7992L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "调律联结不重建太一之梦",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "later_compression_report_supplies_result_absent_from_previous_intention",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.later_compression_report_supplies_result_absent_from_previous_intention",
+      "source_refs": [
+        "q7992L118Ref0",
+        "q8241L329Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后续证言补上一节仅意图缺结果",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "return_to_train_is_himekos_wish_for_current_companions",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.return_to_train_is_himekos_wish_for_current_companions",
+      "source_refs": [
+        "q7992L128Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归车是姬子愿望不把同行人移到车上",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "forcing_feying_and_planning_sabotage_share_one_unnamed_witness",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.forcing_feying_and_planning_sabotage_share_one_unnamed_witness",
+      "source_refs": [
+        "q7992L174Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "匿名逼迫者与破坏意向同一绑定人物",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "healing_claim_is_during_battle_and_targets_operated_people",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.healing_claim_is_during_battle_and_targets_operated_people",
+      "source_refs": [
+        "q7992L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "伤痕治疗不推所有创伤永久康复",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "diminished_security_still_excludes_ordinary_officer_in_pearl_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.diminished_security_still_excludes_ordinary_officer_in_pearl_claim",
+      "source_refs": [
+        "q7992L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安保下降与普通警官仍不能潜入不互否",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "company_motive_knowledge_is_only_in_accessible_states",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.company_motive_knowledge_is_only_in_accessible_states",
+      "source_refs": [
+        "q7992L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知识非自带当前世界反射",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "funeral_promise_and_current_survival_are_compatible",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.funeral_promise_and_current_survival_are_compatible",
+      "source_refs": [
+        "q7992L33Ref0",
+        "q7992L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来葬礼承诺不代表刃已死",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "final_confirmatory_question_does_not_confirm_aeon_remains",
+      "lean_definition": "StarRail.PlanarcadiaLaugh12Checks.final_confirmatory_question_does_not_confirm_aeon_remains",
+      "source_refs": [
+        "q7992L208Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "确认式问句不升级神骸位置为事实",
+      "assumptions": [
+        "言语内容须显式采用；不同时间和行为模态不自动合并，反模型只测试不当推论。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
