@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "responsibility",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.responsibility",
+      "source_refs": [
+        "q5053L228Ref0",
+        "q5000LT1Ref11",
+        "q5000L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄落败后，承载神权的重任落在唯一王储万敌身上",
+      "assumptions": [
+        "前后两次提及的是同一场纷争试炼，未断言已获得神权"
+      ]
+    },
+    {
+      "id": "children",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.children",
+      "source_refs": [
+        "q5000L6Ref0",
+        "q5000L90Ref0",
+        "q5000L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若将每个悬锋人的执念纳入归因，在场孩子也在全称域内",
+      "assumptions": [
+        "按万敌的全称直读，不能据此认定每个孩子有过错"
+      ]
+    },
+    {
+      "id": "missing_location",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.missing_location",
+      "source_refs": [
+        "q5000L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知道克拉特鲁斯在哪里并不排除位置存在",
+      "assumptions": [
+        "仅约束马耳叙阿斯的知识"
+      ]
+    },
+    {
+      "id": "birthplace_and_home",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.birthplace_and_home",
+      "source_refs": [
+        "q5000L24Ref0",
+        "q5000L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "生于圣城与不把奥赫玛视为家可以并列",
+      "assumptions": [
+        "圣城在此指奥赫玛，分列万敌与德米特里立场"
+      ]
+    },
+    {
+      "id": "eventual_return",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.eventual_return",
+      "source_refs": [
+        "q5000L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从人人知道还乡到终将还乡需要额外前提",
+      "assumptions": [
+        "采信儿童转述，量化域中有人且知识可达关系自反"
+      ]
+    },
+    {
+      "id": "qualification",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.qualification",
+      "source_refs": [
+        "q5000L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合格勇士的训练中饮食锻炼均不可忽略",
+      "assumptions": [
+        "采用万敌的要求"
+      ]
+    },
+    {
+      "id": "necessary_for_return",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.necessary_for_return",
+      "source_refs": [
+        "q5000L32Ref0",
+        "q5000L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不专注饮食锻炼时无法满足还乡资格",
+      "assumptions": [
+        "唯有如此取必要条件"
+      ]
+    },
+    {
+      "id": "unfinished_story",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.unfinished_story",
+      "source_refs": [
+        "q5000L45Ref0",
+        "q5000L46Ref0",
+        "q5000L49Ref0",
+        "q5000L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真言狮口前后询问同一件事，猎狮故事中断",
+      "assumptions": [
+        "无已知方法并未否定答案存在"
+      ]
+    },
+    {
+      "id": "two_reports",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.two_reports",
+      "source_refs": [
+        "q5000L20Ref0",
+        "q5000L77Ref0",
+        "q5000L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若两则传闻都真，接回火种不能一律解释为亲手归还",
+      "assumptions": [
+        "明确采纳孩子及老师的传闻，不替万敌补答"
+      ]
+    },
+    {
+      "id": "authority",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.authority",
+      "source_refs": [
+        "q5000L81Ref0",
+        "q5000L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌区分神力和王权，欧利庞陈述王位取得条件",
+      "assumptions": [
+        "后者在幼年回忆内，不把王储直接当王"
+      ]
+    },
+    {
+      "id": "loyalty_condition",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.loyalty_condition",
+      "source_refs": [
+        "q5000L94Ref0",
+        "q5000L95Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仍可效忠与远离母亲荣光当逃兵不相容",
+      "assumptions": [
+        "接受老师的条件判断，未判定万敌已经抛弃族人"
+      ]
+    },
+    {
+      "id": "decision",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.decision",
+      "source_refs": [
+        "q5000L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一旦万敌决定，老师认为无人能够阻止",
+      "assumptions": [
+        "必须给出决定已经作出的前提"
+      ]
+    },
+    {
+      "id": "countdown",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.countdown",
+      "source_refs": [
+        "q5000L118Ref0",
+        "q5000L120Ref0",
+        "q5000L122Ref0",
+        "q5000L124Ref0",
+        "q5000L126Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五次宣读逐次减一，末声为一",
+      "assumptions": [
+        "按各自发言位置分开计量"
+      ]
+    },
+    {
+      "id": "silence_has_a_deadline",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.silence_has_a_deadline",
+      "source_refs": [
+        "q5000L127Ref0",
+        "q5000L132Ref0",
+        "q5000L133Ref0",
+        "q5000L135Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若无人于倒数中正式提出异议，不能把此后发起的挑战一概倒推到倒数期间",
+      "assumptions": [
+        "接受欧利庞当时的判断，并将歌耳戈纳入人域"
+      ]
+    },
+    {
+      "id": "family",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.family",
+      "source_refs": [
+        "q5000L85Ref0",
+        "q5000L97Ref0",
+        "q5000L130Ref0",
+        "q5000L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "父母各称迈德漠斯为子，与老师所述父亲相互对照",
+      "assumptions": [
+        "根据称呼认定迈德漠斯和万敌同指"
+      ]
+    },
+    {
+      "id": "echo_in_memory",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.echo_in_memory",
+      "source_refs": [
+        "q5053L191Ref0",
+        "q5000L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "神性回响和歌耳戈的内容相同，话语行为和场景不同",
+      "assumptions": [
+        "仅比较公式，不把幻境预测当成真实事件"
+      ]
+    },
+    {
+      "id": "gift_across_branches",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.gift_across_branches",
+      "source_refs": [
+        "q5000L151Ref0",
+        "q5000L152Ref0",
+        "q5000L154Ref0",
+        "q5000L155Ref0",
+        "q5000L156Ref0",
+        "q5000L157Ref0",
+        "q5000L158Ref0",
+        "q5000L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三路问答中等待与礼物内容相同，最后两答汇合",
+      "assumptions": [
+        "只比较各自分支的公式"
+      ]
+    },
+    {
+      "id": "invitation",
+      "lean_definition": "StarRail.AmphoreusHonorChecks.invitation",
+      "source_refs": [
+        "q5053L225Ref0",
+        "q5000L149Ref0",
+        "q5000L152Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上一节回到浴宫的两人与礼物接收人相接",
+      "assumptions": [
+        "二位按丹恒和开拓者解读，转述的当面交付仍属愿望"
+      ]
+    }
+  ]
+}

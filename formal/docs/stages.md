@@ -49,7 +49,8 @@
 | 落木逐火英雄纪·悬锋啊，请涤去你的血锈•下 | 1 篇，1030 条组合记录，24 条剧情定理 | `5bd23a9` | [#43](https://github.com/mengmengjiang1999/hksr_database/pull/43)，基于 #42 | [100 项测试、27838 条声明审计通过](amphoreus-reunion-acceptance.md) |
 | 落木逐火英雄纪·魔女的科学剩宴 | 1 篇，246 条组合记录，16 条剧情定理 | `fd3c9ef` | [#44](https://github.com/mengmengjiang1999/hksr_database/pull/44)，基于 #43 | [100 项测试、28140 条声明审计通过](amphoreus-audience-acceptance.md) |
 | 落木逐火英雄纪·英雄啊，且握住那枚火种 | 1 篇，143 条组合记录，17 条剧情定理 | `6b4dea6` | [#45](https://github.com/mengmengjiang1999/hksr_database/pull/45)，基于 #44 | [100 项测试、28340 条声明审计通过](amphoreus-coreflame-acceptance.md) |
-| 门扉之启，王座之终·纷争啊，伐清湮途的悼惧 | 1 篇，281 条组合记录，19 条剧情定理 | `lean/04-02-01-strife` | 基于 #45 单独交付 | [100 项测试、28673 条声明审计通过](amphoreus-strife-acceptance.md) |
+| 门扉之启，王座之终·纷争啊，伐清湮途的悼惧 | 1 篇，281 条组合记录，19 条剧情定理 | `ddfe073` | [#46](https://github.com/mengmengjiang1999/hksr_database/pull/46)，基于 #45 | [100 项测试、28673 条声明审计通过](amphoreus-strife-acceptance.md) |
+| 门扉之启，王座之终·荣耀啊，不忍卒饮的鸩酒 | 1 篇，156 条组合记录，18 条剧情定理 | `lean/04-02-02-honor` | 基于 #46 单独交付 | [100 项测试、28885 条声明审计通过](amphoreus-honor-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
