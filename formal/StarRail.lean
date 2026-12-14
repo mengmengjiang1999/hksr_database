@@ -752,3 +752,7 @@ import StarRail.PlanarcadiaBeast1107925
 import StarRail.PlanarcadiaBeast1107925Extra
 import StarRail.PlanarcadiaBeast1Graph
 import StarRail.PlanarcadiaBeast1Checks
+import StarRail.PlanarcadiaBeast2107569
+import StarRail.PlanarcadiaBeast2107569Extra
+import StarRail.PlanarcadiaBeast2Graph
+import StarRail.PlanarcadiaBeast2Checks
