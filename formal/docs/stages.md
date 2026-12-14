@@ -125,7 +125,8 @@
 | 欢迎来到乐园·幻造艺术的基本原理 | 1 篇，735 条组合记录，15 条剧情定理 | `915bc84` | [#119](https://github.com/mengmengjiang1999/hksr_database/pull/119)，基于 #118 | [109 项测试、60248 条声明审计通过](planarcadia-welcome-principles-acceptance.md) |
 | 欢迎来到乐园·杀手们没有假期 | 1 篇，296 条组合记录，14 条剧情定理 | `61caa15` | [#120](https://github.com/mengmengjiang1999/hksr_database/pull/120)，基于 #119 | [109 项测试、60579 条声明审计通过](planarcadia-welcome-holiday-acceptance.md) |
 | 欢迎来到乐园·象征交换与侦探 | 1 篇，254 条组合记录，14 条剧情定理 | `04e9a7e` | [#121](https://github.com/mengmengjiang1999/hksr_database/pull/121)，基于 #120 | [109 项测试、60873 条声明审计通过](planarcadia-welcome-exchange-acceptance.md) |
-| 欢迎来到乐园·每个人都能成名十五分钟 | 1 篇，297 条组合记录，15 条剧情定理 | `lean/05-01-07-fame` | 基于 #121 单独交付 | [109 项测试、61214 条声明审计通过](planarcadia-welcome-fame-acceptance.md) |
+| 欢迎来到乐园·每个人都能成名十五分钟 | 1 篇，297 条组合记录，15 条剧情定理 | `96db204` | [#122](https://github.com/mengmengjiang1999/hksr_database/pull/122)，基于 #121 | [109 项测试、61214 条声明审计通过](planarcadia-welcome-fame-acceptance.md) |
+| 欢迎来到乐园·愚人船上的医患纠纷 | 1 篇，973 条组合记录，19 条剧情定理 | `lean/05-01-08-ship` | 基于 #122 单独交付 | [109 项测试、62230 条声明审计通过](planarcadia-welcome-ship-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
