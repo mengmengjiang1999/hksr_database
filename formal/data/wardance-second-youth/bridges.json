@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "yunli_promises_to_fight_opponent_if_march_loses",
+      "lean_definition": "StarRail.WardanceB5Checks.yunli_promises_to_fight_opponent_if_march_loses",
+      "source_refs": [
+        "q4243L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "败后接战为后备承诺",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "security_assignment_to_yunli_does_not_change_march_defender_role",
+      "lean_definition": "StarRail.WardanceB5Checks.security_assignment_to_yunli_does_not_change_march_defender_role",
+      "source_refs": [
+        "q4243L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安保与守擂职责分担",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "instrument_reading_is_five_not_a_maximum_score_claim",
+      "lean_definition": "StarRail.WardanceB5Checks.instrument_reading_is_five_not_a_maximum_score_claim",
+      "source_refs": [
+        "q4243L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "读数五不问满分更不定客观战力",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "defender_substitution_is_publicly_posted",
+      "lean_definition": "StarRail.WardanceB5Checks.defender_substitution_is_publicly_posted",
+      "source_refs": [
+        "q4243L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "代守身份公开不意味着伤情传闻真",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "early_and_late_registration_refer_to_different_students",
+      "lean_definition": "StarRail.WardanceB5Checks.early_and_late_registration_refer_to_different_students",
+      "source_refs": [
+        "q4243L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两人登记时点不同",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "heavy_sword_disadvantage_is_claim_not_automatic_defeat",
+      "lean_definition": "StarRail.WardanceB5Checks.heavy_sword_disadvantage_is_claim_not_automatic_defeat",
+      "source_refs": [
+        "q4243L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "巨剑久战劣势不等必败",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "know_self_and_enemy_is_necessary_in_yunlis_tactical_belief",
+      "lean_definition": "StarRail.WardanceB5Checks.know_self_and_enemy_is_necessary_in_yunlis_tactical_belief",
+      "source_refs": [
+        "q4243L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知己知彼是信念内必要条件，成语非100场计数",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "substitute_disgrace_is_yaoqing_custom_not_universal_fact",
+      "lean_definition": "StarRail.WardanceB5Checks.substitute_disgrace_is_yaoqing_custom_not_universal_fact",
+      "source_refs": [
+        "q4243L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曜青不战耻辱是地区规范",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "march_reports_half_month_without_calendar_day_conversion",
+      "lean_definition": "StarRail.WardanceB5Checks.march_reports_half_month_without_calendar_day_conversion",
+      "source_refs": [
+        "q4243L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "半月自述不强换15天",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "opponent_claims_more_than_two_hundred_training_years",
+      "lean_definition": "StarRail.WardanceB5Checks.opponent_claims_more_than_two_hundred_training_years",
+      "source_refs": [
+        "q4243L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "超过200年不等200岁或正好200年",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "guard_is_not_tournament_entrant",
+      "lean_definition": "StarRail.WardanceB5Checks.guard_is_not_tournament_entrant",
+      "source_refs": [
+        "q4243L196Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "普通卫兵不是参赛对手",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "calmer_lounge_and_later_stage_anxiety_are_distinct_states",
+      "lean_definition": "StarRail.WardanceB5Checks.calmer_lounge_and_later_stage_anxiety_are_distinct_states",
+      "source_refs": [
+        "q4243L215Ref0",
+        "q4243L248Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "情绪随入场变化非恒定矛盾",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yunlis_later_departure_is_security_inspection_plan",
+      "lean_definition": "StarRail.WardanceB5Checks.yunlis_later_departure_is_security_inspection_plan",
+      "source_refs": [
+        "q4243L253Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "云璃暂离为安保职责",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reading_five_does_not_entail_full_mark_five_or_real_strength_five",
+      "lean_definition": "StarRail.WardanceB5Checks.reading_five_does_not_entail_full_mark_five_or_real_strength_five",
+      "source_refs": [
+        "q4243L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非满分五与真实战力五反模型",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unreliable_injury_rumor_and_optional_confession_do_not_prove_injury",
+      "lean_definition": "StarRail.WardanceB5Checks.unreliable_injury_rumor_and_optional_confession_do_not_prove_injury",
+      "source_refs": [
+        "q4243L157Ref0",
+        "q4243L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不可靠消息和可选玩笑自白不认证真实重伤",
+      "assumptions": [
+        "三月视角、可选话术、传闻可靠性和仪器读数范围保持；不按笑料推生理诊断。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
