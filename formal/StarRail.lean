@@ -308,3 +308,7 @@ import StarRail.AmphoreusLament5009
 import StarRail.AmphoreusLament5009Extra
 import StarRail.AmphoreusLamentGraph
 import StarRail.AmphoreusLamentChecks
+import StarRail.AmphoreusSteam5008
+import StarRail.AmphoreusSteam5008Extra
+import StarRail.AmphoreusSteamGraph
+import StarRail.AmphoreusSteamChecks

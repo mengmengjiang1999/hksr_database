@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "distant_sense",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.distant_sense",
+      "source_refs": [
+        "q5001L1204Ref0",
+        "q5008L6Ref0",
+        "q5008L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缇宝感知再次开门但看不清具体画面，与缇安自述对照",
+      "assumptions": [
+        "两处指树庭脱险时的一次开门"
+      ]
+    },
+    {
+      "id": "choice_speaker",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.choice_speaker",
+      "source_refs": [
+        "q5008LO6Ref0",
+        "q5008LO7Ref0",
+        "q5008L69Ref0",
+        "q5008L70Ref0",
+        "q5008L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌未出口的措辞和问白厄的话使用不同场景",
+      "assumptions": [
+        "按万敌回述视角理解选项，实际说话者不是开拓者"
+      ]
+    },
+    {
+      "id": "obligations",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.obligations",
+      "source_refs": [
+        "q5008L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "族人问题未解决则不能独自登神",
+      "assumptions": [
+        "万敌自定责任的内容"
+      ]
+    },
+    {
+      "id": "explanations",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.explanations",
+      "source_refs": [
+        "q5008L38Ref0",
+        "q5008L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "水温过高且浸泡过久与杀气两种归因并存",
+      "assumptions": [
+        "假定指同一组客人，仅分别取风堇推测和万敌陈述"
+      ]
+    },
+    {
+      "id": "escort_score",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.escort_score",
+      "source_refs": [
+        "q5008L136Ref0",
+        "q5008L137Ref0",
+        "q5008L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "护送计分差二，两个数字合计五十二，白厄胜出",
+      "assumptions": [
+        "不推断五十二名不同浴客，也不据此判高温竞赛胜负"
+      ]
+    },
+    {
+      "id": "door_consequences",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.door_consequences",
+      "source_refs": [
+        "q5001L187Ref0",
+        "q5008L157Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一次开门可同时带来缇安身体损害和姐妹的退行代价",
+      "assumptions": [
+        "给出一次使用，并将此次使用认作洞开"
+      ]
+    },
+    {
+      "id": "regression_limit",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.regression_limit",
+      "source_refs": [
+        "q5008L157Ref0",
+        "q5008L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已变为孩子不表示退行终点已知",
+      "assumptions": [
+        "只约束缇宝所知"
+      ]
+    },
+    {
+      "id": "research",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.research",
+      "source_refs": [
+        "q5008L162Ref0",
+        "q5008L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "继续研究时可能找到补救办法",
+      "assumptions": [
+        "研究承诺并未给出成功保证"
+      ]
+    },
+    {
+      "id": "second_signal",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.second_signal",
+      "source_refs": [
+        "q5008L169Ref0",
+        "q5008L170Ref0",
+        "q5008L171Ref0",
+        "q5008L256Ref0",
+        "q5008L276Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二次感应指缇宁，武力挟持和未造成暴力伤害的谓词不同",
+      "assumptions": [
+        "不把挟持必然导致受伤当作条件"
+      ]
+    },
+    {
+      "id": "trial_vision",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.trial_vision",
+      "source_refs": [
+        "q5008L190Ref0",
+        "q5008L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "试炼所见的亲友遭遇限于试炼，白厄自述仍未战胜对手",
+      "assumptions": [
+        "只在试炼中实例化亲友域"
+      ]
+    },
+    {
+      "id": "nightly_implication",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.nightly_implication",
+      "source_refs": [
+        "q5008L203Ref0",
+        "q5008L204Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十年每晚的全称读法蕴涵五人齐聚时的读法",
+      "assumptions": [
+        "同一流亡期和同一夜晚范围"
+      ]
+    },
+    {
+      "id": "chronology_test",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.chronology_test",
+      "source_refs": [
+        "q5008L203Ref0",
+        "q5008L204Ref0",
+        "q5008L209Ref0",
+        "q5008L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若莱昂死后仍有十年内的夜晚，包含全员的每晚直读会冲突",
+      "assumptions": [
+        "第五个冬天从本次流亡起算，去世后不能再实体参与全员围坐"
+      ]
+    },
+    {
+      "id": "habitual_witness",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.habitual_witness",
+      "source_refs": [
+        "q5008L204Ref0",
+        "q5008L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个样本夜晚满足齐聚时的习惯读法而不满足直读",
+      "assumptions": [
+        "早夜齐聚，晚夜莱昂已死，验证局部可满足性"
+      ]
+    },
+    {
+      "id": "dates_and_units",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.dates_and_units",
+      "source_refs": [
+        "q5008L203Ref0",
+        "q5008L213Ref0",
+        "q5008L218Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五位战友、三个月暴风雪与第二十个黄昏分别计量",
+      "assumptions": [
+        "同一叙述中不混用人数、月份和序号"
+      ]
+    },
+    {
+      "id": "delegated_power",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.delegated_power",
+      "source_refs": [
+        "q5008L256Ref0",
+        "q5008L257Ref0",
+        "q5008L272Ref0",
+        "q5008L273Ref0",
+        "q5008L274Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若擅入试炼构成私闯涡心，协定允许自行处置",
+      "assumptions": [
+        "采纳转述的协定及适用前提，判词中断不推出具体处罚"
+      ]
+    },
+    {
+      "id": "replay_plan",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.replay_plan",
+      "source_refs": [
+        "q5008L283Ref0",
+        "q5008L284Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完整复现能力和次日展示承诺并列，联系原因未知",
+      "assumptions": [
+        "异乡人指开拓者，承诺不代表展示已完成"
+      ]
+    },
+    {
+      "id": "disputed_death",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.disputed_death",
+      "source_refs": [
+        "q5008L303Ref0",
+        "q5008L304Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "欧利庞断言万敌拒绝死亡，万敌否认，同一场景下两项内容不可同真",
+      "assumptions": [
+        "抽取两人陈述并按相同字义比较，是人物争辩"
+      ]
+    },
+    {
+      "id": "sea_outcome",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.sea_outcome",
+      "source_refs": [
+        "q5008L235Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先王本想终结宿业，却意外造成不死之躯",
+      "assumptions": [
+        "依万敌回顾，不建立普遍因果"
+      ]
+    },
+    {
+      "id": "signet",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.signet",
+      "source_refs": [
+        "q5008L325Ref0",
+        "q5008L326Ref0",
+        "q5008L327Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "母亲抛入冥海的印戒经打捞重铸",
+      "assumptions": [
+        "三句谈及同一物件，未认定一直在海中"
+      ]
+    },
+    {
+      "id": "homecoming",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.homecoming",
+      "source_refs": [
+        "q5008L239Ref0",
+        "q5008L333Ref0",
+        "q5008L337Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌接过权柄后，白厄说须还乡，万敌预测族人会重返战场",
+      "assumptions": [
+        "同指尼卡多利的纷争权柄，尚未确认实际接过"
+      ]
+    },
+    {
+      "id": "fear_of_repetition",
+      "lean_definition": "StarRail.AmphoreusSteamChecks.fear_of_repetition",
+      "source_refs": [
+        "q5008L340Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "怕成王的表述包含带领族人重蹈覆辙这一前提",
+      "assumptions": [
+        "按三条件同时成立解释，不把一切加冕都视作畏惧对象"
+      ]
+    }
+  ]
+}
