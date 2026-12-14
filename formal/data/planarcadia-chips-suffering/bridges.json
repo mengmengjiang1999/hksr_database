@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "weaponization_requires_ministerial_decision",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.weaponization_requires_ministerial_decision",
+      "source_refs": [
+        "q8102L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "武器化实施须部门决议",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "personnel_department_note_names_two_supervisors",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.personnel_department_note_names_two_supervisors",
+      "source_refs": [
+        "q8102L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两主管为笔记非员工总数",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "forty_five_percent_workforce_note_is_below_half",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.forty_five_percent_workforce_note_is_below_half",
+      "source_refs": [
+        "q8102L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "45%只属指定员工比例",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seven_slots_minus_three_and_three_leaves_one_numeric_slot",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.seven_slots_minus_three_and_three_leaves_one_numeric_slot",
+      "source_refs": [
+        "q8102L109Ref0",
+        "q8102L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "七减三减三余一只数值余位不认已弃权",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "refusal_covers_current_petitioners",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.refusal_covers_current_petitioners",
+      "source_refs": [
+        "q8102L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在田当前拒见域",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "itinerary_privacy_has_key_decision_exception",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.itinerary_privacy_has_key_decision_exception",
+      "source_refs": [
+        "q8102L120Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "行程不公开有关键决策例外",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "restaurant_letter_claims_at_least_twenty_air_cycles",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.restaurant_letter_claims_at_least_twenty_air_cycles",
+      "source_refs": [
+        "q8102L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "邀请函通风速率是声明",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_steak_quote_exceeds_half_million_credits",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.one_steak_quote_exceeds_half_million_credits",
+      "source_refs": [
+        "q8102L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一百万只本牛扒标价",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "trailblazers_obligation_promise_requires_willing_no_vote",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.trailblazers_obligation_promise_requires_willing_no_vote",
+      "source_refs": [
+        "q8102L262Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿投反对关键票条件不改已投",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "kenneth_trade_principle_has_trade_domain",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.kenneth_trade_principle_has_trade_domain",
+      "source_refs": [
+        "q8102L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "贸易尊重原则归肯尼斯",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "public_disclosure_predicts_stock_movement_not_direction",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.public_disclosure_predicts_stock_movement_not_direction",
+      "source_refs": [
+        "q8102L288Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "股价波动不擅定涨跌",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "senior_invitation_does_not_supply_exemption_in_guard_claim",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.senior_invitation_does_not_supply_exemption_in_guard_claim",
+      "source_refs": [
+        "q8102L313Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "邀请不自动豁免律法",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "preventive_detention_is_relayed_permission",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.preventive_detention_is_relayed_permission",
+      "source_refs": [
+        "q8102L319Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "条例权限不等于已拘留或有罪",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "refusing_disarmament_removes_guard_guarantee_not_proves_death",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.refusing_disarmament_removes_guard_guarantee_not_proves_death",
+      "source_refs": [
+        "q8102L323Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失去保障不等于必死",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_rescue_keeps_separate_lower_bounds",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.old_rescue_keeps_separate_lower_bounds",
+      "source_refs": [
+        "q8102L339Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两群体下界不未经不相交假设相加",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "uncertain_lottery_story_excludes_both_certainty_directions",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.uncertain_lottery_story_excludes_both_certainty_directions",
+      "source_refs": [
+        "q8102L405Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真假双侧未知保持",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "protective_protocol_is_future_leadership_promise",
+      "lean_definition": "StarRail.PlanarcadiaChips3Checks.protective_protocol_is_future_leadership_promise",
+      "source_refs": [
+        "q8102L422Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当领导才提出保护协议",
+      "assumptions": [
+        "所有言语内容显式采用；数值集合、时态及规范范围保持。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
