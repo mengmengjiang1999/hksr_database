@@ -288,3 +288,7 @@ import StarRail.AmphoreusAudience5010
 import StarRail.AmphoreusAudience5010Extra
 import StarRail.AmphoreusAudienceGraph
 import StarRail.AmphoreusAudienceChecks
+import StarRail.AmphoreusCoreflame5054
+import StarRail.AmphoreusCoreflame5054Extra
+import StarRail.AmphoreusCoreflameGraph
+import StarRail.AmphoreusCoreflameChecks
