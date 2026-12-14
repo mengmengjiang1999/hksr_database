@@ -817,3 +817,7 @@ import StarRail.NavigationSunChecks
 import StarRail.NavigationShadowChecks
 import StarRail.NavigationChestChecks
 import StarRail.NavigationFirstSunChecks
+import StarRail.Market11900
+import StarRail.Market11900Extra
+import StarRail.Market1Graph
+import StarRail.Market1Checks
