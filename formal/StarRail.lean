@@ -234,3 +234,9 @@ import StarRail.PenaconyStranger3699
 import StarRail.PenaconyStranger3699Extra
 import StarRail.PenaconyStrangerGraph
 import StarRail.PenaconyStrangerChecks
+import StarRail.PenaconyAwakening4546
+import StarRail.PenaconyAwakening4546Extra
+import StarRail.PenaconyAwakening4543
+import StarRail.PenaconyAwakening4543Extra
+import StarRail.PenaconyAwakeningGraph
+import StarRail.PenaconyAwakeningChecks

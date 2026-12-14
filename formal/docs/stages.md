@@ -33,7 +33,8 @@
 | 在我们的时代里·太阳与第八天 | 2 篇，697 条组合记录，13 条剧情定理 | `b77b44a` | [#27](https://github.com/mengmengjiang1999/hksr_database/pull/27)，基于 #26 | [96 项测试、19637 条声明审计通过](penacony-eighth-acceptance.md) |
 | 再见，匹诺康尼·航船与谈判 | 4 篇，473 条组合记录，14 条剧情定理 | `aa9a0cf` | [#28](https://github.com/mengmengjiang1999/hksr_database/pull/28)，基于 #27 | [96 项测试、20162 条声明审计通过](penacony-settlement-acceptance.md) |
 | 再见，匹诺康尼·报酬与黎明 | 2 篇，748 条组合记录，14 条剧情定理 | `4d432f0` | [#29](https://github.com/mengmengjiang1999/hksr_database/pull/29)，基于 #28 | [96 项测试、20952 条声明审计通过](penacony-bells-acceptance.md) |
-| 再见，匹诺康尼·异乡异客 | 1 篇，225 条组合记录，12 条剧情定理 | `lean/03-04-03-stranger` | 基于 #29 单独交付 | [96 项测试、21200 条声明审计通过](penacony-stranger-acceptance.md) |
+| 再见，匹诺康尼·异乡异客 | 1 篇，225 条组合记录，12 条剧情定理 | `daba6b9` | [#30](https://github.com/mengmengjiang1999/hksr_database/pull/30)，基于 #29 | [96 项测试、21200 条声明审计通过](penacony-stranger-acceptance.md) |
+| 在第八日启程·醒来与归来 | 2 篇，357 条组合记录，15 条剧情定理 | `lean/03-05-01-awakening` | 基于 #30 单独交付 | [96 项测试、21600 条声明审计通过](penacony-awakening-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
