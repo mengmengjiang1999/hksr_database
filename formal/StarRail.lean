@@ -252,3 +252,7 @@ import StarRail.PenaconyDeparture4565
 import StarRail.PenaconyDeparture4565Extra
 import StarRail.PenaconyDepartureGraph
 import StarRail.PenaconyDepartureChecks
+import StarRail.AmphoreusDescent5059
+import StarRail.AmphoreusDescent5059Extra
+import StarRail.AmphoreusDescentGraph
+import StarRail.AmphoreusDescentChecks
