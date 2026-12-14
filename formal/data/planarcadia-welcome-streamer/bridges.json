@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "general_investiture_requires_all_three_rites",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.general_investiture_requires_all_three_rites",
+      "source_refs": [
+        "q7120L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接掌符节必须三仪式但不反向充分",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "red_omens_scope_to_observed_passersby",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.red_omens_scope_to_observed_passersby",
+      "source_refs": [
+        "q7120L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目见行人域不等全宇宙",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mask_prediction_removes_local_sight_limit",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.mask_prediction_removes_local_sight_limit",
+      "source_refs": [
+        "q7120L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "戴面具后视野增强仍预测",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mask_prediction_anchors_hopeless_fate",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.mask_prediction_anchors_hopeless_fate",
+      "source_refs": [
+        "q7120L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "如博识尊为观测类比非实体同一",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "banana_failure_prediction_keeps_deadline",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.banana_failure_prediction_keeps_deadline",
+      "source_refs": [
+        "q7120L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "香蕉发作前未解决则变猴不当已变",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "missing_wave_location_excludes_known_location",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.missing_wave_location_excludes_known_location",
+      "source_refs": [
+        "q7120L206Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "浪花地点未知不等不存在",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "missing_moon_location_excludes_known_location",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.missing_moon_location_excludes_known_location",
+      "source_refs": [
+        "q7120L206Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "月亮地点未知独立于舢板已收回",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hiding_painting_makes_search_difficult",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.hiding_painting_makes_search_difficult",
+      "source_refs": [
+        "q7120L230Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "藏入画轴使寻找难不等永不可找",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_reenactment_purpose_excludes_known_purpose",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.unknown_reenactment_purpose_excludes_known_purpose",
+      "source_refs": [
+        "q7120L286Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重演目的未知不自动判时间旅行",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reassembly_enables_infection_removal",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.reassembly_enables_infection_removal",
+      "source_refs": [
+        "q7120L329Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拼画可清感染是条件，不证明已操作",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "alternative_slogan_does_not_assert_both_branches",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.alternative_slogan_does_not_assert_both_branches",
+      "source_refs": [
+        "q7120L341Ref0",
+        "q7120L342Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨句两替代宣言为析取非合取",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_everyone_wants_transformation_has_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.not_everyone_wants_transformation_has_witness",
+      "source_refs": [
+        "q7120L357Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不是人人想变身推出有人不想",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "departure_request_waits_for_readiness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.departure_request_waits_for_readiness",
+      "source_refs": [
+        "q7120L454Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "准备好后告知",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_every_competitor_seeks_beautiful_miracles",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.not_every_competitor_seeks_beautiful_miracles",
+      "source_refs": [
+        "q7120L461Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "并非全部参赛者求美好奇迹",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "massacre_report_keeps_killed_and_mixed_casualty_measures",
+      "lean_definition": "StarRail.PlanarcadiaWelcome9Checks.massacre_report_keeps_killed_and_mixed_casualty_measures",
+      "source_refs": [
+        "q7120L463Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "22死亡与146死伤不同measure不得相加为168死亡",
+      "assumptions": [
+        "采用内容为明确前提，保持私谈、重演与旧惨案时态；不把报告变成全知事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
