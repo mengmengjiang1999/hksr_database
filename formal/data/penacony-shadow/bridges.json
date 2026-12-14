@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "bluff_conflicts_if_adopted",
+      "lean_definition": "StarRail.PenaconyShadowChecks.bluff_conflicts_if_adopted",
+      "source_refs": [
+        "q2742L61Ref0",
+        "q2742L196Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "砂金先称能引爆星核，后自认不能，同时采信两句会冲突。",
+      "assumptions": [
+        "采纳两次说法并按同一能力状态比较。"
+      ]
+    },
+    {
+      "id": "concession_matches_acheron",
+      "lean_definition": "StarRail.PenaconyShadowChecks.concession_matches_acheron",
+      "source_refs": [
+        "q2742L60Ref0",
+        "q2742L196Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "砂金后来的自认与黄泉先前的否认一致。",
+      "assumptions": [
+        "按同一能力和对象比较。"
+      ]
+    },
+    {
+      "id": "fragment_power_is_purpose_specific",
+      "lean_definition": "StarRail.PenaconyShadowChecks.fragment_power_is_purpose_specific",
+      "source_refs": [
+        "q2741L173Ref0",
+        "q2742L196Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "碎裂后的效用够用与不能保全自己是不同用途的陈述。",
+      "assumptions": [
+        "保留原用途范围，不把够用扩展到保护退场。"
+      ]
+    },
+    {
+      "id": "no_glance_but_under_shadow",
+      "lean_definition": "StarRail.PenaconyShadowChecks.no_glance_but_under_shadow",
+      "source_refs": [
+        "q2742L157Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被虚无笼罩与未被Ⅸ瞥视并列。",
+      "assumptions": [
+        "只在黄泉话中的人类范围取实例。"
+      ]
+    },
+    {
+      "id": "mental_death_is_compatible",
+      "lean_definition": "StarRail.PenaconyShadowChecks.mental_death_is_compatible",
+      "source_refs": [
+        "q2691L263Ref0",
+        "q2742L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "精神死亡和没有真正死亡有共同解释。",
+      "assumptions": [
+        "复用前节局部模型，未将精神死亡归类为真正死亡事件。"
+      ]
+    },
+    {
+      "id": "no_return_no_disclosure",
+      "lean_definition": "StarRail.PenaconyShadowChecks.no_return_no_disclosure",
+      "source_refs": [
+        "q2742L181Ref0",
+        "q2742L182Ref0",
+        "q2742L183Ref0",
+        "q2742L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若无越界生还者，秘密就不能重见天日。",
+      "assumptions": [
+        "取除非句必要条件，假设没有生还者。"
+      ]
+    },
+    {
+      "id": "return_is_not_sufficient",
+      "lean_definition": "StarRail.PenaconyShadowChecks.return_is_not_sufficient",
+      "source_refs": [
+        "q2742L181Ref0",
+        "q2742L182Ref0",
+        "q2742L183Ref0",
+        "q2742L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已有生还者不充分保证秘密揭开。",
+      "assumptions": [
+        "局部反例保留砂金陈述的内容与必要条件。"
+      ]
+    },
+    {
+      "id": "earlier_failures_and_revelation",
+      "lean_definition": "StarRail.PenaconyShadowChecks.earlier_failures_and_revelation",
+      "source_refs": [
+        "q2742L287Ref0",
+        "q2742L293Ref0",
+        "q2742L294Ref0",
+        "q2742L296Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此前十一轮告知尝试失败，揭甲后展示者为流萤。",
+      "assumptions": [
+        "揭甲不归入此前尝试，代换机甲内人物的身份，不把机甲本身当作流萤。"
+      ]
+    },
+    {
+      "id": "testimony_and_list_counts",
+      "lean_definition": "StarRail.PenaconyShadowChecks.testimony_and_list_counts",
+      "source_refs": [
+        "q2740L152Ref0",
+        "q2742L318Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "清单人数和星期日所说特征来源人数一致。",
+      "assumptions": [
+        "采纳人数叙述，只检查数值，不推导名单相同。"
+      ]
+    },
+    {
+      "id": "three_named_features",
+      "lean_definition": "StarRail.PenaconyShadowChecks.three_named_features",
+      "source_refs": [
+        "q2740L134Ref0",
+        "q2740L136Ref0",
+        "q2740L143Ref0",
+        "q2742L316Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "棕卷发、橙瞳、伤痕在嫌疑人清单和指认中逐人对应。",
+      "assumptions": [
+        "同时核对三条名单内容与星期日的指认，不推出杀人结论。"
+      ]
+    },
+    {
+      "id": "distinct_stones_leave_fate_open",
+      "lean_definition": "StarRail.PenaconyShadowChecks.distinct_stones_leave_fate_open",
+      "source_refs": [
+        "q2742L263Ref0",
+        "q2742L271Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不同基石熄灭与发光不能单独确定砂金的肉身生死。",
+      "assumptions": [
+        "仅固定两项观测，独立改变其生死。"
+      ]
+    }
+  ]
+}

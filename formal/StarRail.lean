@@ -174,3 +174,7 @@ import StarRail.PenaconyDewlight2741
 import StarRail.PenaconyDewlight2741Extra
 import StarRail.PenaconyDewlightGraph
 import StarRail.PenaconyDewlightChecks
+import StarRail.PenaconyShadow2742
+import StarRail.PenaconyShadow2742Extra
+import StarRail.PenaconyShadowGraph
+import StarRail.PenaconyShadowChecks
