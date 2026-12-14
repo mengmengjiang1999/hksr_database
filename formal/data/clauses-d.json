@@ -1,0 +1,2938 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2241"
+  ],
+  "review_metadata": {
+    "date": "2026-12-14",
+    "reviewer": "assistant /root",
+    "method": "逐段人工语义映射；每个条目显式给出AST或非命题功能，再机械核对原文区间。",
+    "guarantee_boundary": "源指纹和区间覆盖不是自然语言忠实性的形式证明；报告人物言语与模拟体验不自动晋升现实事实。"
+  },
+  "paragraphs": [
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0000",
+      "sha256": "81b7fe6d661231587c26ef36a69dbb16c863894ce4f394f61c1fc4b701d93798",
+      "units": [
+        {
+          "id": "cdUnit0_0_0",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0001",
+      "sha256": "3e9057bbd2f0816bb7800c201195faaa0e35ac0dfedca44d300a8fec98a4a44e",
+      "units": [
+        {
+          "id": "cdUnit0_1_0",
+          "start": 0,
+          "end": 11,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0002",
+      "sha256": "2f249a6cfe544b8dc51fa4240e95d64860abdee9a78241d9fd624a2ddb5d7297",
+      "units": [
+        {
+          "id": "cdUnit0_2_0",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "问候与自我限定答题范围；only作用于将回答的问题，不保证所有模拟宇宙问题都有答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_2"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_2_1",
+          "start": 7,
+          "end": 24,
+          "status": "formalized",
+          "note": "问候与自我限定答题范围；only作用于将回答的问题，不保证所有模拟宇宙问题都有答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_2"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0003",
+      "sha256": "770066c07a197393b8e42b349c3cee7e6636a2927610459b59087c5df10eff85",
+      "units": [
+        {
+          "id": "cdUnit0_3_0",
+          "start": 0,
+          "end": 11,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0004",
+      "sha256": "8a2db5aef9fdc7074464c28e5543c65edf837f54ee73c916763e3f72cf83edaa",
+      "units": [
+        {
+          "id": "cdUnit0_4_0",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "询问疑惑；不预设玩家确有疑惑。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_4"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0005",
+      "sha256": "308b809a0482df7fcdc9251853203957258716839d0c83bc8e935575651c8565",
+      "units": [
+        {
+          "id": "cdUnit0_5_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "提问如何研究星神，方法变量未被此问句赋值。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_5"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0006",
+      "sha256": "9d684ecbb87afa67e487f573085cd3c4880de4daccf9d3c42b5000394b0121ae",
+      "units": [
+        {
+          "id": "cdUnit0_6_0",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "方法包含模拟和提问两个步骤，未宣称已经解开全部奥秘。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_6"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0007",
+      "sha256": "6ba3d44842af3bbbaf69d7c1f0fa76a74e715f3cf4315673f2196d81b081ad6b",
+      "units": [
+        {
+          "id": "cdUnit0_7_0",
+          "start": 0,
+          "end": 68,
+          "status": "formalized",
+          "note": "投入资源/关系；当前模拟体与本质相关但无本尊力量。迷你神明是类比，不等同真实星神。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_7"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0008",
+      "sha256": "4fb03b1eddbb6a592980e6831054bd1eed6fa40aa14bd9aefb79a062b06c8295",
+      "units": [
+        {
+          "id": "cdUnit0_8_0",
+          "start": 0,
+          "end": 38,
+          "status": "formalized",
+          "note": "简单是浅层讲法；项目有多个未说明问题且进展不顺。many为语境定性谓词，不虚构具体数量。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_8"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0009",
+      "sha256": "322f799701722526cea25ba709b0dbff016f7f4f0933e98980434514e4bfd359",
+      "units": [
+        {
+          "id": "cdUnit0_9_0",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "确认是否还有其他合伙人，问句不肯定存在。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_9"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0010",
+      "sha256": "f4110f75140d26af92f734de477feb61fefa56fc74fbba9d49a32e3831dc6927",
+      "units": [
+        {
+          "id": "cdUnit0_10_0",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "四名发起人及阮梅/螺丝咕姆分工；计数与具名发起人的对应由联合解释另校验。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_10_1",
+          "start": 22,
+          "end": 82,
+          "status": "formalized",
+          "note": "四名发起人及阮梅/螺丝咕姆分工；计数与具名发起人的对应由联合解释另校验。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0011",
+      "sha256": "b86febb36fe9fe97ecb42683df26f0cb9655ef027ec35f4fc1a345e5a9e779e5",
+      "units": [
+        {
+          "id": "cdUnit0_11_0",
+          "start": 0,
+          "end": 54,
+          "status": "formalized",
+          "note": "分工与斯蒂芬希望保密、黑塔要求忘记相分离；未据请求断言玩家遗忘。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0012",
+      "sha256": "1e6328cd7c49cbecdb32cfad51aff402abb94fe9381f15cfd391b6090877001b",
+      "units": [
+        {
+          "id": "cdUnit0_12_0",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "询问为什么需要开拓者；问句不预设唯一理由。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0013",
+      "sha256": "c55ca1e14149b2f0e67ef1771f30093fa4e8c7629e2ff59a75b5e85253636226",
+      "units": [
+        {
+          "id": "cdUnit0_13_0",
+          "start": 0,
+          "end": 43,
+          "status": "formalized",
+          "note": "已有特征与“可能更容易获承认”的猜测分离；不推必然承认。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_13_1",
+          "start": 43,
+          "end": 59,
+          "status": "formalized",
+          "note": "已有特征与“可能更容易获承认”的猜测分离；不推必然承认。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0014",
+      "sha256": "7232e744aac9a44a0b99e2bddfd55d8e2be9acc95fd63e22507e5c5d3b976287",
+      "units": [
+        {
+          "id": "cdUnit0_14_0",
+          "start": 0,
+          "end": 27,
+          "status": "formalized",
+          "note": "原星神受命途制约、项目提问未获回答、为每个模拟体增加人格仍无效；限定过去项目事件，不泛化成永不答任何人。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_14_1",
+          "start": 27,
+          "end": 79,
+          "status": "formalized",
+          "note": "原星神受命途制约、项目提问未获回答、为每个模拟体增加人格仍无效；限定过去项目事件，不泛化成永不答任何人。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0015",
+      "sha256": "6f64d700a79f5d28e8a5f6c4dc6015a5dbef2deb034549b59ccb5d965dd0d7ba",
+      "units": [
+        {
+          "id": "cdUnit0_15_0",
+          "start": 0,
+          "end": 20,
+          "status": "formalized",
+          "note": "另辟蹊径的计划及已找到开拓者。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_15"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0016",
+      "sha256": "7bc5a9eec0128f23fa4773070a7520f400ec293ad1a46926c257de6e3adcc7a4",
+      "units": [
+        {
+          "id": "cdUnit0_16_0",
+          "start": 0,
+          "end": 11,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0017",
+      "sha256": "8a2db5aef9fdc7074464c28e5543c65edf837f54ee73c916763e3f72cf83edaa",
+      "units": [
+        {
+          "id": "cdUnit0_17_0",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "询问疑惑；不预设玩家确有疑惑。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0018",
+      "sha256": "273973f215cfad16c124e35ccb234fa19b2ec87f6b4965bfd2da66b0ccc70893",
+      "units": [
+        {
+          "id": "cdUnit0_18_0",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "询问模拟对象。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_18"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0019",
+      "sha256": "2a4bb562729e2d72ed8bd59a0191fef6730c35253f5cb5a36641e4d10cb284b6",
+      "units": [
+        {
+          "id": "cdUnit0_19_0",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "设计范围与当前开放范围有别；整颗星球的所有权与黑塔的惯常设计评价。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_19_1",
+          "start": 23,
+          "end": 46,
+          "status": "formalized",
+          "note": "设计范围与当前开放范围有别；整颗星球的所有权与黑塔的惯常设计评价。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_19_2",
+          "start": 46,
+          "end": 81,
+          "status": "formalized",
+          "note": "设计范围与当前开放范围有别；整颗星球的所有权与黑塔的惯常设计评价。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0020",
+      "sha256": "48cfd23f1d10a3035e0cd701ed08205b14f26149d94eefed829cd11ff9b58a1d",
+      "units": [
+        {
+          "id": "cdUnit0_20_0",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "询问战斗设计原因。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_20"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0021",
+      "sha256": "2ffb600002ae203d9ddfbbabdda0bb291580ce3cc753744c55b8b227e5074b97",
+      "units": [
+        {
+          "id": "cdUnit0_21_0",
+          "start": 0,
+          "end": 20,
+          "status": "formalized",
+          "note": "战斗最能呈现倾向的限定比较；路径连接为召唤必要条件，不倒置为充分条件。麻烦程度是评价量尺，不是战力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_21_1",
+          "start": 20,
+          "end": 51,
+          "status": "formalized",
+          "note": "战斗最能呈现倾向的限定比较；路径连接为召唤必要条件，不倒置为充分条件。麻烦程度是评价量尺，不是战力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_21_2",
+          "start": 51,
+          "end": 79,
+          "status": "formalized",
+          "note": "战斗最能呈现倾向的限定比较；路径连接为召唤必要条件，不倒置为充分条件。麻烦程度是评价量尺，不是战力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0022",
+      "sha256": "2e88e4f84f4d897c821b89fe5d8fe92df1a59d10694d5b6b310d9a400f8cbd5c",
+      "units": [
+        {
+          "id": "cdUnit0_22_0",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "问句本身不肯定读取；下一回复另编码。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_22"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0023",
+      "sha256": "cd2631b65ac948800bbf7dbb5db5630f30aeb9144bb22dff2be401fb92b24501",
+      "units": [
+        {
+          "id": "cdUnit0_23_0",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "承认读取；熟悉可控是安全意图，不等于每个实际场景已满足。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_23"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_23_1",
+          "start": 6,
+          "end": 30,
+          "status": "formalized",
+          "note": "承认读取；熟悉可控是安全意图，不等于每个实际场景已满足。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_23"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_23_2",
+          "start": 30,
+          "end": 47,
+          "status": "formalized",
+          "note": "承认读取；熟悉可控是安全意图，不等于每个实际场景已满足。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_23"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0024",
+      "sha256": "aec01946793b69562753f972c85f642a691bf2325407b36e12d7f49d04123995",
+      "units": [
+        {
+          "id": "cdUnit0_24_0",
+          "start": 0,
+          "end": 11,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0025",
+      "sha256": "841be4085b106c3fdbebf598d3e9354c8fa5497344187874f34ce6855c64031b",
+      "units": [
+        {
+          "id": "cdUnit0_25_0",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "黑塔声称早知将提问，随后邀请发问；知识事实性需另设框架。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_25"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0026",
+      "sha256": "8a4b658e06479e1e0a30887463cb3a0edb6f40bcc01fe0872e5bd2d42cb06b5d",
+      "units": [
+        {
+          "id": "cdUnit0_26_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "询问测试所得。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_26"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0027",
+      "sha256": "a760ae940d02301e40fd18a741c48b22c32c0e36fa2b023cb84797e5be39a5fd",
+      "units": [
+        {
+          "id": "cdUnit0_27_0",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "所有所得情报归属是许可范围；面对面交谈能力与反问所提交易分开，不捏造交易对象。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_27"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_27_1",
+          "start": 31,
+          "end": 51,
+          "status": "formalized",
+          "note": "所有所得情报归属是许可范围；面对面交谈能力与反问所提交易分开，不捏造交易对象。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_27"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_27_2",
+          "start": 51,
+          "end": 65,
+          "status": "formalized",
+          "note": "所有所得情报归属是许可范围；面对面交谈能力与反问所提交易分开，不捏造交易对象。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_27"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0028",
+      "sha256": "d2bb663543a0b9b8057b7aa1c42ecac91fcebd1cd555a49ef9e2a6d1911917ec",
+      "units": [
+        {
+          "id": "cdUnit0_28_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "要求澄清报酬形式，未断言已经支付。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_28"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0029",
+      "sha256": "61346fd2acc66eb5922c5662f48e8ccee49b11422e3b852aaafc9bf195f2ab84",
+      "units": [
+        {
+          "id": "cdUnit0_29_0",
+          "start": 0,
+          "end": 53,
+          "status": "formalized",
+          "note": "财力和数字发行的评价/说法；给钱许可取决于需求，不等于已经付款。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_29"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0030",
+      "sha256": "8063b857606094d848b99888f3cff708d7fd9b9e9f35c0d89403ebeb58b69c41",
+      "units": [
+        {
+          "id": "cdUnit0_30_0",
+          "start": 0,
+          "end": 33,
+          "status": "formalized",
+          "note": "奖赏内容未给定，但目标是有用可用；形式可能不同。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_30"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_30_1",
+          "start": 33,
+          "end": 50,
+          "status": "formalized",
+          "note": "奖赏内容未给定，但目标是有用可用；形式可能不同。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_30"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0031",
+      "sha256": "6f8a9990c4888d6a556ae7474e89b4a3200a3478b995d6dd20bdaaba8a12858f",
+      "units": [
+        {
+          "id": "cdUnit0_31_0",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0032",
+      "sha256": "f8b557ad2fe1724ac46557a82e3a3212c429029c1412727932df395fa3f2aa05",
+      "units": [
+        {
+          "id": "cdUnit0_32_0",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "提醒测试是请求，无执行蕴含。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_32"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0033",
+      "sha256": "473d694a9b44e8373ff1cea734375715eb07f0e58295b8d91521711bb949c604",
+      "units": [
+        {
+          "id": "cdUnit0_33_0",
+          "start": 0,
+          "end": 34,
+          "status": "formalized",
+          "note": "站位指示和设备后续行为预测。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_33"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0034",
+      "sha256": "83693c0adf3c5a97af2b2439d43a31ee8ad01c0f23d8a53ce19841770b7f6440",
+      "units": [
+        {
+          "id": "cdUnit0_34_0",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0035",
+      "sha256": "deb1b4a75a03c96fd547b4f9aee7606d85abbb63c12a94479b087d7c41829114",
+      "units": [
+        {
+          "id": "cdUnit0_35_0",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "条件指令不保证条件满足、点击执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_35"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_35_1",
+          "start": 15,
+          "end": 31,
+          "status": "formalized",
+          "note": "条件指令不保证条件满足、点击执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_35"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0036",
+      "sha256": "71c5ae78743115241c37369edbe9405b1d89f114c8f7abb9fcd6763bbb111e98",
+      "units": [
+        {
+          "id": "cdUnit0_36_0",
+          "start": 0,
+          "end": 29,
+          "status": "formalized",
+          "note": "现实身体位置与当前体验场景分层。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_36"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0037",
+      "sha256": "c7f2ab93b2ace5a8a560ef2a112c319e7d87a2cbd7e6440aad86e470ac8b9555",
+      "units": [
+        {
+          "id": "cdUnit0_37_0",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "当前Alpha功能简略，试走是请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_37"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_37_1",
+          "start": 22,
+          "end": 32,
+          "status": "formalized",
+          "note": "当前Alpha功能简略，试走是请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_37"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0038",
+      "sha256": "76cb18e581247cf39119662541b45f2572f3de6b4ac075213f541fafcff4865a",
+      "units": [
+        {
+          "id": "cdUnit0_38_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "行动能力、扮演/战斗请求、观察哪个模拟星神先注意的目标；不把扮演认定为现实身份。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_38"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_38_1",
+          "start": 14,
+          "end": 49,
+          "status": "formalized",
+          "note": "行动能力、扮演/战斗请求、观察哪个模拟星神先注意的目标；不把扮演认定为现实身份。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_38"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0039",
+      "sha256": "d1c2e05d19bff8ce772695375b14fb74f760a75508ff1ac142b583246d4a65d2",
+      "units": [
+        {
+          "id": "cdUnit0_39_0",
+          "start": 0,
+          "end": 30,
+          "status": "formalized",
+          "note": "两个未在该句具名的伙伴为预加载模拟对象，不擅补为丹恒/三月七或将现实人物搬入场景；末句自我评价。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_39"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_39_1",
+          "start": 30,
+          "end": 36,
+          "status": "formalized",
+          "note": "两个未在该句具名的伙伴为预加载模拟对象，不擅补为丹恒/三月七或将现实人物搬入场景；末句自我评价。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_39"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0040",
+      "sha256": "9ff5dc06848c2431d85dcc3202ca76205429b0675c17f8b7f8f69d30b032d91c",
+      "units": [
+        {
+          "id": "cdUnit0_40_0",
+          "start": 0,
+          "end": 6,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0041",
+      "sha256": "c93655085ed4c80950affc058f6a10d51794ffbe89f64751b8d11e24f23f4c8b",
+      "units": [
+        {
+          "id": "cdUnit0_41_0",
+          "start": 0,
+          "end": 6,
+          "status": "nontruth",
+          "note": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航、可选话题标题或告别；不据操作提示断言事件已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0042",
+      "sha256": "63c68e62ee5a2147d4ed711feaed4764a754cb3676b244b37e1c5c5f9003a965",
+      "units": [
+        {
+          "id": "cdUnit0_42_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "事件栏显示模拟体验：天空、矿雨、巨躯和持锤识别；不是克里珀亲口自述，也不是现实矿物事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_42"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_42_1",
+          "start": 14,
+          "end": 23,
+          "status": "formalized",
+          "note": "事件栏显示模拟体验：天空、矿雨、巨躯和持锤识别；不是克里珀亲口自述，也不是现实矿物事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_42"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_42_2",
+          "start": 23,
+          "end": 43,
+          "status": "formalized",
+          "note": "事件栏显示模拟体验：天空、矿雨、巨躯和持锤识别；不是克里珀亲口自述，也不是现实矿物事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_42"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_42_3",
+          "start": 43,
+          "end": 57,
+          "status": "formalized",
+          "note": "事件栏显示模拟体验：天空、矿雨、巨躯和持锤识别；不是克里珀亲口自述，也不是现实矿物事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_42"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_42_4",
+          "start": 57,
+          "end": 113,
+          "status": "formalized",
+          "note": "事件栏显示模拟体验：天空、矿雨、巨躯和持锤识别；不是克里珀亲口自述，也不是现实矿物事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_42"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0043",
+      "sha256": "8e6f6b5e70fc0cb38f379a1576bb51b256447559d5e2e568b45660684331ae78",
+      "units": [
+        {
+          "id": "cdUnit0_43_0",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "候选玩家提问，不肯定为黑塔的新把戏。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_43"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0044",
+      "sha256": "71bac2f7d9aa2ce21ce2472cc9e6e3e8daefa4d0e24b6f15ecb8d7914b40160a",
+      "units": [
+        {
+          "id": "cdUnit0_44_0",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "另一个玩家选项，与上一选项不合为同一发言。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_44"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0045",
+      "sha256": "ad779738882b2bdf77d1ec74823df0ee23b332b3de551701cfd449302522e49c",
+      "units": [
+        {
+          "id": "cdUnit0_45_0",
+          "start": 0,
+          "end": 36,
+          "status": "formalized",
+          "note": "事件叙述有轰鸣、警告及随后消失，均在模拟体验内。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_45"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0046",
+      "sha256": "90521c437a9b27c5d2f244a952473b42256f6817e15610e1aa12f49e7e30512a",
+      "units": [
+        {
+          "id": "cdUnit0_46_0",
+          "start": 0,
+          "end": 30,
+          "status": "formalized",
+          "note": "黑塔声音/笑声；计算成功和角色重现吸引老友的报告，不把真正阿基维利复活作为事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_46"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_46_1",
+          "start": 30,
+          "end": 78,
+          "status": "formalized",
+          "note": "黑塔声音/笑声；计算成功和角色重现吸引老友的报告，不把真正阿基维利复活作为事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_46"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0047",
+      "sha256": "417637dcf0cef96d64aa8efd63fcfcf2e60e006e13c1f79dc387b5743dfb0d4a",
+      "units": [
+        {
+          "id": "cdUnit0_47_0",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "玩家对短暂现身后离开的评论。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_47"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0048",
+      "sha256": "23fe08e0777acc363c84e1cfa6efd9f8f408d5beb6130ff1a83a3a496d3a2ec0",
+      "units": [
+        {
+          "id": "cdUnit0_48_0",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "请求更多交情故事；不据请求发明故事。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_48"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0049",
+      "sha256": "645a4413fd3b58509b4aa3c264bc8a05b53c965b0a59806e2abd8cae20669181",
+      "units": [
+        {
+          "id": "cdUnit0_49_0",
+          "start": 0,
+          "end": 54,
+          "status": "formalized",
+          "note": "培养者、身份设置、目的、成效判断及以后套近乎请求；通常不理睬不升级为永远不回应。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_49"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_49_1",
+          "start": 54,
+          "end": 85,
+          "status": "formalized",
+          "note": "培养者、身份设置、目的、成效判断及以后套近乎请求；通常不理睬不升级为永远不回应。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_49"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_49_2",
+          "start": 85,
+          "end": 128,
+          "status": "formalized",
+          "note": "培养者、身份设置、目的、成效判断及以后套近乎请求；通常不理睬不升级为永远不回应。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_49"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0050",
+      "sha256": "76b47af424ab97122ed51401ee384fed696b577f071fa74495f1c4df17fbd01f",
+      "units": [
+        {
+          "id": "cdUnit0_50_0",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "询问想取得什么信息。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_50"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0051",
+      "sha256": "c3e50bc0476fd01c0f5b7e3df0623966609bcee99da2b980bc4b0884f95f3694",
+      "units": [
+        {
+          "id": "cdUnit0_51_0",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "比较评价，不自动设确切知识数。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_51"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0052",
+      "sha256": "9f3a2b675a220b8704a61073ae90d3d88e0f090d400b6cc9af594ea567e1520d",
+      "units": [
+        {
+          "id": "cdUnit0_52_0",
+          "start": 0,
+          "end": 30,
+          "status": "formalized",
+          "note": "可问的例子是开放许可而非穷尽列表；命题内容不声称这些历史已获知。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_52"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit0_52_1",
+          "start": 30,
+          "end": 47,
+          "status": "formalized",
+          "note": "可问的例子是开放许可而非穷尽列表；命题内容不声称这些历史已获知。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading0_52"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0000",
+      "sha256": "e24ce37c186b1d234b486da1713cd2a767c1bb4a7bf1ec947a6754b817b7857a",
+      "units": [
+        {
+          "id": "cdUnit1_0_0",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "保护承诺与已经权限强化两种行为。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit1_0_1",
+          "start": 17,
+          "end": 34,
+          "status": "formalized",
+          "note": "保护承诺与已经权限强化两种行为。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0001",
+      "sha256": "4a1cd33e2d99aba230a964a1f4c914ade642d3f9a6e98f0aa81e981948acd58a",
+      "units": [
+        {
+          "id": "cdUnit1_1_0",
+          "start": 0,
+          "end": 25,
+          "status": "formalized",
+          "note": "预计体验更好及不问/道谢/选择要求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_1"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit1_1_1",
+          "start": 25,
+          "end": 31,
+          "status": "formalized",
+          "note": "预计体验更好及不问/道谢/选择要求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_1"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0002",
+      "sha256": "fca329a7e5708e6438cef0db4cc5049514dc21e6f780d2237ac412ccf96f8bfa",
+      "units": [
+        {
+          "id": "cdUnit1_2_0",
+          "start": 0,
+          "end": 4,
+          "status": "nontruth",
+          "note": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0003",
+      "sha256": "cfb96f96ae476451be37ede94e4a46f464caa800134e9f5ba7d72c07f8d1956a",
+      "units": [
+        {
+          "id": "cdUnit1_3_0",
+          "start": 0,
+          "end": 41,
+          "status": "formalized",
+          "note": "按序行动建议及目标，不保证再次遇见。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_3"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0004",
+      "sha256": "9ff5dc06848c2431d85dcc3202ca76205429b0675c17f8b7f8f69d30b032d91c",
+      "units": [
+        {
+          "id": "cdUnit1_4_0",
+          "start": 0,
+          "end": 6,
+          "status": "nontruth",
+          "note": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0005",
+      "sha256": "adc471934864ff840c2eb520258c25f47aa586a5b22cb35422a8c9181f620ce9",
+      "units": [
+        {
+          "id": "cdUnit1_5_0",
+          "start": 0,
+          "end": 40,
+          "status": "formalized",
+          "note": "此次未现身、声称先前预料和选择祝福请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_5"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0006",
+      "sha256": "0936c343d1617ca3846b129f56d8e0b354cbb5b6965b13cb21fb928d69cb44fc",
+      "units": [
+        {
+          "id": "cdUnit1_6_0",
+          "start": 0,
+          "end": 46,
+          "status": "formalized",
+          "note": "三场是接下来安排，不算已完成；黑塔明确此次非通常运行流程。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_6"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0007",
+      "sha256": "7fde84a6973a0a57b53ce22724170f1aef0e3aec8ab43e2a4add104837100780",
+      "units": [
+        {
+          "id": "cdUnit1_7_0",
+          "start": 0,
+          "end": 18,
+          "status": "formalized",
+          "note": "收集要求及测试目标，不把可能召回当前成功。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_7"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit1_7_1",
+          "start": 18,
+          "end": 33,
+          "status": "formalized",
+          "note": "收集要求及测试目标，不把可能召回当前成功。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_7"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0008",
+      "sha256": "e45ff22b7a18d528b0efaab9c91b20e01852f413b7ca50300233c55f4f231d7f",
+      "units": [
+        {
+          "id": "cdUnit1_8_0",
+          "start": 0,
+          "end": 6,
+          "status": "nontruth",
+          "note": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0009",
+      "sha256": "ac874a88c25aabfe626b6c7259caa23c95f68f5e6e548dec941fd4fa5b3d5e1f",
+      "units": [
+        {
+          "id": "cdUnit1_9_0",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "等待时的呼唤/懊恼，没有独立世界命题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "等待时的呼唤/懊恼，没有独立世界命题。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0010",
+      "sha256": "b0a5fbf5ceb28d4cdaa4663e9393a815ffe453cf59ecc4f4a15fcdf9f702de49",
+      "units": [
+        {
+          "id": "cdUnit1_10_0",
+          "start": 0,
+          "end": 6,
+          "status": "nontruth",
+          "note": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0011",
+      "sha256": "874510b58e482674712b7d408431b9bc6771ffe327989709bc64311f7e1b20c6",
+      "units": [
+        {
+          "id": "cdUnit1_11_0",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "等待时的呼唤/懊恼，没有独立世界命题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "等待时的呼唤/懊恼，没有独立世界命题。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0012",
+      "sha256": "b0a5fbf5ceb28d4cdaa4663e9393a815ffe453cf59ecc4f4a15fcdf9f702de49",
+      "units": [
+        {
+          "id": "cdUnit1_12_0",
+          "start": 0,
+          "end": 6,
+          "status": "nontruth",
+          "note": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务/界面操作提示，不将要求的战斗或选择数当作已执行。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0013",
+      "sha256": "a46f8a40b2da5a6911ab0d8997913a10aa2c6b287c7c95c94c127e76560a9c24",
+      "units": [
+        {
+          "id": "cdUnit1_13_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "大概不会来是有时间窗口的推测，不是永久不会出现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0014",
+      "sha256": "0a17801f3ad5cb1da6e921e6af01738fa76057cafd12d74fbaca0244f3304d77",
+      "units": [
+        {
+          "id": "cdUnit1_14_0",
+          "start": 0,
+          "end": 26,
+          "status": "formalized",
+          "note": "实际临时锁行动与将要道歉。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0015",
+      "sha256": "8736a3622457a7128d7c7b0c0776f794717d1a368312ca39d32f5b5c4491d0f4",
+      "units": [
+        {
+          "id": "cdUnit1_15_0",
+          "start": 0,
+          "end": 41,
+          "status": "formalized",
+          "note": "不干涉承诺只在本次测试后续时段；随后给予自由游玩许可。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_15"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0016",
+      "sha256": "8deeaa19530a424df8b4a10ffd7455eb6e6011b9ece1fd08071567d236c554c6",
+      "units": [
+        {
+          "id": "cdUnit1_16_0",
+          "start": 0,
+          "end": 28,
+          "status": "formalized",
+          "note": "巧合只是猜测，道歉不添加因果事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading1_16"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0000",
+      "sha256": "06b3384554065f18eeeb6e6a32b9b2dc1a515e9c5b7749af0095822e8f4e17a5",
+      "units": [
+        {
+          "id": "cdUnit2_0_0",
+          "start": 0,
+          "end": 4,
+          "status": "nontruth",
+          "note": "首领任务提示、事件标题及省略号；没有新增已发生事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "首领任务提示、事件标题及省略号；没有新增已发生事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0001",
+      "sha256": "c93655085ed4c80950affc058f6a10d51794ffbe89f64751b8d11e24f23f4c8b",
+      "units": [
+        {
+          "id": "cdUnit2_1_0",
+          "start": 0,
+          "end": 6,
+          "status": "nontruth",
+          "note": "首领任务提示、事件标题及省略号；没有新增已发生事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "首领任务提示、事件标题及省略号；没有新增已发生事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0002",
+      "sha256": "dc1842e4be56aa5fc8efb231efc1d38e7c998eecae000a6f1adff58ce820ced9",
+      "units": [
+        {
+          "id": "cdUnit2_2_0",
+          "start": 0,
+          "end": 26,
+          "status": "formalized",
+          "note": "战斗结束、原地等待；什么也没发生限定于期待事件/等待区间，避免与等待自身矛盾。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_2"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0003",
+      "sha256": "c3caf9fa1a79ca0a62ea7bff7b995397591456537a69b31f0b56d1253bf0c6c8",
+      "units": [
+        {
+          "id": "cdUnit2_3_0",
+          "start": 0,
+          "end": 3,
+          "status": "formalized",
+          "note": "呼唤黑塔并确认是否在线，不断言黑塔缺席。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_3"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0004",
+      "sha256": "343f6e4d80a373cec80d608efc3a2d5e417095014083b566779ca539dd02ddbf",
+      "units": [
+        {
+          "id": "cdUnit2_4_0",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "询问后续操作，没有填造步骤。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_4"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0005",
+      "sha256": "3ed12dd2831076c1fc8a29d497d9181e7f84639ab4cd6a67933823f6c4b16c35",
+      "units": [
+        {
+          "id": "cdUnit2_5_0",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "询问后续操作，没有填造步骤。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_5"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0006",
+      "sha256": "7f3a3f1686d20f42700c164bc344fbeb80a16bb10db9aa2b85df8d8fb57aea21",
+      "units": [
+        {
+          "id": "cdUnit2_6_0",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "沉默/叹息和过去期待；关闭是意图，瞬间无感是预测，现实交谈是后续安排。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_6"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_6_1",
+          "start": 31,
+          "end": 58,
+          "status": "formalized",
+          "note": "沉默/叹息和过去期待；关闭是意图，瞬间无感是预测，现实交谈是后续安排。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_6"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_6_2",
+          "start": 58,
+          "end": 69,
+          "status": "formalized",
+          "note": "沉默/叹息和过去期待；关闭是意图，瞬间无感是预测，现实交谈是后续安排。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_6"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0007",
+      "sha256": "6023a496247cdcc29cc7e53e0f6f4cc69a196f93fd8c0a6fad5eebced932a2ba",
+      "units": [
+        {
+          "id": "cdUnit2_7_0",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "首领任务提示、事件标题及省略号；没有新增已发生事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "首领任务提示、事件标题及省略号；没有新增已发生事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0008",
+      "sha256": "c3caf9fa1a79ca0a62ea7bff7b995397591456537a69b31f0b56d1253bf0c6c8",
+      "units": [
+        {
+          "id": "cdUnit2_8_0",
+          "start": 0,
+          "end": 3,
+          "status": "formalized",
+          "note": "呼唤黑塔并确认是否在线，不断言黑塔缺席。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_8"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0009",
+      "sha256": "8355af3e690018552c64bfb10a38c2a5bf608af4656cbb84ece82e6a8f727478",
+      "units": [
+        {
+          "id": "cdUnit2_9_0",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "质疑瞬间关闭承诺，不凭反问计算精确耗时。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_9"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0010",
+      "sha256": "263a48adb9c0b36b6fd987050a334e81e69eb06bf5161bde7041629ebc26ff05",
+      "units": [
+        {
+          "id": "cdUnit2_10_0",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "先误认后更正为另一星神，黑塔声音中断；后半为感受，不定义真实时间凝固。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_10_1",
+          "start": 10,
+          "end": 42,
+          "status": "formalized",
+          "note": "先误认后更正为另一星神，黑塔声音中断；后半为感受，不定义真实时间凝固。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_10_2",
+          "start": 42,
+          "end": 94,
+          "status": "formalized",
+          "note": "先误认后更正为另一星神，黑塔声音中断；后半为感受，不定义真实时间凝固。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0011",
+      "sha256": "3cf7f15083701d355df25d88b6634df9bc4732b3d75da5c6dc4f3fe13580a42c",
+      "units": [
+        {
+          "id": "cdUnit2_11_0",
+          "start": 0,
+          "end": 37,
+          "status": "formalized",
+          "note": "镜片/棱镜及记忆涌现是模拟体验中的表象。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_11_1",
+          "start": 37,
+          "end": 48,
+          "status": "formalized",
+          "note": "镜片/棱镜及记忆涌现是模拟体验中的表象。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0012",
+      "sha256": "6d5b65cfafecb6921512d071f0e1048fce4836c11cd9d54928ea958f3c60b00a",
+      "units": [
+        {
+          "id": "cdUnit2_12_0",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "视觉中卡芙卡与伞变形为水滴，不据此断言现实卡芙卡变形。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_12_1",
+          "start": 11,
+          "end": 43,
+          "status": "formalized",
+          "note": "视觉中卡芙卡与伞变形为水滴，不据此断言现实卡芙卡变形。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0013",
+      "sha256": "8f5b03c688f9b6efed76eee4fd661344a2f8804f5de6756a992652b44653a31f",
+      "units": [
+        {
+          "id": "cdUnit2_13_0",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "八个体验内容保留在模拟表象层；与实际出生、种族、身体身份没有自动同一。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_13_1",
+          "start": 31,
+          "end": 53,
+          "status": "formalized",
+          "note": "八个体验内容保留在模拟表象层；与实际出生、种族、身体身份没有自动同一。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_13_2",
+          "start": 53,
+          "end": 70,
+          "status": "formalized",
+          "note": "八个体验内容保留在模拟表象层；与实际出生、种族、身体身份没有自动同一。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_13_3",
+          "start": 70,
+          "end": 90,
+          "status": "formalized",
+          "note": "八个体验内容保留在模拟表象层；与实际出生、种族、身体身份没有自动同一。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0014",
+      "sha256": "f5a310fe58d74b087d4143e242d1db1d8f1a27e5751c42c3387f7e2b1cc5cc7b",
+      "units": [
+        {
+          "id": "cdUnit2_14_0",
+          "start": 0,
+          "end": 75,
+          "status": "formalized",
+          "note": "记录碎片话语的形式与意象，不强造不完整诗句的主谓事件；声音、风格与答复前消失有明确谓词。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_14_1",
+          "start": 75,
+          "end": 88,
+          "status": "formalized",
+          "note": "记录碎片话语的形式与意象，不强造不完整诗句的主谓事件；声音、风格与答复前消失有明确谓词。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0015",
+      "sha256": "ae8faf756027d7e2467f92ec8d9ea8d7484d28906041498e32c8c5fdf9832a0c",
+      "units": [
+        {
+          "id": "cdUnit2_15_0",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "请求继续聊卡芙卡；不保证对方回答。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_15"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0016",
+      "sha256": "a89168c633ccbbb7570903a6ad78e5627e76c544adc3cb56924f018da0820618",
+      "units": [
+        {
+          "id": "cdUnit2_16_0",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "玩家可选的惊呼/判断作为归属断言，不默认现实控制成立。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_16"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0017",
+      "sha256": "18cf2a96189643693edc0ac5a5cdb0754612308bf03533bd75db3b781a66ba1e",
+      "units": [
+        {
+          "id": "cdUnit2_17_0",
+          "start": 0,
+          "end": 9,
+          "status": "candidate_readings",
+          "note": "模拟浮黎误认通过非刚性描述；拥有所有人的记忆是双重量词；知识次于博识尊按星神比较域的候选评价量尺，非知识集合必然包含。出场、升级和久留均区分请求/计划。 比较域未明示：分别保留星神域和当下谈论知识主体域。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_17_1",
+          "start": 9,
+          "end": 95,
+          "status": "candidate_readings",
+          "note": "模拟浮黎误认通过非刚性描述；拥有所有人的记忆是双重量词；知识次于博识尊按星神比较域的候选评价量尺，非知识集合必然包含。出场、升级和久留均区分请求/计划。 比较域未明示：分别保留星神域和当下谈论知识主体域。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_17_2",
+          "start": 95,
+          "end": 127,
+          "status": "candidate_readings",
+          "note": "模拟浮黎误认通过非刚性描述；拥有所有人的记忆是双重量词；知识次于博识尊按星神比较域的候选评价量尺，非知识集合必然包含。出场、升级和久留均区分请求/计划。 比较域未明示：分别保留星神域和当下谈论知识主体域。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0018",
+      "sha256": "48c94ca6b3752591a04e1d29cf2551df5d0f9e0457adc59c7d73a65784383fbe",
+      "units": [
+        {
+          "id": "cdUnit2_18_0",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "玩家引用先前不干涉承诺；并非直接证明发生违约。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_18"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0019",
+      "sha256": "42c1f4d9f26365233b14b9c7aba91f943dd873ddccabd88de9c0c64397b0468f",
+      "units": [
+        {
+          "id": "cdUnit2_19_0",
+          "start": 0,
+          "end": 41,
+          "status": "formalized",
+          "note": "退出感受、醒来位置和体验结束；身体本已在办公室，不推现实传送。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit2_19_1",
+          "start": 41,
+          "end": 58,
+          "status": "formalized",
+          "note": "退出感受、醒来位置和体验结束；身体本已在办公室，不推现实传送。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading2_19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:6w4actqcho5T1704376569884/dialogue/p:0000",
+      "sha256": "2735c3c219802a2e772573f4eb5e2f7f3d61495b9ea3218469f60157e23f7a0d",
+      "units": [
+        {
+          "id": "cdUnit3_0_0",
+          "start": 0,
+          "end": 5,
+          "status": "nontruth",
+          "note": "任务交谈导航。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务交谈导航。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:6w4actqcho5T1704376569884/dialogue/p:0001",
+      "sha256": "36445976c47df98afdc2e7edc8f9a133ec18d5d6927761bbabcd749514d09bea",
+      "units": [
+        {
+          "id": "cdUnit3_1_0",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "成功评价；传讯是意图，不假定已经送达；再入测试为请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading3_1"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit3_1_1",
+          "start": 7,
+          "end": 58,
+          "status": "formalized",
+          "note": "成功评价；传讯是意图，不假定已经送达；再入测试为请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading3_1"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:1jvmicebvkmT1704376577928/dialogue/p:0000",
+      "sha256": "bfe891c41096f08e6615b6524af305afb9d0951df56a516712a22a64025130fd",
+      "units": [
+        {
+          "id": "cdUnit4_0_0",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "承认得意忘形和道歉/尊重或赞许；若方便才再次请求；两个回答分支保持分离。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading4_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit4_0_1",
+          "start": 31,
+          "end": 48,
+          "status": "formalized",
+          "note": "承认得意忘形和道歉/尊重或赞许；若方便才再次请求；两个回答分支保持分离。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading4_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:2iocdm9bn8iT1704376582988/dialogue/p:0000",
+      "sha256": "f7db8d25307f7b27996974a701a4f1b7abed404e8ebe46e00a217bbf2c25c97a",
+      "units": [
+        {
+          "id": "cdUnit5_0_0",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "承认得意忘形和道歉/尊重或赞许；若方便才再次请求；两个回答分支保持分离。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading5_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit5_0_1",
+          "start": 31,
+          "end": 48,
+          "status": "formalized",
+          "note": "承认得意忘形和道歉/尊重或赞许；若方便才再次请求；两个回答分支保持分离。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading5_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:0w3ug7kdow5oT1704376626314/dialogue/p:0000",
+      "sha256": "b698f2ca567cbb1b719a6943c7dbcc9a35fb9eafa0bc0bf83b0c788bb3909244",
+      "units": [
+        {
+          "id": "cdUnit6_0_0",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "升级完成、容量/流程更长；无聊是猜测，要求斯蒂芬添加是未来计划。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading6_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit6_0_1",
+          "start": 16,
+          "end": 36,
+          "status": "formalized",
+          "note": "升级完成、容量/流程更长；无聊是猜测，要求斯蒂芬添加是未来计划。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading6_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit6_0_2",
+          "start": 36,
+          "end": 65,
+          "status": "formalized",
+          "note": "升级完成、容量/流程更长；无聊是猜测，要求斯蒂芬添加是未来计划。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading6_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:0w3ug7kdow5oT1704376626314/dialogue/p:0001",
+      "sha256": "1682edf13d6b5e33025c89896fecf855a4a9b2277824f549d832475053a1afd1",
+      "units": [
+        {
+          "id": "cdUnit6_1_0",
+          "start": 0,
+          "end": 25,
+          "status": "formalized",
+          "note": "服务目标和祝愿分离，不保证实际好玩。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading6_1"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:tyxssdg95ddT1704376642125/dialogue/p:0000",
+      "sha256": "155ab4cd4e7e32edadf250068c77887f6b73dfe80379d7a4a6b833c766bf83a4",
+      "units": [
+        {
+          "id": "cdUnit7_0_0",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "所回指的评价仅由分支上下文定位，未展开未见原话；黑塔不懂及奖赏增加预测。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading7_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit7_0_1",
+          "start": 23,
+          "end": 36,
+          "status": "formalized",
+          "note": "所回指的评价仅由分支上下文定位，未展开未见原话；黑塔不懂及奖赏增加预测。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading7_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:juyr5q2wwnT1704376648686/dialogue/p:0000",
+      "sha256": "ee65fcdee429ef94872d2e6ff450751d7d0a7043a182c40b7da441f7bdd78239",
+      "units": [
+        {
+          "id": "cdUnit8_0_0",
+          "start": 0,
+          "end": 28,
+          "status": "formalized",
+          "note": "肯定的具体对象依赖当前选项上下文，量化只保留将花更多时间；不补未知比较量。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading8_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:e58rmfm15boT1704376655636/dialogue/p:0000",
+      "sha256": "b0de5d15f9348118a3b37bca706a29fb617aa337a2fc3aea1c7a4dd3b9f1828d",
+      "units": [
+        {
+          "id": "cdUnit9_0_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "不信任及每次听到趣味承诺的主观联想；不是实际内容必定垃圾。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading9_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdUnit9_0_1",
+          "start": 14,
+          "end": 40,
+          "status": "formalized",
+          "note": "不信任及每次听到趣味承诺的主观联想；不是实际内容必定垃圾。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading9_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:e58rmfm15boT1704376655636/dialogue/p:0001",
+      "sha256": "4146fb636084343657b461ac05c8e781570630a77fae8549897258cf746704c1",
+      "units": [
+        {
+          "id": "cdUnit9_1_0",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "谈论偏好，不重复断言已经发放。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading9_1"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:vcltrbpqwwnT1704376694221/dialogue/p:0000",
+      "sha256": "8464ec7d8b8b095c1b462bf02c72f03364e73813bb712a1843657949cc4e829e",
+      "units": [
+        {
+          "id": "cdUnit10_0_0",
+          "start": 0,
+          "end": 75,
+          "status": "formalized",
+          "note": "升级筹划已久；流程、内容、奖赏比较与难度曲线评价；返回Beta为请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading10_0"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:vcltrbpqwwnT1704376694221/dialogue/p:0001",
+      "sha256": "60764202c4f5e5af77554146494165abc0eba0e0ce838bac14eaefb852e2d195",
+      "units": [
+        {
+          "id": "cdUnit10_1_0",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "未来帮助承诺，不等于已兑现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdReading10_1"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    }
+  ]
+}

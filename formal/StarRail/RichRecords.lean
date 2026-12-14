@@ -22,10 +22,19 @@ structure SourceReading where
   reading : String
   status : ReadingStatus
   alternatives : List ReadingAlternative
+  /-- A source fragment is retained without manufacturing a truth-valued
+  completion. It has no selectable alternative and cannot be adopted as one. -/
+  incomplete : Option IncompleteConditional := none
   deriving DecidableEq, Repr
 
 def SourceReading.ContentsClosed (record : SourceReading) : Prop :=
-  ∀ alternative ∈ record.alternatives, alternative.content.Closed
+  (∀ alternative ∈ record.alternatives, alternative.content.Closed) ∧
+  (∀ fragment ∈ record.incomplete.toList, fragment.antecedent.Closed)
+
+instance (record : SourceReading) : Decidable record.ContentsClosed :=
+  inferInstanceAs (Decidable
+    ((∀ alternative ∈ record.alternatives, alternative.content.freeVars = []) ∧
+     (∀ fragment ∈ record.incomplete.toList, fragment.antecedent.freeVars = [])))
 
 /-- A downstream interpretation must choose a reading and provide explicit
 scope-to-state alignment before any content is accepted as a premise. -/

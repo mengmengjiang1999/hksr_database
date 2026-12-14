@@ -97,6 +97,21 @@ class RichModelTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             MODULE.render(data, EVIDENCE)
 
+    def test_source_incomplete_conditional_never_gets_a_consequent(self):
+        data = sample(); record = data["records"][0]
+        record["incomplete"] = {"antecedent": record.pop("formula"), "omission": "consequent_not_supplied"}
+        record["status"] = "modeled_unknown"
+        text = MODULE.render(data, EVIDENCE)
+        self.assertIn("IncompleteConditional", text)
+        self.assertIn("alternatives := []", text)
+        record["formula"] = record["incomplete"]["antecedent"]
+        with self.assertRaises(ValueError):
+            MODULE.render(data, EVIDENCE)
+
+    def test_output_namespace_cannot_inject_lean(self):
+        with self.assertRaises(ValueError):
+            MODULE.render(sample(), EVIDENCE, "StarRail.Test\nend StarRail")
+
 
 if __name__ == "__main__":
     unittest.main()
