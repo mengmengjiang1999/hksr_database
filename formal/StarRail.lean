@@ -600,3 +600,7 @@ import StarRail.PlanarcadiaWelcome97120
 import StarRail.PlanarcadiaWelcome97120Extra
 import StarRail.PlanarcadiaWelcome9Graph
 import StarRail.PlanarcadiaWelcome9Checks
+import StarRail.PlanarcadiaWelcome106997
+import StarRail.PlanarcadiaWelcome106997Extra
+import StarRail.PlanarcadiaWelcome10Graph
+import StarRail.PlanarcadiaWelcome10Checks
