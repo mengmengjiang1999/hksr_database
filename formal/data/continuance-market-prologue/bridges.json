@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "festival_invitation_requires_available_time",
+      "lean_definition": "StarRail.Market1Checks.festival_invitation_requires_available_time",
+      "source_refs": [
+        "q1900L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赴庆典邀请有时间条件",
+      "assumptions": [
+        "采用邀请内容不等于当前已应邀抵达 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "read_message_can_coexist_with_no_reply",
+      "lean_definition": "StarRail.Market1Checks.read_message_can_coexist_with_no_reply",
+      "source_refs": [
+        "q1900L24Ref0",
+        "q1900L25Ref0",
+        "q1900L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已读与未回应可并存",
+      "assumptions": [
+        "未回应为额外观察前提；关机只是三月猜测，未设已读必回应 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dan_promises_rest_and_next_trip",
+      "lean_definition": "StarRail.Market1Checks.dan_promises_rest_and_next_trip",
+      "source_refs": [
+        "q1900L44Ref0",
+        "q1900L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒答应休息且下次不缺席",
+      "assumptions": [
+        "未来承诺不是当次同行 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "himeko_companionship_is_future_promise",
+      "lean_definition": "StarRail.Market1Checks.himeko_companionship_is_future_promise",
+      "source_refs": [
+        "q1900L66Ref0",
+        "q1900L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姬子本次有事且下次腾时同行",
+      "assumptions": [
+        "不倒改本次仅两人行程 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "either_member_can_satisfy_presentation_judgment",
+      "lean_definition": "StarRail.Market1Checks.either_member_can_satisfy_presentation_judgment",
+      "source_refs": [
+        "q1900L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两人任一注重仪表已足够的三月评价",
+      "assumptions": [
+        "析取不误为两人均须达标 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "warming_and_not_yet_habitable_can_coexist",
+      "lean_definition": "StarRail.Market1Checks.warming_and_not_yet_habitable_can_coexist",
+      "source_refs": [
+        "q1900L88Ref0",
+        "q1900L89Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "平均回暖与尚不宜居可并存",
+      "assumptions": [
+        "温度未给数值，不强推每处都升温或已恢复宜居 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_debt_declaration_is_normative",
+      "lean_definition": "StarRail.Market1Checks.old_debt_declaration_is_normative",
+      "source_refs": [
+        "q1900L97Ref0",
+        "q1900L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "七百年仍需还的规范性宣言",
+      "assumptions": [
+        "不等于实际贷款金额日期和有效性已证实，不作现实法律结论 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "freedom_from_stellaron_is_claimed_to_need_help",
+      "lean_definition": "StarRail.Market1Checks.freedom_from_stellaron_is_claimed_to_need_help",
+      "source_refs": [
+        "q1900L124Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "脱星核则有开拓援助的必要方向",
+      "assumptions": [
+        "不反转为凡获援助必脱困 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "private_chat_permission_is_after_work",
+      "lean_definition": "StarRail.Market1Checks.private_chat_permission_is_after_work",
+      "source_refs": [
+        "q1900L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "工作外才给多交流许可",
+      "assumptions": [
+        "不是工作中必须回复或已聊天 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "museum_age_does_not_set_speaker_age",
+      "lean_definition": "StarRail.Market1Checks.museum_age_does_not_set_speaker_age",
+      "source_refs": [
+        "q1900L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "六百年建馆与说话者年龄分离",
+      "assumptions": [
+        "只取该场所计数，无佩拉年龄同一桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "memorial_has_some_war_casualty",
+      "lean_definition": "StarRail.Market1Checks.memorial_has_some_war_casualty",
+      "source_refs": [
+        "q1900L165Ref0",
+        "q1900L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "存在七百年前战争纪念对象",
+      "assumptions": [
+        "未把被打断的群体名补造或变成所有牺牲者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "classroom_instruction_is_conditional",
+      "lean_definition": "StarRail.Market1Checks.classroom_instruction_is_conditional",
+      "source_refs": [
+        "q1900L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不愿罚抄者须认真听讲",
+      "assumptions": [
+        "指令内容保范围，不推实际罚抄已发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
