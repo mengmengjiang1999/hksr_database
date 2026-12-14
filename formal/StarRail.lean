@@ -412,3 +412,7 @@ import StarRail.AmphoreusTablet5506
 import StarRail.AmphoreusTablet5506Extra
 import StarRail.AmphoreusTabletGraph
 import StarRail.AmphoreusTabletChecks
+import StarRail.AmphoreusSunrise5579
+import StarRail.AmphoreusSunrise5579Extra
+import StarRail.AmphoreusSunriseGraph
+import StarRail.AmphoreusSunriseChecks

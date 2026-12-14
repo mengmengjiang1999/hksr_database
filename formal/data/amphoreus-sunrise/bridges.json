@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "warning",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.warning",
+      "source_refs": [
+        "q5579L12Ref0",
+        "q5579L13Ref0",
+        "q5579L15Ref0",
+        "q5579L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黎明机器停转的警讯",
+      "assumptions": [
+        "损失加护与吞城预测都以警讯属实为前提"
+      ]
+    },
+    {
+      "id": "entrance",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.entrance",
+      "source_refs": [
+        "q5436L137Ref0",
+        "q5436L138Ref0",
+        "q5579L95Ref0",
+        "q5579L96Ref0",
+        "q5579L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "临时通路上限与本次容量",
+      "assumptions": [
+        "前次是猜测，本次由丹恒确认，不将单向直接解释成入口出口有别"
+      ]
+    },
+    {
+      "id": "previous_belief",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.previous_belief",
+      "source_refs": [
+        "q5579L134Ref0",
+        "q5487L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "得知真相后插入的旧血缘说法",
+      "assumptions": [
+        "回忆定位于出征数日前，非得知新消息后改口"
+      ]
+    },
+    {
+      "id": "selection",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.selection",
+      "source_refs": [
+        "q5579L133Ref0",
+        "q5579L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若有非亲选承火者则只可能是两项例外",
+      "assumptions": [
+        "不反推两人都不受认可"
+      ]
+    },
+    {
+      "id": "forgiveness",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.forgiveness",
+      "source_refs": [
+        "q5579L176Ref0",
+        "q5579L180Ref0",
+        "q5579L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "求原谅和拒绝代人原谅",
+      "assumptions": [
+        "未判断全体受害者态度"
+      ]
+    },
+    {
+      "id": "opening",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.opening",
+      "source_refs": [
+        "q5579L272Ref0",
+        "q5579L293Ref0",
+        "q5579L307Ref0",
+        "q5579L308Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只有核心成员知道开启方法",
+      "assumptions": [
+        "须另假定记得口述就等同在同一时点知道完整方法，才推出白厄属于核心成员"
+      ]
+    },
+    {
+      "id": "lock",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.lock",
+      "source_refs": [
+        "q5579L311Ref0",
+        "q5579L313Ref0",
+        "q5579L315Ref0",
+        "q5579L316Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "降匣与开锁分步",
+      "assumptions": [
+        "取火导航不证明此时火种在匣"
+      ]
+    },
+    {
+      "id": "hopes",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.hopes",
+      "source_refs": [
+        "q5579L355Ref0",
+        "q5579L356Ref0",
+        "q5579L357Ref0",
+        "q5579L358Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "假想行程五次各差千步",
+      "assumptions": [
+        "总步数是假设，非实际脚程"
+      ]
+    },
+    {
+      "id": "continuity",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.continuity",
+      "source_refs": [
+        "q5430L202Ref0",
+        "q5579L386Ref0",
+        "q5579L398Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二十七位继承者和千年记忆的维持",
+      "assumptions": [
+        "身份传承不证明同一肉身存活千年，未断定凶手"
+      ]
+    },
+    {
+      "id": "safety",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.safety",
+      "source_refs": [
+        "q5579L490Ref0",
+        "q5579L493Ref0",
+        "q5579L500Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "风堇保护与公民暂时安全",
+      "assumptions": [
+        "限该处居民，不外推到整个世界"
+      ]
+    },
+    {
+      "id": "reprieve",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.reprieve",
+      "source_refs": [
+        "q5579L530Ref0",
+        "q5579L531Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "虹光延续弥留",
+      "assumptions": [
+        "死亡只在无虹光的反事实下"
+      ]
+    },
+    {
+      "id": "commitment",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.commitment",
+      "source_refs": [
+        "q5579L683Ref0",
+        "q5579L686Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两路相同的尽力承诺",
+      "assumptions": [
+        "不保证幸存"
+      ]
+    },
+    {
+      "id": "different_waters",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.different_waters",
+      "source_refs": [
+        "q5579L321Ref0",
+        "q5579L322Ref0",
+        "q5579L694Ref0",
+        "q5579L695Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灵水已尽与有流水可借力",
+      "assumptions": [
+        "分开随身存量、断联感受与后续能力条件"
+      ]
+    },
+    {
+      "id": "retellings",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.retellings",
+      "source_refs": [
+        "q5579L530Ref0",
+        "q5579L564Ref0",
+        "q5579L598Ref0",
+        "q5579L633Ref0",
+        "q5579L541Ref0",
+        "q5579L575Ref0",
+        "q5579L609Ref0",
+        "q5579L644Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "告别支线同一反事实和使命猜测",
+      "assumptions": [
+        "剔除导航后的命题等同，不据副本累加事件"
+      ]
+    },
+    {
+      "id": "possible_return",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.possible_return",
+      "source_refs": [
+        "q5486L18Ref0",
+        "q5486LO5Ref0",
+        "q5487L214Ref0",
+        "q5579L728Ref0",
+        "q5579L762Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "修车完成与回家机会",
+      "assumptions": [
+        "采纳卫士报告，且击败与解除诅咒都成立，结论仅是可能"
+      ]
+    },
+    {
+      "id": "unknown_outcome",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.unknown_outcome",
+      "source_refs": [
+        "q5579L740Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归还第十二枚也不知再创世形貌",
+      "assumptions": [
+        "只在白厄陈述范围内约束已知形貌"
+      ]
+    },
+    {
+      "id": "concealed",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.concealed",
+      "source_refs": [
+        "q5506L226Ref0",
+        "q5579L525Ref0",
+        "q5579L779Ref0",
+        "q5579L785Ref0",
+        "q5579L792Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安全传闻与藏匿位置",
+      "assumptions": [
+        "接受巴特鲁斯自述中的身份等式才可替换指称"
+      ]
+    },
+    {
+      "id": "daylight_ends",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.daylight_ends",
+      "source_refs": [
+        "q5506L210Ref0",
+        "q5579L13Ref0",
+        "q5579L791Ref0",
+        "q5579L796Ref0",
+        "q5579L798Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "永昼信念与当下停机",
+      "assumptions": [
+        "接受人物证词及白厄的成因解释，信念不保证真实"
+      ]
+    },
+    {
+      "id": "survival",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.survival",
+      "source_refs": [
+        "q5579L792Ref0",
+        "q5579L801Ref0",
+        "q5579L815Ref0",
+        "q5579L816Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此前存活、取火与身躯消散",
+      "assumptions": [
+        "取火前后两时点，不将消散回溯到登神时"
+      ]
+    },
+    {
+      "id": "one_future",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.one_future",
+      "source_refs": [
+        "q5579L808Ref0",
+        "q5579L809Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一亿种假设减去毁灭结局只剩一种",
+      "assumptions": [
+        "不折算为实测成功概率"
+      ]
+    },
+    {
+      "id": "summary_scope",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.summary_scope",
+      "source_refs": [
+        "q5579LT1Ref9",
+        "q5579L798Ref0",
+        "q5579L903Ref0",
+        "q5579L904Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "概要对再创世结局的概括",
+      "assumptions": [
+        "仅从任务概要提取，不当作同一时点正文演示"
+      ]
+    },
+    {
+      "id": "message_paths",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.message_paths",
+      "source_refs": [
+        "q5579L920Ref0",
+        "q5579L921Ref0",
+        "q5579L922Ref0",
+        "q5579L923Ref0",
+        "q5579L924Ref0",
+        "q5579L932Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "互斥短信选项和选项外的失败提示",
+      "assumptions": [
+        "按原始节点中的段落分组，未另造源图边"
+      ]
+    },
+    {
+      "id": "directions",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.directions",
+      "source_refs": [
+        "q5579L917Ref0",
+        "q5579L924Ref0",
+        "q5579L932Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "收到列车短信与两次发送失败",
+      "assumptions": [
+        "接收与发送方向不同"
+      ]
+    },
+    {
+      "id": "scepter",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.scepter",
+      "source_refs": [
+        "q5579L867Ref0",
+        "q5579L868Ref0",
+        "q5579L869Ref0",
+        "q5579L976Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "会议猜想与外部投影结论",
+      "assumptions": [
+        "保留此前析取和后来判断各自来源"
+      ]
+    },
+    {
+      "id": "durations",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.durations",
+      "source_refs": [
+        "q5579L975Ref0",
+        "q5579L981Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个琥珀纪是半个琥珀纪的四倍",
+      "assumptions": [
+        "瘫痪另一权杖与制作识刻锚为不同工作"
+      ]
+    },
+    {
+      "id": "local_time",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.local_time",
+      "source_refs": [
+        "q5579L983Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "时间局部有规律",
+      "assumptions": [
+        "量词限最小运算单元，不外推全局全序"
+      ]
+    },
+    {
+      "id": "requirements",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.requirements",
+      "source_refs": [
+        "q5579L987Ref0",
+        "q5579L988Ref0",
+        "q5579L989Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "联系二人需坐标和有效性",
+      "assumptions": [
+        "只有另采纳瓦尔特猜测，才可同时推出两个前提"
+      ]
+    },
+    {
+      "id": "necessary",
+      "lean_definition": "StarRail.AmphoreusSunriseChecks.necessary",
+      "source_refs": [
+        "q5579L988Ref0",
+        "q5579L989Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "锚无效则不能借它联系二人",
+      "assumptions": [
+        "仅有残像可作参照不足以反推有效"
+      ]
+    }
+  ]
+}
