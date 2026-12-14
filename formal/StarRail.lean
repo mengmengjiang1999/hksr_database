@@ -132,3 +132,11 @@ import StarRail.PenaconyReverie2682
 import StarRail.PenaconyReverie2682Extra
 import StarRail.PenaconyReverieGraph
 import StarRail.PenaconyReverieChecks
+import StarRail.PenaconyGolden2679
+import StarRail.PenaconyGolden2679Extra
+import StarRail.PenaconyGolden2683
+import StarRail.PenaconyGolden2683Extra
+import StarRail.PenaconyGolden2680
+import StarRail.PenaconyGolden2680Extra
+import StarRail.PenaconyGoldenGraph
+import StarRail.PenaconyGoldenChecks
