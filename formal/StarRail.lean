@@ -496,3 +496,7 @@ import StarRail.AmphoreusRendezvous5949
 import StarRail.AmphoreusRendezvous5949Extra
 import StarRail.AmphoreusRendezvousGraph
 import StarRail.AmphoreusRendezvousChecks
+import StarRail.AmphoreusPaean5933
+import StarRail.AmphoreusPaean5933Extra
+import StarRail.AmphoreusPaeanGraph
+import StarRail.AmphoreusPaeanChecks
