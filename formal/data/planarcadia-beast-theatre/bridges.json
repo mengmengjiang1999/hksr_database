@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "asserted_identity_would_answer_only_with_the_players_criterion",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.asserted_identity_would_answer_only_with_the_players_criterion",
+      "source_refs": [
+        "bw107925L5Ref0",
+        "bw107925L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自称阿哈与开拓者提出的验证标准",
+      "assumptions": [
+        "额外假定指称相同足以满足此处身份谓词，且采纳双方说法。"
+      ]
+    },
+    {
+      "id": "the_two_respondents_differ_on_the_selected_question",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.the_two_respondents_differ_on_the_selected_question",
+      "source_refs": [
+        "bw107925LO11Ref0",
+        "bw107925L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在选中答复中归寂与虚照的回答能力不同",
+      "assumptions": [
+        "选中对应显示路径并采纳虚照对当前问题的陈述。"
+      ]
+    },
+    {
+      "id": "different_routes_repeat_the_control_claim",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.different_routes_repeat_the_control_claim",
+      "source_refs": [
+        "bw107925L67Ref0",
+        "bw107925L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条路径的控制说法内容相同",
+      "assumptions": [
+        "仅比较各自显示条件内的命题。"
+      ]
+    },
+    {
+      "id": "out_of_control_variables_are_fixed_in_this_account",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.out_of_control_variables_are_fixed_in_this_account",
+      "source_refs": [
+        "bw107925L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归寂控制超出掌控的变数",
+      "assumptions": [
+        "采用选中分支虚照的说法，给定一个失控的变数。"
+      ]
+    },
+    {
+      "id": "the_known_path_claim_recurs",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.the_known_path_claim_recurs",
+      "source_refs": [
+        "bw107925L80Ref0",
+        "bw107925L234Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处回答给出相同的知识范围",
+      "assumptions": [
+        "仅比较显示条件内的命题。"
+      ]
+    },
+    {
+      "id": "only_finality_explains_it_among_paths_known_to_the_speaker",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.only_finality_explains_it_among_paths_known_to_the_speaker",
+      "source_refs": [
+        "bw107925L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一解释限制在虚照所知的命途中",
+      "assumptions": [
+        "选中并采纳该回答，给定该范围中的一个解释。"
+      ]
+    },
+    {
+      "id": "repeated_offer_keeps_the_all_selected_premise",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.repeated_offer_keeps_the_all_selected_premise",
+      "source_refs": [
+        "bw107925L111Ref0",
+        "bw107925L112Ref0",
+        "bw107925L265Ref0",
+        "bw107925L266Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处回味的答复都需要全选",
+      "assumptions": [
+        "精确比较两个分支的内部条件，不断言实际触发。"
+      ]
+    },
+    {
+      "id": "pouch_promise_is_timed",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.pouch_promise_is_timed",
+      "source_refs": [
+        "bw107925L158Ref0",
+        "bw107925L160Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "锦囊须适时打开才应用这条充分条件",
+      "assumptions": [
+        "选中并采纳说法，另给时机与打开前提。"
+      ]
+    },
+    {
+      "id": "hypotheses_outnumber_permitted_destructions",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.hypotheses_outnumber_permitted_destructions",
+      "source_refs": [
+        "bw107925L193Ref0",
+        "bw107925L199Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "历史学家的猜测种数多于宇宙可毁灭次数",
+      "assumptions": [
+        "采纳两条相应选中内容，比较两种计量而不把它们等同。"
+      ]
+    },
+    {
+      "id": "laughter_in_the_last_moment_is_a_conditional_prediction",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.laughter_in_the_last_moment_is_a_conditional_prediction",
+      "source_refs": [
+        "bw107925L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若欢愉为终末之一则最后仍有笑声",
+      "assumptions": [
+        "选择并采用虚照预测并另给其前提。"
+      ]
+    },
+    {
+      "id": "only_friend_in_this_account",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.only_friend_in_this_account",
+      "source_refs": [
+        "bw107925L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "虚照话语中朋友的唯一性",
+      "assumptions": [
+        "选中并采纳原句，给定所称朋友属于人。"
+      ]
+    },
+    {
+      "id": "failed_search_excludes_a_discovery_in_that_search",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.failed_search_excludes_a_discovery_in_that_search",
+      "source_refs": [
+        "bw107925L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仅排除特定搜索中找到碎片",
+      "assumptions": [
+        "采纳对应路径的搜索报告，不据此确定生死。"
+      ]
+    },
+    {
+      "id": "written_and_spoken_limits_agree",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.written_and_spoken_limits_agree",
+      "source_refs": [
+        "bw107925L199Ref0",
+        "bw107925L334Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "口头答复与书面稿中的可毁灭次数相同",
+      "assumptions": [
+        "选中口头答复，分别采用两处计量。"
+      ]
+    },
+    {
+      "id": "another_ending_is_excluded_by_the_stated_rule",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.another_ending_is_excluded_by_the_stated_rule",
+      "source_refs": [
+        "bw107925L334Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不同终末不能同时成形",
+      "assumptions": [
+        "采纳书面稿的专门规则并给定一个已到来的终末。"
+      ]
+    },
+    {
+      "id": "two_distinct_narrators_required_by_the_written_reply",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.two_distinct_narrators_required_by_the_written_reply",
+      "source_refs": [
+        "bw107925L334Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旁白答复至少要求两个不同见证",
+      "assumptions": [
+        "采纳有出自和不出自虚照的两种旁白这一陈述。"
+      ]
+    },
+    {
+      "id": "casting_complete_and_bait_still_missing",
+      "lean_definition": "StarRail.PlanarcadiaBeast1Checks.casting_complete_and_bait_still_missing",
+      "source_refs": [
+        "bw107925L390Ref0",
+        "bw107925L419Ref0",
+        "bw107925L420Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "演员就位和关键道具尚缺可以并述",
+      "assumptions": [
+        "分别采用分工与寻找线索场景中的陈述。"
+      ]
+    }
+  ]
+}

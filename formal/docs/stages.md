@@ -166,7 +166,8 @@
 | 挥掷千星的筹码·世界饥饿剧场 | 1 篇，153 条组合记录，15 条剧情定理 | `b7e4440` | [#160](https://github.com/mengmengjiang1999/hksr_database/pull/160)，基于 #159 | [132 项测试、74834 条声明审计通过](planarcadia-chips-hunger-acceptance.md) |
 | 挥掷千星的筹码·关于他人的痛苦 | 1 篇，455 条组合记录，17 条剧情定理 | `0adba57` | [#161](https://github.com/mengmengjiang1999/hksr_database/pull/161)，基于 #160 | [132 项测试、75335 条声明审计通过](planarcadia-chips-suffering-acceptance.md) |
 | 挥掷千星的筹码·艺术的共谋，图像的肉身 | 1 篇，416 条组合记录，16 条剧情定理 | `f096c8a` | [#162](https://github.com/mengmengjiang1999/hksr_database/pull/162)，基于 #161 | [132 项测试、75795 条声明审计通过](planarcadia-chips-art-acceptance.md) |
-| 挥掷千星的筹码·神话哲学与公正游戏 | 1 篇，181 条组合记录，16 条剧情定理 | `lean/05-06-05-justice` | 基于 #162 单独交付 | [132 项测试、76016 条声明审计通过](planarcadia-chips-justice-acceptance.md) |
+| 挥掷千星的筹码·神话哲学与公正游戏 | 1 篇，181 条组合记录，16 条剧情定理 | `f21c8d5` | [#163](https://github.com/mengmengjiang1999/hksr_database/pull/163)，基于 #162 | [132 项测试、76016 条声明审计通过](planarcadia-chips-justice-acceptance.md) |
+| 月升之前，与兽共舞·剧场及其复象 | 1 篇，654 条组合记录，16 条剧情定理 | `lean/05-07-01-theatre` | 基于 #163 单独交付 | [132 项测试、76709 条声明审计通过](planarcadia-beast-theatre-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
