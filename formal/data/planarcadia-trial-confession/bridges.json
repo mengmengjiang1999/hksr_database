@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "method_implies_two_candidate_roles",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.method_implies_two_candidate_roles",
+      "source_refs": [
+        "q7178L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "精确复现手法的必要身份析取",
+      "assumptions": [
+        "不逆推所有办案员或当事人皆会复现 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "exclude_investigator_leaves_participant",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.exclude_investigator_leaves_participant",
+      "source_refs": [
+        "q7178L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "排除一类后另一候选",
+      "assumptions": [
+        "需实际精确复现前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "excluded_both_roles_cannot_reproduce",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.excluded_both_roles_cannot_reproduce",
+      "source_refs": [
+        "q7178L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种身份均排除的逆否",
+      "assumptions": [
+        "不宣称已查明任何角色身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "precise_mark_requires_method_bridge",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.precise_mark_requires_method_bridge",
+      "source_refs": [
+        "q7178L19Ref0",
+        "q7178L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "满愿知内部手印是否足以套用旧手法规则",
+      "assumptions": [
+        "必须显式承认知标记足以精确复现；来源未提供该桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "claimed_happiness_requires_open_heart",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.claimed_happiness_requires_open_heart",
+      "source_refs": [
+        "q7178L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幸福的必要条件",
+      "assumptions": [
+        "不反推对人微笑即可幸福 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "literal_happy_immortality_is_scoped",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.literal_happy_immortality_is_scoped",
+      "source_refs": [
+        "q7178L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保留幸福者不会死的强字面主张",
+      "assumptions": [
+        "有幸福sort且采用满愿主张，不变医学事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "post_operation_claim_covers_old_or_new",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.post_operation_claim_covers_old_or_new",
+      "source_refs": [
+        "q7178L302Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "术后者转述的伤痛泛称",
+      "assumptions": [
+        "两层内容分别显式选择，不自动可信 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "operability_not_same_as_normative_hero_condition",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.operability_not_same_as_normative_hero_condition",
+      "source_refs": [
+        "q7178L259Ref0",
+        "q7178L307Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能操机铠与队友要求受术为何不自动矛盾",
+      "assumptions": [
+        "需真英雄归类与未术能战否定规范两桥，规范/能力本来异义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "linked_suspect_triggers_predicted_second_act",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.linked_suspect_triggers_predicted_second_act",
+      "source_refs": [
+        "q7178L332Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "关联成立才触发第二次行动预测",
+      "assumptions": [
+        "采用预测内容仍需关联前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shuhu_revivals_do_not_identify_current_voice",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.shuhu_revivals_do_not_identify_current_voice",
+      "source_refs": [
+        "q7178L343Ref0",
+        "q7178L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "明确倏忽多次复活但不推已借刃复生",
+      "assumptions": [
+        "只保留源中陈述的历史事实，344仍猜测 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "six_interviews_not_fortytwo_sensed_people",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.six_interviews_not_fortytwo_sensed_people",
+      "source_refs": [
+        "q7178L376Ref0",
+        "q7178L388Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当面谈话人数与调律感知人数不同域",
+      "assumptions": [
+        "错误同域才算术冲突 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "bird_persistence_does_not_prove_person_location",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.bird_persistence_does_not_prove_person_location",
+      "source_refs": [
+        "q7178L399Ref0",
+        "q7178L400Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "鸟未消散与爻光仍在的推测分离",
+      "assumptions": [
+        "具体反例同时采用鸟持续命题但不采纳位置猜测 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "surgical_testimony_not_universal_medical_truth",
+      "lean_definition": "StarRail.PlanarcadiaTrial3Checks.surgical_testimony_not_universal_medical_truth",
+      "source_refs": [
+        "q7178L301Ref0",
+        "q7178L302Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "微型植入说明和术后传闻不是自动全能治疗",
+      "assumptions": [
+        "只证明302发言无事实化，301亦角色所知 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
