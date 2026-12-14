@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "gaze",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.gaze",
+      "source_refs": [
+        "q420L53Ref0",
+        "q5642L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回忆中的时间短语有两种依附",
+      "assumptions": [
+        "克里珀瞥视另有来源，不据瞥视事实选择抵达或提及"
+      ]
+    },
+    {
+      "id": "pronoun",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.pronoun",
+      "source_refs": [
+        "q5419L235Ref0",
+        "q5419L245Ref0",
+        "q5642L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "固定代词不改变玩家载体",
+      "assumptions": [
+        "采用固定形象规则，转录中的她与少女载体代词一致，两种读法对更改尝试均不变"
+      ]
+    },
+    {
+      "id": "consultation",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.consultation",
+      "source_refs": [
+        "q5642L31Ref0",
+        "q5642L35Ref0",
+        "q5642L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔日求助与记忆中实验说法分层",
+      "assumptions": [
+        "实验与忆庭存亡仅见于形象的话"
+      ]
+    },
+    {
+      "id": "incompatible_answers",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.incompatible_answers",
+      "source_refs": [
+        "q5642L37Ref0",
+        "q5642L96Ref0",
+        "q5642L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "沿途能找回与门后无答案",
+      "assumptions": [
+        "必须等同道路尽头和门后且采纳两种说法才冲突"
+      ]
+    },
+    {
+      "id": "memories",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.memories",
+      "source_refs": [
+        "q5642L23Ref0",
+        "q5642L64Ref0",
+        "q5642L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所称思想链路的来源",
+      "assumptions": [
+        "形象的声称没有当成外界已建立联系"
+      ]
+    },
+    {
+      "id": "first_meeting",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.first_meeting",
+      "source_refs": [
+        "q5642L85Ref0",
+        "q5642L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初次见面仍可了解经历",
+      "assumptions": [
+        "信息来自刚才记忆"
+      ]
+    },
+    {
+      "id": "selective_recall",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.selective_recall",
+      "source_refs": [
+        "q5642L96Ref0",
+        "q5642L97Ref0",
+        "q5642L102Ref0",
+        "q5642L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失忆与仍能回忆的信息",
+      "assumptions": [
+        "未假定失忆是丧失全部知识"
+      ]
+    },
+    {
+      "id": "downside",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.downside",
+      "source_refs": [
+        "q5642L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "进门最坏情形",
+      "assumptions": [
+        "进入后仅有成为棋子的可能"
+      ]
+    },
+    {
+      "id": "out_of_sight",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.out_of_sight",
+      "source_refs": [
+        "q5642L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "看不见听不见和没有目击平安归来",
+      "assumptions": [
+        "过去所见人群限定，不推出全部人无法返回"
+      ]
+    },
+    {
+      "id": "trust_without_knowledge",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.trust_without_knowledge",
+      "source_refs": [
+        "q5642L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "更愿相信与不知谁对",
+      "assumptions": [
+        "信任倾向不等于已知真相"
+      ]
+    },
+    {
+      "id": "return_option",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.return_option",
+      "source_refs": [
+        "q5642L109Ref0",
+        "q5642L114Ref0",
+        "q5642L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能返程、时长推测与不同意向",
+      "assumptions": [
+        "返回须回头离开，不假定三月已经选择返程"
+      ]
+    },
+    {
+      "id": "home_rule",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.home_rule",
+      "source_refs": [
+        "q5642L120Ref0",
+        "q5642L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "家与同伴的跨句衔接",
+      "assumptions": [
+        "内容相同只计一次定义"
+      ]
+    },
+    {
+      "id": "homeward",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.homeward",
+      "source_refs": [
+        "q5642L103Ref0",
+        "q5642L121Ref0",
+        "q5642L124Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "家的必要条件与追随同伴的理由",
+      "assumptions": [
+        "不反推同伴所在的每个地方都被称为家"
+      ]
+    },
+    {
+      "id": "necessary_party",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.necessary_party",
+      "source_refs": [
+        "q5642L62Ref0",
+        "q5642L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完整小队需要三月",
+      "assumptions": [
+        "缺席时寸步难行保留为预测性猜测"
+      ]
+    },
+    {
+      "id": "only_march",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.only_march",
+      "source_refs": [
+        "q5642L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只有自己知道伙伴让人操心",
+      "assumptions": [
+        "按三月七的全称说法，不视为客观心理事实"
+      ]
+    },
+    {
+      "id": "belief",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.belief",
+      "source_refs": [
+        "q5642L124Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三人相聚可克服困难",
+      "assumptions": [
+        "限三月七的信念可及世界"
+      ]
+    },
+    {
+      "id": "plans",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.plans",
+      "source_refs": [
+        "q5642L118Ref0",
+        "q5642L125Ref0",
+        "q5642L128Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同行意向与昔涟尊重决定",
+      "assumptions": [
+        "不保证实际完成旅程"
+      ]
+    },
+    {
+      "id": "reunion",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.reunion",
+      "source_refs": [
+        "q5642L132Ref0",
+        "q5642L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔涟不能确定是否再会",
+      "assumptions": [
+        "由双侧未知保留两种可及情形"
+      ]
+    },
+    {
+      "id": "promise",
+      "lean_definition": "StarRail.AmphoreusMotherChecks.promise",
+      "source_refs": [
+        "q5642L135Ref0",
+        "q5642L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尽力帮助仍有条件",
+      "assumptions": [
+        "并未提供办法或保证成功"
+      ]
+    }
+  ]
+}
