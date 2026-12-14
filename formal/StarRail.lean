@@ -796,3 +796,7 @@ import StarRail.Equilibrium22100
 import StarRail.Equilibrium22100Extra
 import StarRail.Equilibrium2Graph
 import StarRail.Equilibrium2Checks
+import StarRail.Equilibrium32104
+import StarRail.Equilibrium32104Extra
+import StarRail.Equilibrium3Graph
+import StarRail.Equilibrium3Checks

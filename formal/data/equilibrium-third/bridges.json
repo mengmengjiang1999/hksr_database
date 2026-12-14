@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "the_template_repeats_the_return",
+      "lean_definition": "StarRail.Equilibrium3Checks.the_template_repeats_the_return",
+      "source_refs": [
+        "q2104L2Ref0",
+        "q2104LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "正文和说明模板重复同一试炼到来。",
+      "assumptions": [
+        "比较完整内容，不重复计次。"
+      ]
+    },
+    {
+      "id": "the_location_and_pass_target_use_the_same_trial",
+      "lean_definition": "StarRail.Equilibrium3Checks.the_location_and_pass_target_use_the_same_trial",
+      "source_refs": [
+        "q2104L1Ref0",
+        "q2104LT2Ref0",
+        "q2104LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前往大矿区和通过均衡试炼叁共用同一试炼参数。",
+      "assumptions": [
+        "比较导航目标，未假定达成。"
+      ]
+    },
+    {
+      "id": "this_trial_is_announced_again",
+      "lean_definition": "StarRail.Equilibrium3Checks.this_trial_is_announced_again",
+      "source_refs": [
+        "q2104L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "叙述确认再次到来的是均衡试炼叁。",
+      "assumptions": [
+        "采用叙述本身，未从目录先后推算间隔。"
+      ]
+    },
+    {
+      "id": "the_invitation_targets_the_same_trial",
+      "lean_definition": "StarRail.Equilibrium3Checks.the_invitation_targets_the_same_trial",
+      "source_refs": [
+        "q2104L2Ref0",
+        "q2104LT1Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "叙述者的前往请求对应本次试炼。",
+      "assumptions": [
+        "仅在请求内容内比较称谓。"
+      ]
+    },
+    {
+      "id": "the_trial_can_return_without_familiarity_or_success",
+      "lean_definition": "StarRail.Equilibrium3Checks.the_trial_can_return_without_familiarity_or_success",
+      "source_refs": [
+        "q2104L2Ref0",
+        "q2104LT2Ref0",
+        "q2104LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "试炼再度到来、提问和导航均不强制玩家熟知或已通过。",
+      "assumptions": [
+        "给出未熟知且未通过的反模型。"
+      ]
+    },
+    {
+      "id": "adjacent_displays_match_the_reward_progression",
+      "lean_definition": "StarRail.Equilibrium3Checks.adjacent_displays_match_the_reward_progression",
+      "source_refs": [
+        "q2104LT1Ref1",
+        "q2104LT1Ref7",
+        "q2104LT1Ref11",
+        "q2100LT1Ref1",
+        "q2100LT1Ref7",
+        "q2100LT1Ref11"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "与上一节相比，开放等级、指南、以太均增加，信用点多一万，通票不变。",
+      "assumptions": [
+        "按两个界面列表的四项共有奖励核录，不补齐未列项目或推定到账。"
+      ]
+    },
+    {
+      "id": "a_level_can_unlock_the_preceding_trial_without_this_one",
+      "lean_definition": "StarRail.Equilibrium3Checks.a_level_can_unlock_the_preceding_trial_without_this_one",
+      "source_refs": [
+        "q2104LT1Ref7",
+        "q2100LT1Ref7"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "等级39满足前一试炼开放门槛，未满足本次。",
+      "assumptions": [
+        "只比较所列等级门槛，不判断其他开放条件。"
+      ]
+    },
+    {
+      "id": "same_region_different_sites",
+      "lean_definition": "StarRail.Equilibrium3Checks.same_region_different_sites",
+      "source_refs": [
+        "q2104L1Ref0",
+        "q2104LT1Ref3",
+        "q2099L1Ref0",
+        "q2099LT1Ref3"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同处雅利洛的试炼仍可有不同目的地和目标。",
+      "assumptions": [
+        "逐一按地点和区域字段比较，区分命题与发生事实。"
+      ]
+    }
+  ]
+}
