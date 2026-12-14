@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-laugh-metaphors",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7486",
+      "title": "我们赖以生存的隐喻",
+      "raw_sha256": "f5f11c041c17aee944b10b8cc25e9bb464e2730b3d428b37f9302ae260169af8",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "c1ca4df60d62f1940bf638a0b148bb05489f6697dc6bcf819433b285f140ea27",
+      "roots": [
+        "9xxxok1h5cuT1722431822236"
+      ],
+      "nodes": [
+        {
+          "id": "9xxxok1h5cuT1722431822236",
+          "successors": [
+            "z1h6venx9wT1779200581054",
+            "25laro5g8e8T1779200581209",
+            "vi6ea2afemdT1779200655941"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "z1h6venx9wT1779200581054",
+          "successors": [],
+          "reselect_marker": false
+        },
+        {
+          "id": "25laro5g8e8T1779200581209",
+          "successors": [],
+          "reselect_marker": true
+        },
+        {
+          "id": "vi6ea2afemdT1779200655941",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 4,
+        "edge_count": 3,
+        "roots": [
+          "9xxxok1h5cuT1722431822236"
+        ],
+        "terminals": [
+          "z1h6venx9wT1779200581054",
+          "25laro5g8e8T1779200581209",
+          "vi6ea2afemdT1779200655941"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 1,
+        "source_gaps": [
+          {
+            "kind": "reselect_without_explicit_return_edge",
+            "node": "25laro5g8e8T1779200581209",
+            "source_successors": [],
+            "source_predecessors": [
+              "9xxxok1h5cuT1722431822236"
+            ],
+            "disposition": "preserve_source_edges; do_not_invent_retry_target"
+          }
+        ],
+        "paths": {
+          "9xxxok1h5cuT1722431822236": [
+            "9xxxok1h5cuT1722431822236"
+          ],
+          "z1h6venx9wT1779200581054": [
+            "9xxxok1h5cuT1722431822236",
+            "z1h6venx9wT1779200581054"
+          ],
+          "25laro5g8e8T1779200581209": [
+            "9xxxok1h5cuT1722431822236",
+            "25laro5g8e8T1779200581209"
+          ],
+          "vi6ea2afemdT1779200655941": [
+            "9xxxok1h5cuT1722431822236",
+            "vi6ea2afemdT1779200655941"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 4,
+    "edges": 3
+  }
+}
