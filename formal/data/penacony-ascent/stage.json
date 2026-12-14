@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "penacony-ascent",
+  "scope": "在我们的时代里·上升的一切必将汇合",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2803",
+      "raw_sha256": "62df4bc43300870203e137b31b609dc63779c35a800ab03ff851c2a7814cc6b7",
+      "readings": "penacony-ascent/2803.txt",
+      "namespace": "StarRail.PenaconyAscent2803",
+      "extra_namespace": "StarRail.PenaconyAscent2803Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json",
+    "penacony-stage/stage.json",
+    "penacony-watchmaker/stage.json"
+  ],
+  "graph_data": "penacony-ascent/graphs.json",
+  "graph_namespace": "StarRail.PenaconyAscentGraph",
+  "bridge_data": "penacony-ascent/bridges.json"
+}

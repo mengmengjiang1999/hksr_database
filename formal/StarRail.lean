@@ -204,3 +204,7 @@ import StarRail.PenaconyWatchmaker2802
 import StarRail.PenaconyWatchmaker2802Extra
 import StarRail.PenaconyWatchmakerGraph
 import StarRail.PenaconyWatchmakerChecks
+import StarRail.PenaconyAscent2803
+import StarRail.PenaconyAscent2803Extra
+import StarRail.PenaconyAscentGraph
+import StarRail.PenaconyAscentChecks
