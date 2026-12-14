@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "sealed_while_public_unaware",
+      "lean_definition": "StarRail.PenaconySettlementChecks.sealed_while_public_unaware",
+      "source_refs": [
+        "q3688L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星核封印与普通民众不知情、记忆模糊相容。",
+      "assumptions": [
+        "采信三月七关于封印、知识与记忆的陈述，人物限当地普通民众。"
+      ]
+    },
+    {
+      "id": "script_contains_both",
+      "lean_definition": "StarRail.PenaconySettlementChecks.script_contains_both",
+      "source_refs": [
+        "q3688L53Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "剧本同时提到三次死亡和难忘收获。",
+      "assumptions": [
+        "只提取流萤转述中的预测，不判断实际死亡。"
+      ]
+    },
+    {
+      "id": "eating_and_buying",
+      "lean_definition": "StarRail.PenaconySettlementChecks.eating_and_buying",
+      "source_refs": [
+        "q3688L62Ref0",
+        "q3688L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每日吃一个与今天可能买两个的对象、状态不同。",
+      "assumptions": [
+        "采信停留日习惯，保留可能的购买情形。"
+      ]
+    },
+    {
+      "id": "guest_criteria",
+      "lean_definition": "StarRail.PenaconySettlementChecks.guest_criteria",
+      "source_refs": [
+        "q3688L25Ref0",
+        "q3689L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受邀登船和有资格登船首观景分别带来两种贵客判断。",
+      "assumptions": [
+        "同一人分别具备两个条件，采信侍者断言及三月七听闻。"
+      ]
+    },
+    {
+      "id": "suspension_after_cruising",
+      "lean_definition": "StarRail.PenaconySettlementChecks.suspension_after_cruising",
+      "source_refs": [
+        "q3689L63Ref0",
+        "q3689L66Ref0",
+        "q3689L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "巡游一个琥珀纪期间未停泊，之后因震荡停航。",
+      "assumptions": [
+        "采信侍者并按后文限定从未停泊的时间范围。"
+      ]
+    },
+    {
+      "id": "smooth_negotiations",
+      "lean_definition": "StarRail.PenaconySettlementChecks.smooth_negotiations",
+      "source_refs": [
+        "q3689L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "提前达成共识且摸清底线使后续谈判更顺利。",
+      "assumptions": [
+        "采信托帕的判断，并同时满足两项条件。"
+      ]
+    },
+    {
+      "id": "neither_side_dominates",
+      "lean_definition": "StarRail.PenaconySettlementChecks.neither_side_dominates",
+      "source_refs": [
+        "q3691L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保住无名客的努力要求排除两种单方完全掌控。",
+      "assumptions": [
+        "采纳瓦尔特的忧虑并假设努力没有付诸东流。"
+      ]
+    },
+    {
+      "id": "conditional_toast",
+      "lean_definition": "StarRail.PenaconySettlementChecks.conditional_toast",
+      "source_refs": [
+        "q3691L143Ref0",
+        "q3691LO29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选项承诺沿用舒翁的见面条件。",
+      "assumptions": [
+        "在选择此承诺且兑现并实际见到加拉赫的前提下推论。"
+      ]
+    },
+    {
+      "id": "warning_is_modal",
+      "lean_definition": "StarRail.PenaconySettlementChecks.warning_is_modal",
+      "source_refs": [
+        "q3692L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拟推送的消息只称意外后可能永久脑死亡。",
+      "assumptions": [
+        "进入拟推送内容并假设梦中意外，不引入独立世界规则。"
+      ]
+    },
+    {
+      "id": "two_denominators",
+      "lean_definition": "StarRail.PenaconySettlementChecks.two_denominators",
+      "source_refs": [
+        "q3692L79Ref0",
+        "q3692L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两读均推举姬子，转赠分别按集团整体或公司所获份额乘百分之五。",
+      "assumptions": [
+        "假定融资结束并按设想执行，基点以集团总股份为分母。"
+      ]
+    },
+    {
+      "id": "incompatible_transfers",
+      "lean_definition": "StarRail.PenaconySettlementChecks.incompatible_transfers",
+      "source_refs": [
+        "q3692L79Ref0",
+        "q3692L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "500 基点和 150 基点不能同时描述同一笔转赠。",
+      "assumptions": [
+        "反设同一轮融资实际执行两读。"
+      ]
+    },
+    {
+      "id": "summary_matches_on_same_reading",
+      "lean_definition": "StarRail.PenaconySettlementChecks.summary_matches_on_same_reading",
+      "source_refs": [
+        "q3692LT1Ref10",
+        "q3692L79Ref0",
+        "q3692L80Ref0",
+        "q3692L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谈判设想与概要结果在采用同一分母时数值相合。",
+      "assumptions": [
+        "设想的兑现是条件，两个时态分开，未把现场谈判当作已签协议。"
+      ]
+    },
+    {
+      "id": "conditional_directorship",
+      "lean_definition": "StarRail.PenaconySettlementChecks.conditional_directorship",
+      "source_refs": [
+        "q3692L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "董事职责的承诺以双方都有此意为条件。",
+      "assumptions": [
+        "采信姬子会履约，家族与公司分别表态。"
+      ]
+    },
+    {
+      "id": "no_repeat_for_cooperation",
+      "lean_definition": "StarRail.PenaconySettlementChecks.no_repeat_for_cooperation",
+      "source_refs": [
+        "q3692L84Ref0",
+        "q3692L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同类悲剧重演排除继续合作。",
+      "assumptions": [
+        "采信必要条件，只取逆否，不推断具体合作是否发生。"
+      ]
+    }
+  ]
+}

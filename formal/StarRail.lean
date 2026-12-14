@@ -214,3 +214,13 @@ import StarRail.PenaconyEighth2805
 import StarRail.PenaconyEighth2805Extra
 import StarRail.PenaconyEighthGraph
 import StarRail.PenaconyEighthChecks
+import StarRail.PenaconySettlement3688
+import StarRail.PenaconySettlement3688Extra
+import StarRail.PenaconySettlement3689
+import StarRail.PenaconySettlement3689Extra
+import StarRail.PenaconySettlement3691
+import StarRail.PenaconySettlement3691Extra
+import StarRail.PenaconySettlement3692
+import StarRail.PenaconySettlement3692Extra
+import StarRail.PenaconySettlementGraph
+import StarRail.PenaconySettlementChecks

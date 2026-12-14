@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "penacony-settlement",
+  "scope": "再见，匹诺康尼·航船与谈判",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:3688",
+      "raw_sha256": "3157f5e497a1a12d559f0df0e4c4c0c42b6122c078de2f0894028b4286f8018a",
+      "readings": "penacony-settlement/3688.txt",
+      "namespace": "StarRail.PenaconySettlement3688",
+      "extra_namespace": "StarRail.PenaconySettlement3688Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:3689",
+      "raw_sha256": "a01ae2a9fe93d96cbe658bc500f7d12d9d7f680a7f6ef8e7e585c0993e88e4d1",
+      "readings": "penacony-settlement/3689.txt",
+      "namespace": "StarRail.PenaconySettlement3689",
+      "extra_namespace": "StarRail.PenaconySettlement3689Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:3691",
+      "raw_sha256": "a16da27bd8d9af41caacf25bbe90f3317441b122e298870ff1278d721b78eded",
+      "readings": "penacony-settlement/3691.txt",
+      "namespace": "StarRail.PenaconySettlement3691",
+      "extra_namespace": "StarRail.PenaconySettlement3691Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:3692",
+      "raw_sha256": "2b0529e945adc869ff635c6cf98c3f20b0bd9d5f8bd8a2a15b86f6a1989d6247",
+      "readings": "penacony-settlement/3692.txt",
+      "namespace": "StarRail.PenaconySettlement3692",
+      "extra_namespace": "StarRail.PenaconySettlement3692Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json",
+    "penacony-stage/stage.json",
+    "penacony-watchmaker/stage.json",
+    "penacony-ascent/stage.json",
+    "penacony-eighth/stage.json"
+  ],
+  "graph_data": "penacony-settlement/graphs.json",
+  "graph_namespace": "StarRail.PenaconySettlementGraph",
+  "bridge_data": "penacony-settlement/bridges.json"
+}
