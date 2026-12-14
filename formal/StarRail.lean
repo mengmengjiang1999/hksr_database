@@ -500,3 +500,7 @@ import StarRail.AmphoreusPaean5933
 import StarRail.AmphoreusPaean5933Extra
 import StarRail.AmphoreusPaeanGraph
 import StarRail.AmphoreusPaeanChecks
+import StarRail.AmphoreusDawn6106
+import StarRail.AmphoreusDawn6106Extra
+import StarRail.AmphoreusDawnGraph
+import StarRail.AmphoreusDawnChecks
