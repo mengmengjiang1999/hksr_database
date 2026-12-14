@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "feixiao_explicitly_separates_questions_from_belief",
+      "lean_definition": "StarRail.WardanceA8Checks.feixiao_explicitly_separates_questions_from_belief",
+      "source_refs": [
+        "q3855L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "提问不等于飞霄信念",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cancelled_past_offenses_are_not_a_claim_exile_order_cancelled",
+      "lean_definition": "StarRail.WardanceA8Checks.cancelled_past_offenses_are_not_a_claim_exile_order_cancelled",
+      "source_refs": [
+        "q3855L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "往罪勾销和流放令不同法律条件",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "departure_promise_requires_completed_testimony",
+      "lean_definition": "StarRail.WardanceA8Checks.departure_promise_requires_completed_testimony",
+      "source_refs": [
+        "q3855L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "证言完成触发自由来去承诺",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prison_overlaps_multiple_grotto_heavens_and_one_ancient_sea",
+      "lean_definition": "StarRail.WardanceA8Checks.prison_overlaps_multiple_grotto_heavens_and_one_ancient_sea",
+      "source_refs": [
+        "q3855L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "复数洞天拓扑与单处古海相交",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "judgment_assigns_two_thousand_one_hundred_twenty_three_wars",
+      "lean_definition": "StarRail.WardanceA8Checks.judgment_assigns_two_thousand_one_hundred_twenty_three_wars",
+      "source_refs": [
+        "q3855L206Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "判书2123场是责任指控数量",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "survival_despite_no_permitted_feeding_is_hoolay_specific",
+      "lean_definition": "StarRail.WardanceA8Checks.survival_despite_no_permitted_feeding_is_hoolay_specific",
+      "source_refs": [
+        "q3855L211Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未给养而存活限呼雷",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sword_tree_majority_mortality_does_not_state_all_borisin_mortality",
+      "lean_definition": "StarRail.WardanceA8Checks.sword_tree_majority_mortality_does_not_state_all_borisin_mortality",
+      "source_refs": [
+        "q3855L212Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "多数三日死亡不扩大成所有步离",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "transfers_require_intact_restraints_and_air_filters",
+      "lean_definition": "StarRail.WardanceA8Checks.transfers_require_intact_restraints_and_air_filters",
+      "source_refs": [
+        "q3855L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "移送需枷锁滤芯两项",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "contact_rule_allows_medicine_or_filter_mask",
+      "lean_definition": "StarRail.WardanceA8Checks.contact_rule_allows_medicine_or_filter_mask",
+      "source_refs": [
+        "q3855L224Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一般接触防护为服药或面具",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "this_visit_without_medicine_is_refused",
+      "lean_definition": "StarRail.WardanceA8Checks.this_visit_without_medicine_is_refused",
+      "source_refs": [
+        "q3855L229Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次未服药拒进入不否一般面具分支",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "interrogation_records_body_signals_not_a_truth_omniscience_axiom",
+      "lean_definition": "StarRail.WardanceA8Checks.interrogation_records_body_signals_not_a_truth_omniscience_axiom",
+      "source_refs": [
+        "q3855L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "业镜台生理留证不预设永真",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prior_power_cut_and_external_seal_leave_energy_source_unspecified",
+      "lean_definition": "StarRail.WardanceA8Checks.prior_power_cut_and_external_seal_leave_energy_source_unspecified",
+      "source_refs": [
+        "q3855L336Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "断动力加封印未给机甲实际能量来源",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "normal_opening_requires_writ_not_every_illegal_opening",
+      "lean_definition": "StarRail.WardanceA8Checks.normal_opening_requires_writ_not_every_illegal_opening",
+      "source_refs": [
+        "q3855L352Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "正常开囚室必要谕令不排非法打开",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "last_hunt_was_at_least_seven_hundred_years_ago",
+      "lean_definition": "StarRail.WardanceA8Checks.last_hunt_was_at_least_seven_hundred_years_ago",
+      "source_refs": [
+        "q3855L399Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少700与七百约称不冲突",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_shichen_is_planned_escape_budget_not_elapsed_duration",
+      "lean_definition": "StarRail.WardanceA8Checks.two_shichen_is_planned_escape_budget_not_elapsed_duration",
+      "source_refs": [
+        "q3855L404Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个时辰限计划窗口非已耗时",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "transfer_plan_accelerates_rescue_from_tomorrow_to_now",
+      "lean_definition": "StarRail.WardanceA8Checks.transfer_plan_accelerates_rescue_from_tomorrow_to_now",
+      "source_refs": [
+        "q3855L405Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "次日计划因转移而提前执行",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ending_faction_split_requires_return_not_the_reverse",
+      "lean_definition": "StarRail.WardanceA8Checks.ending_faction_split_requires_return_not_the_reverse",
+      "source_refs": [
+        "q3855L407Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "结束分裂仅在回归后，非回归即统一",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lethal_force_permission_targets_escape_or_rescue_participants",
+      "lean_definition": "StarRail.WardanceA8Checks.lethal_force_permission_targets_escape_or_rescue_participants",
+      "source_refs": [
+        "q3855L421Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "杀伤许可只限脱狱劫狱人员",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "nested_danheng_responses_are_exclusive_in_one_visit",
+      "lean_definition": "StarRail.WardanceA8Checks.nested_danheng_responses_are_exclusive_in_one_visit",
+      "source_refs": [
+        "q3855L245Ref0",
+        "q3855L246Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同次访问子选项互斥",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shared_danheng_reply_accepts_either_child_not_both",
+      "lean_definition": "StarRail.WardanceA8Checks.shared_danheng_reply_accepts_either_child_not_both",
+      "source_refs": [
+        "q3855L247Ref0",
+        "q3855L245Ref0",
+        "q3855L246Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "共享回复由任选其一触发",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "construction_followups_keep_different_parent_questions",
+      "lean_definition": "StarRail.WardanceA8Checks.construction_followups_keep_different_parent_questions",
+      "source_refs": [
+        "q3855L284Ref0",
+        "q3855L291Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重复追问原公式相同但父路径不同",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "survival_to_now_does_not_prove_permanent_immortality",
+      "lean_definition": "StarRail.WardanceA8Checks.survival_to_now_does_not_prove_permanent_immortality",
+      "source_refs": [
+        "q3855L211Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至今活着不蕴含永远不可杀",
+      "assumptions": [
+        "私谈/录证/探视/越狱不同场景；候选桥接须显式采信；包装Context仅一访问，不禁后续重选。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
