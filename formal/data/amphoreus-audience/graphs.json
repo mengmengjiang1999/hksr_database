@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-audience",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5010",
+      "title": "魔女的科学剩宴",
+      "raw_sha256": "65af61c2cbabe23a6f50aca70966573522a9a11da3245cb8607fff4c9d189e4e",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "fbe6f9b39f5c02d9ea857cda2af90662a8d24a2878480c8b54e91cbd840e7e72",
+      "roots": [
+        "cov8fbqujlrT1741007760187"
+      ],
+      "nodes": [
+        {
+          "id": "cov8fbqujlrT1741007760187",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "cov8fbqujlrT1741007760187"
+        ],
+        "terminals": [
+          "cov8fbqujlrT1741007760187"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "cov8fbqujlrT1741007760187": [
+            "cov8fbqujlrT1741007760187"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}

@@ -284,3 +284,7 @@ import StarRail.AmphoreusReunion5056
 import StarRail.AmphoreusReunion5056Extra
 import StarRail.AmphoreusReunionGraph
 import StarRail.AmphoreusReunionChecks
+import StarRail.AmphoreusAudience5010
+import StarRail.AmphoreusAudience5010Extra
+import StarRail.AmphoreusAudienceGraph
+import StarRail.AmphoreusAudienceChecks

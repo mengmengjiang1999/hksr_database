@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "projection_and_space",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.projection_and_space",
+      "source_refs": [
+        "q5010L17Ref0",
+        "q5010L183Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "投影画面与黑塔后来描述的真实狭间对象不同",
+      "assumptions": [
+        "区分画像对象与狭间环境"
+      ]
+    },
+    {
+      "id": "power_and_link",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.power_and_link",
+      "source_refs": [
+        "q5010L21Ref0",
+        "q5010L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "供能需要整站能源，未启动则不会通过智识串联三区",
+      "assumptions": [
+        "分别使用两条必要条件"
+      ]
+    },
+    {
+      "id": "faults_and_cause",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.faults_and_cause",
+      "source_refs": [
+        "q5010L39Ref0",
+        "q5010L44Ref0",
+        "q5010L47Ref0",
+        "q5010L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三扇区独立但全部故障，根因是窃忆者入侵",
+      "assumptions": [
+        "三扇区按黑塔列举名称对齐，根因取叙述者"
+      ]
+    },
+    {
+      "id": "computing_scale",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.computing_scale",
+      "source_refs": [
+        "q5010L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未达到算力量级时不会被察觉",
+      "assumptions": [
+        "从必要条件推逆否，不填精确门槛"
+      ]
+    },
+    {
+      "id": "doll_timing",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.doll_timing",
+      "source_refs": [
+        "q5010L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "几日前的全体开启与当前个体关闭分别记录",
+      "assumptions": [
+        "两个观察时点不同"
+      ]
+    },
+    {
+      "id": "mirror_condition",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.mirror_condition",
+      "source_refs": [
+        "q5010L152Ref0",
+        "q5010L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "窃忆者若被镜照到就不能逃跑",
+      "assumptions": [
+        "仅在满足照射前提时采用黑塔跨句规则"
+      ]
+    },
+    {
+      "id": "proposed_duration",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.proposed_duration",
+      "source_refs": [
+        "q5010L171Ref0",
+        "q5010L173Ref0",
+        "q5010L174Ref0",
+        "q5010L177Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拟议时长为黑塔寿命的百分之一，稍后仍要决定处置",
+      "assumptions": [
+        "不视为已经执行，不计算绝对年数"
+      ]
+    },
+    {
+      "id": "binary_prefix_only",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.binary_prefix_only",
+      "source_refs": [
+        "q5010L189Ref0",
+        "q5010L190Ref0",
+        "q5010L192Ref0",
+        "q5010L193Ref0",
+        "q5010L194Ref0",
+        "q5010L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前面三串只含零一，后两串不符合二进制数字格式",
+      "assumptions": [
+        "直接检查原序列，前导零保留"
+      ]
+    },
+    {
+      "id": "voice_reassessment",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.voice_reassessment",
+      "source_refs": [
+        "q5010L191Ref0",
+        "q5010L194Ref0",
+        "q5010L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "博识尊是疑问中的来源，黑塔随后否认是命途之声",
+      "assumptions": [
+        "提问不赋予肯定真值"
+      ]
+    },
+    {
+      "id": "door_and_darkness",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.door_and_darkness",
+      "source_refs": [
+        "q5010L201Ref0",
+        "q5010L214Ref0",
+        "q5010L224Ref0",
+        "q5010L252Ref0",
+        "q5010L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "门未锁，二人看到漆黑后以为有紧急情况",
+      "assumptions": [
+        "按称呼匹配外部声音，保留信念范围"
+      ]
+    },
+    {
+      "id": "risk_of_continuing",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.risk_of_continuing",
+      "source_refs": [
+        "q5010L238Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若博识尊投来目光且访客安全，则不能同时忽略二人继续实验",
+      "assumptions": [
+        "只取黑塔预测进行条件推理"
+      ]
+    },
+    {
+      "id": "interruption_without_blame",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.interruption_without_blame",
+      "source_refs": [
+        "q5010L243Ref0",
+        "q5010L249Ref0",
+        "q5010L251Ref0",
+        "q5010L256Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "计划中断与黑塔不归责访客并存",
+      "assumptions": [
+        "区分干扰结果和责任判断"
+      ]
+    },
+    {
+      "id": "passenger_and_path",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.passenger_and_path",
+      "source_refs": [
+        "q5010L259Ref0",
+        "q5010L260Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星期日自述搭车客，黑塔指出同谐行者身份",
+      "assumptions": [
+        "未附加身份互斥"
+      ]
+    },
+    {
+      "id": "remembered_worlds",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.remembered_worlds",
+      "source_refs": [
+        "q5010L266Ref0",
+        "q5010L267Ref0",
+        "q5010L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不在黑塔记忆内的世界按其说法不会属于已获瞥视者",
+      "assumptions": [
+        "未发现有效检索结果不代表不在记忆中"
+      ]
+    },
+    {
+      "id": "reason_for_visit",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.reason_for_visit",
+      "source_refs": [
+        "q5010L263Ref0",
+        "q5010L272Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "瓦尔特为翁法罗斯而来，求助天才仍有条件",
+      "assumptions": [
+        "保留星神命途关联前提"
+      ]
+    },
+    {
+      "id": "two_missing_and_one_other",
+      "lean_definition": "StarRail.AmphoreusAudienceChecks.two_missing_and_one_other",
+      "source_refs": [
+        "q5056L944Ref0",
+        "q5010L274Ref0",
+        "q5010L275Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "列车内外分别报告联系中断，另有一位同伴出现症状",
+      "assumptions": [
+        "保留失联人数与另一同伴的存在，不补未明身份"
+      ]
+    }
+  ]
+}
