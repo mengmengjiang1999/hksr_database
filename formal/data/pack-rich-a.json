@@ -353,7 +353,13 @@
     "extentOfRemembered": 2,
     "remainingFor": 2,
     "minorTechnique": 1,
-    "placementGoal": 3
+    "placementGoal": 3,
+    "有异常/1": 1,
+    "理解/2": 2,
+    "点头/1": 1,
+    "不简单/1": 1,
+    "触碰/2": 2,
+    "发生于触幕后/2": 2
   },
   "measures": {
     "ageYears": 1,
@@ -436,7 +442,10 @@
     "TodayMissionGoal",
     "Weapon",
     "Woman",
-    "Youth"
+    "Youth",
+    "当前调查事项",
+    "当前操作者",
+    "怪现象"
   ],
   "records": [
     {
@@ -15398,6 +15407,269 @@
           }
         }
       }
+    },
+    {
+      "id": "nav2200Dialogue112",
+      "source_refs": [
+        "nav2200Dialogue112Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:monitor-room-stage:112",
+        "perspective": "interpretation:task-stage-prompt",
+        "branch": "node:am07nwh4iagT1702470010274"
+      },
+      "reading": "或许的异常猜测，非确认存在阴谋。",
+      "status": "formalized",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "任务提示"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "有异常/1",
+          "args": [
+            {
+              "const": "当前监控室"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "任务阶段提示含语义内容；不由任务目标认定目标已完成，指代和模态按相邻对白审读。"
+    },
+    {
+      "id": "nav2200Dialogue142",
+      "source_refs": [
+        "nav2200Dialogue142Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:monitor-room-stage:142",
+        "perspective": "interpretation:task-stage-prompt",
+        "branch": "node:sti3q8o39oT1702470282923"
+      },
+      "reading": "似乎为推测；一切限当前监控室调查事项，不是银狼全知。",
+      "status": "formalized",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "任务提示"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "当前调查事项",
+          "var": "p",
+          "body": {
+            "op": "pred",
+            "name": "理解/2",
+            "args": [
+              {
+                "const": "银狼"
+              },
+              {
+                "var": "p"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "任务阶段提示含语义内容；不由任务目标认定目标已完成，指代和模态按相邻对白审读。"
+    },
+    {
+      "id": "nav2200Dialogue156",
+      "source_refs": [
+        "nav2200Dialogue156Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:monitor-room-stage:156",
+        "perspective": "interpretation:task-stage-prompt",
+        "branch": "node:sti3q8o39oT1702470282923"
+      },
+      "reading": "点头行为与看来复杂的推测分开，不赋数值复杂度。",
+      "status": "formalized",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "点头/1",
+          "args": [
+            {
+              "const": "银狼"
+            }
+          ]
+        },
+        "right": {
+          "op": "ascription",
+          "force": "conjecture",
+          "speaker": {
+            "const": "任务提示"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "不简单/1",
+            "args": [
+              {
+                "const": "当前事态"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "任务阶段提示含语义内容；不由任务目标认定目标已完成，指代和模态按相邻对白审读。"
+    },
+    {
+      "id": "nav2200Dialogue160",
+      "source_refs": [
+        "nav2200Dialogue160Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:monitor-room-stage:160",
+        "perspective": "interpretation:task-stage-prompt",
+        "branch": "node:sti3q8o39oT1702470282923"
+      },
+      "reading": "她的指代为银狼/卡芙卡两候选；158银狼说明影像外壳、159卡芙卡提议穿过，不能强选。转述条件预测不证明已触碰或怪现象已发生。",
+      "status": "candidate_readings",
+      "alternatives": [
+        {
+          "id": "reading1",
+          "reason": "H任务提示:S银狼:F当前操作者,p:(触碰 $p 当前光幕>P银狼:E怪现象,e:发生于触幕后 $e $p)",
+          "formula": {
+            "op": "ascription",
+            "force": "hearsay",
+            "speaker": {
+              "const": "任务提示"
+            },
+            "addressee": null,
+            "body": {
+              "op": "ascription",
+              "force": "assertion",
+              "speaker": {
+                "const": "银狼"
+              },
+              "addressee": null,
+              "body": {
+                "op": "forall",
+                "sort": "当前操作者",
+                "var": "p",
+                "body": {
+                  "op": "implies",
+                  "left": {
+                    "op": "pred",
+                    "name": "触碰/2",
+                    "args": [
+                      {
+                        "var": "p"
+                      },
+                      {
+                        "const": "当前光幕"
+                      }
+                    ]
+                  },
+                  "right": {
+                    "op": "ascription",
+                    "force": "prediction",
+                    "speaker": {
+                      "const": "银狼"
+                    },
+                    "addressee": null,
+                    "body": {
+                      "op": "exists",
+                      "sort": "怪现象",
+                      "var": "e",
+                      "body": {
+                        "op": "pred",
+                        "name": "发生于触幕后/2",
+                        "args": [
+                          {
+                            "var": "e"
+                          },
+                          {
+                            "var": "p"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "reading2",
+          "reason": "H任务提示:S卡芙卡:F当前操作者,p:(触碰 $p 当前光幕>P卡芙卡:E怪现象,e:发生于触幕后 $e $p)",
+          "formula": {
+            "op": "ascription",
+            "force": "hearsay",
+            "speaker": {
+              "const": "任务提示"
+            },
+            "addressee": null,
+            "body": {
+              "op": "ascription",
+              "force": "assertion",
+              "speaker": {
+                "const": "卡芙卡"
+              },
+              "addressee": null,
+              "body": {
+                "op": "forall",
+                "sort": "当前操作者",
+                "var": "p",
+                "body": {
+                  "op": "implies",
+                  "left": {
+                    "op": "pred",
+                    "name": "触碰/2",
+                    "args": [
+                      {
+                        "var": "p"
+                      },
+                      {
+                        "const": "当前光幕"
+                      }
+                    ]
+                  },
+                  "right": {
+                    "op": "ascription",
+                    "force": "prediction",
+                    "speaker": {
+                      "const": "卡芙卡"
+                    },
+                    "addressee": null,
+                    "body": {
+                      "op": "exists",
+                      "sort": "怪现象",
+                      "var": "e",
+                      "body": {
+                        "op": "pred",
+                        "name": "发生于触幕后/2",
+                        "args": [
+                          {
+                            "var": "e"
+                          },
+                          {
+                            "var": "p"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "adoption_basis": "任务阶段提示含语义内容；不由任务目标认定目标已完成，指代和模态按相邻对白审读。"
     }
   ],
   "references": [
@@ -18070,6 +18342,46 @@
       "end": 10,
       "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
       "source_speaker": "三月七"
+    },
+    {
+      "id": "nav2200Dialogue112Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0003",
+      "quote": "走廊尽头的监控室或许有猫腻",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "nav2200Dialogue142Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0006",
+      "quote": "然而银狼似乎已经理解了一切",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "nav2200Dialogue156Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0020",
+      "quote": "银狼点点头看来事情并不简单",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "nav2200Dialogue160Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0024",
+      "quote": "她说触碰光幕会有怪现象发生",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
     }
   ]
 }

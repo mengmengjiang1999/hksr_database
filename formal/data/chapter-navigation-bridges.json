@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "monitor_hint_matches_stage",
+      "lean_definition": "StarRail.NavigationStationChecks.monitor_hint_matches_stage",
+      "source_refs": [
+        "nav2200T2P4Ref",
+        "nav2200Dialogue112Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "监控室异常只保留或许猜测",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "understanding_hint_matches_stage",
+      "lean_definition": "StarRail.NavigationStationChecks.understanding_hint_matches_stage",
+      "source_refs": [
+        "nav2200T2P6Ref",
+        "nav2200Dialogue142Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "理解范围限当前调查事项",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "nod_and_assessment_match_stage",
+      "lean_definition": "StarRail.NavigationStationChecks.nod_and_assessment_match_stage",
+      "source_refs": [
+        "nav2200T2P8Ref",
+        "nav2200Dialogue156Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "点头与看来事态复杂分别编码",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。",
+        "负面结论的反例实体域及状态域均为 Unit，所有相关分类都为 True，未靠空域成立。"
+      ]
+    },
+    {
+      "id": "silverwolf_reading_matches_stage",
+      "lean_definition": "StarRail.NavigationStationChecks.silverwolf_reading_matches_stage",
+      "source_refs": [
+        "nav2200T2P9Ref",
+        "nav2200Dialogue160Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "她指银狼的候选保留相同条件预测",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "kafka_reading_matches_stage",
+      "lean_definition": "StarRail.NavigationStationChecks.kafka_reading_matches_stage",
+      "source_refs": [
+        "nav2200T2P9Ref",
+        "nav2200Dialogue160Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "她指卡芙卡的候选保留相同条件预测",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "adopted_understanding_is_scoped_to_current_inquiry",
+      "lean_definition": "StarRail.NavigationStationChecks.adopted_understanding_is_scoped_to_current_inquiry",
+      "source_refs": [
+        "nav2200T2P6Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使采用猜测内容也仅及当前调查范围，不推全知",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "adopted_touch_conditional_gives_prediction",
+      "lean_definition": "StarRail.NavigationStationChecks.adopted_touch_conditional_gives_prediction",
+      "source_refs": [
+        "nav2200T2P9Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "触碰前件与被采用的条件才推出预测话语，不推出发生",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "reported_prediction_does_not_assert_touch_or_outcome",
+      "lean_definition": "StarRail.NavigationStationChecks.reported_prediction_does_not_assert_touch_or_outcome",
+      "source_refs": [
+        "nav2200T2P9Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非空实体与状态反例：转述存在但触碰和怪现象均未发生",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。",
+        "负面结论的反例实体域及状态域均为 Unit，所有相关分类都为 True，未靠空域成立。"
+      ]
+    }
+  ]
+}

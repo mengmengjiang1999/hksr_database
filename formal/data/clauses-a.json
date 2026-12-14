@@ -2436,13 +2436,15 @@
           "id": "ca2200n03n003Unit",
           "start": 0,
           "end": 13,
-          "status": "nontruth",
-          "note": "任务提示标题，或许有猫腻是玩家导向，不新增世界事实。",
+          "status": "formalized",
+          "note": "或许的异常猜测，非确认存在阴谋。",
           "resolved_by": {
             "legacy": [],
-            "rich": [],
+            "rich": [
+              "nav2200Dialogue112"
+            ],
             "bridges": [],
-            "discourse": "任务提示标题，或许有猫腻是玩家导向，不新增世界事实。"
+            "discourse": null
           }
         }
       ]
@@ -3093,13 +3095,15 @@
           "id": "ca2200n04n006Unit",
           "start": 0,
           "end": 13,
-          "status": "nontruth",
-          "note": "任务标题：似乎理解一切不是全知全称公理。",
+          "status": "formalized",
+          "note": "似乎为推测；一切限当前监控室调查事项，不是银狼全知。",
           "resolved_by": {
             "legacy": [],
-            "rich": [],
+            "rich": [
+              "nav2200Dialogue142"
+            ],
             "bridges": [],
-            "discourse": "任务标题：似乎理解一切不是全知全称公理。"
+            "discourse": null
           }
         }
       ]
@@ -3411,13 +3415,15 @@
           "id": "ca2200n04n020Unit",
           "start": 0,
           "end": 13,
-          "status": "nontruth",
-          "note": "任务标题带点头/看来情境，不另断言复杂度客观定量。",
+          "status": "formalized",
+          "note": "点头行为与看来复杂的推测分开，不赋数值复杂度。",
           "resolved_by": {
             "legacy": [],
-            "rich": [],
+            "rich": [
+              "nav2200Dialogue156"
+            ],
             "bridges": [],
-            "discourse": "任务标题带点头/看来情境，不另断言复杂度客观定量。"
+            "discourse": null
           }
         }
       ]
@@ -3497,13 +3503,15 @@
           "id": "ca2200n04n024Unit",
           "start": 0,
           "end": 13,
-          "status": "nontruth",
-          "note": "任务标题；触碰光幕叙事引导，不作未发生现象的新增事实。",
+          "status": "candidate_readings",
+          "note": "她的指代为银狼/卡芙卡两候选；158银狼说明影像外壳、159卡芙卡提议穿过，不能强选。转述条件预测不证明已触碰或怪现象已发生。",
           "resolved_by": {
             "legacy": [],
-            "rich": [],
+            "rich": [
+              "nav2200Dialogue160"
+            ],
             "bridges": [],
-            "discourse": "任务标题；触碰光幕叙事引导，不作未发生现象的新增事实。"
+            "discourse": null
           }
         }
       ]

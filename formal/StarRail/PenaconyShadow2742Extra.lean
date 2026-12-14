@@ -320,8 +320,60 @@ def q2742LT1Part1Record : SourceReading :=
 
 theorem q2742LT1Part1_contents_closed : q2742LT1Part1Record.ContentsClosed := by decide
 
+def q2742LT2Part1 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "回忆句") (none) (.ascription .request (.const "姐姐") (none) (.pred "在此分别/2" [(.const "姐姐"), (.const "卡卡瓦夏")]))
+
+def q2742LT2Part1Record : SourceReading :=
+  { id := "q2742LT2Part1",
+    sourceRefs := ["q2742LT2Ref3"],
+    scope := ⟨"hsr-mainline-2.1", "q2742L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "H回忆句:R姐姐:在此分别 姐姐 卡卡瓦夏", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "H回忆句:R姐姐:在此分别 姐姐 卡卡瓦夏", content := q2742LT2Part1 }] }
+
+theorem q2742LT2Part1_contents_closed : q2742LT2Part1Record.ContentsClosed := by decide
+
+def q2742LT2Part2 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "回忆句") (none) (.ascription .request (.const "姐姐") (none) (.pred "逃跑/1" [(.const "卡卡瓦夏")]))
+
+def q2742LT2Part2Record : SourceReading :=
+  { id := "q2742LT2Part2",
+    sourceRefs := ["q2742LT2Ref4"],
+    scope := ⟨"hsr-mainline-2.1", "q2742L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "H回忆句:R姐姐:逃跑 卡卡瓦夏", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "H回忆句:R姐姐:逃跑 卡卡瓦夏", content := q2742LT2Part2 }] }
+
+theorem q2742LT2Part2_contents_closed : q2742LT2Part2Record.ContentsClosed := by decide
+
+def q2742LT2Part3 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "回忆句") (none) (.ascription .request (.const "姐姐") (none) (.pred "不惧不回头/1" [(.const "卡卡瓦夏")]))
+
+def q2742LT2Part3Record : SourceReading :=
+  { id := "q2742LT2Part3",
+    sourceRefs := ["q2742LT2Ref5"],
+    scope := ⟨"hsr-mainline-2.1", "q2742L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "H回忆句:R姐姐:不惧不回头 卡卡瓦夏", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "H回忆句:R姐姐:不惧不回头 卡卡瓦夏", content := q2742LT2Part3 }] }
+
+theorem q2742LT2Part3_contents_closed : q2742LT2Part3Record.ContentsClosed := by decide
+
+def q2742LT2Part4 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "回忆句") (none) (.ascription .prediction (.const "姐姐") (none) (.pred "极光下重逢/2" [(.const "姐姐"), (.const "卡卡瓦夏")]))
+
+def q2742LT2Part4Record : SourceReading :=
+  { id := "q2742LT2Part4",
+    sourceRefs := ["q2742LT2Ref6"],
+    scope := ⟨"hsr-mainline-2.1", "q2742L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "H回忆句:P姐姐:极光下重逢 姐姐 卡卡瓦夏", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "H回忆句:P姐姐:极光下重逢 姐姐 卡卡瓦夏", content := q2742LT2Part4 }] }
+
+theorem q2742LT2Part4_contents_closed : q2742LT2Part4Record.ContentsClosed := by decide
+
 -- Metadata and alternatives remain grouped; there is no implicit conjunction.
-def records : List SourceReading := [q2742LO1Record, q2742LO2Record, q2742LO3Record, q2742LO4Record, q2742LO5Record, q2742LO6Record, q2742LO7Record, q2742LO8Record, q2742LO9Record, q2742LO10Record, q2742LO11Record, q2742LO12Record, q2742LO13Record, q2742LO14Record, q2742LO15Record, q2742LO16Record, q2742LO17Record, q2742LO18Record, q2742LO19Record, q2742LO20Record, q2742LO21Record, q2742LO22Record, q2742LO23Record, q2742LT1Part1Record]
+def records : List SourceReading := [q2742LO1Record, q2742LO2Record, q2742LO3Record, q2742LO4Record, q2742LO5Record, q2742LO6Record, q2742LO7Record, q2742LO8Record, q2742LO9Record, q2742LO10Record, q2742LO11Record, q2742LO12Record, q2742LO13Record, q2742LO14Record, q2742LO15Record, q2742LO16Record, q2742LO17Record, q2742LO18Record, q2742LO19Record, q2742LO20Record, q2742LO21Record, q2742LO22Record, q2742LO23Record, q2742LT1Part1Record, q2742LT2Part1Record, q2742LT2Part2Record, q2742LT2Part3Record, q2742LT2Part4Record]
 
 theorem all_record_contents_closed : ∀ record ∈ records, record.ContentsClosed := by decide
 

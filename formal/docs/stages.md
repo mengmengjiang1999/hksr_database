@@ -184,7 +184,8 @@
 | 宇宙均衡·「均衡」的试炼·伍 | 1 篇，4 条组合记录，8 条剧情定理 | `1a8cd05` | [#178](https://github.com/mengmengjiang1999/hksr_database/pull/178)，基于 #177 | [132 项测试、80707 条声明审计通过](equilibrium-fifth-acceptance.md) |
 | 宇宙均衡·「均衡」的试炼·陆 | 1 篇，4 条组合记录，11 条剧情定理 | `085dcd2` | [#179](https://github.com/mengmengjiang1999/hksr_database/pull/179)，基于 #178 | [132 项测试、80732 条声明审计通过](equilibrium-sixth-acceptance.md) |
 | 连续读数的时点修正 | 5 份来源，6 组读数，新增 18 条剧情定理 | `99c907b` | [#180](https://github.com/mengmengjiang1999/hksr_database/pull/180)，基于 #179 | [132 项测试、80773 条声明审计通过](measure-times.md) |
-| 劫火啊，黯于群星的浪潮 | 2 份既有来源，新增 9 条组合记录、15 条剧情定理 | `lean/04-08-09-raid` | 基于 #180 单独交付 | [132 项测试、80831 条声明审计通过](amphoreus-raid.md) |
+| 劫火啊，黯于群星的浪潮 | 2 份既有来源，新增 9 条组合记录、15 条剧情定理 | `8fd7762` | [#181](https://github.com/mengmengjiang1999/hksr_database/pull/181)，基于 #180 | [132 项测试、80831 条声明审计通过](amphoreus-raid.md) |
+| 流程提示中的陈述和转述 | 5 份来源，新增 26 条剧情定理 | `lean/00-02-01-task-hints` | 基于 #181 单独交付 | [132 项测试、80888 条声明审计通过](task-hints.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

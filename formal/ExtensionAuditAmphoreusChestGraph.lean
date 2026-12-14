@@ -24,3 +24,6 @@ import StarRail
 #check StarRail.AmphoreusChestChecks.vessel
 #check StarRail.AmphoreusChestChecks.request_only
 #check StarRail.AmphoreusChestChecks.suspicion
+#check StarRail.NavigationChestChecks.adopted_remaining_hint
+#check StarRail.NavigationChestChecks.adopted_appearance_hint
+#check StarRail.NavigationChestChecks.appearance_does_not_complete_take_objective

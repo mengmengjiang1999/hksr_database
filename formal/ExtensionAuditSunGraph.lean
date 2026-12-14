@@ -16,3 +16,5 @@ import StarRail
 #check StarRail.SunChecks.weaker_answer_allows_cold_wave_to_disappear
 #check StarRail.SunChecks.temporalWaves_step_1_2
 #check StarRail.SunChecks.temporalWaves_successive_contents_have_model
+#check StarRail.NavigationSunChecks.ceremony_waiting_hint_matches_dialogue
+#check StarRail.NavigationSunChecks.ceremony_has_not_started_at_waiting_stage

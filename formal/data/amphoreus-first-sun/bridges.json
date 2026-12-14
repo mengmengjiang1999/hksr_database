@@ -384,6 +384,101 @@
         "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
         "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
       ]
+    },
+    {
+      "id": "weak_prophecy_matches_dialogue",
+      "lean_definition": "StarRail.NavigationFirstSunChecks.weak_prophecy_matches_dialogue",
+      "source_refs": [
+        "q5693LT2Ref5",
+        "q5693L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "直到边界的持续读法保留转述和预测层",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "terminal_prophecy_matches_dialogue",
+      "lean_definition": "StarRail.NavigationFirstSunChecks.terminal_prophecy_matches_dialogue",
+      "source_refs": [
+        "q5693LT2Ref5",
+        "q5693L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "另保留将出现终点的较强候选，未自动选定",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "repeated_fragment_matches_dialogue",
+      "lean_definition": "StarRail.NavigationFirstSunChecks.repeated_fragment_matches_dialogue",
+      "source_refs": [
+        "q5693LT2Ref8",
+        "q5693L429Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "残句与正文同样保持终止条件未知",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "repeated_fragment_retains_same_missing_boundary",
+      "lean_definition": "StarRail.NavigationFirstSunChecks.repeated_fragment_retains_same_missing_boundary",
+      "source_refs": [
+        "q5693LT2Ref6",
+        "q5693LT2Ref8"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处残句不从邻句补造后件",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "adopted_weak_prophecy_requires_bearing_before_boundary",
+      "lean_definition": "StarRail.NavigationFirstSunChecks.adopted_weak_prophecy_requires_bearing_before_boundary",
+      "source_refs": [
+        "q5693LT2Ref5"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "显式采用预测内容及尚无黎明才推出该阶段肩负",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "terminal_reading_adds_future_boundary_only_when_adopted",
+      "lean_definition": "StarRail.NavigationFirstSunChecks.terminal_reading_adds_future_boundary_only_when_adopted",
+      "source_refs": [
+        "q5693LT2Ref5"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "终点存在仅来自选用并采用较强预测内容",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "weak_reading_does_not_force_eventual_dawn",
+      "lean_definition": "StarRail.NavigationFirstSunChecks.weak_reading_does_not_force_eventual_dawn",
+      "source_refs": [
+        "q5693LT2Ref5"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实体与阶段均非空反例：持续肩负不强制终点发生",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
     }
   ]
 }
