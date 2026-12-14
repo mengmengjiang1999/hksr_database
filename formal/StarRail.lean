@@ -512,3 +512,7 @@ import StarRail.AmphoreusWitch6562
 import StarRail.AmphoreusWitch6562Extra
 import StarRail.AmphoreusWitchGraph
 import StarRail.AmphoreusWitchChecks
+import StarRail.AmphoreusMortals6619
+import StarRail.AmphoreusMortals6619Extra
+import StarRail.AmphoreusMortalsGraph
+import StarRail.AmphoreusMortalsChecks
