@@ -304,3 +304,7 @@ import StarRail.AmphoreusGrove5001
 import StarRail.AmphoreusGrove5001Extra
 import StarRail.AmphoreusGroveGraph
 import StarRail.AmphoreusGroveChecks
+import StarRail.AmphoreusLament5009
+import StarRail.AmphoreusLament5009Extra
+import StarRail.AmphoreusLamentGraph
+import StarRail.AmphoreusLamentChecks
