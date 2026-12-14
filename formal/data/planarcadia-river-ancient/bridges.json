@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "either_extreme_destroys_the_park_in_the_conjecture",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.either_extreme_destroys_the_park_in_the_conjecture",
+      "source_refs": [
+        "bw102410L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丰饶过强或过弱均引出乐园毁灭",
+      "assumptions": [
+        "采纳银狼的两条假设及其中任一前提。"
+      ]
+    },
+    {
+      "id": "intact_park_excludes_both_extremes",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.intact_park_excludes_both_extremes",
+      "source_refs": [
+        "bw102410L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若乐园完好，两种极端均不成立",
+      "assumptions": [
+        "在同一状态采纳银狼的假设及乐园未毁。"
+      ]
+    },
+    {
+      "id": "final_admission_matches_blades_observation",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.final_admission_matches_blades_observation",
+      "source_refs": [
+        "bw102410L15Ref0",
+        "bw102410L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "银狼最后的承认和刃的观察内容相同",
+      "assumptions": [
+        "比较言语内容，保留两个说话者。"
+      ]
+    },
+    {
+      "id": "denial_and_admission_conflict_if_adopted_at_one_instant",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.denial_and_admission_conflict_if_adopted_at_one_instant",
+      "source_refs": [
+        "bw102410L16Ref0",
+        "bw102410L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否认与承认不能在同一时刻同时为真",
+      "assumptions": [
+        "把两次自述都采纳为同一状态下的事实。"
+      ]
+    },
+    {
+      "id": "two_instants_admit_both_contents",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.two_instants_admit_both_contents",
+      "source_refs": [
+        "bw102410L16Ref0",
+        "bw102410L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分时可以同时容纳前后两次自述",
+      "assumptions": [
+        "反例中害怕随状态改变，未断定真实动机。"
+      ]
+    },
+    {
+      "id": "three_witnessed_outcomes_suffice_for_the_offer",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.three_witnessed_outcomes_suffice_for_the_offer",
+      "source_refs": [
+        "bw102410L31Ref0",
+        "bw102410L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "亲见三件事足以触发银狼表达的意愿",
+      "assumptions": [
+        "保留条件句的三项前提，意愿不保证实施。"
+      ]
+    },
+    {
+      "id": "boat_comes_given_both_conditions_in_the_retelling",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.boat_comes_given_both_conditions_in_the_retelling",
+      "source_refs": [
+        "bw102410L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者复述的召船条件包含两项",
+      "assumptions": [
+        "采用本段的简略复述，姓名与放尘灵须一起考虑。"
+      ]
+    },
+    {
+      "id": "unselected_display_does_not_establish_the_request",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.unselected_display_does_not_establish_the_request",
+      "source_refs": [
+        "bw102410LO1Ref0",
+        "bw102410L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未选该显示选项时不能直接推出银狼的请求",
+      "assumptions": [
+        "构造选择条件、请求都不成立的反模型。"
+      ]
+    },
+    {
+      "id": "selecting_the_first_label_activates_the_request",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.selecting_the_first_label_activates_the_request",
+      "source_refs": [
+        "bw102410LO1Ref0",
+        "bw102410L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对应首个选项的请求在选择前提下成立",
+      "assumptions": [
+        "同一来源、选项组和分析情形，采纳受条件限定的记录。"
+      ]
+    },
+    {
+      "id": "both_fates_possible_with_neither_actual",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.both_fates_possible_with_neither_actual",
+      "source_refs": [
+        "bw102410L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "绘世提出的两条可能路径可以都没有发生",
+      "assumptions": [
+        "反例以两个不同可及状态分别满足可能性。"
+      ]
+    },
+    {
+      "id": "adjacent_lines_share_one_conditional_prediction",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.adjacent_lines_share_one_conditional_prediction",
+      "source_refs": [
+        "bw102410L290Ref0",
+        "bw102410L291Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相邻两段说的是同一条件预言",
+      "assumptions": [
+        "保留丹恒再次与击云分离这一前提。"
+      ]
+    },
+    {
+      "id": "recalled_rule_has_exactly_the_same_content",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.recalled_rule_has_exactly_the_same_content",
+      "source_refs": [
+        "bw102410L322Ref0",
+        "bw102410L336Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "刃复述了倏忽的同一条规则",
+      "assumptions": [
+        "仅核对嵌套引述内容，不能算两份独立证据。"
+      ]
+    },
+    {
+      "id": "one_petitioner_suffices_for_the_reported_rule",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.one_petitioner_suffices_for_the_reported_rule",
+      "source_refs": [
+        "bw102410L322Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "单个祈求者已足以满足倏忽自述的条件",
+      "assumptions": [
+        "采纳所述规则并给定一个人类见证。"
+      ]
+    },
+    {
+      "id": "refusing_the_offer_triggers_the_prison_warning",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.refusing_the_offer_triggers_the_prison_warning",
+      "source_refs": [
+        "bw102410L332Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝赐恩触发兽口成为囚牢的说法",
+      "assumptions": [
+        "给定倏忽陈述的前提和梦中情境。"
+      ]
+    },
+    {
+      "id": "wishing_to_live_gives_the_renewal_condition",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.wishing_to_live_gives_the_renewal_condition",
+      "source_refs": [
+        "bw102410L341Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "想继续生存触发持续重塑的要求",
+      "assumptions": [
+        "采纳梦中刃的陈述并假设倏忽想继续生存。"
+      ]
+    },
+    {
+      "id": "synopsis_and_revelation_need_a_common_goal",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.synopsis_and_revelation_need_a_common_goal",
+      "source_refs": [
+        "bw102410LT1Ref0",
+        "bw102410L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "消灭血肉与否认消灭倏忽的目的需额外对齐",
+      "assumptions": [
+        "采纳两方目的表述，且假定消灭其血肉蕴含此时以消灭倏忽为目标。"
+      ]
+    },
+    {
+      "id": "final_question_is_shared_without_an_answer",
+      "lean_definition": "StarRail.PlanarcadiaRiver5Checks.final_question_is_shared_without_an_answer",
+      "source_refs": [
+        "bw102410L348Ref0",
+        "bw102410L349Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "结尾两人的问句内容相同",
+      "assumptions": [
+        "对照疑问内容，不把疑问当答案。"
+      ]
+    }
+  ]
+}
