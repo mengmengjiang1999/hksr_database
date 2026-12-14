@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "shared_opening",
+      "lean_definition": "StarRail.AmphoreusNightChecks.shared_opening",
+      "source_refs": [
+        "q4885L467Ref0",
+        "q4885L468Ref0",
+        "q4885L469Ref0",
+        "q4885L471Ref0",
+        "q4885L472Ref0",
+        "q4885L473Ref0",
+        "q4885L474Ref0",
+        "q4885L475Ref0",
+        "q5060L1Ref0",
+        "q5060L2Ref0",
+        "q5060L3Ref0",
+        "q5060L5Ref0",
+        "q5060L6Ref0",
+        "q5060L7Ref0",
+        "q5060L8Ref0",
+        "q5060L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上一节撤离收尾在本节开头重复",
+      "assumptions": [
+        "核对公式内容，重复转录不增加事件次数"
+      ]
+    },
+    {
+      "id": "name_in_recap",
+      "lean_definition": "StarRail.AmphoreusNightChecks.name_in_recap",
+      "source_refs": [
+        "q4885L470Ref0",
+        "q5060L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战士评价在本地称呼同指时等价",
+      "assumptions": [
+        "本次复述里万敌与迈德漠斯指同一人"
+      ]
+    },
+    {
+      "id": "urgent_message",
+      "lean_definition": "StarRail.AmphoreusNightChecks.urgent_message",
+      "source_refs": [
+        "q5060L11Ref0",
+        "q5060L14Ref0",
+        "q5060L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄一行已归，传信已收，万敌还在争取时间",
+      "assumptions": [
+        "采用本场报告"
+      ]
+    },
+    {
+      "id": "city_risk",
+      "lean_definition": "StarRail.AmphoreusNightChecks.city_risk",
+      "source_refs": [
+        "q5060L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未阻止时圣城可能覆灭",
+      "assumptions": [
+        "仅为白厄预测的可能后果"
+      ]
+    },
+    {
+      "id": "time_and_token",
+      "lean_definition": "StarRail.AmphoreusNightChecks.time_and_token",
+      "source_refs": [
+        "q5060L50Ref0",
+        "q5060L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "举符后在遐蝶设想中可推出正确时空",
+      "assumptions": [
+        "须额外假定是同一扇门且开启状态可带到其设想"
+      ]
+    },
+    {
+      "id": "disputed_result",
+      "lean_definition": "StarRail.AmphoreusNightChecks.disputed_result",
+      "source_refs": [
+        "q5060L165Ref0",
+        "q5060L167Ref0",
+        "q5060L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄宣称完成而欧洛尼斯拒绝承认",
+      "assumptions": [
+        "区分完成挑战与承认结果"
+      ]
+    },
+    {
+      "id": "weight_and_value",
+      "lean_definition": "StarRail.AmphoreusNightChecks.weight_and_value",
+      "source_refs": [
+        "q5060L174Ref0",
+        "q5060L241Ref0",
+        "q5060L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "砝码轻重和同伴重要性各有判断依据",
+      "assumptions": [
+        "不把丹恒的价值排序当物理重量"
+      ]
+    },
+    {
+      "id": "fallback",
+      "lean_definition": "StarRail.AmphoreusNightChecks.fallback",
+      "source_refs": [
+        "q5060L275Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "交涉失败才考虑另取火种翻阅过往",
+      "assumptions": [
+        "取白厄条件意图的内容，不断言已经实行"
+      ]
+    },
+    {
+      "id": "unknown_death_count",
+      "lean_definition": "StarRail.AmphoreusNightChecks.unknown_death_count",
+      "source_refs": [
+        "q5060L278Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄不知道万敌具体死过多少次",
+      "assumptions": [
+        "未知次数不等于零次"
+      ]
+    },
+    {
+      "id": "signal_in_memory",
+      "lean_definition": "StarRail.AmphoreusNightChecks.signal_in_memory",
+      "source_refs": [
+        "q5060L353Ref0",
+        "q5060L354Ref0",
+        "q5060L355Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三句连续提议指向同一暗号",
+      "assumptions": [
+        "保留不同原文编号和体验限定"
+      ]
+    },
+    {
+      "id": "temporary_name",
+      "lean_definition": "StarRail.AmphoreusNightChecks.temporary_name",
+      "source_refs": [
+        "q5060L423Ref0",
+        "q5060L425Ref0",
+        "q5060L426Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迷迷有暂称但不记得本名",
+      "assumptions": [
+        "仅在不存在回忆体验中实例化"
+      ]
+    },
+    {
+      "id": "mothers_identity",
+      "lean_definition": "StarRail.AmphoreusNightChecks.mothers_identity",
+      "source_refs": [
+        "q5060L429Ref0",
+        "q5060L577Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迷迷与遐蝶各自不知道母亲身份",
+      "assumptions": [
+        "区分记忆内外与两个认知主体"
+      ]
+    },
+    {
+      "id": "promise_common_ground",
+      "lean_definition": "StarRail.AmphoreusNightChecks.promise_common_ground",
+      "source_refs": [
+        "q5060L444Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在承诺后且仍并肩的时刻，两种解读都有不被背叛的保证",
+      "assumptions": [
+        "仅取体验中承诺，假设已选择同行"
+      ]
+    },
+    {
+      "id": "promise_difference",
+      "lean_definition": "StarRail.AmphoreusNightChecks.promise_difference",
+      "source_refs": [
+        "q5060L444Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若假设承诺之后有反例，持续保证读法被排除，反例也不能在同行期间",
+      "assumptions": [
+        "反例为假设，不主张背叛发生"
+      ]
+    },
+    {
+      "id": "haven",
+      "lean_definition": "StarRail.AmphoreusNightChecks.haven",
+      "source_refs": [
+        "q5060L506Ref0",
+        "q5060L507Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "卡芙卡的庇护与耐心可在同一时刻实例化",
+      "assumptions": [
+        "留在回忆体验内，给定开拓者所在地点与时刻"
+      ]
+    },
+    {
+      "id": "imagined_reunion",
+      "lean_definition": "StarRail.AmphoreusNightChecks.imagined_reunion",
+      "source_refs": [
+        "q5060L533Ref0",
+        "q5060L539Ref0",
+        "q5060L545Ref0",
+        "q5060L551Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤设想再见时假作初识并承诺代为记住约定",
+      "assumptions": [
+        "仅为回忆中的意图与承诺"
+      ]
+    },
+    {
+      "id": "subjective_duration",
+      "lean_definition": "StarRail.AmphoreusNightChecks.subjective_duration",
+      "source_refs": [
+        "q5060LO94Ref0",
+        "q5060L557Ref0",
+        "q5060L558Ref0",
+        "q5060L559Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "主观漫长与外部不到一分钟分别成立",
+      "assumptions": [
+        "按整数秒计算呆站不回应时长"
+      ]
+    },
+    {
+      "id": "conditional_power",
+      "lean_definition": "StarRail.AmphoreusNightChecks.conditional_power",
+      "source_refs": [
+        "q5060L572Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若迷迷与浮黎相关，丹恒愿相信它有更强力量",
+      "assumptions": [
+        "关联是额外前提，结论保留在信念内"
+      ]
+    }
+  ]
+}
