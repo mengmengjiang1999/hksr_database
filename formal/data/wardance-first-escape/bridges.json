@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "ordinary_teleport_device_ban_and_emergency_override_are_distinct_norms",
+      "lean_definition": "StarRail.WardanceA9Checks.ordinary_teleport_device_ban_and_emergency_override_are_distinct_norms",
+      "source_refs": [
+        "q3856L13Ref0",
+        "q3856L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧禁令有明确紧急例外",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "xueyis_mechanical_body_death_has_a_reported_soul_return_cycle",
+      "lean_definition": "StarRail.WardanceA9Checks.xueyis_mechanical_body_death_has_a_reported_soul_return_cycle",
+      "source_refs": [
+        "q3856L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "机巧身死亡与魂归常态分离",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_bird_carrier_precedes_return_to_archive",
+      "lean_definition": "StarRail.WardanceA9Checks.current_bird_carrier_precedes_return_to_archive",
+      "source_refs": [
+        "q3856L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前魂在鸟且未归殿",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repairing_bird_provides_temporary_carrier",
+      "lean_definition": "StarRail.WardanceA9Checks.repairing_bird_provides_temporary_carrier",
+      "source_refs": [
+        "q3856L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "修鸟仅提供临时凭身",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_carrier_damage_has_memory_cost",
+      "lean_definition": "StarRail.WardanceA9Checks.repeated_carrier_damage_has_memory_cost",
+      "source_refs": [
+        "q3856L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "再次损坏有记忆代价非无代价复活",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_blocked_communications_and_unique_bird_exit_share_current_scope",
+      "lean_definition": "StarRail.WardanceA9Checks.current_blocked_communications_and_unique_bird_exit_share_current_scope",
+      "source_refs": [
+        "q3856L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一可不受阻离开限眼下状态",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "intrusion_count_is_minimum_two_distinct_origins",
+      "lean_definition": "StarRail.WardanceA9Checks.intrusion_count_is_minimum_two_distinct_origins",
+      "source_refs": [
+        "q3856L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少两群不等恰好两群",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "best_effort_hostage_promise_is_not_unconditional_safety",
+      "lean_definition": "StarRail.WardanceA9Checks.best_effort_hostage_promise_is_not_unconditional_safety",
+      "source_refs": [
+        "q3856L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尽力承诺不保证毫发无伤",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "enemies_plan_closing_exits_to_delay_external_notice",
+      "lean_definition": "StarRail.WardanceA9Checks.enemies_plan_closing_exits_to_delay_external_notice",
+      "source_refs": [
+        "q3856L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "封门拖报信是敌方计划",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "both_sides_trapped_triggers_delayed_reinforcement_prediction",
+      "lean_definition": "StarRail.WardanceA9Checks.both_sides_trapped_triggers_delayed_reinforcement_prediction",
+      "source_refs": [
+        "q3856L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双方同困后久待援非仅敌被困",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "danhengt_promise_is_conditional_on_sacrifice_and_presence",
+      "lean_definition": "StarRail.WardanceA9Checks.danhengt_promise_is_conditional_on_sacrifice_and_presence",
+      "source_refs": [
+        "q3856L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不先牺牲承诺不保证全员存活",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prison_duty_is_hanyas_not_guests_obligation_to_die",
+      "lean_definition": "StarRail.WardanceA9Checks.prison_duty_is_hanyas_not_guests_obligation_to_die",
+      "source_refs": [
+        "q3856L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "判官职责不强加于非属僚",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hostage_speech_requires_hoolays_permission",
+      "lean_definition": "StarRail.WardanceA9Checks.hostage_speech_requires_hoolays_permission",
+      "source_refs": [
+        "q3856L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命令要求先获准再开口",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "bird_message_received_despite_prison_communication_failure",
+      "lean_definition": "StarRail.WardanceA9Checks.bird_message_received_despite_prison_communication_failure",
+      "source_refs": [
+        "q3856L152Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通信断不妨碍机械鸟递信通道",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "regained_prison_control_coexists_with_hoolay_missing",
+      "lean_definition": "StarRail.WardanceA9Checks.regained_prison_control_coexists_with_hoolay_missing",
+      "source_refs": [
+        "q3856L162Ref0",
+        "q3856L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "狱恢复控制不等于呼雷归囚",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_groups_minimum_does_not_close_count_at_two",
+      "lean_definition": "StarRail.WardanceA9Checks.two_groups_minimum_does_not_close_count_at_two",
+      "source_refs": [
+        "q3856L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三群模型满足至少两群",
+      "assumptions": [
+        "误判、常态与当前例外分离；角色判断不是既定结果；人质视角和主角视角各自保留。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
