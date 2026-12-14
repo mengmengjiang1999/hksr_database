@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "after_farewell",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.after_farewell",
+      "source_refs": [
+        "q5695L160Ref0",
+        "q5757L6Ref0",
+        "q5757L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "告别时记忆完整，醒后只能回忆片段",
+      "assumptions": [
+        "分别采纳两个时点的自述，不增加跨时点记忆不变律"
+      ]
+    },
+    {
+      "id": "limits_of_recall",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.limits_of_recall",
+      "source_refs": [
+        "q5757L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "独自经历的时光不在当前可回忆范围内",
+      "assumptions": [
+        "限昔涟此刻所称的时光，独自指没有与开拓者同行"
+      ]
+    },
+    {
+      "id": "different_wishes",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.different_wishes",
+      "source_refs": [
+        "q5757LO7Ref0",
+        "q5757L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "玩家否认选过不排斥昔涟自己许愿",
+      "assumptions": [
+        "限该对话分支，分开两个主体"
+      ]
+    },
+    {
+      "id": "same_window",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.same_window",
+      "source_refs": [
+        "q5757L71Ref0",
+        "q5757L84Ref0",
+        "q5757L97Ref0",
+        "q5757L104Ref0",
+        "q5757L110Ref0",
+        "q5757L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三种问答复用相同窗口与截止条件",
+      "assumptions": [
+        "对照两组三次出现的公式，保留独立来源"
+      ]
+    },
+    {
+      "id": "link",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.link",
+      "source_refs": [
+        "q5757L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "信号强度为148‰，无干扰时窗口预测为982秒",
+      "assumptions": [
+        "不把窗口视为实际通讯时长"
+      ]
+    },
+    {
+      "id": "deadline",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.deadline",
+      "source_refs": [
+        "q5757L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能有效干涉时预测十四系统时后两事并发",
+      "assumptions": [
+        "采纳螺丝咕姆的条件预测"
+      ]
+    },
+    {
+      "id": "different_precision",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.different_precision",
+      "source_refs": [
+        "q5695L144Ref0",
+        "q5757L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种数值按万分数相差98",
+      "assumptions": [
+        "只比较终端数字与比喻，不要求同一时刻同一读数"
+      ]
+    },
+    {
+      "id": "one_variable",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.one_variable",
+      "source_refs": [
+        "q5757L120Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被忌惮者和内部变量同指开拓者",
+      "assumptions": [
+        "按黑塔所说的实验范围，两个集合成员资格显式给定"
+      ]
+    },
+    {
+      "id": "twelve",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.twelve",
+      "source_refs": [
+        "q5695L119Ref0",
+        "q5757L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "计算因子组数和半神人数的数值相同",
+      "assumptions": [
+        "不建立组与人物的一一映射"
+      ]
+    },
+    {
+      "id": "limited_admin",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.limited_admin",
+      "source_refs": [
+        "q5757L119Ref0",
+        "q5757L133Ref0",
+        "q5757L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若管理员猜测成立，来古士仍受自主协议限制",
+      "assumptions": [
+        "显式给出管理员称呼到类别成员的映射并采纳义务"
+      ]
+    },
+    {
+      "id": "travel",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.travel",
+      "source_refs": [
+        "q5757L174Ref0",
+        "q5757L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒未一同进入新世界与返程推断并列",
+      "assumptions": [
+        "区分上轮终点和当前推断，不设定固定时间比"
+      ]
+    },
+    {
+      "id": "unlocated",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.unlocated",
+      "source_refs": [
+        "q5757L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "捕捉信号不能等作锁定位置",
+      "assumptions": [
+        "采纳螺丝咕姆所报的三项判断"
+      ]
+    },
+    {
+      "id": "reassurance",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.reassurance",
+      "source_refs": [
+        "q5757L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在选中的反事实中三月七安然飘出",
+      "assumptions": [
+        "只在黑塔设想的替代情境下取后件"
+      ]
+    },
+    {
+      "id": "single_channel",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.single_channel",
+      "source_refs": [
+        "q5757L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前可用的外界通讯手段唯一",
+      "assumptions": [
+        "限定任务旁白中主角当前的可用范围"
+      ]
+    },
+    {
+      "id": "intervention",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.intervention",
+      "source_refs": [
+        "q5757L196Ref0",
+        "q5757L197Ref0",
+        "q5757L322Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可延缓诞生与终会完成的说法并列",
+      "assumptions": [
+        "分别给定取得控制权和实施修改两项条件"
+      ]
+    },
+    {
+      "id": "last_creation",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.last_creation",
+      "source_refs": [
+        "q5757L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采纳黑塔推断且未破壳可反推未再完成创世",
+      "assumptions": [
+        "限定同一回归与判断时点"
+      ]
+    },
+    {
+      "id": "masked_sequences",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.masked_sequences",
+      "source_refs": [
+        "q5757L280Ref0",
+        "q5757L281Ref0",
+        "q5757L282Ref0",
+        "q5757L283Ref0",
+        "q5757L284Ref0",
+        "q5757L285Ref0",
+        "q5757L286Ref0",
+        "q5757L287Ref0",
+        "q5757L288Ref0",
+        "q5757L289Ref0",
+        "q5757L301Ref0",
+        "q5757L302Ref0",
+        "q5757L303Ref0",
+        "q5757L304Ref0",
+        "q5757L305Ref0",
+        "q5757L306Ref0",
+        "q5757L307Ref0",
+        "q5757L308Ref0",
+        "q5757L309Ref0",
+        "q5757L310Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两轮屏幕的十组可见字段顺序一致",
+      "assumptions": [
+        "只对照已编码字段，不填被遮内容"
+      ]
+    },
+    {
+      "id": "updated_record",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.updated_record",
+      "source_refs": [
+        "q5695L147Ref0",
+        "q5757L321Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "终端更新与来古士所说反抗者共用序列名",
+      "assumptions": [
+        "采用相同大小写标识，不自动替换成角色"
+      ]
+    },
+    {
+      "id": "terms",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.terms",
+      "source_refs": [
+        "q5757L323Ref0",
+        "q5757L340Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无名客安全与归还三月七各有承诺条件",
+      "assumptions": [
+        "分别要求停止干涉、放任再创世和接受提议"
+      ]
+    },
+    {
+      "id": "no_identification",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.no_identification",
+      "source_refs": [
+        "q5757L344Ref0",
+        "q5757L359Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "区别种子与星核、独一与独尊",
+      "assumptions": [
+        "取来古士的两项辨析，不赋予对象不等的额外公理"
+      ]
+    },
+    {
+      "id": "physical_limit",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.physical_limit",
+      "source_refs": [
+        "q5757L364Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任一方向的物理干涉能力排除该场景条件",
+      "assumptions": [
+        "采纳来古士对双方在神话之外的限定"
+      ]
+    },
+    {
+      "id": "repeated_terms",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.repeated_terms",
+      "source_refs": [
+        "q5757L323Ref0",
+        "q5757L328Ref0",
+        "q5757L364Ref0",
+        "q5757L369Ref0",
+        "q5757L374Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "承诺与相互干涉限制在分支间复用",
+      "assumptions": [
+        "比对公式相等，不合取玩家答复"
+      ]
+    },
+    {
+      "id": "successor",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.successor",
+      "source_refs": [
+        "q5693L517Ref0",
+        "q5695L61Ref0",
+        "q5757L378Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新回归序号吻合白厄预告且是上一终结的后继",
+      "assumptions": [
+        "比较不同场景采用的轮次计数"
+      ]
+    },
+    {
+      "id": "landing",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.landing",
+      "source_refs": [
+        "q5665L999Ref0",
+        "q5757L378Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前落点比首次回归落点晚90个光历年",
+      "assumptions": [
+        "比较光历标签，不按外部经历时长理解"
+      ]
+    },
+    {
+      "id": "succession",
+      "lean_definition": "StarRail.AmphoreusYearsChecks.succession",
+      "source_refs": [
+        "q5757L184Ref0",
+        "q5757L412Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "史书的继任者与归还火种前的计划分开",
+      "assumptions": [
+        "采纳史书和昔涟意图，不断言计划已实现"
+      ]
+    }
+  ]
+}
