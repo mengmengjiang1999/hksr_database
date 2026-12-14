@@ -79,19 +79,19 @@ def limited : Model Unit Unit where
 
 theorem lost_contact_not_death :
     lostContact.Holds limited (fun _ => ()) () ∧ ¬limited.relation () "废站三人已死/0" [] := by
-  simp [lostContact, life, noLocation, rate, q7936L34, q7936L171, q7936L268, q7936L22, reported, selectPart, StarRail.Rich.Formula.Holds, limited, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [lostContact, q7936L34, reported, selectPart, StarRail.Rich.Formula.Holds, limited]
 
 theorem alive_but_unlocatable_is_compatible :
     life.Holds limited (fun _ => ()) () ∧ noLocation.Holds limited (fun _ => ()) () ∧
     ¬limited.relation () "可感应姬子具体位置/0" [] := by
-  simp [lostContact, life, noLocation, rate, q7936L34, q7936L171, q7936L268, q7936L22, reported, selectPart, StarRail.Rich.Formula.Holds, limited, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [life, noLocation, q7936L171, reported, selectPart, StarRail.Rich.Formula.Holds, limited]
 
 theorem local_battle_victory_not_whole_game_victory :
     q7936L268.Holds limited (fun _ => ()) () ∧ ¬limited.relation () "游戏整体获胜/0" [] := by
-  simp [lostContact, life, noLocation, rate, q7936L34, q7936L171, q7936L268, q7936L22, reported, selectPart, StarRail.Rich.Formula.Holds, limited, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [q7936L268, StarRail.Rich.Formula.Holds, limited]
 
 theorem sub_three_percent_allows_two_point_nine :
     rate.Holds limited (fun _ => ()) () ∧
     (0 : Int) < 1000 ∧ 100 * (29 : Int) < 3 * 1000 ∧ 2 * (1000 : Int) < 100 * 29 := by
-  simp [lostContact, life, noLocation, rate, q7936L34, q7936L171, q7936L268, q7936L22, reported, selectPart, StarRail.Rich.Formula.Holds, limited, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [rate, q7936L22, reported, selectPart, StarRail.Rich.Formula.Holds, limited]
 end StarRail.PlanarcadiaShow1Checks

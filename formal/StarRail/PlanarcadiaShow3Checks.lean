@@ -81,16 +81,16 @@ theorem observing_alone_does_not_defeat_illusion :
     observation.Holds noDominance (fun _ => ()) () ∧
     noDominance.relation () "人观测另一可能/0" [] ∧
     ¬noDominance.relation () "归寂能力瞬失效/0" [] := by
-  simp [observation,reported,selectPart,q7934L554,StarRail.Rich.Formula.Holds,noDominance,StarRail.Rich.Term.eval]
+  simp [observation,reported,selectPart,q7934L554,StarRail.Rich.Formula.Holds,noDominance]
 
 theorem corrected_identity_preserves_prior_wrong_guess_as_guess :
     q7934L190.Holds noDominance (fun _ => ()) () ∧
     originalAlive.Holds noDominance (fun _ => ()) () ∧
     ¬noDominance.relation () "原姬子十五年前已死/0" [] := by
-  simp [originalAlive,reported,selectPart,q7934L190,q7934L462,StarRail.Rich.Formula.Holds,noDominance,StarRail.Rich.Term.eval]
+  simp [originalAlive,reported,selectPart,q7934L190,q7934L462,StarRail.Rich.Formula.Holds,noDominance]
 
 theorem special_signal_crossing_does_not_mean_people_escaped :
     signal.Holds noDominance (fun _ => ()) () ∧
     ¬noDominance.relation () "画中众已逃出/0" [] := by
-  simp [signal,reported,selectPart,q7934L559,StarRail.Rich.Formula.Holds,noDominance,StarRail.Rich.Term.eval]
+  simp [signal,reported,selectPart,q7934L559,StarRail.Rich.Formula.Holds,noDominance]
 end StarRail.PlanarcadiaShow3Checks

@@ -78,7 +78,7 @@ theorem full_condition_does_not_entail_shortened_rule :
     completeRule.Holds onlyObservation (fun _ => ()) () ∧
     ¬brief.Holds onlyObservation (fun _ => ()) () := by
   simp [completeRule,brief,briefReport,reported,selectPart,q7934L554,q7957L59,
-    StarRail.Rich.Formula.Holds,onlyObservation,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,onlyObservation]
 
 def possibleNotActual : Model Unit Bool where
   denote _ := ()
@@ -120,5 +120,5 @@ theorem broken_support_and_lost_copies_not_total_death :
     ¬partialVictory.relation () "爻光生理死亡/0" [] ∧
     ¬partialVictory.relation () "归寂本尊已败/0" [] := by
   simp [rope,lostCopies,reported,selectPart,q7957L192,q7957L197,
-    StarRail.Rich.Formula.Holds,partialVictory,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,partialVictory]
 end StarRail.PlanarcadiaShow4Checks

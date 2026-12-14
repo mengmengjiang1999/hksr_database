@@ -69,27 +69,27 @@ theorem destroyed_local_moon_not_global_permanent_safety :
     moonGone.Holds localVersusGlobal (fun _ => ()) () ∧
     globalPollution.Holds localVersusGlobal (fun _ => ()) () ∧
     ¬localVersusGlobal.relation () "全乐园永久安全/0" [] := by
-  simp [sourceRule, moonGone, globalPollution, localAwake, relapses, ships, stationBlocked, q7937L69, q7937L98, q7937L238, q7937L104, q7937L239, q7937L289, q7937L202, q7937L327, q7937L322, q7937L323, reported, selectPart, StarRail.Rich.Formula.Holds, localVersusGlobal, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [sourceRule, moonGone, globalPollution, q7937L69, q7937L98, q7937L238, reported, selectPart, StarRail.Rich.Formula.Holds, localVersusGlobal]
 
 theorem local_awaking_and_later_relapses_compatible :
     localAwake.Holds localVersusGlobal (fun _ => ()) () ∧
     relapses.Holds localVersusGlobal (fun _ => ()) () := by
-  simp [sourceRule, moonGone, globalPollution, localAwake, relapses, ships, stationBlocked, q7937L69, q7937L98, q7937L238, q7937L104, q7937L239, q7937L289, q7937L202, q7937L327, q7937L322, q7937L323, reported, selectPart, StarRail.Rich.Formula.Holds, localVersusGlobal, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [localAwake, relapses, q7937L104, q7937L239, reported, selectPart, StarRail.Rich.Formula.Holds, localVersusGlobal]
 
 theorem failed_local_starships_do_not_include_every_ship :
     ships.Holds localVersusGlobal (fun _ => ()) () ∧
     ¬localVersusGlobal.relation () "所有外宇宙船失灵/0" [] := by
-  simp [ships,reported,selectPart,q7937L289,StarRail.Rich.Formula.Holds,localVersusGlobal,StarRail.Rich.Term.eval]
+  simp [ships,reported,selectPart,q7937L289,StarRail.Rich.Formula.Holds,localVersusGlobal]
 
 theorem blocked_station_and_rescue_promise_not_completed_escape :
     stationBlocked.Holds localVersusGlobal (fun _ => ()) () ∧
     q7937L327.Holds localVersusGlobal (fun _ => ()) () ∧
     ¬localVersusGlobal.relation () "已载全体离废墟/0" [] := by
-  simp [sourceRule, moonGone, globalPollution, localAwake, relapses, ships, stationBlocked, q7937L69, q7937L98, q7937L238, q7937L104, q7937L239, q7937L289, q7937L202, q7937L327, q7937L322, q7937L323, reported, selectPart, StarRail.Rich.Formula.Holds, localVersusGlobal, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [stationBlocked, q7937L202, q7937L327, reported, selectPart, StarRail.Rich.Formula.Holds, localVersusGlobal]
 
 theorem hoping_for_comfort_dream_not_successful_rescue :
     q7937L322.Holds localVersusGlobal (fun _ => ()) () ∧
     q7937L323.Holds localVersusGlobal (fun _ => ()) () ∧
     ¬localVersusGlobal.relation () "难民已被真正获救/0" [] := by
-  simp [sourceRule, moonGone, globalPollution, localAwake, relapses, ships, stationBlocked, q7937L69, q7937L98, q7937L238, q7937L104, q7937L239, q7937L289, q7937L202, q7937L327, q7937L322, q7937L323, reported, selectPart, StarRail.Rich.Formula.Holds, localVersusGlobal, StarRail.Rich.Term.eval, StarRail.Rich.IntExpr.eval]
+  simp [q7937L322, q7937L323, StarRail.Rich.Formula.Holds, localVersusGlobal]
 end StarRail.PlanarcadiaShow2Checks

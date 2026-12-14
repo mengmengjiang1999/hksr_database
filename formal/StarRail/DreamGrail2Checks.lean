@@ -81,28 +81,28 @@ theorem sword_opens_door_without_sawing_a_leg :
     door.Holds mixed (fun _ => ()) () ∧ q5697L136.Holds mixed (fun _ => ()) () ∧
     ¬∃ p : Unit, mixed.inSort () "人" p ∧ mixed.relation () "被锯腿/1" [p] := by
   simp [door,reported,selectPart,q5697L109Part0,q5697L136,
-    StarRail.Rich.Formula.Holds,mixed,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,mixed]
 
 theorem collection_alone_not_enough_for_restoration :
     restoration.Holds mixed (fun _ => ()) () ∧
     mixed.relation () "集齐全部知更鸟/0" [] ∧
     ¬mixed.relation () "复原/1" [()] := by
-  simp [restoration,reported,selectPart,q5697L533,StarRail.Rich.Formula.Holds,mixed,StarRail.Rich.Term.eval]
+  simp [restoration,reported,selectPart,q5697L533,StarRail.Rich.Formula.Holds,mixed]
 
 theorem induced_grief_not_actual_history :
     q5697L504.Holds mixed (fun _ => ()) () ∧
     ¬mixed.relation () "开拓者真实经历幻觉事件/0" [] := by
-  simp [q5697L504,StarRail.Rich.Formula.Holds,mixed,StarRail.Rich.Term.eval]
+  simp [q5697L504,StarRail.Rich.Formula.Holds,mixed]
 
 theorem staged_surrender_can_coexist_with_camera_strategy :
     q5697L606.Holds mixed (fun _ => ()) () ∧ q5697L623.Holds mixed (fun _ => ()) () ∧
     camera.Holds mixed (fun _ => ()) () ∧ ¬mixed.relation () "砂金真实永久投敌/0" [] := by
   simp [camera,reported,selectPart,q5697L606,q5697L623,q5697L641,
-    StarRail.Rich.Formula.Holds,mixed,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,mixed]
 
 theorem no_irreversible_injury_does_not_mean_no_injury :
     q5697L675.Holds mixed (fun _ => ()) () ∧ ¬mixed.relation () "斯科特毫无伤情/0" [] := by
-  simp [q5697L675,StarRail.Rich.Formula.Holds,mixed,StarRail.Rich.Term.eval]
+  simp [q5697L675,StarRail.Rich.Formula.Holds,mixed]
 def forged := (reported q5697L82 "砂金" .assertion [.atLabel "圣杯战争回忆"]).get (by decide)
 def falseSignature : Model Unit Unit where
   denote _ := ()
@@ -120,6 +120,6 @@ theorem signed_message_and_forgery_not_trailblazer_authorship :
     forged.Holds falseSignature (fun _ => ()) () ∧
     ¬falseSignature.relation () "开拓者为短信真实作者/0" [] := by
   simp [forged,reported,selectPart,q5694L314,q5697L82,
-    StarRail.Rich.Formula.Holds,falseSignature,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,falseSignature]
 
 end StarRail.DreamGrail2Checks

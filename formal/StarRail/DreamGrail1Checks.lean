@@ -76,7 +76,7 @@ theorem acceptance_without_mark_not_irrevocable :
     acceptanceOnly.relation () "接受请柬/1" [()] ∧
     ¬acceptanceOnly.relation () "不可撤回/2" [(),()] := by
   simp [qualification,reported,selectPart,q5694L140,StarRail.Rich.Formula.Holds,
-    acceptanceOnly,StarRail.Rich.Term.eval]
+    acceptanceOnly]
 
 def changedCup : Model Unit Bool where
   denote _ := ()
@@ -93,7 +93,7 @@ theorem magical_before_ordinary_after_is_compatible :
     advertisedPower.Holds changedCup (fun _ => ()) true ∧
     neutralized.Holds changedCup (fun _ => ()) false := by
   simp [advertisedPower,neutralized,reported,selectPart,q5694L59,q5694L27,
-    StarRail.Rich.Formula.Holds,changedCup,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,changedCup]
 
 def bodyException : Model String Unit where
   denote name := name
