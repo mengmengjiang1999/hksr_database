@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "not_shielding_technology",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.not_shielding_technology",
+      "source_refs": [
+        "q6562L112Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "坐标扰动排除每种屏蔽技术",
+      "assumptions": [
+        "技术sort及屏蔽类型前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feeling_requires_consciousness",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.feeling_requires_consciousness",
+      "source_refs": [
+        "q6562L489Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采用数据库理论时真感情要求意识",
+      "assumptions": [
+        "数据库理论为待采用规则，不默认可靠 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "literal_poet_reading_conflict",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.literal_poet_reading_conflict",
+      "source_refs": [
+        "q6562L506Ref0",
+        "q6562L507Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只诗人知痛苦与自称非诗人的强字面冲突候选",
+      "assumptions": [
+        "额外假设本轮PhiLia093知道故事外痛苦；比喻/身份谦辞可拒绝此强读法 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "demiurge_current_identity",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.demiurge_current_identity",
+      "source_refs": [
+        "q6562L563Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前昔涟可继承德谬歌心属性",
+      "assumptions": [
+        "仅当前继承者等式，不把原始人类合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "name_includes_each_factor",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.name_includes_each_factor",
+      "source_refs": [
+        "q6562L574Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "名字容纳历代因子",
+      "assumptions": [
+        "包含名字不等于实体相等 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "original_end_not_known",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.original_end_not_known",
+      "source_refs": [
+        "q6562L566Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前昔涟不知原始昔涟任一结局",
+      "assumptions": [
+        "保留不存在已知结局的量词范围，未知不等于否定结局 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reunion_result_not_known",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.reunion_result_not_known",
+      "source_refs": [
+        "q6562L586Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "心身结合的任一结果未被现昔涟知晓",
+      "assumptions": [
+        "两种可能结果不当事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "teaching_within_promise",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.teaching_within_promise",
+      "source_refs": [
+        "q6562L527Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "学习承诺覆盖今日所教内容",
+      "assumptions": [
+        "采用承诺内容非实际已学习 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "successful_plan_still_destruction",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.successful_plan_still_destruction",
+      "source_refs": [
+        "q6562L649Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "方案即使成功仍符合毁灭期望",
+      "assumptions": [
+        "需具体成功前件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "historical_meetings_distinct",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.historical_meetings_distinct",
+      "source_refs": [
+        "q6562L668Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次不同人数会议不能误合成同一计数对象",
+      "assumptions": [
+        "相同测量场景下对象相同才会矛盾，不把人数相加成当前与会人数 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "member_noninterference",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.member_noninterference",
+      "source_refs": [
+        "q6562L681Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非干预义务实例化到俱乐部成员",
+      "assumptions": [
+        "义务不保证遵守 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "takeover_deadline",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.takeover_deadline",
+      "source_refs": [
+        "q6562L682Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接管承诺不超过三个半系统时单位",
+      "assumptions": [
+        "3单位是1.5系统时；不声明已经接管 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fallback_needs_front_loss",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.fallback_needs_front_loss",
+      "source_refs": [
+        "q6562L683Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前线失利才触发超频接轨备选承诺",
+      "assumptions": [
+        "未无条件推出失利或加冕 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_incarnations_notified",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.all_incarnations_notified",
+      "source_refs": [
+        "q6562L706Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "传达断言覆盖全部赞达尔分身",
+      "assumptions": [
+        "仅当时分身范围，不回写之后切断连接 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "promised_external_block",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.promised_external_block",
+      "source_refs": [
+        "q6562L707Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "承诺阻断所有外部干涉",
+      "assumptions": [
+        "未推出实际全部阻断 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "identity_transfers_reported_birth_denial",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.identity_transfers_reported_birth_denial",
+      "source_refs": [
+        "q6561L146Ref0",
+        "q6562L563Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前继承者身份等式把赞达尔早先未诞生说归给同一实体",
+      "assumptions": [
+        "显式同时采纳身份和早先转述内容，保留其早期场景；不转给原始人类昔涟，不宣告赞达尔说法为真 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
