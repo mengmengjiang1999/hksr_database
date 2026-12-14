@@ -15,6 +15,7 @@ import readings
 import rich_model
 import semantic_bridges
 import supplement
+import wiki_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUTS = ROOT.parent / "outputs/formal"
@@ -70,11 +71,14 @@ def read(relative):
     return json.loads(safe_data_path(relative).read_text())
 
 
+EXTRA_WIKI = wiki_archive.index(read("additional-wiki.json"))
+
+
 def load(part):
     if "readings" not in part:
         return tuple(read(part[k]) for k in ("pack", "ledger", "extra_pack", "extra_ledger"))
     number = part["source_key"].split(":")[1]
-    snapshot = json.loads((OUTPUTS / "quests" / (number + ".json")).read_text())
+    snapshot = wiki_archive.snapshot(OUTPUTS, part["source_key"], EXTRA_WIKI)
     source = snapshot["source"]
     if source["key"] != part["source_key"] or source["raw_sha256"] != part["raw_sha256"]:
         raise ValueError("numbered reading source changed: " + part["source_key"])
@@ -107,12 +111,13 @@ def verify_evidence(refs, previous, snapshots):
         if not re.fullmatch(r"mihoyo_wiki:\d+", key):
             raise ValueError("unsupported inherited evidence source key")
         if key not in snapshots:
-            snapshots[key] = json.loads((OUTPUTS / "quests" / (key.split(":")[1] + ".json")).read_text())
+            snapshots[key] = wiki_archive.snapshot(OUTPUTS, key, EXTRA_WIKI)
         snapshot = snapshots[key]
         if snapshot["source"]["key"] != key:
             raise ValueError("inherited snapshot identity differs from assigned evidence key")
-        corpus.verify(snapshot, OUTPUTS / "cloud/sources.sqlite3", ROOT.parent,
-                      {"references": group}, OUTPUTS / "cloud/raw")
+        archive = wiki_archive.archive_root(OUTPUTS, key, EXTRA_WIKI)
+        corpus.verify(snapshot, archive / "sources.sqlite3", ROOT.parent,
+                      {"references": group}, archive / "raw")
 
 
 def main():

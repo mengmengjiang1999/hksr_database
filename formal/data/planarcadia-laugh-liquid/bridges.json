@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "blade_ability_comparison_is_scoped_to_current_abundance_actions",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.blade_ability_comparison_is_scoped_to_current_abundance_actions",
+      "source_refs": [
+        "q7942L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "刃能力比较仅丰饶当前域",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rescue_prediction_requires_opportunity_to_take_mask",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.rescue_prediction_requires_opportunity_to_take_mask",
+      "source_refs": [
+        "q7942L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "夺面具契机为刃救人预测条件",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mutation_explanation_requires_signal_interference_and_activated_flesh",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.mutation_explanation_requires_signal_interference_and_activated_flesh",
+      "source_refs": [
+        "q7942L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真珠解释含信标与血肉两环节",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "operated_people_are_subject_to_wish_power_in_pearl_explanation",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.operated_people_are_subject_to_wish_power_in_pearl_explanation",
+      "source_refs": [
+        "q7942L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "手术受试者与愿力关系保留来源",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "removing_faces_is_necessary_for_stopping_manyuan",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.removing_faces_is_necessary_for_stopping_manyuan",
+      "source_refs": [
+        "q7942L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "消笑脸必要不充分",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "companions_are_mutually_invisible_under_distinctness_guard",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.companions_are_mutually_invisible_under_distinctness_guard",
+      "source_refs": [
+        "q7942L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同行者不同个体才有相互看不见陈述",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "judgment_promise_targets_people_not_laughing",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.judgment_promise_targets_people_not_laughing",
+      "source_refs": [
+        "q7942L199Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不笑者审判为混球承诺",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tutorial_comparison_is_not_a_universal_enemy_classification",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.tutorial_comparison_is_not_a_universal_enemy_classification",
+      "source_refs": [
+        "q7942L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新手教程是此类BOSS通常场景非所有敌人归类",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_battle_branch_has_same_count_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.repeated_battle_branch_has_same_count_claim",
+      "source_refs": [
+        "q7942L228Ref0",
+        "q7942L230Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同文分支不重复计算独立证词",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_hundred_thousand_battlefronts_is_not_patient_headcount",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.two_hundred_thousand_battlefronts_is_not_patient_headcount",
+      "source_refs": [
+        "q7942L228Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二十万作战线不当二十万人精确计数",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "temporary_calming_does_not_supply_restoration_ability",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.temporary_calming_does_not_supply_restoration_ability",
+      "source_refs": [
+        "q7942L229Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "短时安静与身体复原分开",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_one_knows_this_path_is_repeated_without_strengthening",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.no_one_knows_this_path_is_repeated_without_strengthening",
+      "source_refs": [
+        "q7942L257Ref0",
+        "q7942L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者转述银狼未来未知未增强",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "future_unknown_claim_excludes_a_known_witness",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.future_unknown_claim_excludes_a_known_witness",
+      "source_refs": [
+        "q7942L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否定存在知情人不改成不知道存在道路",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "transformation_irreversibility_remains_manyuan_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.transformation_irreversibility_remains_manyuan_claim",
+      "source_refs": [
+        "q7942L343Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "永不停变是满愿断言未当公理",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "killing_manyuan_is_not_sufficient_cure_under_her_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.killing_manyuan_is_not_sufficient_cure_under_her_claim",
+      "source_refs": [
+        "q7942L343Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "杀满愿不能由此停止转化的来源说法",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "viewpoint_disappearance_does_not_entail_physical_annihilation",
+      "lean_definition": "StarRail.PlanarcadiaLaugh10Checks.viewpoint_disappearance_does_not_entail_physical_annihilation",
+      "source_refs": [
+        "q7942L182Ref0",
+        "q7942L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "具体反模型证明视野消失不推出身体湮灭",
+      "assumptions": [
+        "显式采纳角色内容与场景；物理湮灭仅作被检验推论，不新增剧情事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
