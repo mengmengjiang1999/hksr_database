@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "countdowns_use_different_endpoints",
+      "lean_definition": "StarRail.CityChallenge6Checks.countdowns_use_different_endpoints",
+      "source_refs": [
+        "bw102178L17Ref0",
+        "bw102178L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二次倒计时距开赛二十分钟。",
+      "assumptions": [
+        "两次提及同一截止时刻，倒计时均按分钟。"
+      ]
+    },
+    {
+      "id": "team_name_replies_have_different_display_conditions",
+      "lean_definition": "StarRail.CityChallenge6Checks.team_name_replies_have_different_display_conditions",
+      "source_refs": [
+        "bw102178L63Ref0",
+        "bw102178L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已起名和尚未决定属不同页面选项。",
+      "assumptions": [
+        "比较页面显示条件，不断言游戏路径。"
+      ]
+    },
+    {
+      "id": "permission_is_reported_for_this_use",
+      "lean_definition": "StarRail.CityChallenge6Checks.permission_is_reported_for_this_use",
+      "source_refs": [
+        "bw102178L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "许可仅指向本次用卡。",
+      "assumptions": [
+        "大禽转述保留内层许可，不外推到其他比赛。"
+      ]
+    },
+    {
+      "id": "prediction_and_caption_have_the_same_scope",
+      "lean_definition": "StarRail.CityChallenge6Checks.prediction_and_caption_have_the_same_scope",
+      "source_refs": [
+        "bw102178L127Ref0",
+        "bw102178L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "片尾复述复合竞猜的原量词范围。",
+      "assumptions": [
+        "只比较预测和复述的内容。"
+      ]
+    },
+    {
+      "id": "mixed_results_refute_the_combined_ticket",
+      "lean_definition": "StarRail.CityChallenge6Checks.mixed_results_refute_the_combined_ticket",
+      "source_refs": [
+        "bw102178L127Ref0",
+        "bw102178L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若有冠军也有非冠军，复合项为假。",
+      "assumptions": [
+        "两个见证均为参赛车队。"
+      ]
+    },
+    {
+      "id": "the_caption_plus_one_champion_forces_a_tie",
+      "lean_definition": "StarRail.CityChallenge6Checks.the_caption_plus_one_champion_forces_a_tie",
+      "source_refs": [
+        "bw102178L220Ref0",
+        "bw102178L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "获胜文案加一支确定冠军队才可排除全无冠军。",
+      "assumptions": [
+        "给出冠军见证；不使用空域。"
+      ]
+    },
+    {
+      "id": "exact_result_scoring_can_explain_the_verdict",
+      "lean_definition": "StarRail.CityChallenge6Checks.exact_result_scoring_can_explain_the_verdict",
+      "source_refs": [
+        "bw102178L127Ref0",
+        "bw102178L131Ref0",
+        "bw102178L132Ref0",
+        "bw102178L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "严格按完整赛果判分时可实现主办口径。",
+      "assumptions": [
+        "双队双人各押一队，全部并列，单队票只有该队独胜才中。"
+      ]
+    },
+    {
+      "id": "membership_scoring_permits_a_shared_win",
+      "lean_definition": "StarRail.CityChallenge6Checks.membership_scoring_permits_a_shared_win",
+      "source_refs": [
+        "bw102178L127Ref0",
+        "bw102178L131Ref0",
+        "bw102178L132Ref0",
+        "bw102178L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命中任一冠军即可得分时，无人同选也能同赢。",
+      "assumptions": [
+        "双队双人各押一队，全部并列，允许押中并列者。"
+      ]
+    },
+    {
+      "id": "a_wrong_composite_ticket_need_not_lose_to_every_fan",
+      "lean_definition": "StarRail.CityChallenge6Checks.a_wrong_composite_ticket_need_not_lose_to_every_fan",
+      "source_refs": [
+        "bw102178L127Ref0",
+        "bw102178L131Ref0",
+        "bw102178L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "复合项猜错不意味着所有粉丝猜对。",
+      "assumptions": [
+        "两队仅一队胜，两个粉丝各押不同一队。"
+      ]
+    },
+    {
+      "id": "either_event_is_sufficient_for_the_predicted_improvisation",
+      "lean_definition": "StarRail.CityChallenge6Checks.either_event_is_sufficient_for_the_predicted_improvisation",
+      "source_refs": [
+        "bw102178L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "意外、反击任一可进入即兴合奏的预言。",
+      "assumptions": [
+        "采用预测，事件在其范围内。"
+      ]
+    },
+    {
+      "id": "the_new_song_conflicts_only_with_a_persistent_specific_suggestion",
+      "lean_definition": "StarRail.CityChallenge6Checks.the_new_song_conflicts_only_with_a_persistent_specific_suggestion",
+      "source_refs": [
+        "bw102178L163Ref0",
+        "bw103400L365Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前一节的暗示与当前歌声须补足同一性和持续性才冲突。",
+      "assumptions": [
+        "须证明听者心中暗示仍作为谐乐众弦暗示存在于当前歌声。"
+      ]
+    },
+    {
+      "id": "the_commentator_conditions_first_place_on_continued_trends",
+      "lean_definition": "StarRail.CityChallenge6Checks.the_commentator_conditions_first_place_on_continued_trends",
+      "source_refs": [
+        "bw102178L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "解说预言含趋势继续的条件。",
+      "assumptions": [
+        "指定赛车并假定趋势继续。"
+      ]
+    },
+    {
+      "id": "the_plan_needs_both_conditions",
+      "lean_definition": "StarRail.CityChallenge6Checks.the_plan_needs_both_conditions",
+      "source_refs": [
+        "bw102178L127Ref0",
+        "bw102178L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两项驾驶条件一起支持全员冠军这一支。",
+      "assumptions": [
+        "采纳砂金说明并同时给出阻止独胜与追齐条件。"
+      ]
+    },
+    {
+      "id": "simultaneous_finish_needs_a_ranking_rule",
+      "lean_definition": "StarRail.CityChallenge6Checks.simultaneous_finish_needs_a_ranking_rule",
+      "source_refs": [
+        "bw102178L217Ref0",
+        "bw102178L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同步冲线到全员冠军需排名规则。",
+      "assumptions": [
+        "逐队提供对应赛车和过线即获冠军的条件。"
+      ]
+    },
+    {
+      "id": "the_announced_rate_is_unchanged",
+      "lean_definition": "StarRail.CityChallenge6Checks.the_announced_rate_is_unchanged",
+      "source_refs": [
+        "bw102178L237Ref0",
+        "bw103400L332Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "结算与前一节奖励单价同为五百。",
+      "assumptions": [
+        "采纳知更鸟命中时的承诺，比较战胜者和淘汰者的单价。"
+      ]
+    },
+    {
+      "id": "approximate_center_matches_the_transfer",
+      "lean_definition": "StarRail.CityChallenge6Checks.approximate_center_matches_the_transfer",
+      "source_refs": [
+        "bw102178L31Ref0",
+        "bw102178L134Ref0",
+        "bw102178L237Ref0",
+        "bw102178LT11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按两亿的约数中心计算，五百乘人数吻合梗概转款额。",
+      "assumptions": [
+        "假设每位参与粉丝对应一笔计费且均被战胜，不把账号自动等同人数。"
+      ]
+    },
+    {
+      "id": "full_loss_requires_two_hundred_million_correct_entries",
+      "lean_definition": "StarRail.CityChallenge6Checks.full_loss_requires_two_hundred_million_correct_entries",
+      "source_refs": [
+        "bw102178L134Ref0",
+        "bw102178L135Ref0",
+        "bw103400L333Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "败方按每位猜中者赔付时，千亿赔付要求两亿个计费单位。",
+      "assumptions": [
+        "采纳两处败方条款并假定没有其他收支。"
+      ]
+    },
+    {
+      "id": "payment_matches_the_announced_prize",
+      "lean_definition": "StarRail.CityChallenge6Checks.payment_matches_the_announced_prize",
+      "source_refs": [
+        "bw102178L135Ref0",
+        "bw102178LT11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "获胜承诺与梗概转款额相同。",
+      "assumptions": [
+        "采纳获胜条件与社区梗概。"
+      ]
+    },
+    {
+      "id": "payment_and_receipt_are_separately_attested",
+      "lean_definition": "StarRail.CityChallenge6Checks.payment_and_receipt_are_separately_attested",
+      "source_refs": [
+        "bw102178L241Ref0",
+        "bw102178L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "小勤确认支付和知更鸟确认收款分开核对。",
+      "assumptions": [
+        "采纳双方陈述，不据此单独计算金额。"
+      ]
+    },
+    {
+      "id": "interest_needs_delay",
+      "lean_definition": "StarRail.CityChallenge6Checks.interest_needs_delay",
+      "source_refs": [
+        "bw102178L227Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按秒计息的预测仍以未立即支付为前件。",
+      "assumptions": [
+        "须另给延迟。"
+      ]
+    }
+  ]
+}
