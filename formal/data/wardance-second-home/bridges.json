@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "marchs_absence_was_restroom_visit_not_death",
+      "lean_definition": "StarRail.WardanceB14Checks.marchs_absence_was_restroom_visit_not_death",
+      "source_refs": [
+        "q4198L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "悼念过家家不推三月死或诈尸",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "march_reports_no_major_injury_not_total_invulnerability",
+      "lean_definition": "StarRail.WardanceB14Checks.march_reports_no_major_injury_not_total_invulnerability",
+      "source_refs": [
+        "q4198L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无大伤不等绝对无任何伤",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "permission_to_walk_and_later_rest_order_have_different_clinical_moments",
+      "lean_definition": "StarRail.WardanceB14Checks.permission_to_walk_and_later_rest_order_have_different_clinical_moments",
+      "source_refs": [
+        "q4198L37Ref0",
+        "q4198L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白露先准走与灵砂后令卧床不同",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feixiao_jiaoqiu_moze_trio_was_critically_injured_and_received_bailu_care",
+      "lean_definition": "StarRail.WardanceB14Checks.feixiao_jiaoqiu_moze_trio_was_critically_injured_and_received_bailu_care",
+      "source_refs": [
+        "q4198L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "危命三人是曜青组非彦卿云璃",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_bodily_change_and_cleared_doubts_are_distinct_claims",
+      "lean_definition": "StarRail.WardanceB14Checks.unknown_bodily_change_and_cleared_doubts_are_distinct_claims",
+      "source_refs": [
+        "q4198L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "身体变化未知不等心理疑虑未消",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "possible_eye_healer_exists_only_inside_feixiaos_belief_worlds",
+      "lean_definition": "StarRail.WardanceB14Checks.possible_eye_healer_exists_only_inside_feixiaos_belief_worlds",
+      "source_refs": [
+        "q4198L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "治眼者存在保留在信念世界",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "future_eye_healer_search_is_promise_not_completed_cure",
+      "lean_definition": "StarRail.WardanceB14Checks.future_eye_healer_search_is_promise_not_completed_cure",
+      "source_refs": [
+        "q4198L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "找医师未来承诺非已治眼",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "earlier_sneaking_out_and_later_medical_release_are_separate_events",
+      "lean_definition": "StarRail.WardanceB14Checks.earlier_sneaking_out_and_later_medical_release_are_separate_events",
+      "source_refs": [
+        "q4198L57Ref0",
+        "q4198L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "偷溜和检查后获准离开不同时间",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "death_happened_before_custody_transfer_in_jingyuans_report",
+      "lean_definition": "StarRail.WardanceB14Checks.death_happened_before_custody_transfer_in_jingyuans_report",
+      "source_refs": [
+        "q4198L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "明确死于移囚前",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "corpse_transfer_to_yaoqing_remains_proposal",
+      "lean_definition": "StarRail.WardanceB14Checks.corpse_transfer_to_yaoqing_remains_proposal",
+      "source_refs": [
+        "q4198L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遗体交付仍建议非完成",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tournament_restart_is_weeks_later_intention_not_already_completed",
+      "lean_definition": "StarRail.WardanceB14Checks.tournament_restart_is_weeks_later_intention_not_already_completed",
+      "source_refs": [
+        "q4198L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "数周重开是意图",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failure_to_mend_alliance_rifts_predicts_disintegration",
+      "lean_definition": "StarRail.WardanceB14Checks.failure_to_mend_alliance_rifts_predicts_disintegration",
+      "source_refs": [
+        "q4198L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不弥裂隙才推分崩预测",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yaoguang_reports_seeing_dialogue_but_source_still_asks_confirmation",
+      "lean_definition": "StarRail.WardanceB14Checks.yaoguang_reports_seeing_dialogue_but_source_still_asks_confirmation",
+      "source_refs": [
+        "q4198L124Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见对话仍求证不设全知",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prisoners_retract_stellaron_confession_in_investigation_report",
+      "lean_definition": "StarRail.WardanceB14Checks.prisoners_retract_stellaron_confession_in_investigation_report",
+      "source_refs": [
+        "q4198L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自认星核罪虚构为调查报告",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reported_actual_purpose_was_access_to_marshal_and_anti_god_strategy",
+      "lean_definition": "StarRail.WardanceB14Checks.reported_actual_purpose_was_access_to_marshal_and_anti_god_strategy",
+      "source_refs": [
+        "q4198L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自首为献抗神策略",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "coffin_contents_are_claimed_body_part_not_complete_god",
+      "lean_definition": "StarRail.WardanceB14Checks.coffin_contents_are_claimed_body_part_not_complete_god",
+      "source_refs": [
+        "q4198L135Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遗留是一部分非完整神体",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "proposed_anti_god_strategy_requires_larger_alliance",
+      "lean_definition": "StarRail.WardanceB14Checks.proposed_anti_god_strategy_requires_larger_alliance",
+      "source_refs": [
+        "q4198L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "更大联盟必要而非充分",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ruanmei_identification_and_arrival_observation_are_reported",
+      "lean_definition": "StarRail.WardanceB14Checks.ruanmei_identification_and_arrival_observation_are_reported",
+      "source_refs": [
+        "q4198L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阮梅已抵为观测报告非未来邀请",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "final_self_introduction_does_not_identify_questioner_or_merge_prior_impostor",
+      "lean_definition": "StarRail.WardanceB14Checks.final_self_introduction_does_not_identify_questioner_or_merge_prior_impostor",
+      "source_refs": [
+        "q4198L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "片尾仅自称停云且问者未名",
+      "assumptions": [
+        "术后与议政不同阶段；报告、愿望、未来计划与实际事件分离；不以片尾暗示补身份。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
