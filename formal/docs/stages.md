@@ -78,7 +78,8 @@
 | 在黎明升起时坠落·识院啊，悠扬间评定今昔 | 1 篇，278 条组合记录，21 条剧情定理 | `07a9873` | [#72](https://github.com/mengmengjiang1999/hksr_database/pull/72)，基于 #71 | [100 项测试、39731 条声明审计通过](amphoreus-academy-acceptance.md) |
 | 在黎明升起时坠落·诗者啊，从我处诉说天空·上 | 1 篇，609 条组合记录，20 条剧情定理 | `5c32eb6` | [#73](https://github.com/mengmengjiang1999/hksr_database/pull/73)，基于 #72 | [100 项测试、40410 条声明审计通过](amphoreus-ascent-acceptance.md) |
 | 在黎明升起时坠落·诗者啊，从我处诉说天空·下 | 1 篇，329 条组合记录，23 条剧情定理 | `822bf5e` | [#74](https://github.com/mengmengjiang1999/hksr_database/pull/74)，基于 #73 | [100 项测试、40806 条声明审计通过](amphoreus-descent-song-acceptance.md) |
-| 在黎明升起时坠落·石板啊，为何罔闻那灯影 | 1 篇，212 条组合记录，21 条剧情定理 | `lean/04-04-08-tablet` | 基于 #74 单独交付 | [100 项测试、41087 条声明审计通过](amphoreus-tablet-acceptance.md) |
+| 在黎明升起时坠落·石板啊，为何罔闻那灯影 | 1 篇，212 条组合记录，21 条剧情定理 | `3e923bb` | [#75](https://github.com/mengmengjiang1999/hksr_database/pull/75)，基于 #74 | [100 项测试、41087 条声明审计通过](amphoreus-tablet-acceptance.md) |
+| 在黎明升起时坠落·黎明啊，执耀于全世之终 | 1 篇，930 条组合记录，28 条剧情定理 | `lean/04-04-09-sunrise` | 基于 #75 单独交付 | [100 项测试、42100 条声明审计通过](amphoreus-sunrise-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
