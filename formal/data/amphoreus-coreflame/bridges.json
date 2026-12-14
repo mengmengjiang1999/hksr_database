@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "forgotten_time",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.forgotten_time",
+      "source_refs": [
+        "q5054L5Ref0",
+        "q5054L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迷迷无法指出上次进食的具体时刻",
+      "assumptions": [
+        "不推出没有进食过"
+      ]
+    },
+    {
+      "id": "victory_tests_necessity",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.victory_tests_necessity",
+      "source_refs": [
+        "q4889L232Ref0",
+        "q5054L12Ref0",
+        "q5054L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳万敌此前的必要条件，胜利就要求全军出动",
+      "assumptions": [
+        "须把两次陈述视作同一战役同一种胜利"
+      ]
+    },
+    {
+      "id": "ritual_scale",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.ritual_scale",
+      "source_refs": [
+        "q5054L24Ref0",
+        "q5054L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处仪式宣告的夜晚数都严格超过一万",
+      "assumptions": [
+        "分别保留下界，不换算成历年"
+      ]
+    },
+    {
+      "id": "seventh_of_twelve",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.seventh_of_twelve",
+      "source_refs": [
+        "q4687L121Ref0",
+        "q4889L14Ref0",
+        "q5054L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此前六枚与本次第七枚相接，十二枚目标与本次序号相差五",
+      "assumptions": [
+        "只比归还数与序号，按依次归还计算"
+      ]
+    },
+    {
+      "id": "return_and_trial",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.return_and_trial",
+      "source_refs": [
+        "q5054L26Ref0",
+        "q5054L30Ref0",
+        "q5054L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尼卡多利的火种已归还，白厄的考验仍未结束",
+      "assumptions": [
+        "区分神谕命令、推举与仪式后报告"
+      ]
+    },
+    {
+      "id": "echo_tests_will",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.echo_tests_will",
+      "source_refs": [
+        "q5054L42Ref0",
+        "q5054L47Ref0",
+        "q5054L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回响认可力量与品格但仍对意志存疑",
+      "assumptions": [
+        "将缇宁转译与遐蝶报告的共同对象对齐"
+      ]
+    },
+    {
+      "id": "must_take_trial",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.must_take_trial",
+      "source_refs": [
+        "q5054L48Ref0",
+        "q5054L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若要延续抗争便须接受试炼",
+      "assumptions": [
+        "按两段合读的条件义务"
+      ]
+    },
+    {
+      "id": "submitted_and_lit",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.submitted_and_lit",
+      "source_refs": [
+        "q5054L37Ref0",
+        "q5054L38Ref0",
+        "q5054L59Ref0",
+        "q5054L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "提交火种、点亮星辰与白厄消失分列",
+      "assumptions": [
+        "不由星辰点亮推出已经成神"
+      ]
+    },
+    {
+      "id": "acceptance_is_not_completion",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.acceptance_is_not_completion",
+      "source_refs": [
+        "q5054L53Ref0",
+        "q5054L61Ref0",
+        "q5054L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄愿接受试炼且须独自取胜，此时考验尚未结束",
+      "assumptions": [
+        "区分意图与进度"
+      ]
+    },
+    {
+      "id": "possible_results",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.possible_results",
+      "source_refs": [
+        "q5054L81Ref0",
+        "q5054L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分别检查胜过恐惧以半神归来和失败的后件",
+      "assumptions": [
+        "不判定当次结果"
+      ]
+    },
+    {
+      "id": "unrestricted_conflict",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.unrestricted_conflict",
+      "source_refs": [
+        "q5054L83Ref0",
+        "q5054L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无例外读法与白厄没有缺陷相冲突",
+      "assumptions": [
+        "白厄属于人且计入此处黄金裔，两句采用同一缺陷关系"
+      ]
+    },
+    {
+      "id": "exception_reading",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.exception_reading",
+      "source_refs": [
+        "q5054L83Ref0",
+        "q5054L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采纳白厄无缺陷后，两种候选中只余例外读法，其他成员仍有缺陷",
+      "assumptions": [
+        "假设两种候选至少一种成立，且白厄在域内"
+      ]
+    },
+    {
+      "id": "those_remaining",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.those_remaining",
+      "source_refs": [
+        "q5054L85Ref0",
+        "q5054L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来预言限届时仍在的人",
+      "assumptions": [
+        "实例化未来场景的人和存留条件"
+      ]
+    },
+    {
+      "id": "loss_and_new_purpose",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.loss_and_new_purpose",
+      "source_refs": [
+        "q5054L104Ref0",
+        "q5054L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失去故乡家人挚友在被选中之前，新使命随后出现",
+      "assumptions": [
+        "不从新使命推出复仇欲消失"
+      ]
+    },
+    {
+      "id": "childhood_wish",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.childhood_wish",
+      "source_refs": [
+        "q5054L117Ref0",
+        "q5054L123Ref0",
+        "q5054L128Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "牌名与不愿成为英雄可以同在，离乡只是条件",
+      "assumptions": [
+        "限定在疑似童年回忆，不补同伴身份"
+      ]
+    },
+    {
+      "id": "train_and_visit",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.train_and_visit",
+      "source_refs": [
+        "q5054L138Ref0",
+        "q5054L145Ref0",
+        "q5054L147Ref0",
+        "q5054L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "身体不适、疑似再被六相冰包裹与探视时观察分列",
+      "assumptions": [
+        "分别限定在仪式前和额外探视，冰的种类仍是推断"
+      ]
+    },
+    {
+      "id": "exception_witness",
+      "lean_definition": "StarRail.AmphoreusCoreflameChecks.exception_witness",
+      "source_refs": [
+        "q5054L83Ref0",
+        "q5054L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "例外读法与白厄无缺陷可同时成立，逐句直读在该模型中失败",
+      "assumptions": [
+        "用白厄和万敌构造局部见证，两人均在量化域内，不断言只有两位黄金裔"
+      ]
+    }
+  ]
+}
