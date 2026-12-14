@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "penacony-awakening",
+  "scope": "在第八日启程·醒来与归来",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:4546",
+      "raw_sha256": "91e49511146b2fcc329448b914a71a791ed8b3915f978688ddb7fe5a6987efe1",
+      "readings": "penacony-awakening/4546.txt",
+      "namespace": "StarRail.PenaconyAwakening4546",
+      "extra_namespace": "StarRail.PenaconyAwakening4546Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:4543",
+      "raw_sha256": "41a8bc390dd74822579cf1eee46cdd19d0d2f4c27d57a0004a79c420c9a3dd22",
+      "readings": "penacony-awakening/4543.txt",
+      "namespace": "StarRail.PenaconyAwakening4543",
+      "extra_namespace": "StarRail.PenaconyAwakening4543Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json",
+    "penacony-stage/stage.json",
+    "penacony-watchmaker/stage.json",
+    "penacony-ascent/stage.json",
+    "penacony-eighth/stage.json",
+    "penacony-settlement/stage.json",
+    "penacony-bells/stage.json",
+    "penacony-stranger/stage.json"
+  ],
+  "graph_data": "penacony-awakening/graphs.json",
+  "graph_namespace": "StarRail.PenaconyAwakeningGraph",
+  "bridge_data": "penacony-awakening/bridges.json"
+}

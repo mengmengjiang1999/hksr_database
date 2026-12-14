@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "destination_recap",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.destination_recap",
+      "source_refs": [
+        "q3699L178Ref0",
+        "q3699L180Ref0",
+        "q4546L1Ref0",
+        "q4546L3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "翁法罗斯的称号和经忆庭之镜映照的必要条件与上章相合。",
+      "assumptions": [
+        "比较瓦尔特的复述和三月七转述的黑天鹅原话，只取相关内容。"
+      ]
+    },
+    {
+      "id": "contested_elapsed_time",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.contested_elapsed_time",
+      "source_refs": [
+        "q4546LO3Ref0",
+        "q4546L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "玩家自述快两年与三月七反驳的字面内容互斥。",
+      "assumptions": [
+        "只在该选项路径上假设两人都精确陈述同一段时长。"
+      ]
+    },
+    {
+      "id": "fuel_even_without_detour",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.fuel_even_without_detour",
+      "source_refs": [
+        "q4546L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使不去翁法罗斯也要解决燃料问题。",
+      "assumptions": [
+        "采纳三月七提出的要求并假设放弃前往。"
+      ]
+    },
+    {
+      "id": "candidate_in_both_plans",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.candidate_in_both_plans",
+      "source_refs": [
+        "q4546L21Ref0",
+        "q4546L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条路线均把翁法罗斯列为候选。",
+      "assumptions": [
+        "只考察姬子的计划，不断言当场已定目的地。"
+      ]
+    },
+    {
+      "id": "repeated_scene",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.repeated_scene",
+      "source_refs": [
+        "q4546L41Ref0",
+        "q4543L11Ref0",
+        "q4546L43Ref0",
+        "q4543L13Ref0",
+        "q4546L45Ref0",
+        "q4543L15Ref0",
+        "q4546L61Ref0",
+        "q4543L33Ref0",
+        "q4546L63Ref0",
+        "q4543L35Ref0",
+        "q4546L65Ref0",
+        "q4543L37Ref0",
+        "q4546L67Ref0",
+        "q4543L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "切换叙事视角前后七组重复内容的公式逐对相同。",
+      "assumptions": [
+        "比较公式结构，不把重复镜头当成独立新证据。"
+      ]
+    },
+    {
+      "id": "rumour_bounds",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.rumour_bounds",
+      "source_refs": [
+        "q4546L41Ref0",
+        "q4543L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十几种谣言对应 11 至 19 种的整数区间。",
+      "assumptions": [
+        "按家系成员的说法取严格界限，不指定确切数量。"
+      ]
+    },
+    {
+      "id": "hiding_in_plain_sight",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.hiding_in_plain_sight",
+      "source_refs": [
+        "q4543L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "现场有两个不同的梦中外观。",
+      "assumptions": [
+        "外观显现的不同不推出两个现实人格。"
+      ]
+    },
+    {
+      "id": "sole_companion",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.sole_companion",
+      "source_refs": [
+        "q4543L35Ref0",
+        "q4543L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "眼下可仰赖的人和可选同行人都只能指向万维克。",
+      "assumptions": [
+        "采信星期日两处自述并对齐当前的选择范围。"
+      ]
+    },
+    {
+      "id": "childhood_jurisdiction",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.childhood_jurisdiction",
+      "source_refs": [
+        "q4543L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "童年时话语的效力受公园授权范围约束。",
+      "assumptions": [
+        "限定在童年散步的授权场景和指定地点。"
+      ]
+    },
+    {
+      "id": "no_single_perfect_pattern",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.no_single_perfect_pattern",
+      "source_refs": [
+        "q4543L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有完美范式适用于所有规则。",
+      "assumptions": [
+        "采纳星期日的判断，范式和规则分域。"
+      ]
+    },
+    {
+      "id": "unexamined_decision",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.unexamined_decision",
+      "source_refs": [
+        "q4543L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曾经高尚的决策在维系者失去自省时渐趋卑劣。",
+      "assumptions": [
+        "接受该角色判断及其两个前提，不作无条件世界定律。"
+      ]
+    },
+    {
+      "id": "park_rules_do_not_cover_everything",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.park_rules_do_not_cover_everything",
+      "source_refs": [
+        "q4543L126Ref0",
+        "q4543L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遵守守则时不得吃非汉堡食物，未提及的行为仅属未经验证。",
+      "assumptions": [
+        "按守则内容执行，不把例外或未提及当成安全保证。"
+      ]
+    },
+    {
+      "id": "correction_reveals_source",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.correction_reveals_source",
+      "source_refs": [
+        "q4543L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "浮现的余音试图纠正两人时可定位。",
+      "assumptions": [
+        "接受星期日的判断，限定这次余音。"
+      ]
+    },
+    {
+      "id": "repeat_is_not_first",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.repeat_is_not_first",
+      "source_refs": [
+        "q4543L214Ref0",
+        "q4543L219Ref0",
+        "q4543L220Ref0",
+        "q4543L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "首次试投可得物品，重复投普通物品没有反应。",
+      "assumptions": [
+        "区分尝试轮次，后者须属于四类普通投入物。"
+      ]
+    },
+    {
+      "id": "special_item_branch",
+      "lean_definition": "StarRail.PenaconyAwakeningChecks.special_item_branch",
+      "source_refs": [
+        "q4543L222Ref0",
+        "q4543L223Ref0",
+        "q4543L224Ref0",
+        "q4543L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "投入好看的垃圾及后续加投对应增多与离开前感受。",
+      "assumptions": [
+        "只取相关交互条件，不把标题当作源图新边。"
+      ]
+    }
+  ]
+}

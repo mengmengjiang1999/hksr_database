@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "stage": "penacony-awakening",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:4546",
+      "title": "所有醒来的人们",
+      "raw_sha256": "91e49511146b2fcc329448b914a71a791ed8b3915f978688ddb7fe5a6987efe1",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "532ebd43346f27367e1862fc5357e870d8c2fc462b3af041c6c4b11ec043623d",
+      "roots": [
+        "9xxxok1h5cuT1722431822236"
+      ],
+      "nodes": [
+        {
+          "id": "9xxxok1h5cuT1722431822236",
+          "successors": [
+            "shva3np1qkT1733318855491",
+            "44qqk4nc695T1733318856844",
+            "ntnod0kr7cT1733318872118"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "shva3np1qkT1733318855491",
+          "successors": [
+            "kfl0ni5m1qT1733318984369",
+            "oskw7suxsfT1733318987502"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "44qqk4nc695T1733318856844",
+          "successors": [
+            "kfl0ni5m1qT1733318984369",
+            "oskw7suxsfT1733318987502"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "ntnod0kr7cT1733318872118",
+          "successors": [
+            "kfl0ni5m1qT1733318984369",
+            "oskw7suxsfT1733318987502"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "kfl0ni5m1qT1733318984369",
+          "successors": [
+            "nja1zwe0g28T1733319207088"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "oskw7suxsfT1733318987502",
+          "successors": [
+            "nja1zwe0g28T1733319207088"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "nja1zwe0g28T1733319207088",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 7,
+        "edge_count": 11,
+        "roots": [
+          "9xxxok1h5cuT1722431822236"
+        ],
+        "terminals": [
+          "nja1zwe0g28T1733319207088"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "9xxxok1h5cuT1722431822236": [
+            "9xxxok1h5cuT1722431822236"
+          ],
+          "shva3np1qkT1733318855491": [
+            "9xxxok1h5cuT1722431822236",
+            "shva3np1qkT1733318855491"
+          ],
+          "44qqk4nc695T1733318856844": [
+            "9xxxok1h5cuT1722431822236",
+            "44qqk4nc695T1733318856844"
+          ],
+          "ntnod0kr7cT1733318872118": [
+            "9xxxok1h5cuT1722431822236",
+            "ntnod0kr7cT1733318872118"
+          ],
+          "kfl0ni5m1qT1733318984369": [
+            "9xxxok1h5cuT1722431822236",
+            "shva3np1qkT1733318855491",
+            "kfl0ni5m1qT1733318984369"
+          ],
+          "oskw7suxsfT1733318987502": [
+            "9xxxok1h5cuT1722431822236",
+            "shva3np1qkT1733318855491",
+            "oskw7suxsfT1733318987502"
+          ],
+          "nja1zwe0g28T1733319207088": [
+            "9xxxok1h5cuT1722431822236",
+            "shva3np1qkT1733318855491",
+            "kfl0ni5m1qT1733318984369",
+            "nja1zwe0g28T1733319207088"
+          ]
+        }
+      }
+    },
+    {
+      "source_key": "mihoyo_wiki:4543",
+      "title": "离去者必先归来",
+      "raw_sha256": "41a8bc390dd74822579cf1eee46cdd19d0d2f4c27d57a0004a79c420c9a3dd22",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "b28d1ff8fd67de2b753d82302d68daf01eb7874d34ffac41f5ff225e670c3155",
+      "roots": [
+        "6vwssnhw9kT1733322829672"
+      ],
+      "nodes": [
+        {
+          "id": "6vwssnhw9kT1733322829672",
+          "successors": [
+            "ijxzetp92nnT1733323864395",
+            "rrpfrwt5tyT1733323865787"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "ijxzetp92nnT1733323864395",
+          "successors": [],
+          "reselect_marker": false
+        },
+        {
+          "id": "rrpfrwt5tyT1733323865787",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 3,
+        "edge_count": 2,
+        "roots": [
+          "6vwssnhw9kT1733322829672"
+        ],
+        "terminals": [
+          "ijxzetp92nnT1733323864395",
+          "rrpfrwt5tyT1733323865787"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "6vwssnhw9kT1733322829672": [
+            "6vwssnhw9kT1733322829672"
+          ],
+          "ijxzetp92nnT1733323864395": [
+            "6vwssnhw9kT1733322829672",
+            "ijxzetp92nnT1733323864395"
+          ],
+          "rrpfrwt5tyT1733323865787": [
+            "6vwssnhw9kT1733322829672",
+            "rrpfrwt5tyT1733323865787"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 10,
+    "edges": 13
+  }
+}
