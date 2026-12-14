@@ -837,3 +837,7 @@ import StarRail.Fox22187
 import StarRail.Fox22187Extra
 import StarRail.Fox2Graph
 import StarRail.Fox2Checks
+import StarRail.Fox32193
+import StarRail.Fox32193Extra
+import StarRail.Fox3Graph
+import StarRail.Fox3Checks

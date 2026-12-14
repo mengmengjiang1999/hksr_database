@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "arrival_does_not_establish_previous_battle_promise",
+      "lean_definition": "StarRail.Fox3Checks.arrival_does_not_establish_previous_battle_promise",
+      "source_refs": [
+        "q2193L43Ref0",
+        "q2193L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "应邀来场不等于此前承诺亲战",
+      "assumptions": [
+        "人物否认承诺事实仍需采用内容；49自由来去仅浮烟要求 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "audience_promised_after_defeating_representatives",
+      "lean_definition": "StarRail.Fox3Checks.audience_promised_after_defeating_representatives",
+      "source_refs": [
+        "q2193L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先胜代表才承诺亲战机会",
+      "assumptions": [
+        "当前赌局前提，不是将军永恒军规 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "battle_opportunity_requires_prior_victory",
+      "lean_definition": "StarRail.Fox3Checks.battle_opportunity_requires_prior_victory",
+      "source_refs": [
+        "q2193L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "亲战机会需要先胜代表",
+      "assumptions": [
+        "仅必要条件；同义合并也要采用解释 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "winning_accepted_bet_triggers_personal_duel",
+      "lean_definition": "StarRail.Fox3Checks.winning_accepted_bet_triggers_personal_duel",
+      "source_refs": [
+        "q2193L65Ref0",
+        "q2193L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赢则景元亲战是获接受赌注",
+      "assumptions": [
+        "不添加未接受的自由来去赌注 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "losing_bet_requests_one_answer_without_deceit",
+      "lean_definition": "StarRail.Fox3Checks.losing_bet_requests_one_answer_without_deceit",
+      "source_refs": [
+        "q2193L65Ref0",
+        "q2193L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "输则答一个问题不得说谎",
+      "assumptions": [
+        "请求内容不是世界不能撒谎的本体规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "legend_has_an_unnamed_hero",
+      "lean_definition": "StarRail.Fox3Checks.legend_has_an_unnamed_hero",
+      "source_refs": [
+        "q2193L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "神话有一凡人英雄",
+      "assumptions": [
+        "存在量词不给岚或腾骁身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "bell_tunes_thought_wavelength",
+      "lean_definition": "StarRail.Fox3Checks.bell_tunes_thought_wavelength",
+      "source_refs": [
+        "q2193L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "摇铃使思考同调",
+      "assumptions": [
+        "未给全面原理；不直接证明所有幻境都可进 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "entry_does_not_remove_capture_requirement",
+      "lean_definition": "StarRail.Fox3Checks.entry_does_not_remove_capture_requirement",
+      "source_refs": [
+        "q2193L183Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能进幻境仍需另法捕获",
+      "assumptions": [
+        "入境能力不推出已经抓住阿灼 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "food_promise_is_triggered_by_hunger",
+      "lean_definition": "StarRail.Fox3Checks.food_promise_is_triggered_by_hunger",
+      "source_refs": [
+        "q2193L202Ref0",
+        "q2193L204Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "饥饿触发食物承诺",
+      "assumptions": [
+        "无限食物未验证实现；204当前不能变不等于同状态已履诺 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "later_food_promise_requires_not_being_caught",
+      "lean_definition": "StarRail.Fox3Checks.later_food_promise_requires_not_being_caught",
+      "source_refs": [
+        "q2193L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后次承诺附未被抓条件",
+      "assumptions": [
+        "与先前饥饿承诺不同条件，未自动抹去原承诺 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "capture_with_gourd_requires_proximity",
+      "lean_definition": "StarRail.Fox3Checks.capture_with_gourd_requires_proximity",
+      "source_refs": [
+        "q2193L241Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "藏月瓠捕获需要岁阳靠近",
+      "assumptions": [
+        "必要条件不反成靠近必抓住 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "actual_capture_is_separate_from_tactic_prediction",
+      "lean_definition": "StarRail.Fox3Checks.actual_capture_is_separate_from_tactic_prediction",
+      "source_refs": [
+        "q2193L239Ref0",
+        "q2193L244Ref0",
+        "q2193L275Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "藿藿实际收入藏月瓠",
+      "assumptions": [
+        "战术是否奏效先不确定；结果不是从提议推出来 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_article_content_is_not_absent_content",
+      "lean_definition": "StarRail.Fox3Checks.unknown_article_content_is_not_absent_content",
+      "source_refs": [
+        "q2193L301Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白露无已知写法",
+      "assumptions": [
+        "否定存在已知编法，不是否定任何写法 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "captured_spirit_still_requires_sealing",
+      "lean_definition": "StarRail.Fox3Checks.captured_spirit_still_requires_sealing",
+      "source_refs": [
+        "q2193L321Ref0",
+        "q2193L324Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "捕获后仍须送塔封镇",
+      "assumptions": [
+        "收瓠不等于后续手续已经完成 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

@@ -190,7 +190,8 @@
 | 冬梦激醒·未来市场·其一 | 1 篇，374 条组合记录，16 条剧情定理 | `ab9cf20` | [#184](https://github.com/mengmengjiang1999/hksr_database/pull/184)，基于 #183 | [132 项测试、81514 条声明审计通过](continuance-market-offer-acceptance.md) |
 | 冬梦激醒·未来市场·其二 | 1 篇，533 条组合记录，16 条剧情定理 | `bf5f7f2` | [#185](https://github.com/mengmengjiang1999/hksr_database/pull/185)，基于 #184 | [132 项测试、82078 条声明审计通过](continuance-market-decision-acceptance.md) |
 | 狐斋志异·游园惊梦 | 1 篇，898 条组合记录，14 条剧情定理 | `273d2a7` | [#186](https://github.com/mengmengjiang1999/hksr_database/pull/186)，基于 #185 | [132 项测试、83001 条声明审计通过](continuance-fox-garden-acceptance.md) |
-| 狐斋志异·绥园聚首·其一 | 1 篇，199 条组合记录，12 条剧情定理 | `lean/06-02-02-reunion-one` | 基于 #186 单独交付 | [132 项测试、83221 条声明审计通过](continuance-fox-reunion-one-acceptance.md) |
+| 狐斋志异·绥园聚首·其一 | 1 篇，199 条组合记录，12 条剧情定理 | `f661ebd` | [#187](https://github.com/mengmengjiang1999/hksr_database/pull/187)，基于 #186 | [132 项测试、83221 条声明审计通过](continuance-fox-reunion-one-acceptance.md) |
+| 狐斋志异·双生 | 1 篇，384 条组合记录，14 条剧情定理 | `lean/06-02-03-twins` | 基于 #187 单独交付 | [132 项测试、83634 条声明审计通过](continuance-fox-twins-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
