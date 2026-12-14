@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "no_routine_access",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.no_routine_access",
+      "source_refs": [
+        "q2737L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有具体问题时酒店既无调取权限，也不能收到转交的记录。",
+      "assumptions": [
+        "采纳艾丽的权限规则，假设尚无具体问题。"
+      ]
+    },
+    {
+      "id": "invited_and_accompanying",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.invited_and_accompanying",
+      "source_refs": [
+        "q2737L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "砂金获准参会，其他属于来宾的公司随行者没有参会许可和入梦资格。",
+      "assumptions": [
+        "按托帕的话限定当前来宾与随行者交集。"
+      ]
+    },
+    {
+      "id": "indulgence_risk",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.indulgence_risk",
+      "source_refs": [
+        "q2737L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黄泉认为沉溺于无痛无代价的安逸梦境者接近精神坏死。",
+      "assumptions": [
+        "采纳其判断并另证对象满足条件，不得据此判定肉身死亡。"
+      ]
+    },
+    {
+      "id": "memory_needs_its_trigger",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.memory_needs_its_trigger",
+      "source_refs": [
+        "q2737L176Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按黄泉的描述，缺少触发条件时过去景象不会渐清。",
+      "assumptions": [
+        "仅取原句必要方向。"
+      ]
+    },
+    {
+      "id": "plan_continues",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.plan_continues",
+      "source_refs": [
+        "q2738L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已取得砂金石且死亡威胁没有阻止推进。",
+      "assumptions": [
+        "按当时叙述，不要求砂金石完好。"
+      ]
+    },
+    {
+      "id": "button_alternatives",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.button_alternatives",
+      "source_refs": [
+        "q2738L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "砂金所知允许按钮有效与无效两种情况。",
+      "assumptions": [
+        "采纳双向未知的内涵，两个可能状态不一定属于现实。"
+      ]
+    },
+    {
+      "id": "half_price_in_memory",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.half_price_in_memory",
+      "source_refs": [
+        "q2738L168Ref0",
+        "q2738L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回忆中所索要金额恰为购买价一半。",
+      "assumptions": [
+        "同一回忆片段及赤铜币单位，不推断支付。"
+      ]
+    },
+    {
+      "id": "reward_alone_insufficient",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.reward_alone_insufficient",
+      "source_refs": [
+        "q2739L93Ref0",
+        "q2739L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只靠该笔收入距信用点支出还差48200。",
+      "assumptions": [
+        "比较两笔金额，不预设必走付费路径。"
+      ]
+    },
+    {
+      "id": "nine_recipe_guards_and_names",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.nine_recipe_guards_and_names",
+      "source_refs": [
+        "q2739LO32Ref0",
+        "q2739LO33Ref0",
+        "q2739LO34Ref0",
+        "q2739LO35Ref0",
+        "q2739LO36Ref0",
+        "q2739LO37Ref0",
+        "q2739LO38Ref0",
+        "q2739LO39Ref0",
+        "q2739LO40Ref0",
+        "q2739LO41Ref0",
+        "q2739LO42Ref0",
+        "q2739LO43Ref0",
+        "q2739L145Ref0",
+        "q2739L146Ref0",
+        "q2739L147Ref0",
+        "q2739L148Ref0",
+        "q2739L149Ref0",
+        "q2739L150Ref0",
+        "q2739L151Ref0",
+        "q2739L152Ref0",
+        "q2739L153Ref0",
+        "q2739L154Ref0",
+        "q2739L155Ref0",
+        "q2739L156Ref0",
+        "q2739L157Ref0",
+        "q2739L158Ref0",
+        "q2739L159Ref0",
+        "q2739L160Ref0",
+        "q2739L161Ref0",
+        "q2739L162Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "九杯酒各自的基底、辅料同时约束酒名与敬酒对象。",
+      "assumptions": [
+        "分别比较九组配方前件与产出名称，不把分支并入同一杯。"
+      ]
+    },
+    {
+      "id": "nine_routes_rejoin",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.nine_routes_rejoin",
+      "source_refs": [
+        "q2739LO32Ref0",
+        "q2739LO33Ref0",
+        "q2739LO34Ref0",
+        "q2739LO35Ref0",
+        "q2739LO36Ref0",
+        "q2739LO37Ref0",
+        "q2739LO38Ref0",
+        "q2739LO39Ref0",
+        "q2739LO40Ref0",
+        "q2739LO41Ref0",
+        "q2739LO42Ref0",
+        "q2739LO43Ref0",
+        "q2739L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三条基底路径各有三种辅料后继，九路均接回同一对话。",
+      "assumptions": [
+        "核对源节点与有序后继，不推断游玩次序。"
+      ]
+    },
+    {
+      "id": "reports_agree_on_firefly",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.reports_agree_on_firefly",
+      "source_refs": [
+        "q2683L182Ref0",
+        "q2684L403Ref0",
+        "q2739L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "加拉赫对非本地及偷渡身份的说法和两段旧叙述中的对应内容相同。",
+      "assumptions": [
+        "按谓词和对象核对，不推导证件真伪。"
+      ]
+    },
+    {
+      "id": "search_does_not_decide_existence",
+      "lean_definition": "StarRail.PenaconyDoorsChecks.search_does_not_decide_existence",
+      "source_refs": [
+        "q2739L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "查无梦中痕迹和现实身体不能确定肉身是否存在。",
+      "assumptions": [
+        "只固定调查结果和加拉赫评价，独立改变是否存在。"
+      ]
+    }
+  ]
+}

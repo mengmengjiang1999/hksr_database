@@ -160,3 +160,11 @@ import StarRail.PenaconyVelvet2736
 import StarRail.PenaconyVelvet2736Extra
 import StarRail.PenaconyVelvetGraph
 import StarRail.PenaconyVelvetChecks
+import StarRail.PenaconyDoors2737
+import StarRail.PenaconyDoors2737Extra
+import StarRail.PenaconyDoors2738
+import StarRail.PenaconyDoors2738Extra
+import StarRail.PenaconyDoors2739
+import StarRail.PenaconyDoors2739Extra
+import StarRail.PenaconyDoorsGraph
+import StarRail.PenaconyDoorsChecks

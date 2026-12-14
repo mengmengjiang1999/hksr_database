@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "penacony-doors",
+  "scope": "鸽群中的猫·酒店与证词",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2737",
+      "raw_sha256": "4e608d7c010855d729f8f6eed92f757d62cef633554c655e7dab6ad0e276431a",
+      "readings": "penacony-doors/2737.txt",
+      "namespace": "StarRail.PenaconyDoors2737",
+      "extra_namespace": "StarRail.PenaconyDoors2737Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2738",
+      "raw_sha256": "aaeb50910b1feabe2cf999b655c04569f8710f53fc760bb19c1fa52a64672b5a",
+      "readings": "penacony-doors/2738.txt",
+      "namespace": "StarRail.PenaconyDoors2738",
+      "extra_namespace": "StarRail.PenaconyDoors2738Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2739",
+      "raw_sha256": "7822f22c4ab87c7f4ad8fef9a5b942af7a84c449e66d14e01c03189eec449c66",
+      "readings": "penacony-doors/2739.txt",
+      "namespace": "StarRail.PenaconyDoors2739",
+      "extra_namespace": "StarRail.PenaconyDoors2739Extra",
+      "inline_choices": [
+        [
+          28,
+          29
+        ]
+      ]
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json"
+  ],
+  "graph_data": "penacony-doors/graphs.json",
+  "graph_namespace": "StarRail.PenaconyDoorsGraph",
+  "bridge_data": "penacony-doors/bridges.json"
+}
