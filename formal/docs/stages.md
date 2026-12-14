@@ -59,7 +59,8 @@
 | 门扉之启，王座之终·王座啊，终了那数载索寞 | 1 篇，250 条组合记录，17 条剧情定理 | `03ebd67` | [#53](https://github.com/mengmengjiang1999/hksr_database/pull/53)，基于 #52 | [100 项测试、31767 条声明审计通过](amphoreus-throne-acceptance.md) |
 | 门扉之启，王座之终·来路啊，请再度显映往履 | 1 篇，483 条组合记录，22 条剧情定理 | `3860794` | [#54](https://github.com/mengmengjiang1999/hksr_database/pull/54)，基于 #53 | [100 项测试、32313 条声明审计通过](amphoreus-trail-acceptance.md) |
 | 走过安眠地的花丛·纺锤啊，难纴岁月的经纬 | 1 篇，659 条组合记录，27 条剧情定理 | `15a90bc` | [#55](https://github.com/mengmengjiang1999/hksr_database/pull/55)，基于 #54 | [100 项测试、33055 条声明审计通过](amphoreus-spindle-acceptance.md) |
-| 走过安眠地的花丛·橄榄啊，请掷向议厅之主 | 1 篇，386 条组合记录，21 条剧情定理 | `lean/04-03-02-olive` | 基于 #55 单独交付 | [100 项测试、33510 条声明审计通过](amphoreus-olive-acceptance.md) |
+| 走过安眠地的花丛·橄榄啊，请掷向议厅之主 | 1 篇，386 条组合记录，21 条剧情定理 | `74ec9bb` | [#56](https://github.com/mengmengjiang1999/hksr_database/pull/56)，基于 #55 | [100 项测试、33510 条声明审计通过](amphoreus-olive-acceptance.md) |
+| 走过安眠地的花丛·莎草啊，抽绎渎神者所想 | 1 篇，322 条组合记录，19 条剧情定理 | `lean/04-03-03-papyrus` | 基于 #56 单独交付 | [100 项测试、33893 条声明审计通过](amphoreus-papyrus-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
