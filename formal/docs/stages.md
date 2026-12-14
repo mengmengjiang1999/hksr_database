@@ -139,7 +139,8 @@
 | 献给破晓的失控·来自昏暗国度的回音 | 1 篇，268 条组合记录，12 条剧情定理 | `02a806c` | [#133](https://github.com/mengmengjiang1999/hksr_database/pull/133)，基于 #132 | [114 项测试、66190 条声明审计通过](planarcadia-trial-echoes-acceptance.md) |
 | 献给破晓的失控·多么神圣的笑声！ | 1 篇，219 条组合记录，14 条剧情定理 | `1c00ae4` | [#134](https://github.com/mengmengjiang1999/hksr_database/pull/134)，基于 #133 | [114 项测试、66446 条声明审计通过](planarcadia-trial-laughter-acceptance.md) |
 | 如是，众生欢笑不已·观光客的哲学 | 1 篇，217 条组合记录，15 条剧情定理 | `50f3cfb` | [#135](https://github.com/mengmengjiang1999/hksr_database/pull/135)，基于 #134 | [114 项测试、66698 条声明审计通过](planarcadia-laugh-tourist-acceptance.md) |
-| 如是，众生欢笑不已·在千禧年的阴影下 | 1 篇，368 条组合记录，14 条剧情定理 | `lean/05-03-02-millennium` | 基于 #135 单独交付 | [114 项测试、67101 条声明审计通过](planarcadia-laugh-millennium-acceptance.md) |
+| 如是，众生欢笑不已·在千禧年的阴影下 | 1 篇，368 条组合记录，14 条剧情定理 | `da20f8e` | [#136](https://github.com/mengmengjiang1999/hksr_database/pull/136)，基于 #135 | [114 项测试、67101 条声明审计通过](planarcadia-laugh-millennium-acceptance.md) |
+| 如是，众生欢笑不已·超级英雄的道德困境 | 1 篇，172 条组合记录，16 条剧情定理 | `lean/05-03-03-dilemma` | 基于 #136 单独交付 | [114 项测试、67311 条声明审计通过](planarcadia-laugh-dilemma-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
