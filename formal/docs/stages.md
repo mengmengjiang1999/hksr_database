@@ -103,7 +103,8 @@
 | 于长夜重返大地·重逢啊，笑泪相拥的约定 | 1 篇，270 条组合记录，24 条剧情定理 | `77a4f54` | [#97](https://github.com/mengmengjiang1999/hksr_database/pull/97)，基于 #96 | [102 项测试、51062 条声明审计通过](amphoreus-rendezvous-acceptance.md) |
 | 于长夜重返大地·诸神啊，奏响创世的凯歌 | 1 篇，159 条组合记录，20 条剧情定理 | `e6d5786` | [#98](https://github.com/mengmengjiang1999/hksr_database/pull/98)，基于 #97 | [102 项测试、51293 条声明审计通过](amphoreus-paean-acceptance.md) |
 | 逐章验证工具 | 一次核对完整前序与全部剧情定理引用 | `d627269` | [#99](https://github.com/mengmengjiang1999/hksr_database/pull/99)，基于 #98 | 107 项测试、51293 条声明审计通过 |
-| 成为昨日的明天·晨曦啊，再抚映遥远地平 | 1 篇，375 条组合记录，21 条剧情定理 | `lean/04-08-01-dawn` | 基于 #99 单独交付 | [107 项测试、51718 条声明审计通过](amphoreus-dawn-acceptance.md) |
+| 成为昨日的明天·晨曦啊，再抚映遥远地平 | 1 篇，375 条组合记录，21 条剧情定理 | `c28f17d` | [#100](https://github.com/mengmengjiang1999/hksr_database/pull/100)，基于 #99 | [107 项测试、51718 条声明审计通过](amphoreus-dawn-acceptance.md) |
+| 成为昨日的明天·星路长驰，穹宇远征 | 1 篇，147 条组合记录，20 条剧情定理 | `lean/04-08-02-expedition` | 基于 #100 单独交付 | [107 项测试、51919 条声明审计通过](amphoreus-expedition-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

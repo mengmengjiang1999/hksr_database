@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "topaz_conditional_rescue",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.topaz_conditional_rescue",
+      "source_refs": [
+        "q6561L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灾情触发已采纳的托帕救援承诺",
+      "assumptions": [
+        "承诺内容须另行采纳，不能由发言推出已救援。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "deployed_not_authorized_combat",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.deployed_not_authorized_combat",
+      "source_refs": [
+        "q6106L194Ref0",
+        "q6561L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曜青部署与罗浮唯一正式出兵授权可以并存",
+      "assumptions": [
+        "谓词和时间不同，显式给曜青与罗浮不同，不能报告为矛盾。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "company_scope_only",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.company_scope_only",
+      "source_refs": [
+        "q6561L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此时公司范围内支持者仅石心十人",
+      "assumptions": [
+        "唯一性域限定公司内群体。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "no_ranger_reply_this_call",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.no_ranger_reply_this_call",
+      "source_refs": [
+        "q6561L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次可选联络没有游侠回应",
+      "assumptions": [
+        "不代表全体游侠未参与战役。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "every_asdana_tuner",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.every_asdana_tuner",
+      "source_refs": [
+        "q6561L53Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个阿斯德纳调律者在知更鸟前线预测内",
+      "assumptions": [
+        "预测不提升已经到场事实。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "charity_covers_either_class",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.charity_covers_either_class",
+      "source_refs": [
+        "q6561L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "慈善安置范围是伤员或灾区居民的并集",
+      "assumptions": [
+        "不错误要求同一人兼具两类。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "two_companion_promises",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.two_companion_promises",
+      "source_refs": [
+        "q6106L69Ref0",
+        "q6561L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "共同前行与不抛弃伙伴两份承诺相容",
+      "assumptions": [
+        "两次场景分别指定成员身份，非兑现证明。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "jellyfish_functions_and_condition",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.jellyfish_functions_and_condition",
+      "source_refs": [
+        "q6561L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "水母侦察联络用途与全力召唤条件",
+      "assumptions": [
+        "原本用途不依赖全力前件。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "residents_gather_here",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.residents_gather_here",
+      "source_refs": [
+        "q6561L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "圣城居民在当前山崖聚集",
+      "assumptions": [
+        "仅原文人物和居民范围。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "disappearance_needs_bad_bridge",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.disappearance_needs_bad_bridge",
+      "source_refs": [
+        "q6561L61Ref0",
+        "q6561L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "消失初判与未真正消失仅在错误持续桥接下冲突",
+      "assumptions": [
+        "需把早期猜测强读成字面持续到后期同人同状态。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "each_breath_connected",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.each_breath_connected",
+      "source_refs": [
+        "q6561L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者每次呼吸与此世界命运相连",
+      "assumptions": [
+        "量词仅属于开拓者的呼吸。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "waiting_method_unique",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.waiting_method_unique",
+      "source_refs": [
+        "q6561L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此地等待方法唯一为沉睡",
+      "assumptions": [
+        "不泛化为宇宙一切等待方法。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "prophecy_waits_for_return",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.prophecy_waits_for_return",
+      "source_refs": [
+        "q6561L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓归来是苏醒预测前件",
+      "assumptions": [
+        "不能无条件导出苏醒。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "literal_savior_title_conflict",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.literal_savior_title_conflict",
+      "source_refs": [
+        "q6561L108Ref0",
+        "q6561L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救世主称号与自我否认只有同一字面身份桥接才冲突",
+      "assumptions": [
+        "预言称号不自动等于身份谓词。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "giant_and_nameless",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.giant_and_nameless",
+      "source_refs": [
+        "q6561L96Ref0",
+        "q6561L116Ref0",
+        "q6561L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "巨人身份与无名客及非救世主可以并列",
+      "assumptions": [
+        "巨人、无名客、救世主是不同谓词。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "ordinary_life_and_inherited_oracle",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.ordinary_life_and_inherited_oracle",
+      "source_refs": [
+        "q6106L10Ref0",
+        "q6561L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "平凡生活者可以是神谕合适接收者",
+      "assumptions": [
+        "显式两时点同一人及sort，不推其神性。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "birth_denial_conditional_conflict",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.birth_denial_conditional_conflict",
+      "source_refs": [
+        "q6106L147Ref0",
+        "q6561L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "出生地与未诞生只在额外身份同一桥接下冲突",
+      "assumptions": [
+        "必须额外同一昔涟和德谬歌，并约定出生地排除从未诞生；不混同原人和记忆拟态。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "records_not_truth_if_erasability",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.records_not_truth_if_erasability",
+      "source_refs": [
+        "q6561L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可抹除记录与不可抹除真理不同",
+      "assumptions": [
+        "另需词义桥接不可抹除意味着非可抹除。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "usable_past_must_exist",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.usable_past_must_exist",
+      "source_refs": [
+        "q6561L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "利用隐秘过去要求它确实存在",
+      "assumptions": [
+        "保留必要方向。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    },
+    {
+      "id": "backup_and_exclusion_not_jointly_fulfilled",
+      "lean_definition": "StarRail.AmphoreusExpeditionChecks.backup_and_exclusion_not_jointly_fulfilled",
+      "source_refs": [
+        "q6561L154Ref0",
+        "q6561L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "牺牲备选与排除牺牲义务不能在指定前件下同时兑现",
+      "assumptions": [
+        "需无钥匙前件及使用意味着选用桥接；意图和义务发言本身不矛盾。 所有抽取证言、预言、承诺、意图、义务内容以Holds为显式前提，无言语事实性规则。"
+      ]
+    }
+  ]
+}
