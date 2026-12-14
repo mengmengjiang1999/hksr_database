@@ -608,3 +608,7 @@ import StarRail.PlanarcadiaTrial17182
 import StarRail.PlanarcadiaTrial17182Extra
 import StarRail.PlanarcadiaTrial1Graph
 import StarRail.PlanarcadiaTrial1Checks
+import StarRail.PlanarcadiaTrial27348
+import StarRail.PlanarcadiaTrial27348Extra
+import StarRail.PlanarcadiaTrial2Graph
+import StarRail.PlanarcadiaTrial2Checks

@@ -131,7 +131,8 @@
 | 欢迎来到乐园·生者对死者无动于衷 | 1 篇，98 条组合记录，14 条剧情定理 | `0fafb8b` | [#125](https://github.com/mengmengjiang1999/hksr_database/pull/125)，基于 #124 | [109 项测试、62899 条声明审计通过](planarcadia-welcome-living-acceptance.md) |
 | 可能性语法修正 | 2 份来源、4 句、4 条新增剧情定理 | `fcc997c` | [#126](https://github.com/mengmengjiang1999/hksr_database/pull/126)，基于 #125 | [111 项测试、62907 条声明审计通过](penacony-finale-fulfilled-acceptance.md) |
 | 条件句作用域修正 | 9 份来源、17 条直接解读与 1 处复用 | `d7b8a8b` | [#127](https://github.com/mengmengjiang1999/hksr_database/pull/127)，基于 #126 | [114 项测试、62907 条声明审计通过](conditional-scope.md) |
-| 献给破晓的失控·一位中年艺术家的肖像 | 1 篇，598 条组合记录，16 条剧情定理 | `lean/05-02-01-portrait` | 基于 #127 单独交付 | [114 项测试、63540 条声明审计通过](planarcadia-trial-portrait-acceptance.md) |
+| 献给破晓的失控·一位中年艺术家的肖像 | 1 篇，598 条组合记录，16 条剧情定理 | `5cbadc7` | [#128](https://github.com/mengmengjiang1999/hksr_database/pull/128)，基于 #127 | [114 项测试、63540 条声明审计通过](planarcadia-trial-portrait-acceptance.md) |
+| 献给破晓的失控·景观社会及其敌人 | 1 篇，925 条组合记录，15 条剧情定理 | `lean/05-02-02-spectacle` | 基于 #128 单独交付 | [114 项测试、64500 条声明审计通过](planarcadia-trial-spectacle-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

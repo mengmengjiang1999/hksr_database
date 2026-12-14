@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "each_construct_life_from_wishes",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.each_construct_life_from_wishes",
+      "source_refs": [
+        "q7348L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "逐幻造种的生命来源",
+      "assumptions": [
+        "采用虚照说法，不反推任何想象即活化 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "larger_construct_needs_more",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.larger_construct_needs_more",
+      "source_refs": [
+        "q7348L126Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "体型比较推出愿力需求比较",
+      "assumptions": [
+        "同一时态两sort实例，非虚构比例 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "giant_life_requires_story",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.giant_life_requires_story",
+      "source_refs": [
+        "q7348L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "巨物活化的必要故事条件",
+      "assumptions": [
+        "没有反推故事充分 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "absent_story_blocks_giant_life",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.absent_story_blocks_giant_life",
+      "source_refs": [
+        "q7348L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缺故事的逆否推论",
+      "assumptions": [
+        "采用相同巨物与事件范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "only_current_mass_kind",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.only_current_mass_kind",
+      "source_refs": [
+        "q7348L304Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前量产种类唯一",
+      "assumptions": [
+        "不扩到所有未来 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_current_mass_kinds_identical",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.two_current_mass_kinds_identical",
+      "source_refs": [
+        "q7348L304Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对两个候选量产种类的同一性约束",
+      "assumptions": [
+        "同一当前状态和种类sort 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "either_calibration_meets_standard",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.either_calibration_meets_standard",
+      "source_refs": [
+        "q7348L358Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "精调和跳过两分支均合标",
+      "assumptions": [
+        "不证明结果数值完全相同 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_rule_forces_fighting",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.no_rule_forces_fighting",
+      "source_refs": [
+        "q7348L739Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无规则要求必须战斗的量词实例",
+      "assumptions": [
+        "不推禁止自愿竞争 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "alleged_department_employee_conflicts_only_with_role_bridge",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.alleged_department_employee_conflicts_only_with_role_bridge",
+      "source_refs": [
+        "q7348L78Ref0",
+        "q7348L626Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "虚照自称职位与费伦不存在部门的有条件冲突",
+      "assumptions": [
+        "采用两说法且职位需该部门存在，职名本身非事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "equal_mask_counts_not_equal_strength",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.equal_mask_counts_not_equal_strength",
+      "source_refs": [
+        "q7348L761Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两方各三枚推出数量相等",
+      "assumptions": [
+        "不添加实力相等的无据桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revived_does_not_restore_eligibility",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.revived_does_not_restore_eligibility",
+      "source_refs": [
+        "q7348L874Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "复生条件仍不恢复资格",
+      "assumptions": [
+        "没有断言复生已发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "conditional_gift_promise_not_delivered",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.conditional_gift_promise_not_delivered",
+      "source_refs": [
+        "q7348L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "承诺可成立而礼物未交付",
+      "assumptions": [
+        "话语模型保留条件承诺 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "production_target_not_actual_inventory",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.production_target_not_actual_inventory",
+      "source_refs": [
+        "q7348L331Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "20亿目标不是已生产20亿",
+      "assumptions": [
+        "转述意图并不自动采用目标真值 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "permission_does_not_execute_pardon",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.permission_does_not_execute_pardon",
+      "source_refs": [
+        "q7348L882Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赦免授权与实际执行分离",
+      "assumptions": [
+        "来源授权不包含无关任意罪行 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "successive_readings_are_compatible",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.successive_readings_are_compatible",
+      "source_refs": [
+        "q7348L405Ref0",
+        "q7348L415Ref0",
+        "q7348L418Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "100展示与15/39/42实际接驳不应强合同刻",
+      "assumptions": [
+        "直接见证418两先后读数共存，前两值不作同物同刻事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
