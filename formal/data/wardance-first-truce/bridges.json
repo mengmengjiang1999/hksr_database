@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "receiving_audience_triggers_notification_promise",
+      "lean_definition": "StarRail.WardanceA4Checks.receiving_audience_triggers_notification_promise",
+      "source_refs": [
+        "q3848L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "方便接见是通知承诺条件",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "earlier_guest_finishing_triggers_patient_turn",
+      "lean_definition": "StarRail.WardanceA4Checks.earlier_guest_finishing_triggers_patient_turn",
+      "source_refs": [
+        "q3848L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "贵客结束后患者先后次序",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cutting_arbor_is_distinct_from_removing_desire",
+      "lean_definition": "StarRail.WardanceA4Checks.cutting_arbor_is_distinct_from_removing_desire",
+      "source_refs": [
+        "q3848L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "断建木不等于消欲望",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "removing_rebels_is_distinct_from_pacifying_hearts",
+      "lean_definition": "StarRail.WardanceA4Checks.removing_rebels_is_distinct_from_pacifying_hearts",
+      "source_refs": [
+        "q3848L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "铲除乱党不等于抚平人心",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "former_exile_has_teacher_and_lingsha_as_distinct_affected_people",
+      "lean_definition": "StarRail.WardanceA4Checks.former_exile_has_teacher_and_lingsha_as_distinct_affected_people",
+      "source_refs": [
+        "q3848L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当年流放师徒不同对象",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lingsha_denies_present_personal_grudge",
+      "lean_definition": "StarRail.WardanceA4Checks.lingsha_denies_present_personal_grudge",
+      "source_refs": [
+        "q3848L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "现不怨恨不否认历史仲裁",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "competition_rule_repetition_keeps_same_content",
+      "lean_definition": "StarRail.WardanceA4Checks.competition_rule_repetition_keeps_same_content",
+      "source_refs": [
+        "q3848L95Ref0",
+        "q3848L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处比赛规则一致",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "local_competition_uses_one_ke_without_minutes_conversion",
+      "lean_definition": "StarRail.WardanceA4Checks.local_competition_uses_one_ke_without_minutes_conversion",
+      "source_refs": [
+        "q3848L95Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一刻保留原单位",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "strictly_more_monsters_gives_local_ranking",
+      "lean_definition": "StarRail.WardanceA4Checks.strictly_more_monsters_gives_local_ranking",
+      "source_refs": [
+        "q3848L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "严格更多得局部胜负，平手未定",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "undecided_mutual_duel_and_recovered_sword_do_not_conflict",
+      "lean_definition": "StarRail.WardanceA4Checks.undecided_mutual_duel_and_recovered_sword_do_not_conflict",
+      "source_refs": [
+        "q3848L144Ref0",
+        "q3848L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "斩怪胜负与互斗未决不同尺度",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "general_rank_does_not_waive_payment_in_clinic_norm",
+      "lean_definition": "StarRail.WardanceA4Checks.general_rank_does_not_waive_payment_in_clinic_norm",
+      "source_refs": [
+        "q3848L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "将军身份不免诊费",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_treatment_lead_and_future_promise_are_separate",
+      "lean_definition": "StarRail.WardanceA4Checks.current_treatment_lead_and_future_promise_are_separate",
+      "source_refs": [
+        "q3848L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有眉目不等于已治愈",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fulfilling_life_goal_suffices_for_indifference_to_remaining_life",
+      "lean_definition": "StarRail.WardanceA4Checks.fulfilling_life_goal_suffices_for_indifference_to_remaining_life",
+      "source_refs": [
+        "q3848L171Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "夙愿完成触发生死态度",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unique_enemy_claim_is_scoped_to_self_transcendence",
+      "lean_definition": "StarRail.WardanceA4Checks.unique_enemy_claim_is_scoped_to_self_transcendence",
+      "source_refs": [
+        "q3848L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯己为敌限自我超越而非军事实体",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fearless_mentality_predicts_more_than_local_majority_threshold",
+      "lean_definition": "StarRail.WardanceA4Checks.fearless_mentality_predicts_more_than_local_majority_threshold",
+      "source_refs": [
+        "q3848L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "多数阈值不推必胜所有人",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sedation_counterfactual_does_not_establish_actual_sedation",
+      "lean_definition": "StarRail.WardanceA4Checks.sedation_counterfactual_does_not_establish_actual_sedation",
+      "source_refs": [
+        "q3848L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若晚到则迷香为反事实不是已下毒",
+      "assumptions": [
+        "言语内容采信前提明确；对战结果分支不合取，时间与私人视角分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
