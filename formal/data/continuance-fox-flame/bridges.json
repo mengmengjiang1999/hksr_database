@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "collective_resonance_is_forecast_antecedent",
+      "lean_definition": "StarRail.Fox5Checks.collective_resonance_is_forecast_antecedent",
+      "source_refs": [
+        "q2191L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "聚合共振观测才称命运清晰",
+      "assumptions": [
+        "浮烟能力说法，不证明任意岁阳全时预知或预测无误 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_known_release_method_is_epistemic",
+      "lean_definition": "StarRail.Fox5Checks.no_known_release_method_is_epistemic",
+      "source_refs": [
+        "q2191L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "藿藿当时无已知解除法",
+      "assumptions": [
+        "不是没有可行方法，认知与世界分开 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "claimed_protection_requires_daily_work",
+      "lean_definition": "StarRail.Fox5Checks.claimed_protection_requires_daily_work",
+      "source_refs": [
+        "q2191L164Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保全仙舟须每日梳命运线为受附身来源说法",
+      "assumptions": [
+        "不把附身符玄哲思升普遍宇宙法则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_and_modified_maze_require_distinct_configurations",
+      "lean_definition": "StarRail.Fox5Checks.old_and_modified_maze_require_distinct_configurations",
+      "source_refs": [
+        "q2191L182Ref0",
+        "q2191L194Ref0",
+        "q2191L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一解与加入两人后第二路要求区分配置",
+      "assumptions": [
+        "显式OneSolution/TwoSolutions解释桥；每个解有见证且不同，不靠空域 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "different_configurations_allow_one_and_two_solutions",
+      "lean_definition": "StarRail.Fox5Checks.different_configurations_allow_one_and_two_solutions",
+      "source_refs": [
+        "q2191L182Ref0",
+        "q2191L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧唯一新两路可同时成立",
+      "assumptions": [
+        "Bool非空配置与路线的构造，不声称游戏实际路线几何已形式化 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "same_exit_does_not_make_routes_identical",
+      "lean_definition": "StarRail.Fox5Checks.same_exit_does_not_make_routes_identical",
+      "source_refs": [
+        "q2191L215Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "路径终点同不等于路径本身同",
+      "assumptions": [
+        "Bool两条不同路线同到Unit出口；仅排除错误推理，不证明自由意志 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "plan_specifies_two_helpers",
+      "lean_definition": "StarRail.Fox5Checks.plan_specifies_two_helpers",
+      "source_refs": [
+        "q2191L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "青雀方案需两帮手",
+      "assumptions": [
+        "不是任何迷宫均只需两人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "compensation_requires_effective_termination",
+      "lean_definition": "StarRail.Fox5Checks.compensation_requires_effective_termination",
+      "source_refs": [
+        "q2191L243Ref0",
+        "q2191L244Ref0",
+        "q2191L245Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "解约生效才可获补偿",
+      "assumptions": [
+        "附身时开除命令、请求书面通知、计划开牌馆都不证明实际到账 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "retraction_permission_is_fuxuans_choice",
+      "lean_definition": "StarRail.Fox5Checks.retraction_permission_is_fuxuans_choice",
+      "source_refs": [
+        "q2191L250Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "撤回旧决定主体是符玄",
+      "assumptions": [
+        "不误指青雀获准撤回；不认先前言语从未发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "anonymous_identity_is_publication_condition",
+      "lean_definition": "StarRail.Fox5Checks.anonymous_identity_is_publication_condition",
+      "source_refs": [
+        "q2191L264Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "匿名才可编宣传",
+      "assumptions": [
+        "未允许公开受害真实姓名 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fixed_story_ending_is_limited_to_completed_works",
+      "lean_definition": "StarRail.Fox5Checks.fixed_story_ending_is_limited_to_completed_works",
+      "source_refs": [
+        "q2191L276Ref0",
+        "q2191L277Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "作品故事已定结局限该sort",
+      "assumptions": [
+        "不将作品结局定推宇宙命定或无体验价值 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "public_benefit_is_normative_choice_antecedent",
+      "lean_definition": "StarRail.Fox5Checks.public_benefit_is_normative_choice_antecedent",
+      "source_refs": [
+        "q2191L288Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "太卜职责以利众生为条件",
+      "assumptions": [
+        "义务内容前提非任何残酷选项都应选择 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
