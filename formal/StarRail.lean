@@ -476,3 +476,7 @@ import StarRail.AmphoreusWanderer5946
 import StarRail.AmphoreusWanderer5946Extra
 import StarRail.AmphoreusWandererGraph
 import StarRail.AmphoreusWandererChecks
+import StarRail.AmphoreusMemokeeper5947
+import StarRail.AmphoreusMemokeeper5947Extra
+import StarRail.AmphoreusMemokeeperGraph
+import StarRail.AmphoreusMemokeeperChecks
