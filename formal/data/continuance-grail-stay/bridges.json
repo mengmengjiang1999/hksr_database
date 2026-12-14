@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "acceptance_and_mark_make_qualification_irrevocable",
+      "lean_definition": "StarRail.DreamGrail1Checks.acceptance_and_mark_make_qualification_irrevocable",
+      "source_refs": [
+        "q5694L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接受与烙印共同推出御主资格不可撤回",
+      "assumptions": [
+        "两条件缺一不自动推 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revocability_excludes_joint_acceptance_and_mark",
+      "lean_definition": "StarRail.DreamGrail1Checks.revocability_excludes_joint_acceptance_and_mark",
+      "source_refs": [
+        "q5694L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仍可撤回排除两前件同时成立",
+      "assumptions": [
+        "不反推究竟缺哪个 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "actor_continues_only_in_this_filming_interval",
+      "lean_definition": "StarRail.DreamGrail1Checks.actor_continues_only_in_this_filming_interval",
+      "source_refs": [
+        "q5694L232Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "Cut前群演持续限本次拍摄区间",
+      "assumptions": [
+        "原备注落实本次拍摄时刻sort，不是全宇宙过去 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "original_miracle_requires_secrecy",
+      "lean_definition": "StarRail.DreamGrail1Checks.original_miracle_requires_secrecy",
+      "source_refs": [
+        "q5694L424Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原世界仪式奇迹必要神秘性",
+      "assumptions": [
+        "不直接套当前匹诺康尼改造仪式 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "missing_original_secrecy_blocks_original_miracle",
+      "lean_definition": "StarRail.DreamGrail1Checks.missing_original_secrecy_blocks_original_miracle",
+      "source_refs": [
+        "q5694L424Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原世界条件逆否",
+      "assumptions": [
+        "与公开愿力燃料机制不同范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dream_no_death_claim_is_domain_scoped",
+      "lean_definition": "StarRail.DreamGrail1Checks.dream_no_death_claim_is_domain_scoped",
+      "source_refs": [
+        "q5694L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦中人物不死广告的局部全称",
+      "assumptions": [
+        "来源老奥帝自称，不自然认证永久不伤 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "harmlessness_advertisement_needs_damage_meaning_to_conflict",
+      "lean_definition": "StarRail.DreamGrail1Checks.harmlessness_advertisement_needs_damage_meaning_to_conflict",
+      "source_refs": [
+        "q5694L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "暴力安全广告与实际伤害的有桥冲突",
+      "assumptions": [
+        "同一暴力/伤害含义和所见暴力归类必须给出 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "usual_magic_does_not_cover_this_exception_without_bridge",
+      "lean_definition": "StarRail.DreamGrail1Checks.usual_magic_does_not_cover_this_exception_without_bridge",
+      "source_refs": [
+        "q5694L404Ref0",
+        "q5694L407Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通常魔力召唤与本次非魔力身体",
+      "assumptions": [
+        "只有强加通常即本次必然才冲突 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_advertisement_only_conflicts_with_neutralization_under_persistence",
+      "lean_definition": "StarRail.DreamGrail1Checks.old_advertisement_only_conflicts_with_neutralization_under_persistence",
+      "source_refs": [
+        "q5694L27Ref0",
+        "q5694L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔日万能广告与当前无害化",
+      "assumptions": [
+        "需万能意味着非凡能力且跨处理仍持存的额外桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "acceptance_without_mark_not_irrevocable",
+      "lean_definition": "StarRail.DreamGrail1Checks.acceptance_without_mark_not_irrevocable",
+      "source_refs": [
+        "q5694L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只接受没烙印的非空反例",
+      "assumptions": [
+        "有人且实际接受为真，不以无人空真回避 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "magical_before_ordinary_after_is_compatible",
+      "lean_definition": "StarRail.DreamGrail1Checks.magical_before_ordinary_after_is_compatible",
+      "source_refs": [
+        "q5694L27Ref0",
+        "q5694L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前许愿能力与后来普通梦泡同一模型相容",
+      "assumptions": [
+        "两个状态不强合，同时不认证广告本来真实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "usual_rule_and_current_nonmagic_body_jointly_satisfiable",
+      "lean_definition": "StarRail.DreamGrail1Checks.usual_rule_and_current_nonmagic_body_jointly_satisfiable",
+      "source_refs": [
+        "q5694L404Ref0",
+        "q5694L407Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通常规则与当前材质例外相容",
+      "assumptions": [
+        "实体String保魔力/其它元素不同，不产品化独立模型 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "narrative_current_cup_has_no_wish_power",
+      "lean_definition": "StarRail.DreamGrail1Checks.narrative_current_cup_has_no_wish_power",
+      "source_refs": [
+        "q5694L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开头当前圣杯已无原许愿特性",
+      "assumptions": [
+        "对应战争结束后当前帧，不与回忆同刻 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
