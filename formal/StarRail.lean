@@ -684,3 +684,7 @@ import StarRail.PlanarcadiaRiver17656
 import StarRail.PlanarcadiaRiver17656Extra
 import StarRail.PlanarcadiaRiver1Graph
 import StarRail.PlanarcadiaRiver1Checks
+import StarRail.PlanarcadiaRiver28117
+import StarRail.PlanarcadiaRiver28117Extra
+import StarRail.PlanarcadiaRiver2Graph
+import StarRail.PlanarcadiaRiver2Checks
