@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "the_template_repeats_the_return",
+      "lean_definition": "StarRail.Equilibrium6Checks.the_template_repeats_the_return",
+      "source_refs": [
+        "q2101L2Ref0",
+        "q2101LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "正文和说明模板重复同一试炼到来。",
+      "assumptions": [
+        "比较完整内容，不重复计次。"
+      ]
+    },
+    {
+      "id": "the_location_and_pass_target_use_the_same_trial",
+      "lean_definition": "StarRail.Equilibrium6Checks.the_location_and_pass_target_use_the_same_trial",
+      "source_refs": [
+        "q2101L1Ref0",
+        "q2101LT2Ref0",
+        "q2101LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前往流云渡和通过均衡试炼陆共用同一试炼参数。",
+      "assumptions": [
+        "比较导航目标，未假定达成。"
+      ]
+    },
+    {
+      "id": "this_trial_is_announced_again",
+      "lean_definition": "StarRail.Equilibrium6Checks.this_trial_is_announced_again",
+      "source_refs": [
+        "q2101L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "叙述确认再次到来的是均衡试炼陆。",
+      "assumptions": [
+        "采用叙述本身，未从目录先后推算间隔。"
+      ]
+    },
+    {
+      "id": "the_invitation_targets_the_same_trial",
+      "lean_definition": "StarRail.Equilibrium6Checks.the_invitation_targets_the_same_trial",
+      "source_refs": [
+        "q2101L2Ref0",
+        "q2101LT1Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "叙述者的前往请求对应本次试炼。",
+      "assumptions": [
+        "仅在请求内容内比较称谓。"
+      ]
+    },
+    {
+      "id": "the_trial_can_return_without_familiarity_or_success",
+      "lean_definition": "StarRail.Equilibrium6Checks.the_trial_can_return_without_familiarity_or_success",
+      "source_refs": [
+        "q2101L2Ref0",
+        "q2101LT2Ref0",
+        "q2101LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "试炼再度到来、提问和导航均不强制玩家熟知或已通过。",
+      "assumptions": [
+        "给出未熟知且未通过的反模型。"
+      ]
+    },
+    {
+      "id": "adjacent_displays_match_the_reward_progression",
+      "lean_definition": "StarRail.Equilibrium6Checks.adjacent_displays_match_the_reward_progression",
+      "source_refs": [
+        "q2101LT1Ref1",
+        "q2101LT1Ref7",
+        "q2101LT1Ref11",
+        "q2102LT1Ref1",
+        "q2102LT1Ref7",
+        "q2102LT1Ref11"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "与上一节相比，开放等级、指南、以太均增加，信用点多一万，通票不变。",
+      "assumptions": [
+        "按两个界面列表的四项共有奖励核录，不补齐未列项目或推定到账。"
+      ]
+    },
+    {
+      "id": "a_level_can_unlock_the_preceding_trial_without_this_one",
+      "lean_definition": "StarRail.Equilibrium6Checks.a_level_can_unlock_the_preceding_trial_without_this_one",
+      "source_refs": [
+        "q2101LT1Ref7",
+        "q2102LT1Ref7"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "等级64满足前一试炼开放门槛，未满足本次。",
+      "assumptions": [
+        "只比较所列等级门槛，不判断其他开放条件。"
+      ]
+    },
+    {
+      "id": "cloudford_hosts_two_different_trials",
+      "lean_definition": "StarRail.Equilibrium6Checks.cloudford_hosts_two_different_trials",
+      "source_refs": [
+        "q2101L1Ref0",
+        "q2101LT1Ref3",
+        "q2101LT2Ref1",
+        "q2103L1Ref0",
+        "q2103LT1Ref3",
+        "q2103LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流云渡同时对应肆和陆，地点和地区相同而目标与通过条件的试炼参数不同。",
+      "assumptions": [
+        "比较语法参数，未让地名唯一决定试炼。"
+      ]
+    },
+    {
+      "id": "the_last_level_step_is_smaller",
+      "lean_definition": "StarRail.Equilibrium6Checks.the_last_level_step_is_smaller",
+      "source_refs": [
+        "q2101LT1Ref7",
+        "q2102LT1Ref7",
+        "q2103LT1Ref7"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "末次门槛增加五级，上一次增加十级。",
+      "assumptions": [
+        "采用相邻的界面门槛，不外推每次固定加十。"
+      ]
+    },
+    {
+      "id": "six_distinct_trials_with_increasing_thresholds",
+      "lean_definition": "StarRail.Equilibrium6Checks.six_distinct_trials_with_increasing_thresholds",
+      "source_refs": [
+        "q2099LT1Ref1",
+        "q2099LT1Ref7",
+        "q2100LT1Ref1",
+        "q2100LT1Ref7",
+        "q2104LT1Ref1",
+        "q2104LT1Ref7",
+        "q2103LT1Ref1",
+        "q2103LT1Ref7",
+        "q2102LT1Ref1",
+        "q2102LT1Ref7",
+        "q2101LT1Ref1",
+        "q2101LT1Ref7"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "六个试炼标识互异，门槛从二十到六十五。",
+      "assumptions": [
+        "按目录顺序而非页面数字排序。"
+      ]
+    },
+    {
+      "id": "totals_for_the_four_shared_columns",
+      "lean_definition": "StarRail.Equilibrium6Checks.totals_for_the_four_shared_columns",
+      "source_refs": [
+        "q2099LT1Ref11",
+        "q2100LT1Ref11",
+        "q2104LT1Ref11",
+        "q2103LT1Ref11",
+        "q2102LT1Ref11",
+        "q2101LT1Ref11"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "六份列表共有列合计通票十八、指南八十五、提纯以太七十四、信用点三十三万。",
+      "assumptions": [
+        "每张界面各计一次，未推玩家实际领取。"
+      ]
+    }
+  ]
+}
