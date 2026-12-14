@@ -440,3 +440,7 @@ import StarRail.AmphoreusYears5757
 import StarRail.AmphoreusYears5757Extra
 import StarRail.AmphoreusYearsGraph
 import StarRail.AmphoreusYearsChecks
+import StarRail.AmphoreusFirstDay5772
+import StarRail.AmphoreusFirstDay5772Extra
+import StarRail.AmphoreusFirstDayGraph
+import StarRail.AmphoreusFirstDayChecks

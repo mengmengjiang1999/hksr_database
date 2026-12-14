@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "not_the_familiar_one",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.not_the_familiar_one",
+      "source_refs": [
+        "q5772L32Ref0",
+        "q5772L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此代凯妮斯与二人熟识的第二十七代有别",
+      "assumptions": [
+        "显式提供熟识关系，不以常量异名直接断言不同"
+      ]
+    },
+    {
+      "id": "repeated_identity",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.repeated_identity",
+      "source_refs": [
+        "q5772L32Ref0",
+        "q5772L33Ref0",
+        "q5772L34Ref0",
+        "q5772L35Ref0",
+        "q5772L36Ref0",
+        "q5772L37Ref0",
+        "q5772L38Ref0",
+        "q5772L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两组身份介绍等价",
+      "assumptions": [
+        "公式复用不代表出现两具尸身"
+      ]
+    },
+    {
+      "id": "interference",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.interference",
+      "source_refs": [
+        "q5772L67Ref0",
+        "q5772L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "认定历史已变与猜测第三方介入分开",
+      "assumptions": [
+        "不能从前者单独推出后者"
+      ]
+    },
+    {
+      "id": "two_promises",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.two_promises",
+      "source_refs": [
+        "q5772L211Ref0",
+        "q5772L569Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尽义务与不扭转时代是两人分别提出的自由条件",
+      "assumptions": [
+        "分别给出充分条件，不推逆命题"
+      ]
+    },
+    {
+      "id": "vote",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.vote",
+      "source_refs": [
+        "q5772L286Ref0",
+        "q5772L291Ref0",
+        "q5772L292Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧律下票数不足不能执行，沉默仍可被宣告议案通过",
+      "assumptions": [
+        "票数不足只是检验假设，代表沉默不等于票数"
+      ]
+    },
+    {
+      "id": "three_sisters",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.three_sisters",
+      "source_refs": [
+        "q5772L325Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前在城者与历史上被扣为人质的姐妹范围不同",
+      "assumptions": [
+        "采纳海瑟音对两个时期的陈述"
+      ]
+    },
+    {
+      "id": "necessary_return",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.necessary_return",
+      "source_refs": [
+        "q5772L345Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若可实现所述救世道路就不能排除归还的可能",
+      "assumptions": [
+        "只从必要条件取逆否，不断言归还完成"
+      ]
+    },
+    {
+      "id": "disputed_relationship",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.disputed_relationship",
+      "source_refs": [
+        "q5772L348Ref0",
+        "q5772L349Ref0",
+        "q5772L497Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凯撒否认合作而允许臣属同行，塞涅卡偏好伙伴称呼",
+      "assumptions": [
+        "保留表态、许可和自我定位，不合并三种关系"
+      ]
+    },
+    {
+      "id": "control_conflict",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.control_conflict",
+      "source_refs": [
+        "q5772L384Ref0",
+        "q5772L386Ref0",
+        "q5772L391Ref0",
+        "q5772L1176Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在驾驭与不可驯服相斥的读法下，双方说法排除选择来古士路线",
+      "assumptions": [
+        "同时采纳预测和开拓者断言，额外假设驱使同一铁墓征服宇宙意味着能驯服它"
+      ]
+    },
+    {
+      "id": "bath",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.bath",
+      "source_refs": [
+        "q5772L525Ref0",
+        "q5772L542Ref0",
+        "q5772L701Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上次所见、此时代居所、未来归属三时点分离",
+      "assumptions": [
+        "不设产权恒定，预测不自动实现"
+      ]
+    },
+    {
+      "id": "dignity_requires_law",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.dignity_requires_law",
+      "source_refs": [
+        "q5772L576Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未先受律法约束者不满足尊严前提",
+      "assumptions": [
+        "限海瑟音陈述的必要条件"
+      ]
+    },
+    {
+      "id": "oracle",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.oracle",
+      "source_refs": [
+        "q5772L677Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅自述神谕同时提及半神与泯灭人性",
+      "assumptions": [
+        "不推广到其他半神"
+      ]
+    },
+    {
+      "id": "shared_use",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.shared_use",
+      "source_refs": [
+        "q5772L713Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三种解释保留相同的当前实例",
+      "assumptions": [
+        "仅选取候选共有内容"
+      ]
+    },
+    {
+      "id": "restrict_readings",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.restrict_readings",
+      "source_refs": [
+        "q5772L713Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若当前实例属于所称银河范围，就排除普遍不存在读法",
+      "assumptions": [
+        "实例归域为显式假设，保留另两种解释"
+      ]
+    },
+    {
+      "id": "transfer",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.transfer",
+      "source_refs": [
+        "q5772L749Ref0",
+        "q5772L750Ref0",
+        "q5772L755Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "交物范围含识刻锚时，命令、保管承诺与应对策略并列",
+      "assumptions": [
+        "锚为随身物品是前提，不由命令推出已执行"
+      ]
+    },
+    {
+      "id": "nectar_exception",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.nectar_exception",
+      "source_refs": [
+        "q5772L889Ref0",
+        "q5772L890Ref0",
+        "q5772L923Ref0",
+        "q5772L924Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "法吉娜蜜露在催眠解药和清醒描述下不属于其余蜜露",
+      "assumptions": [
+        "采纳当前饮品指称和海瑟音的沉醉规则"
+      ]
+    },
+    {
+      "id": "conditions",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.conditions",
+      "source_refs": [
+        "q5772L941Ref0",
+        "q5772L942Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "传话保证依赖取得优势",
+      "assumptions": [
+        "分别检查获优势时和不满足前提时的保证范围"
+      ]
+    },
+    {
+      "id": "accusation",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.accusation",
+      "source_refs": [
+        "q5772L1117Ref0",
+        "q5772L1120Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "宴会目的和公开指控同属凯撒所言",
+      "assumptions": [
+        "采纳指控才获得其内容，不据此认定当事人真实意图"
+      ]
+    },
+    {
+      "id": "conditional_pledge",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.conditional_pledge",
+      "source_refs": [
+        "q5772L1181Ref0",
+        "q5772L1182Ref0",
+        "q5772L1198Ref0",
+        "q5772L1199Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处承诺均保留选择毁灭的前件",
+      "assumptions": [
+        "不以不完整条件句断言选择发生"
+      ]
+    },
+    {
+      "id": "remembered",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.remembered",
+      "source_refs": [
+        "q5772L759Ref0",
+        "q5772L939Ref0",
+        "q5772L1215Ref0",
+        "q5772L1216Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回想中的交物和选择谈话仍处于两个回想标签内",
+      "assumptions": [
+        "不把重播解释成当下再次发生"
+      ]
+    },
+    {
+      "id": "alternative",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.alternative",
+      "source_refs": [
+        "q5772L1222Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若履约完成再创世的反事实分支中仍循原轨",
+      "assumptions": [
+        "只在被选中的替代情境使用后件"
+      ]
+    },
+    {
+      "id": "golden_blood",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.golden_blood",
+      "source_refs": [
+        "q5772L1246Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任一方向的彻底消灭能力都不符该协议下黄金裔限制",
+      "assumptions": [
+        "只检验彻底消灭，不能推广到任何影响"
+      ]
+    },
+    {
+      "id": "permissions",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.permissions",
+      "source_refs": [
+        "q5772L1261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "读取为当前，写入执行是预期",
+      "assumptions": [
+        "分别采纳螺丝咕姆陈述与预测"
+      ]
+    },
+    {
+      "id": "isolation",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.isolation",
+      "source_refs": [
+        "q5757L364Ref0",
+        "q5772L1274Ref0",
+        "q5772L1278Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "改作监牢与两次相互出手限制并列",
+      "assumptions": [
+        "各自要求双方在神话之外，改造不等于直接物理干涉"
+      ]
+    },
+    {
+      "id": "clocks",
+      "lean_definition": "StarRail.AmphoreusFirstDayChecks.clocks",
+      "source_refs": [
+        "q5772L1277Ref0",
+        "q5772L1286Ref0",
+        "q5772L1293Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种时间参照与声音、正身位置分开",
+      "assumptions": [
+        "相近不作相等，声音不承担正身位置"
+      ]
+    }
+  ]
+}
