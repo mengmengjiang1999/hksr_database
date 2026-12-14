@@ -122,7 +122,8 @@
 | 欢迎来到乐园·幻月是慈悲的女王 | 1 篇，369 条组合记录，14 条剧情定理 | `db1fd0c` | [#116](https://github.com/mengmengjiang1999/hksr_database/pull/116)，基于 #115 | [109 项测试、58749 条声明审计通过](planarcadia-welcome-moon-acceptance.md) |
 | 欢迎来到乐园·一座幻造城市的拓扑学结构 | 1 篇，523 条组合记录，14 条剧情定理 | `ae0fdb0` | [#117](https://github.com/mengmengjiang1999/hksr_database/pull/117)，基于 #116 | [109 项测试、59307 条声明审计通过](planarcadia-welcome-topology-acceptance.md) |
 | 欢迎来到乐园·机械复制时代的艺术作品 | 1 篇，131 条组合记录，15 条剧情定理 | `e23201f` | [#118](https://github.com/mengmengjiang1999/hksr_database/pull/118)，基于 #117 | [109 项测试、59478 条声明审计通过](planarcadia-welcome-reproduction-acceptance.md) |
-| 欢迎来到乐园·幻造艺术的基本原理 | 1 篇，735 条组合记录，15 条剧情定理 | `lean/05-01-04-principles` | 基于 #118 单独交付 | [109 项测试、60248 条声明审计通过](planarcadia-welcome-principles-acceptance.md) |
+| 欢迎来到乐园·幻造艺术的基本原理 | 1 篇，735 条组合记录，15 条剧情定理 | `915bc84` | [#119](https://github.com/mengmengjiang1999/hksr_database/pull/119)，基于 #118 | [109 项测试、60248 条声明审计通过](planarcadia-welcome-principles-acceptance.md) |
+| 欢迎来到乐园·杀手们没有假期 | 1 篇，296 条组合记录，14 条剧情定理 | `lean/05-01-05-holiday` | 基于 #119 单独交付 | [109 项测试、60579 条声明审计通过](planarcadia-welcome-holiday-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

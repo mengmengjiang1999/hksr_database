@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "ghost_and_previous_person_are_legally_distinct",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.ghost_and_previous_person_are_legally_distinct",
+      "source_refs": [
+        "q6998L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幽灵与生前法律个体不同，不等本体必不连续",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ghost_age_does_not_measure_time_since_human_death",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.ghost_age_does_not_measure_time_since_human_death",
+      "source_refs": [
+        "q6998L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个月仅幽灵年龄不等死亡时间",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_next_step_excludes_known_action_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.unknown_next_step_excludes_known_action_witness",
+      "source_refs": [
+        "q6998L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知该怎么办为否定已知做法存在",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "opening_third_packet_requires_prior_boss_meeting",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.opening_third_packet_requires_prior_boss_meeting",
+      "source_refs": [
+        "q6998L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第三锦囊在见头目之后才可开",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "interview_request_does_not_require_winning",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.interview_request_does_not_require_winning",
+      "source_refs": [
+        "q6998L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采访即宣传赞助不以获胜为前提",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "attention_curiosity_requests_sustain_creatures",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.attention_curiosity_requests_sustain_creatures",
+      "source_refs": [
+        "q6998L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "关注好奇诉求维持愿力机制",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "general_fall_prediction_has_unnamed_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.general_fall_prediction_has_unnamed_witness",
+      "source_refs": [
+        "q6998L273Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少一天将将陨落未指定是谁",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "book_mask_wearing_links_wearer",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.book_mask_wearing_links_wearer",
+      "source_refs": [
+        "q6998L285Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "书籍说戴面具联结显魂形，不暗补另来源条件",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "self_examination_targets_sunday",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.self_examination_targets_sunday",
+      "source_refs": [
+        "q6998L293Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自己明确回指星期日且无发现痕迹不等不存在外力",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "at_least_three_glances_excludes_only_two",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.at_least_three_glances_excludes_only_two",
+      "source_refs": [
+        "q6998L296Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少三次不变成恰三次",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "aid_promise_keeps_all_three_conditions",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.aid_promise_keeps_all_three_conditions",
+      "source_refs": [
+        "q6998L301Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "援助须游戏期间且力所能及且有助谒见",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unique_variable_bringer_has_local_qualifications",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.unique_variable_bringer_has_local_qualifications",
+      "source_refs": [
+        "q6998L305Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一范围限当地及三条件",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "succession_promise_requires_misfortune",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.succession_promise_requires_misfortune",
+      "source_refs": [
+        "q6998L316Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不测才推荐继任人选",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "qingque_succession_is_conditional_possibility",
+      "lean_definition": "StarRail.PlanarcadiaWelcome5Checks.qingque_succession_is_conditional_possibility",
+      "source_refs": [
+        "q6998L320Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "青雀继任只是未归情况下的可能",
+      "assumptions": [
+        "采用对应话语内容与明确场景；预言、书籍转述、承诺并非已发生世界事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

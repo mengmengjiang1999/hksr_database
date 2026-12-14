@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-welcome-holiday",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:6998",
+      "title": "杀手们没有假期",
+      "raw_sha256": "48c81ec7e0b5b5d2b6f991b57bba15d3b4b1ca47aecb3feeb069ae44ede9ab18",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "3e821298e5cbfdd8a2225465376c78ebd3baa23ca8b44d5f2b87bcc791b392fc",
+      "roots": [
+        "gnc77yfyaa6T1772183279834"
+      ],
+      "nodes": [
+        {
+          "id": "gnc77yfyaa6T1772183279834",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "gnc77yfyaa6T1772183279834"
+        ],
+        "terminals": [
+          "gnc77yfyaa6T1772183279834"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "gnc77yfyaa6T1772183279834": [
+            "gnc77yfyaa6T1772183279834"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
