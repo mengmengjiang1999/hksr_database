@@ -316,3 +316,7 @@ import StarRail.AmphoreusGates5006
 import StarRail.AmphoreusGates5006Extra
 import StarRail.AmphoreusGatesGraph
 import StarRail.AmphoreusGatesChecks
+import StarRail.AmphoreusRivals5007
+import StarRail.AmphoreusRivals5007Extra
+import StarRail.AmphoreusRivalsGraph
+import StarRail.AmphoreusRivalsChecks
