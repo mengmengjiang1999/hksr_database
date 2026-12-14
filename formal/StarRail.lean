@@ -504,3 +504,7 @@ import StarRail.AmphoreusDawn6106
 import StarRail.AmphoreusDawn6106Extra
 import StarRail.AmphoreusDawnGraph
 import StarRail.AmphoreusDawnChecks
+import StarRail.AmphoreusExpedition6561
+import StarRail.AmphoreusExpedition6561Extra
+import StarRail.AmphoreusExpeditionGraph
+import StarRail.AmphoreusExpeditionChecks
