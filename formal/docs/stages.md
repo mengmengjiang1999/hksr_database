@@ -162,7 +162,8 @@
 | 鸣笛于归寂之时·错误的喜剧 | 1 篇，526 条组合记录，14 条剧情定理 | `7c73582` | [#156](https://github.com/mengmengjiang1999/hksr_database/pull/156)，基于 #155 | [132 项测试、73111 条声明审计通过](planarcadia-show-comedy-acceptance.md) |
 | 鸣笛于归寂之时·瞬息全乐园 | 1 篇，211 条组合记录，13 条剧情定理 | `b62dc0f` | [#157](https://github.com/mengmengjiang1999/hksr_database/pull/157)，基于 #156 | [132 项测试、73360 条声明审计通过](planarcadia-show-everywhere-acceptance.md) |
 | 鸣笛于归寂之时·舞台春秋 | 1 篇，898 条组合记录，16 条剧情定理 | `fe2a193` | [#158](https://github.com/mengmengjiang1999/hksr_database/pull/158)，基于 #157 | [132 项测试、74305 条声明审计通过](planarcadia-show-stage-acceptance.md) |
-| 挥掷千星的筹码·为何一切尚未消失？ | 1 篇，295 条组合记录，17 条剧情定理 | `lean/05-06-01-vanish` | 基于 #158 单独交付 | [132 项测试、74644 条声明审计通过](planarcadia-chips-vanish-acceptance.md) |
+| 挥掷千星的筹码·为何一切尚未消失？ | 1 篇，295 条组合记录，17 条剧情定理 | `139d887` | [#159](https://github.com/mengmengjiang1999/hksr_database/pull/159)，基于 #158 | [132 项测试、74644 条声明审计通过](planarcadia-chips-vanish-acceptance.md) |
+| 挥掷千星的筹码·世界饥饿剧场 | 1 篇，153 条组合记录，15 条剧情定理 | `lean/05-06-02-hunger` | 基于 #159 单独交付 | [132 项测试、74834 条声明审计通过](planarcadia-chips-hunger-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
