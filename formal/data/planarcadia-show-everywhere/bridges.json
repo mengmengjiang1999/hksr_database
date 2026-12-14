@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "direct_contact_requires_bird_target",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.direct_contact_requires_bird_target",
+      "source_refs": [
+        "q7957L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同谐距离足但直接联络仍需鸟锁目标",
+      "assumptions": [
+        "必要条件不因距离满足而自动满足 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "distance_alone_not_enough_without_target",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.distance_alone_not_enough_without_target",
+      "source_refs": [
+        "q7957L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未锁目标不能直接联系",
+      "assumptions": [
+        "保留距离与目标两能力域 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "observing_all_copies_allows_collapse",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.observing_all_copies_allows_collapse",
+      "source_refs": [
+        "q7957L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所有可能分身被看全才用坍缩策略",
+      "assumptions": [
+        "不是看见某一分身即可 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "future_choice_requires_strong_free_observer",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.future_choice_requires_strong_free_observer",
+      "source_refs": [
+        "q7957L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开未来路的强自由观测者必要条件",
+      "assumptions": [
+        "不填力量数值阈值 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "weak_observer_cannot_choose_future",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.weak_observer_cannot_choose_future",
+      "source_refs": [
+        "q7957L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "必要条件逆否",
+      "assumptions": [
+        "弱指不足够强且自由的语义否定 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "collapse_actor_needs_choice_bridge",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.collapse_actor_needs_choice_bridge",
+      "source_refs": [
+        "q7957L70Ref0",
+        "q7957L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全分身观测与开路者约束联通",
+      "assumptions": [
+        "需此行为属于该人开未来路桥，不把坍缩技术任意人可用 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_post_illness_time_has_possible_disappearance",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.each_post_illness_time_has_possible_disappearance",
+      "source_refs": [
+        "q7957L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个患病后时刻存在消失可能世界",
+      "assumptions": [
+        "没有概率值、独立性或已消失事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "without_observation_next_position_lost",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.without_observation_next_position_lost",
+      "source_refs": [
+        "q7957L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不观测的下一瞬位置后果",
+      "assumptions": [
+        "仍是源角色强字面陈述 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "retained_position_requires_observation",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.retained_position_requires_observation",
+      "source_refs": [
+        "q7957L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保持原地的必要观测",
+      "assumptions": [
+        "并未推观测必然保命 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shorter_report_implies_full_rule_only_via_meaning_bridges",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.shorter_report_implies_full_rule_only_via_meaning_bridges",
+      "source_refs": [
+        "q7934L554Ref0",
+        "q7957L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "简讯单观测条件可推出完整规则的有条件比较",
+      "assumptions": [
+        "观测和末日覆盖/能力失效同义桥显式 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "full_condition_does_not_entail_shortened_rule",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.full_condition_does_not_entail_shortened_rule",
+      "source_refs": [
+        "q7934L554Ref0",
+        "q7957L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完整双条件不能单推电文简述",
+      "assumptions": [
+        "实际观测为真但压倒条件假模型；差异不是未经桥接即剧情矛盾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "momentary_risk_not_actual_disappearance",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.momentary_risk_not_actual_disappearance",
+      "source_refs": [
+        "q7957L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任时有消失风险不等当前消失",
+      "assumptions": [
+        "非空可能世界见证，当前被观测保持存在 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "broken_support_and_lost_copies_not_total_death",
+      "lean_definition": "StarRail.PlanarcadiaShow4Checks.broken_support_and_lost_copies_not_total_death",
+      "source_refs": [
+        "q7957L192Ref0",
+        "q7957L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "绳断与分身丢失未认证双人死亡/败尽",
+      "assumptions": [
+        "见证采用两陈述但不加入死/本体败桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

@@ -159,7 +159,8 @@
 | 沉于生者的忘川·不存在的国度 | 1 篇，158 条组合记录，14 条剧情定理 | `e270cc0` | [#153](https://github.com/mengmengjiang1999/hksr_database/pull/153)，基于 #152 | [132 项测试、71753 条声明审计通过](planarcadia-river-nation-acceptance.md) |
 | 鸣笛于归寂之时·我如何遇到你的父亲 | 1 篇，326 条组合记录，14 条剧情定理 | `6bfb10b` | [#154](https://github.com/mengmengjiang1999/hksr_database/pull/154)，基于 #153 | [132 项测试、72132 条声明审计通过](planarcadia-show-father-acceptance.md) |
 | 鸣笛于归寂之时·你逃我也逃 | 1 篇，365 条组合记录，12 条剧情定理 | `f68d807` | [#155](https://github.com/mengmengjiang1999/hksr_database/pull/155)，基于 #154 | [132 项测试、72545 条声明审计通过](planarcadia-show-escape-acceptance.md) |
-| 鸣笛于归寂之时·错误的喜剧 | 1 篇，526 条组合记录，14 条剧情定理 | `lean/05-05-03-comedy` | 基于 #155 单独交付 | [132 项测试、73111 条声明审计通过](planarcadia-show-comedy-acceptance.md) |
+| 鸣笛于归寂之时·错误的喜剧 | 1 篇，526 条组合记录，14 条剧情定理 | `7c73582` | [#156](https://github.com/mengmengjiang1999/hksr_database/pull/156)，基于 #155 | [132 项测试、73111 条声明审计通过](planarcadia-show-comedy-acceptance.md) |
+| 鸣笛于归寂之时·瞬息全乐园 | 1 篇，211 条组合记录，13 条剧情定理 | `lean/05-05-04-everywhere` | 基于 #156 单独交付 | [132 项测试、73360 条声明审计通过](planarcadia-show-everywhere-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
