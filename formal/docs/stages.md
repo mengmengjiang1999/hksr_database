@@ -19,7 +19,8 @@
 | 喧哗与骚动·酒店与入梦 | 2 篇，682 条组合记录，12 条剧情定理 | `89c933f` | [#13](https://github.com/mengmengjiang1999/hksr_database/pull/13)，基于 #12 | [94 项测试、11796 条声明审计通过](penacony-reverie-acceptance.md) |
 | 喧哗与骚动·黄金的时刻 | 3 篇，593 条组合记录，12 条剧情定理 | `c8e8834` | [#14](https://github.com/mengmengjiang1999/hksr_database/pull/14)，基于 #13 | [94 项测试、12421 条声明审计通过](penacony-golden-acceptance.md) |
 | 喧哗与骚动·夜色名为温柔 | 1 篇，564 条组合记录，9 条剧情定理 | `3ce1701` | [#15](https://github.com/mengmengjiang1999/hksr_database/pull/15)，基于 #14 | [94 项测试、13007 条声明审计通过](penacony-tender-acceptance.md) |
-| 喧哗与骚动·午夜与疑案 | 3 篇，786 条组合记录，11 条剧情定理 | `lean/03-01-05-midnight` | 基于 #15 单独交付 | [94 项测试、13822 条声明审计通过](penacony-midnight-acceptance.md) |
+| 喧哗与骚动·午夜与疑案 | 3 篇，786 条组合记录，11 条剧情定理 | `a79d791` | [#16](https://github.com/mengmengjiang1999/hksr_database/pull/16)，基于 #15 | [94 项测试、13822 条声明审计通过](penacony-midnight-acceptance.md) |
+| 鸽群中的猫·调查与谈判 | 3 篇，735 条组合记录，14 条剧情定理 | `lean/03-02-01-velvet` | 基于 #16 单独交付 | [94 项测试、14602 条声明审计通过](penacony-velvet-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

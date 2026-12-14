@@ -152,3 +152,11 @@ import StarRail.PenaconyMidnight2691
 import StarRail.PenaconyMidnight2691Extra
 import StarRail.PenaconyMidnightGraph
 import StarRail.PenaconyMidnightChecks
+import StarRail.PenaconyVelvet2731
+import StarRail.PenaconyVelvet2731Extra
+import StarRail.PenaconyVelvet2734
+import StarRail.PenaconyVelvet2734Extra
+import StarRail.PenaconyVelvet2736
+import StarRail.PenaconyVelvet2736Extra
+import StarRail.PenaconyVelvetGraph
+import StarRail.PenaconyVelvetChecks
