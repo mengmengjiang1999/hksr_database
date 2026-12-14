@@ -246,3 +246,9 @@ import StarRail.PenaconyEcho4548
 import StarRail.PenaconyEcho4548Extra
 import StarRail.PenaconyEchoGraph
 import StarRail.PenaconyEchoChecks
+import StarRail.PenaconyDeparture4544
+import StarRail.PenaconyDeparture4544Extra
+import StarRail.PenaconyDeparture4565
+import StarRail.PenaconyDeparture4565Extra
+import StarRail.PenaconyDepartureGraph
+import StarRail.PenaconyDepartureChecks

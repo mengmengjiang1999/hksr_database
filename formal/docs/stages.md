@@ -35,7 +35,8 @@
 | 再见，匹诺康尼·报酬与黎明 | 2 篇，748 条组合记录，14 条剧情定理 | `4d432f0` | [#29](https://github.com/mengmengjiang1999/hksr_database/pull/29)，基于 #28 | [96 项测试、20952 条声明审计通过](penacony-bells-acceptance.md) |
 | 再见，匹诺康尼·异乡异客 | 1 篇，225 条组合记录，12 条剧情定理 | `daba6b9` | [#30](https://github.com/mengmengjiang1999/hksr_database/pull/30)，基于 #29 | [96 项测试、21200 条声明审计通过](penacony-stranger-acceptance.md) |
 | 在第八日启程·醒来与归来 | 2 篇，357 条组合记录，15 条剧情定理 | `4176dc6` | [#31](https://github.com/mengmengjiang1999/hksr_database/pull/31)，基于 #30 | [96 项测试、21600 条声明审计通过](penacony-awakening-acceptance.md) |
-| 在第八日启程·幸存者与回声 | 2 篇，598 条组合记录，14 条剧情定理 | `lean/03-05-02-echo` | 基于 #31 单独交付 | [96 项测试、22239 条声明审计通过](penacony-echo-acceptance.md) |
+| 在第八日启程·幸存者与回声 | 2 篇，598 条组合记录，14 条剧情定理 | `bdcf0fb` | [#32](https://github.com/mengmengjiang1999/hksr_database/pull/32)，基于 #31 | [96 项测试、22239 条声明审计通过](penacony-echo-acceptance.md) |
+| 在第八日启程·离别与启程 | 2 篇，346 条组合记录，12 条剧情定理 | `lean/03-05-03-departure` | 基于 #32 单独交付 | [96 项测试、22622 条声明审计通过](penacony-departure-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
