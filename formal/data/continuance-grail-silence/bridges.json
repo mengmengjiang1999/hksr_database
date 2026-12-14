@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "sawed_leg_suffices_for_door",
+      "lean_definition": "StarRail.DreamGrail2Checks.sawed_leg_suffices_for_door",
+      "source_refs": [
+        "q5697L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "锯腿为开门充分条件",
+      "assumptions": [
+        "未填一小时后未做动作的残句后果 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "complete_healthy_parts_restore_robin",
+      "lean_definition": "StarRail.DreamGrail2Checks.complete_healthy_parts_restore_robin",
+      "source_refs": [
+        "q5697L533Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "集齐且每部分无异常才用复原理论",
+      "assumptions": [
+        "异常前提不可删 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failed_restore_after_collection_requires_abnormal_part",
+      "lean_definition": "StarRail.DreamGrail2Checks.failed_restore_after_collection_requires_abnormal_part",
+      "source_refs": [
+        "q5697L533Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已集齐却未复原时存在异常部分",
+      "assumptions": [
+        "显式非空见证，采用理论且确未复原才可推 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "master_residue_needs_bridge_to_robin_abnormality",
+      "lean_definition": "StarRail.DreamGrail2Checks.master_residue_needs_bridge_to_robin_abnormality",
+      "source_refs": [
+        "q5697L533Ref0",
+        "q5697L535Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "御主情绪与知更鸟异常不是同一对象",
+      "assumptions": [
+        "535原文御主已校正，必须传导到某具体部分的桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "firing_claim_and_interception_conflict_only_with_victim_bridge",
+      "lean_definition": "StarRail.DreamGrail2Checks.firing_claim_and_interception_conflict_only_with_victim_bridge",
+      "source_refs": [
+        "q5697L469Ref0",
+        "q5697L470Ref0",
+        "q5697L471Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "作弊弹话语和挡枪候选冲突",
+      "assumptions": [
+        "实际扣扳机、同一枪、最多台词御主即被保护对象以及拦截否定报废全需桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_name_only_conditionally_implies_weakness",
+      "lean_definition": "StarRail.DreamGrail2Checks.no_name_only_conditionally_implies_weakness",
+      "source_refs": [
+        "q5697L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无真名条件下自称弱艺者",
+      "assumptions": [
+        "不额外断言其实际无真名 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "physical_action_conflicts_only_with_literal_weakness_reading",
+      "lean_definition": "StarRail.DreamGrail2Checks.physical_action_conflicts_only_with_literal_weakness_reading",
+      "source_refs": [
+        "q5697L223Ref0",
+        "q5697L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实际砸怪与自贬说法冲突需前提",
+      "assumptions": [
+        "需无真名为真及手无缚鸡之力严格排除该动作的解释 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "movie_continuation_produces_more_monsters",
+      "lean_definition": "StarRail.DreamGrail2Checks.movie_continuation_produces_more_monsters",
+      "source_refs": [
+        "q5697L638Ref0",
+        "q5697L639Ref0",
+        "q5697L641Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "电影持续则镜头有后续怪物",
+      "assumptions": [
+        "镜头外来源与扮怪物看导演是策略而非真永久叛变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sword_opens_door_without_sawing_a_leg",
+      "lean_definition": "StarRail.DreamGrail2Checks.sword_opens_door_without_sawing_a_leg",
+      "source_refs": [
+        "q5697L109Ref0",
+        "q5697L111Ref0",
+        "q5697L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "剑断锁开门反例阻止把充分读成必要",
+      "assumptions": [
+        "采用真开门动作和规则、确无锯腿对象 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "collection_alone_not_enough_for_restoration",
+      "lean_definition": "StarRail.DreamGrail2Checks.collection_alone_not_enough_for_restoration",
+      "source_refs": [
+        "q5697L533Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "集齐真但有异常仍未复原模型",
+      "assumptions": [
+        "不靠集齐前件假空真 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "induced_grief_not_actual_history",
+      "lean_definition": "StarRail.DreamGrail2Checks.induced_grief_not_actual_history",
+      "source_refs": [
+        "q5697L503Ref0",
+        "q5697L504Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "虚构丧亲背叛情绪不灌入实史",
+      "assumptions": [
+        "源明确未经历，当前情绪效果仍真实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "staged_surrender_can_coexist_with_camera_strategy",
+      "lean_definition": "StarRail.DreamGrail2Checks.staged_surrender_can_coexist_with_camera_strategy",
+      "source_refs": [
+        "q5697L606Ref0",
+        "q5697L623Ref0",
+        "q5697L639Ref0",
+        "q5697L641Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "表演叛变与找导演的策略共存",
+      "assumptions": [
+        "发言不作为真实永久立场事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_irreversible_injury_does_not_mean_no_injury",
+      "lean_definition": "StarRail.DreamGrail2Checks.no_irreversible_injury_does_not_mean_no_injury",
+      "source_refs": [
+        "q5697L674Ref0",
+        "q5697L675Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无不可逆伤不等无任何伤",
+      "assumptions": [
+        "为后续砂金全无伤说提供严格不同范围，未偷换词义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "signed_message_and_forgery_not_trailblazer_authorship",
+      "lean_definition": "StarRail.DreamGrail2Checks.signed_message_and_forgery_not_trailblazer_authorship",
+      "source_refs": [
+        "q5694L314Ref0",
+        "q5697L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "署名主角短信与斯科特伪造跨篇连接",
+      "assumptions": [
+        "源314所报署名与82揭露保留；不把署名当作者身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
