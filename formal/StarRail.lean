@@ -997,3 +997,7 @@ import StarRail.PenaconyBanana84542
 import StarRail.PenaconyBanana84542Extra
 import StarRail.PenaconyBanana8Graph
 import StarRail.PenaconyBanana8Checks
+import StarRail.DreamGrail15694
+import StarRail.DreamGrail15694Extra
+import StarRail.DreamGrail1Graph
+import StarRail.DreamGrail1Checks
