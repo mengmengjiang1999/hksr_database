@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "still_confined",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.still_confined",
+      "source_refs": [
+        "q5774L166Ref0",
+        "q5773L6Ref0",
+        "q5773L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "史书记载的封印和本人仍不能离开的说法相合",
+      "assumptions": [
+        "意志未沉寂不是脱困证据"
+      ]
+    },
+    {
+      "id": "two_requirements",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.two_requirements",
+      "source_refs": [
+        "q5773L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "彻底取胜并救世需要唤醒歌者和打开囚牢",
+      "assumptions": [
+        "按来古士判断的必要方向，不推逆向"
+      ]
+    },
+    {
+      "id": "preceding_experience",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.preceding_experience",
+      "source_refs": [
+        "q5773L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尚未感同身受时不满足理解的必要前提",
+      "assumptions": [
+        "只针对来古士所指的毁灭观"
+      ]
+    },
+    {
+      "id": "partial_suppression",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.partial_suppression",
+      "source_refs": [
+        "q5773L30Ref0",
+        "q5773L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑潮受压制与后来海妖受侵蚀可并列",
+      "assumptions": [
+        "分开受灾和衰败时点，压制未被解释为根除"
+      ]
+    },
+    {
+      "id": "same_siren",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.same_siren",
+      "source_refs": [
+        "q5773L38Ref0",
+        "q5773L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "海床上的清醒海妖若存在则等于海列屈拉",
+      "assumptions": [
+        "采纳真名与唯一性说法，不扩大到所有生命"
+      ]
+    },
+    {
+      "id": "transformation",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.transformation",
+      "source_refs": [
+        "q5773L38Ref0",
+        "q5773L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "海列屈拉赴宴时的形态变化也适用于海瑟音",
+      "assumptions": [
+        "通过真名同一进行显式替换"
+      ]
+    },
+    {
+      "id": "family_language",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.family_language",
+      "source_refs": [
+        "q5773L46Ref0",
+        "q5773L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "法吉娜同时获女王和母亲称呼",
+      "assumptions": [
+        "不由称谓添加生物学亲属关系"
+      ]
+    },
+    {
+      "id": "unmet_promise",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.unmet_promise",
+      "source_refs": [
+        "q5773L53Ref0",
+        "q5773L97Ref0",
+        "q5773L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "允诺无休宴会与登岸时无庆典及其后无法兑现分列",
+      "assumptions": [
+        "不由允诺提前推导宴会实际举办"
+      ]
+    },
+    {
+      "id": "loyalty",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.loyalty",
+      "source_refs": [
+        "q5773L119Ref0",
+        "q5773L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初遇的献心请求由忠心进一步说明",
+      "assumptions": [
+        "采用连续话轮，不解读成生理事件"
+      ]
+    },
+    {
+      "id": "celebration",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.celebration",
+      "source_refs": [
+        "q5773L137Ref0",
+        "q5773L138Ref0",
+        "q5773L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "庆贺未来和出征预言均在醉梦内",
+      "assumptions": [
+        "138承接国王，不能外推梦外成功"
+      ]
+    },
+    {
+      "id": "dream_reward",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.dream_reward",
+      "source_refs": [
+        "q5773L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "授予领地的许诺依赖梦中攻克该星球",
+      "assumptions": [
+        "前提后件均处在虚构情境"
+      ]
+    },
+    {
+      "id": "two_endings",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.two_endings",
+      "source_refs": [
+        "q5773L173Ref0",
+        "q5773L176Ref0",
+        "q5773L180Ref0",
+        "q5773L184Ref0",
+        "q5773L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星际帝国建立位于醉梦，凯撒去世另有追忆",
+      "assumptions": [
+        "不从醉梦推出原本的征服预言已经兑现"
+      ]
+    },
+    {
+      "id": "narrator",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.narrator",
+      "source_refs": [
+        "q5773L38Ref0",
+        "q5773L190Ref0",
+        "q5773L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若剑旗与亲手掐灭火光指向同一次弑王，海瑟音即所指者",
+      "assumptions": [
+        "显式给定隐喻解释并替换真名，不推断动机"
+      ]
+    },
+    {
+      "id": "waking",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.waking",
+      "source_refs": [
+        "q5773L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "察觉来访是猜测，幻境动摇为另一个判断",
+      "assumptions": [
+        "两项分别采纳，不提升为亲口确认"
+      ]
+    },
+    {
+      "id": "same_toll",
+      "lean_definition": "StarRail.AmphoreusNectarChecks.same_toll",
+      "source_refs": [
+        "q5774L51Ref0",
+        "q5773L211Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "史书与来古士的献祭人数相同",
+      "assumptions": [
+        "只比数值，两个来源仍独立"
+      ]
+    }
+  ]
+}

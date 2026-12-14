@@ -452,3 +452,7 @@ import StarRail.AmphoreusWind5774
 import StarRail.AmphoreusWind5774Extra
 import StarRail.AmphoreusWindGraph
 import StarRail.AmphoreusWindChecks
+import StarRail.AmphoreusNectar5773
+import StarRail.AmphoreusNectar5773Extra
+import StarRail.AmphoreusNectarGraph
+import StarRail.AmphoreusNectarChecks
