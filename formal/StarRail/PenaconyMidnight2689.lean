@@ -35,15 +35,15 @@ def q2689L3Record : SourceReading :=
 theorem q2689L3_contents_closed : q2689L3Record.ContentsClosed := by decide
 
 def q2689L4 : StarRail.Rich.Formula :=
-  .implies (.ascription .question (.const "开拓者") (none) (.pred "返回现实/0" [])) (.pred "前往酒店/1" [(.const "开拓者")])
+  .ascription .question (.const "开拓者") (none) (.implies (.pred "返回现实/0" []) (.pred "前往酒店/1" [(.const "开拓者")]))
 
 def q2689L4Record : SourceReading :=
   { id := "q2689L4",
     sourceRefs := ["q2689L4Ref0"],
     scope := ⟨"hsr-mainline-2.0", "q2689L:node:bev30icq42vT1714444986367", "reported:开拓者", "node:bev30icq42vT1714444986367"⟩,
-    reading := "Q开拓者:返回现实>前往酒店 开拓者", status := .formalized,
+    reading := "Q开拓者:(返回现实>前往酒店 开拓者)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q开拓者:返回现实>前往酒店 开拓者", content := q2689L4 }] }
+    alternatives := [{ id := "selected", reason := "Q开拓者:(返回现实>前往酒店 开拓者)", content := q2689L4 }] }
 
 theorem q2689L4_contents_closed : q2689L4Record.ContentsClosed := by decide
 

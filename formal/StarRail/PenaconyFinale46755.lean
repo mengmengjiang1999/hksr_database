@@ -428,7 +428,7 @@ def q6755L32Record : SourceReading :=
 theorem q6755L32_contents_closed : q6755L32Record.ContentsClosed := by decide
 
 def q6755L33 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.at "流萤失散后" (.ascription .evaluation (.const "流萤") (none) (.pred "此次失散也不算坏/0" []))) (.at "流萤失散后" (.believes (.const "流萤") (.pred "自己真的迎死/0" [])))) (.conj (.pred "没机会再告真相给主角/0" []) (.at "流萤失散后" (.ascription .question (.const "流萤") (none) (.pred "主角等仍在附近/0" []))))
+  .conj (.conj (.at "流萤失散后" (.ascription .evaluation (.const "流萤") (none) (.pred "此次失散也不算坏/0" []))) (.at "流萤失散后" (.believes (.const "流萤") (.counterfactual (.pred "自己真的迎死/0" []) (.pred "没机会再告真相给主角/0" []))))) (.at "流萤失散后" (.ascription .question (.const "流萤") (none) (.pred "主角等仍在附近/0" [])))
 
 def q6755L33Record : SourceReading :=
   { id := "q6755L33",
@@ -2212,7 +2212,7 @@ def q6755L178Record : SourceReading :=
 theorem q6755L178_contents_closed : q6755L178Record.ContentsClosed := by decide
 
 def q6755L179 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.at "发现主角一行" (.ascription .assertion (.const "大丽花") (none) (.pred "剧本没提及黄泉/0" []))) (.at "发现主角一行" (.believes (.const "大丽花") (.pred "非杀父之仇/0" [])))) (.pred "自己难知黄泉身份/0" [])
+  .conj (.at "发现主角一行" (.ascription .assertion (.const "大丽花") (none) (.pred "剧本没提及黄泉/0" []))) (.at "发现主角一行" (.believes (.const "大丽花") (.counterfactual (.pred "非杀父之仇/0" []) (.pred "自己难知黄泉身份/0" []))))
 
 def q6755L179Record : SourceReading :=
   { id := "q6755L179",

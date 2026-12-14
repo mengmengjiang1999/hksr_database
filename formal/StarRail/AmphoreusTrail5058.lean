@@ -4639,7 +4639,7 @@ def q5058L403Record : SourceReading :=
 theorem q5058L403_contents_closed : q5058L403Record.ContentsClosed := by decide
 
 def q5058L404 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.believes (.const "缇宝") (.pred "明天一切好转/0" [])) (.ascription .assertion (.const "缇宝") (none) (.pred "缇安仍能发言/0" []))) (.pred "缇安也会赞同明日好转/0" [])
+  .conj (.believes (.const "缇宝") (.pred "明天一切好转/0" [])) (.ascription .assertion (.const "缇宝") (none) (.counterfactual (.pred "缇安仍能发言/0" []) (.pred "缇安也会赞同明日好转/0" [])))
 
 def q5058L404Record : SourceReading :=
   { id := "q5058L404",

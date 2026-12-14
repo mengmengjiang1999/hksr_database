@@ -129,7 +129,8 @@
 | 欢迎来到乐园·愚人船上的医患纠纷 | 1 篇，973 条组合记录，19 条剧情定理 | `2a258e2` | [#123](https://github.com/mengmengjiang1999/hksr_database/pull/123)，基于 #122 | [109 项测试、62230 条声明审计通过](planarcadia-welcome-ship-acceptance.md) |
 | 欢迎来到乐园·主播女孩的审慎魅力 | 1 篇，503 条组合记录，15 条剧情定理 | `4429ca1` | [#124](https://github.com/mengmengjiang1999/hksr_database/pull/124)，基于 #123 | [109 项测试、62767 条声明审计通过](planarcadia-welcome-streamer-acceptance.md) |
 | 欢迎来到乐园·生者对死者无动于衷 | 1 篇，98 条组合记录，14 条剧情定理 | `0fafb8b` | [#125](https://github.com/mengmengjiang1999/hksr_database/pull/125)，基于 #124 | [109 项测试、62899 条声明审计通过](planarcadia-welcome-living-acceptance.md) |
-| 可能性语法修正 | 2 份来源、4 句、4 条新增剧情定理 | `lean/03-06-09-modality` | 基于 #125 单独交付 | [111 项测试、62907 条声明审计通过](penacony-finale-fulfilled-acceptance.md) |
+| 可能性语法修正 | 2 份来源、4 句、4 条新增剧情定理 | `fcc997c` | [#126](https://github.com/mengmengjiang1999/hksr_database/pull/126)，基于 #125 | [111 项测试、62907 条声明审计通过](penacony-finale-fulfilled-acceptance.md) |
+| 条件句作用域修正 | 9 份来源、17 条直接解读与 1 处复用 | `lean/03-06-10-conditionals` | 基于 #126 单独交付 | [114 项测试、62907 条声明审计通过](conditional-scope.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

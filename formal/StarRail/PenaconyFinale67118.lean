@@ -919,15 +919,15 @@ def q7118L75Record : SourceReading :=
 theorem q7118L75_contents_closed : q7118L75Record.ContentsClosed := by decide
 
 def q7118L76 : StarRail.Rich.Formula :=
-  .at "海选后对峙" (.counterfactual (.conj (.ascription .assertion (.const "流萤") (none) (.pred "已觉悟/0" [])) (.believes (.const "流萤") (.pred "未觉悟/0" []))) (.pred "不会来到此处/0" []))
+  .at "海选后对峙" (.conj (.ascription .assertion (.const "流萤") (none) (.pred "已觉悟/0" [])) (.believes (.const "流萤") (.counterfactual (.pred "未觉悟/0" []) (.pred "不会来到此处/0" []))))
 
 def q7118L76Record : SourceReading :=
   { id := "q7118L76",
     sourceRefs := ["q7118L76Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q7118L:node:ipnbxirah6T1774676770700", "reported:流萤", "node:ipnbxirah6T1774676770700"⟩,
-    reading := "@海选后对峙:(S流萤:已觉悟&B流萤:未觉悟~不会来到此处)", status := .formalized,
+    reading := "@海选后对峙:(S流萤:已觉悟&B流萤:(未觉悟~不会来到此处))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@海选后对峙:(S流萤:已觉悟&B流萤:未觉悟~不会来到此处)", content := q7118L76 }] }
+    alternatives := [{ id := "selected", reason := "@海选后对峙:(S流萤:已觉悟&B流萤:(未觉悟~不会来到此处))", content := q7118L76 }] }
 
 theorem q7118L76_contents_closed : q7118L76Record.ContentsClosed := by decide
 
@@ -1673,7 +1673,7 @@ def q7118L136Record : SourceReading :=
 theorem q7118L136_contents_closed : q7118L136Record.ContentsClosed := by decide
 
 def q7118L138 : StarRail.Rich.Formula :=
-  .at "家族使者旧会面" (.counterfactual (.conj (.ascription .assertion (.const "醒兆调式使者") (none) (.pred "家族不容分家领袖无能失控被杀/0" [])) (.believes (.const "醒兆调式使者") (.pred "无纳努克示现/0" []))) (.pred "无限夫长本会降匹诺康尼荡恶/0" []))
+  .at "家族使者旧会面" (.conj (.ascription .assertion (.const "醒兆调式使者") (none) (.pred "家族不容分家领袖无能失控被杀/0" [])) (.believes (.const "醒兆调式使者") (.counterfactual (.pred "无纳努克示现/0" []) (.pred "无限夫长本会降匹诺康尼荡恶/0" []))))
 
 def q7118L138Record : SourceReading :=
   { id := "q7118L138",

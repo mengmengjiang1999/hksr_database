@@ -87,15 +87,15 @@ def q6742L6Record : SourceReading :=
 theorem q6742L6_contents_closed : q6742L6Record.ContentsClosed := by decide
 
 def q6742L7 : StarRail.Rich.Formula :=
-  .counterfactual (.at "构造心景" (.believes (.const "丹恒外形") (.pred "花姐参与翁法罗斯/0" []))) (.pred "许多事变简单/0" [])
+  .at "构造心景" (.believes (.const "丹恒外形") (.counterfactual (.pred "花姐参与翁法罗斯/0" []) (.pred "许多事变简单/0" [])))
 
 def q6742L7Record : SourceReading :=
   { id := "q6742L7",
     sourceRefs := ["q6742L7Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6742L:node:8x6t8j7thkkT1766819261782", "interpretation:opening constructed mental scene, not directly actual Dan Heng testimony", "node:8x6t8j7thkkT1766819261782"⟩,
-    reading := "@构造心景:B丹恒外形:花姐参与翁法罗斯~许多事变简单", status := .formalized,
+    reading := "@构造心景:B丹恒外形:(花姐参与翁法罗斯~许多事变简单)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@构造心景:B丹恒外形:花姐参与翁法罗斯~许多事变简单", content := q6742L7 }] }
+    alternatives := [{ id := "selected", reason := "@构造心景:B丹恒外形:(花姐参与翁法罗斯~许多事变简单)", content := q6742L7 }] }
 
 theorem q6742L7_contents_closed : q6742L7Record.ContentsClosed := by decide
 
@@ -178,15 +178,15 @@ def q6742L13Record : SourceReading :=
 theorem q6742L13_contents_closed : q6742L13Record.ContentsClosed := by decide
 
 def q6742L14 : StarRail.Rich.Formula :=
-  .counterfactual (.at "构造心景" (.believes (.const "丹恒外形") (.pred "花姐参与翁法罗斯/0" []))) (.pred "许多事变简单/0" [])
+  .at "构造心景" (.believes (.const "丹恒外形") (.counterfactual (.pred "花姐参与翁法罗斯/0" []) (.pred "许多事变简单/0" [])))
 
 def q6742L14Record : SourceReading :=
   { id := "q6742L14",
     sourceRefs := ["q6742L14Ref0", "q6742L7Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6742L:node:13uehx71qa6T1766819261974", "interpretation:opening constructed mental scene, not directly actual Dan Heng testimony", "node:13uehx71qa6T1766819261974"⟩,
-    reading := "@构造心景:B丹恒外形:花姐参与翁法罗斯~许多事变简单", status := .formalized,
+    reading := "@构造心景:B丹恒外形:(花姐参与翁法罗斯~许多事变简单)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@构造心景:B丹恒外形:花姐参与翁法罗斯~许多事变简单", content := q6742L14 }] }
+    alternatives := [{ id := "selected", reason := "@构造心景:B丹恒外形:(花姐参与翁法罗斯~许多事变简单)", content := q6742L14 }] }
 
 theorem q6742L14_contents_closed : q6742L14Record.ContentsClosed := by decide
 

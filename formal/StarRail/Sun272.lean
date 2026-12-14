@@ -1673,15 +1673,15 @@ def q272L144Record : SourceReading :=
 theorem q272L144_contents_closed : q272L144Record.ContentsClosed := by decide
 
 def q272L145 : StarRail.Rich.Formula :=
-  .conj (.ascription .hearsay (.const "希露瓦") (none) (.implies (.ascription .assertion (.const "门卫") (none) (.pred "打开中枢闸门/1" [(.const "小队")])) (.pred "持有/2" [(.const "小队"), (.const "密钥")]))) (.ascription .request (.const "希露瓦") (none) (.pred "协助/3" [(.const "邓恩"), (.const "当前团队"), (.const "中枢准入")]))
+  .conj (.ascription .hearsay (.const "希露瓦") (none) (.ascription .assertion (.const "门卫") (none) (.implies (.pred "打开中枢闸门/1" [(.const "小队")]) (.pred "持有/2" [(.const "小队"), (.const "密钥")])))) (.ascription .request (.const "希露瓦") (none) (.pred "协助/3" [(.const "邓恩"), (.const "当前团队"), (.const "中枢准入")]))
 
 def q272L145Record : SourceReading :=
   { id := "q272L145",
     sourceRefs := ["q272L145Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q272L:node:sqg310gb0pT1705039921824", "reported:希露瓦", "node:sqg310gb0pT1705039921824"⟩,
-    reading := "H:(S门卫:打开中枢闸门 小队>持有 小队 密钥)&R:协助 邓恩 当前团队 中枢准入", status := .formalized,
+    reading := "H:(S门卫:(打开中枢闸门 小队>持有 小队 密钥))&R:协助 邓恩 当前团队 中枢准入", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H:(S门卫:打开中枢闸门 小队>持有 小队 密钥)&R:协助 邓恩 当前团队 中枢准入", content := q272L145 }] }
+    alternatives := [{ id := "selected", reason := "H:(S门卫:(打开中枢闸门 小队>持有 小队 密钥))&R:协助 邓恩 当前团队 中枢准入", content := q272L145 }] }
 
 theorem q272L145_contents_closed : q272L145Record.ContentsClosed := by decide
 

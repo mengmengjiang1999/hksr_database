@@ -295,15 +295,15 @@ def q6872L22Record : SourceReading :=
 theorem q6872L22_contents_closed : q6872L22Record.ContentsClosed := by decide
 
 def q6872L23 : StarRail.Rich.Formula :=
-  .counterfactual (.at "兄妹童年" (.believes (.const "年幼知更鸟") (.pred "有相同羽翅/0" []))) (.pred "至少想尝试飞翔/0" [])
+  .at "兄妹童年" (.believes (.const "年幼知更鸟") (.counterfactual (.pred "有相同羽翅/0" []) (.pred "至少想尝试飞翔/0" [])))
 
 def q6872L23Record : SourceReading :=
   { id := "q6872L23",
     sourceRefs := ["q6872L23Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6872L:node:7c2iu6kcargT1770568264457", "interpretation:Robin as a child in first-departure memory", "node:7c2iu6kcargT1770568264457"⟩,
-    reading := "@兄妹童年:B年幼知更鸟:有相同羽翅~至少想尝试飞翔", status := .formalized,
+    reading := "@兄妹童年:B年幼知更鸟:(有相同羽翅~至少想尝试飞翔)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@兄妹童年:B年幼知更鸟:有相同羽翅~至少想尝试飞翔", content := q6872L23 }] }
+    alternatives := [{ id := "selected", reason := "@兄妹童年:B年幼知更鸟:(有相同羽翅~至少想尝试飞翔)", content := q6872L23 }] }
 
 theorem q6872L23_contents_closed : q6872L23Record.ContentsClosed := by decide
 
