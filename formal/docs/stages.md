@@ -151,7 +151,8 @@
 | 如是，众生欢笑不已·幸福，或致死的疾病 | 1 篇，341 条组合记录，17 条剧情定理 | `dc6753a` | [#145](https://github.com/mengmengjiang1999/hksr_database/pull/145)，基于 #144 | [117 项测试、69123 条声明审计通过](planarcadia-laugh-happiness-acceptance.md) |
 | 如是，众生欢笑不已·乐园风雨后 | 1 篇，221 条组合记录，16 条剧情定理 | `78a9965` | [#146](https://github.com/mengmengjiang1999/hksr_database/pull/146)，基于 #145 | [117 项测试、69383 条声明审计通过](planarcadia-laugh-storm-acceptance.md) |
 | 沉于生者的忘川·误以为结束的错觉 | 1 篇，360 条组合记录，14 条剧情定理 | `82f72ed` | [#147](https://github.com/mengmengjiang1999/hksr_database/pull/147)，基于 #146 | [117 项测试、69782 条声明审计通过](planarcadia-river-illusion-acceptance.md) |
-| 沉于生者的忘川·神人共食的生贽 | 1 篇，98 条组合记录，12 条剧情定理 | `lean/05-04-02-feast` | 基于 #147 单独交付 | [117 项测试、69912 条声明审计通过](planarcadia-river-feast-acceptance.md) |
+| 沉于生者的忘川·神人共食的生贽 | 1 篇，98 条组合记录，12 条剧情定理 | `e3092c8` | [#148](https://github.com/mengmengjiang1999/hksr_database/pull/148)，基于 #147 | [117 项测试、69912 条声明审计通过](planarcadia-river-feast-acceptance.md) |
+| 沉于生者的忘川·谜与恐怖的乐园 | 1 篇，230 条组合记录，14 条剧情定理 | `lean/05-04-03-terror` | 基于 #148 单独交付 | [117 项测试、70178 条声明审计通过](planarcadia-river-terror-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
