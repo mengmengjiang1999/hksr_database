@@ -175,6 +175,222 @@
       "assumptions": [
         "额外假设两声音实体不同才冲突；早期看法不是世界公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
       ]
+    },
+    {
+      "id": "raid_1043712_one_branch_per_visit",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_one_branch_per_visit",
+      "source_refs": [
+        "q6620LO11Ref0",
+        "q6620LO12Ref0",
+        "q6620L207Ref0",
+        "q6620L307Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一次访问不能同时选两个不同源分支；不限制不同访问重选",
+      "assumptions": [
+        "selected 是显式单值选择函数；不是由对白断言某选择已经发生"
+      ]
+    },
+    {
+      "id": "raid_1043712_duplicate_routes_preserve_content",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_duplicate_routes_preserve_content",
+      "source_refs": [
+        "q6620L207Ref0",
+        "q6620L307Ref0",
+        "q6620L261Ref0",
+        "q6620L361Ref0",
+        "q6620L264Ref0",
+        "q6620L364Ref0",
+        "q6620L291Ref0",
+        "q6620L391Ref0",
+        "q6620L306Ref0",
+        "q6620L406Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条选择路线保留相同核心公式，不产生两次战斗",
+      "assumptions": [
+        "仅公式和原文复现一致；不推断引擎的等待时长或完整战斗机制"
+      ]
+    },
+    {
+      "id": "raid_1043712_answer_is_not_destruction",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_answer_is_not_destruction",
+      "source_refs": [
+        "q6620L261Ref0",
+        "q6620L361Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采纳吕枯结论时，博识尊答案不等同毁灭",
+      "assumptions": [
+        "Holds 前提显式采纳断言内容；不能从说过此话推出内容为真"
+      ]
+    },
+    {
+      "id": "raid_1043712_future_danger_remains_possible",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_future_danger_remains_possible",
+      "source_refs": [
+        "q6620L264Ref0",
+        "q6620L364Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "吕枯所言可能性保留可达情景中的再次消陨",
+      "assumptions": [
+        "不推出实际未来一定发生；不把外部对话排序成所有战斗动作之后"
+      ]
+    },
+    {
+      "id": "raid_1043712_never_again_requires_extra_bridge",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_never_again_requires_extra_bridge",
+      "source_refs": [
+        "q6620L264Ref0",
+        "q6620L364Ref0",
+        "q6659LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全可达情景永无毁灭是额外加强，会排斥原有可能性",
+      "assumptions": [
+        "neverAgain 是待检验的强桥接假设，原文的铁墓落败不蕴含它"
+      ]
+    },
+    {
+      "id": "raid_1043712_crisis_resolved_story_unfinished",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_crisis_resolved_story_unfinished",
+      "source_refs": [
+        "q6659LT2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "铁墓危机已解除与故事尚未结束同时保留",
+      "assumptions": [
+        "仅战后过渡局部状态；不等同全体危机消失或全剧结局"
+      ]
+    },
+    {
+      "id": "raid_1043712_resolved_is_not_story_ended",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_resolved_is_not_story_ended",
+      "source_refs": [
+        "q6659LT2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "危机解除必然故事结束的额外桥接与原文冲突",
+      "assumptions": [
+        "冲突需要明示 overbroad 假设，不声称原作存在矛盾"
+      ]
+    },
+    {
+      "id": "raid_1043712_recap_and_transition_agree",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_recap_and_transition_agree",
+      "source_refs": [
+        "q6659LT1Ref9",
+        "q6659LT2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "T1 战斗回顾与 T2 战后状态可共同采纳",
+      "assumptions": [
+        "将未加时标的 T1 在战后过渡状态求值是显式前提；没有从邻接推导因果"
+      ]
+    },
+    {
+      "id": "raid_1043712_defeat_compatible_with_future_danger",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_defeat_compatible_with_future_danger",
+      "source_refs": [
+        "q6659LT1Ref9",
+        "q6659LT2Ref0",
+        "q6620L264Ref0",
+        "q6620L364Ref0",
+        "q6620L291Ref0",
+        "q6620L391Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "铁墓落败、局部危机解除、未来可能性与仍未成定局疑问可共同满足",
+      "assumptions": [
+        "明确构造的是逻辑反例模型，不是宇宙真实历史；问题非事实，未把两路线合取"
+      ]
+    },
+    {
+      "id": "raid_1043712_victory_question_does_not_prove_victory",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_victory_question_does_not_prove_victory",
+      "source_refs": [
+        "q6620L418Ref0",
+        "q6659LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真正胜利之问及铁墓落败不蕴含宽泛真正胜利",
+      "assumptions": [
+        "逻辑反例模型；未将疑问、无实感等同败北"
+      ]
+    },
+    {
+      "id": "raid_1043712_victory_question_does_not_disprove_victory",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_victory_question_does_not_disprove_victory",
+      "source_refs": [
+        "q6620L418Ref0",
+        "q6659LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真正胜利之问也不蕴含没有真正胜利",
+      "assumptions": [
+        "逻辑见证模型；没有为真正胜利添加来源外的充分必要条件"
+      ]
+    },
+    {
+      "id": "raid_1043712_fall_question_is_not_unsettled_fact",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_fall_question_is_not_unsettled_fact",
+      "source_refs": [
+        "q6620L291Ref0",
+        "q6620L391Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "螺丝咕姆的反问不自动成为铁墓陨落未定局的世界事实",
+      "assumptions": [
+        "反例不裁定发言真假；保留来源人物、外部视角与疑问语气"
+      ]
+    },
+    {
+      "id": "raid_1043712_creation_intention_is_not_completion",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_creation_intention_is_not_completion",
+      "source_refs": [
+        "q6620L207Ref0",
+        "q6620L307Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "再创世诵词中的汇入意图不单独证明动作已完成",
+      "assumptions": [
+        "反例针对现有意图公式；不否定后续结果，也不添加宇宙获救的量化史实"
+      ]
+    },
+    {
+      "id": "raid_1043712_waking_question_is_not_location_fact",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_waking_question_is_not_location_fact",
+      "source_refs": [
+        "q6620L306Ref0",
+        "q6620L406Ref0",
+        "q6659LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "我回到列车的疑问不直接证明实际位置",
+      "assumptions": [
+        "不把开拓者所见车厢与物理列车本体强制同一"
+      ]
+    },
+    {
+      "id": "raid_1043712_transition_goals_are_not_completed_events",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.raid_1043712_transition_goals_are_not_completed_events",
+      "source_refs": [
+        "q6659LT2Ref0",
+        "q6659LT2Ref1",
+        "q6659LT2Ref2",
+        "q6659LT2Ref3",
+        "q6659LT2Ref4",
+        "q6659LT2Ref5",
+        "q6659LT2Ref6",
+        "q6659LT2Ref7",
+        "q6659LT2Ref8"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "事实首句与后八项任务目标分开，目标不推出调查或告别已完成",
+      "assumptions": [
+        "UI 请求归属于任务指引；并非角色台词；模型反例不否认玩家随后可完成"
+      ]
     }
   ]
 }

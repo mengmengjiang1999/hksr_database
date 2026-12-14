@@ -697,8 +697,125 @@ def q6659LT1Part1Record : SourceReading :=
 
 theorem q6659LT1Part1_contents_closed : q6659LT1Part1Record.ContentsClosed := by decide
 
+def q6659LT2Part0 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.conj (.pred "已解除/1" [(.const "铁墓危机")]) (.neg (.pred "结束/1" [(.const "当前故事")])))
+
+def q6659LT2Part0Record : SourceReading :=
+  { id := "q6659LT2Part0",
+    sourceRefs := ["q6659LT2Ref0"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(已解除 铁墓危机&!结束 当前故事)", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(已解除 铁墓危机&!结束 当前故事)", content := q6659LT2Part0 }] }
+
+theorem q6659LT2Part0_contents_closed : q6659LT2Part0Record.ContentsClosed := by decide
+
+def q6659LT2Part1 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.pred "调查/2" [(.const "开拓者"), (.const "发出异响的浴室")]))
+
+def q6659LT2Part1Record : SourceReading :=
+  { id := "q6659LT2Part1",
+    sourceRefs := ["q6659LT2Ref1"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:调查 开拓者 发出异响的浴室)", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:调查 开拓者 发出异响的浴室)", content := q6659LT2Part1 }] }
+
+theorem q6659LT2Part1_contents_closed : q6659LT2Part1Record.ContentsClosed := by decide
+
+def q6659LT2Part2 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.pred "从中揪出/3" [(.const "开拓者"), (.const "遐蝶"), (.const "浴缸")]))
+
+def q6659LT2Part2Record : SourceReading :=
+  { id := "q6659LT2Part2",
+    sourceRefs := ["q6659LT2Ref2"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:从中揪出 开拓者 遐蝶 浴缸)", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:从中揪出 开拓者 遐蝶 浴缸)", content := q6659LT2Part2 }] }
+
+theorem q6659LT2Part2_contents_closed : q6659LT2Part2Record.ContentsClosed := by decide
+
+def q6659LT2Part3 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.conj (.pred "前往/2" [(.const "开拓者"), (.const "派对车厢")]) (.pred "打招呼/2" [(.const "开拓者"), (.const "其他黄金裔伙伴")])))
+
+def q6659LT2Part3Record : SourceReading :=
+  { id := "q6659LT2Part3",
+    sourceRefs := ["q6659LT2Ref3"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:(前往 开拓者 派对车厢&打招呼 开拓者 其他黄金裔伙伴))", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:(前往 开拓者 派对车厢&打招呼 开拓者 其他黄金裔伙伴))", content := q6659LT2Part3 }] }
+
+theorem q6659LT2Part3_contents_closed : q6659LT2Part3Record.ContentsClosed := by decide
+
+def q6659LT2Part4 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.pred "交谈/2" [(.const "开拓者"), (.const "在场黄金裔们")]))
+
+def q6659LT2Part4Record : SourceReading :=
+  { id := "q6659LT2Part4",
+    sourceRefs := ["q6659LT2Ref4"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:交谈 开拓者 在场黄金裔们)", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:交谈 开拓者 在场黄金裔们)", content := q6659LT2Part4 }] }
+
+theorem q6659LT2Part4_contents_closed : q6659LT2Part4Record.ContentsClosed := by decide
+
+def q6659LT2Part5 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.conj (.pred "前往/2" [(.const "开拓者"), (.const "观景车厢")]) (.pred "寻找/2" [(.const "开拓者"), (.const "白厄")])))
+
+def q6659LT2Part5Record : SourceReading :=
+  { id := "q6659LT2Part5",
+    sourceRefs := ["q6659LT2Ref5"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:(前往 开拓者 观景车厢&寻找 开拓者 白厄))", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:(前往 开拓者 观景车厢&寻找 开拓者 白厄))", content := q6659LT2Part5 }] }
+
+theorem q6659LT2Part5_contents_closed : q6659LT2Part5Record.ContentsClosed := by decide
+
+def q6659LT2Part6 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.conj (.pred "交谈/2" [(.const "开拓者"), (.const "海瑟音")]) (.pred "交谈/2" [(.const "开拓者"), (.const "那刻夏")])))
+
+def q6659LT2Part6Record : SourceReading :=
+  { id := "q6659LT2Part6",
+    sourceRefs := ["q6659LT2Ref6"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:(交谈 开拓者 海瑟音&交谈 开拓者 那刻夏))", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:(交谈 开拓者 海瑟音&交谈 开拓者 那刻夏))", content := q6659LT2Part6 }] }
+
+theorem q6659LT2Part6_contents_closed : q6659LT2Part6Record.ContentsClosed := by decide
+
+def q6659LT2Part7 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.pred "交谈/2" [(.const "开拓者"), (.const "白厄")]))
+
+def q6659LT2Part7Record : SourceReading :=
+  { id := "q6659LT2Part7",
+    sourceRefs := ["q6659LT2Ref7"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:交谈 开拓者 白厄)", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:交谈 开拓者 白厄)", content := q6659LT2Part7 }] }
+
+theorem q6659LT2Part7_contents_closed : q6659LT2Part7Record.ContentsClosed := by decide
+
+def q6659LT2Part8 : StarRail.Rich.Formula :=
+  .at "铁墓战后过渡" (.ascription .request (.const "任务指引") (none) (.pred "告别/2" [(.const "开拓者"), (.const "翁法罗斯史诗旅途")]))
+
+def q6659LT2Part8Record : SourceReading :=
+  { id := "q6659LT2Part8",
+    sourceRefs := ["q6659LT2Ref8"],
+    scope := ⟨"hsr-mainline-3.7", "q6659L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@铁墓战后过渡:(R任务指引:告别 开拓者 翁法罗斯史诗旅途)", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@铁墓战后过渡:(R任务指引:告别 开拓者 翁法罗斯史诗旅途)", content := q6659LT2Part8 }] }
+
+theorem q6659LT2Part8_contents_closed : q6659LT2Part8Record.ContentsClosed := by decide
+
 -- Metadata and alternatives remain grouped; there is no implicit conjunction.
-def records : List SourceReading := [q6659LO1Record, q6659LO2Record, q6659LO3Record, q6659LO4Record, q6659LO5Record, q6659LO6Record, q6659LO7Record, q6659LO8Record, q6659LO9Record, q6659LO10Record, q6659LO11Record, q6659LO12Record, q6659LO13Record, q6659LO14Record, q6659LO15Record, q6659LO16Record, q6659LO17Record, q6659LO18Record, q6659LO19Record, q6659LO20Record, q6659LO21Record, q6659LO22Record, q6659LO23Record, q6659LO24Record, q6659LO25Record, q6659LO26Record, q6659LO27Record, q6659LO28Record, q6659LO29Record, q6659LO30Record, q6659LO31Record, q6659LO32Record, q6659LO33Record, q6659LO34Record, q6659LO35Record, q6659LO36Record, q6659LO37Record, q6659LO38Record, q6659LO39Record, q6659LO40Record, q6659LO41Record, q6659LO42Record, q6659LO43Record, q6659LO44Record, q6659LO45Record, q6659LO46Record, q6659LO47Record, q6659LO48Record, q6659LO49Record, q6659LO50Record, q6659LO51Record, q6659LO52Record, q6659LT1Part1Record]
+def records : List SourceReading := [q6659LO1Record, q6659LO2Record, q6659LO3Record, q6659LO4Record, q6659LO5Record, q6659LO6Record, q6659LO7Record, q6659LO8Record, q6659LO9Record, q6659LO10Record, q6659LO11Record, q6659LO12Record, q6659LO13Record, q6659LO14Record, q6659LO15Record, q6659LO16Record, q6659LO17Record, q6659LO18Record, q6659LO19Record, q6659LO20Record, q6659LO21Record, q6659LO22Record, q6659LO23Record, q6659LO24Record, q6659LO25Record, q6659LO26Record, q6659LO27Record, q6659LO28Record, q6659LO29Record, q6659LO30Record, q6659LO31Record, q6659LO32Record, q6659LO33Record, q6659LO34Record, q6659LO35Record, q6659LO36Record, q6659LO37Record, q6659LO38Record, q6659LO39Record, q6659LO40Record, q6659LO41Record, q6659LO42Record, q6659LO43Record, q6659LO44Record, q6659LO45Record, q6659LO46Record, q6659LO47Record, q6659LO48Record, q6659LO49Record, q6659LO50Record, q6659LO51Record, q6659LO52Record, q6659LT1Part1Record, q6659LT2Part0Record, q6659LT2Part1Record, q6659LT2Part2Record, q6659LT2Part3Record, q6659LT2Part4Record, q6659LT2Part5Record, q6659LT2Part6Record, q6659LT2Part7Record, q6659LT2Part8Record]
 
 theorem all_record_contents_closed : ∀ record ∈ records, record.ContentsClosed := by decide
 
