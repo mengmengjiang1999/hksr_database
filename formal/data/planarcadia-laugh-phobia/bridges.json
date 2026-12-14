@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "sole_best_employee_claim_excludes_another_winner",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.sole_best_employee_claim_excludes_another_winner",
+      "source_refs": [
+        "q7501L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最佳员工唯一性仅在此后竞争时刻",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "three_investigated_victims_share_signal",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.three_investigated_victims_share_signal",
+      "source_refs": [
+        "q7501L72Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三名所查受害者非全城所有患者",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "influenced_receiver_activates_flesh_in_impostor_hypothesis",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.influenced_receiver_activates_flesh_in_impostor_hypothesis",
+      "source_refs": [
+        "q7501L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "冒名网络真珠的传播猜测不升级为真珠事实",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "predicted_assimilation_is_not_limited_to_operated_people",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.predicted_assimilation_is_not_limited_to_operated_people",
+      "source_refs": [
+        "q7501L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预测范围包含未做手术者",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_shutdown_proposals_cannot_be_one_adopted_duration",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.two_shutdown_proposals_cannot_be_one_adopted_duration",
+      "source_refs": [
+        "q7501L102Ref0",
+        "q7501L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "300秒意图与120秒请求是提案变化；只有强行同真才冲突",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "asserted_failure_rate_is_below_one_per_thousand",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.asserted_failure_rate_is_below_one_per_thousand",
+      "source_refs": [
+        "q7501L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "低失败率不等于不可能失败",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "infinite_game_time_is_conditional_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.infinite_game_time_is_conditional_promise",
+      "source_refs": [
+        "q7501L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无限时间为附条件承诺",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_exit_claim_conflicts_with_adopted_escape_ability",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.no_exit_claim_conflicts_with_adopted_escape_ability",
+      "source_refs": [
+        "q7501L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不许进出是混球主张，逃离能力只作候选冲突前提",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "clearance_triggers_full_disclosure_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.clearance_triggers_full_disclosure_promise",
+      "source_refs": [
+        "q7501L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通关换完整计划的承诺",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hunter_death_prediction_leaves_identity_existential",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.hunter_death_prediction_leaves_identity_existential",
+      "source_refs": [
+        "q7501L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "今晚猎手死亡未填具体猎手身份",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wearing_mask_implies_non_autonomy_only_in_speakers_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.wearing_mask_implies_non_autonomy_only_in_speakers_claim",
+      "source_refs": [
+        "q7501L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自主性丧失保持戴面具条件",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_confidence_source_does_not_name_one",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.unknown_confidence_source_does_not_name_one",
+      "source_refs": [
+        "q7501L176Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未知来源保持否定存在知道范围",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_trusted_person_is_not_belief_in_untrustworthiness",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.no_trusted_person_is_not_belief_in_untrustworthiness",
+      "source_refs": [
+        "q7501L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不信任何人不改成相信每人都不可信",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_script_affecting_factor_receives_caution",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.every_script_affecting_factor_receives_caution",
+      "source_refs": [
+        "q7501L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所有影响剧本因素而非所有宇宙因素",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "kafka_itinerary_detail_is_minute_scoped",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.kafka_itinerary_detail_is_minute_scoped",
+      "source_refs": [
+        "q7501L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分钟全称仅卡芙卡行程",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "actual_script_mismatch_yields_interferer_only_under_conjecture",
+      "lean_definition": "StarRail.PlanarcadiaLaugh9Checks.actual_script_mismatch_yields_interferer_only_under_conjecture",
+      "source_refs": [
+        "q7501L208Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "误差推干扰者为银狼猜测",
+      "assumptions": [
+        "显式采用该角色该时刻内容；不同提案不得自动同时实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
