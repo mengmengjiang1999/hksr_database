@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "fading_is_not_already_zero_power",
+      "lean_definition": "StarRail.GrailNight6Checks.fading_is_not_already_zero_power",
+      "source_refs": [
+        "bw100419L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从者力量正在消退不等已归零",
+      "assumptions": [
+        "过程谓词与剩余量不强等，非零模型见证不声称实际数值1"
+      ]
+    },
+    {
+      "id": "seven_resummoned_pairs_match_previous_assembly_count",
+      "lean_definition": "StarRail.GrailNight6Checks.seven_resummoned_pairs_match_previous_assembly_count",
+      "source_refs": [
+        "bw100419LT1Ref0",
+        "bw101647L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重新召七对与先前出现七对数相合",
+      "assumptions": [
+        "两次召唤不同事件，不因数同就证明每个身份同一"
+      ]
+    },
+    {
+      "id": "majority_magic_spent_exceeds_half_with_same_pool",
+      "lean_definition": "StarRail.GrailNight6Checks.majority_magic_spent_exceeds_half_with_same_pool",
+      "source_refs": [
+        "bw100419LT1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大部分耗魔的同一储备严格多数",
+      "assumptions": [
+        "阈值等余量，总量为使用加余量，未给具体比例"
+      ]
+    },
+    {
+      "id": "most_spent_and_some_surplus_can_coexist",
+      "lean_definition": "StarRail.GrailNight6Checks.most_spent_and_some_surplus_can_coexist",
+      "source_refs": [
+        "bw100419LT1Ref0",
+        "bw100419L105Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大量重召与一段时间仍充足可同真",
+      "assumptions": [
+        "6/4为候选单位模型，不是原文实际魔力量"
+      ]
+    },
+    {
+      "id": "empty_cup_does_not_empty_pendant_or_prevent_travel",
+      "lean_definition": "StarRail.GrailNight6Checks.empty_cup_does_not_empty_pendant_or_prevent_travel",
+      "source_refs": [
+        "bw100419L69Ref0",
+        "bw100419L71Ref0",
+        "bw100419L72Ref0",
+        "bw100419L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "圣杯空与吊坠重新点亮提供旅力相容",
+      "assumptions": [
+        "容器和获得魔力渠道不可合并，本文明确交代姐妹缘"
+      ]
+    },
+    {
+      "id": "prior_warning_and_current_travel_need_persistence_bridges_to_conflict",
+      "lean_definition": "StarRail.GrailNight6Checks.prior_warning_and_current_travel_need_persistence_bridges_to_conflict",
+      "source_refs": [
+        "bw101647L198Ref0",
+        "bw100419L69Ref0",
+        "bw100419L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此前不可离界警告与如今旅力的条件张力",
+      "assumptions": [
+        "必须确认计划已投入、旧判断适用于新储备、无法离界排除现有旅行力量；未自动补持存"
+      ]
+    },
+    {
+      "id": "near_term_surplus_does_not_assert_infinite_world_travel",
+      "lean_definition": "StarRail.GrailNight6Checks.near_term_surplus_does_not_assert_infinite_world_travel",
+      "source_refs": [
+        "bw100419L105Ref0",
+        "bw100419L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "近期绰绰有余不等下一世界无需担忧",
+      "assumptions": [
+        "下一站未知仍保留，没有无限能源推论"
+      ]
+    },
+    {
+      "id": "waiting_promise_only_covers_this_predeparture_interval",
+      "lean_definition": "StarRail.GrailNight6Checks.waiting_promise_only_covers_this_predeparture_interval",
+      "source_refs": [
+        "bw100419L60Ref0",
+        "bw100419L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次正式出发前持续候约",
+      "assumptions": [
+        "限本次候行时刻，不推出永久留在天台"
+      ]
+    },
+    {
+      "id": "first_year_interest_is_ninety_millicarat_if_simple_nominal",
+      "lean_definition": "StarRail.GrailNight6Checks.first_year_interest_is_ninety_millicarat_if_simple_nominal",
+      "source_refs": [
+        "bw100419L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "3克拉×3%为首年0.09克拉",
+      "assumptions": [
+        "采纳角色契约、整一年无分期或变更、名义同单位计算；不是现实债务建议"
+      ]
+    },
+    {
+      "id": "two_year_simple_and_compound_schedules_differ",
+      "lean_definition": "StarRail.GrailNight6Checks.two_year_simple_and_compound_schedules_differ",
+      "source_refs": [
+        "bw100419L86Ref0",
+        "bw100419L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未定补充条款不决定第二年具体金额",
+      "assumptions": [
+        "仅展示两种相容解释：单利3.18与年复利3.1827克拉；原文未选其中之一"
+      ]
+    },
+    {
+      "id": "comic_gift_and_debt_joke_do_not_settle_disc_debt",
+      "lean_definition": "StarRail.GrailNight6Checks.comic_gift_and_debt_joke_do_not_settle_disc_debt",
+      "source_refs": [
+        "bw100419L86Ref0",
+        "bw100419L91Ref0",
+        "bw100419L95Ref0",
+        "bw100419L96Ref0",
+        "bw100419L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "漫画回礼与情谊之债不抵销光碟条款",
+      "assumptions": [
+        "原文自称玩笑，未明示金钱抵销"
+      ]
+    },
+    {
+      "id": "limited_lingering_is_compatible_with_prior_group_fading_forecast",
+      "lean_definition": "StarRail.GrailNight6Checks.limited_lingering_is_compatible_with_prior_group_fading_forecast",
+      "source_refs": [
+        "bw107885L311Ref0",
+        "bw100419L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战后王仍短暂现界与己方消散猜测不自动冲突",
+      "assumptions": [
+        "消散进程、群体、时点缺桥，不能强为所有个体当刻归零"
+      ]
+    },
+    {
+      "id": "lingering_conflict_needs_king_membership_and_immediacy_bridge",
+      "lean_definition": "StarRail.GrailNight6Checks.lingering_conflict_needs_king_membership_and_immediacy_bridge",
+      "source_refs": [
+        "bw107885L311Ref0",
+        "bw100419L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若强加王属于即时消散全域才冲突",
+      "assumptions": [
+        "同战争结束、群体覆盖王、消散即时排除继续现界都需显式解释"
+      ]
+    }
+  ]
+}
