@@ -94,6 +94,8 @@ def parse(expression, speaker, pack):
                     pack["sorts"].append(sort)
                 return dict(op="exists" if code == "E" else "forall", sort=sort, var=var, body=unary())
             if code == "@":
+                if not label or "$" in label or label.startswith("%"):
+                    raise ValueError("expected a fixed state label after @, pass time variables as predicate arguments")
                 return dict(op="at", label=label, body=unary())
             who = term(label or speaker)
             if code in MODAL:

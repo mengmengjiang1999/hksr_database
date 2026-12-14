@@ -633,15 +633,15 @@ def q2737L53Record : SourceReading :=
 theorem q2737L53_contents_closed : q2737L53Record.ContentsClosed := by decide
 
 def q2737L54 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.conj (.conj (.at "之前" (.pred "犯错/1" [(.const "当前猎犬二人")])) (.ascription .intention (.const "沉稳的猎犬家系成员") (none) (.pred "将功补过/1" [(.const "当前猎犬二人")]))) (.pred "无暇其他事/1" [(.const "当前猎犬二人")])) (.pred "任务/2" [(.const "当前猎犬二人"), (.const "监视托帕")])) (.ascription .obligation (.const "沉稳的猎犬家系成员") (none) (.forallE "托帕匹诺康尼停留时刻" "t" (.at "$t" (.pred "在/2" [(.const "托帕"), (.const "白日梦酒店")]))))) (.neg (.pred "找错人/1" [(.const "当前猎犬二人")]))
+  .conj (.conj (.conj (.conj (.conj (.at "之前" (.pred "犯错/1" [(.const "当前猎犬二人")])) (.ascription .intention (.const "沉稳的猎犬家系成员") (none) (.pred "将功补过/1" [(.const "当前猎犬二人")]))) (.pred "无暇其他事/1" [(.const "当前猎犬二人")])) (.pred "任务/2" [(.const "当前猎犬二人"), (.const "监视托帕")])) (.ascription .obligation (.const "沉稳的猎犬家系成员") (none) (.forallE "托帕匹诺康尼停留时刻" "t" (.pred "在该时刻留在/3" [(.const "托帕"), (.const "白日梦酒店"), (.var "t")])))) (.neg (.pred "找错人/1" [(.const "当前猎犬二人")]))
 
 def q2737L54Record : SourceReading :=
   { id := "q2737L54",
     sourceRefs := ["q2737L54Ref0"],
     scope := ⟨"hsr-mainline-2.1", "q2737L:node:xw0quooljp9T1715150681133", "reported:沉稳的猎犬家系成员", "node:xw0quooljp9T1715150681133"⟩,
-    reading := "@之前:犯错 当前猎犬二人&I:将功补过 当前猎犬二人&无暇其他事 当前猎犬二人&任务 当前猎犬二人 监视托帕&D:F托帕匹诺康尼停留时刻,t:@$t:在 托帕 白日梦酒店&!找错人 当前猎犬二人", status := .formalized,
+    reading := "@之前:犯错 当前猎犬二人&I:将功补过 当前猎犬二人&无暇其他事 当前猎犬二人&任务 当前猎犬二人 监视托帕&D:F托帕匹诺康尼停留时刻,t:在该时刻留在 托帕 白日梦酒店 $t&!找错人 当前猎犬二人", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@之前:犯错 当前猎犬二人&I:将功补过 当前猎犬二人&无暇其他事 当前猎犬二人&任务 当前猎犬二人 监视托帕&D:F托帕匹诺康尼停留时刻,t:@$t:在 托帕 白日梦酒店&!找错人 当前猎犬二人", content := q2737L54 }] }
+    alternatives := [{ id := "selected", reason := "@之前:犯错 当前猎犬二人&I:将功补过 当前猎犬二人&无暇其他事 当前猎犬二人&任务 当前猎犬二人 监视托帕&D:F托帕匹诺康尼停留时刻,t:在该时刻留在 托帕 白日梦酒店 $t&!找错人 当前猎犬二人", content := q2737L54 }] }
 
 theorem q2737L54_contents_closed : q2737L54Record.ContentsClosed := by decide
 
