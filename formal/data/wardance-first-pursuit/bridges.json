@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "hearing_name_can_coexist_with_not_recognizing_face",
+      "lean_definition": "StarRail.WardanceA7Checks.hearing_name_can_coexist_with_not_recognizing_face",
+      "source_refs": [
+        "q3854L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "闻名不等于识面，不识彦卿只是疑点",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "getting_too_close_is_predicted_to_reveal_trackers",
+      "lean_definition": "StarRail.WardanceA7Checks.getting_too_close_is_predicted_to_reveal_trackers",
+      "source_refs": [
+        "q3854L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "靠近暴露是条件预测",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "criminals_concealment_prediction_is_conditional",
+      "lean_definition": "StarRail.WardanceA7Checks.criminals_concealment_prediction_is_conditional",
+      "source_refs": [
+        "q3854L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "藏尸无发现为歹徒预测而非客观无目击保证",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "inadequate_preparation_has_claimed_fatal_consequence",
+      "lean_definition": "StarRail.WardanceA7Checks.inadequate_preparation_has_claimed_fatal_consequence",
+      "source_refs": [
+        "q3854L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未充分准备危险为对手预测",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "medus_exit_order_is_triggered_by_rendezvous_completion",
+      "lean_definition": "StarRail.WardanceA7Checks.medus_exit_order_is_triggered_by_rendezvous_completion",
+      "source_refs": [
+        "q3854L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接应后登船是命令非逃出",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "altered_navigation_schedule_is_report_not_completed_escape",
+      "lean_definition": "StarRail.WardanceA7Checks.altered_navigation_schedule_is_report_not_completed_escape",
+      "source_refs": [
+        "q3854L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "改计划表不等于成功离境",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "freighter_capacity_is_at_least_twenty_not_actual_passenger_count",
+      "lean_definition": "StarRail.WardanceA7Checks.freighter_capacity_is_at_least_twenty_not_actual_passenger_count",
+      "source_refs": [
+        "q3854L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少20是容量非实乘人数",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "beast_vessel_rendezvous_prediction_depends_on_leaving_checkpoint",
+      "lean_definition": "StarRail.WardanceA7Checks.beast_vessel_rendezvous_prediction_depends_on_leaving_checkpoint",
+      "source_refs": [
+        "q3854L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离关口后兽舰接应仍预测",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revealed_group_affiliation_does_not_select_every_prior_attacker",
+      "lean_definition": "StarRail.WardanceA7Checks.revealed_group_affiliation_does_not_select_every_prior_attacker",
+      "source_refs": [
+        "q3854L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同群不等于逐个劫匪身份相同",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "march_claims_adulthood_without_a_numeric_age",
+      "lean_definition": "StarRail.WardanceA7Checks.march_claims_adulthood_without_a_numeric_age",
+      "source_refs": [
+        "q3854L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成年自述不给具体岁数",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "changed_appearance_and_unknown_method_are_distinct",
+      "lean_definition": "StarRail.WardanceA7Checks.changed_appearance_and_unknown_method_are_distinct",
+      "source_refs": [
+        "q3854L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "方法未知保留存在量词外否定",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "badge_name_does_not_merge_distinct_earlier_lujun",
+      "lean_definition": "StarRail.WardanceA7Checks.badge_name_does_not_merge_distinct_earlier_lujun",
+      "source_refs": [
+        "q3854L96Ref0",
+        "q3854L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "腰牌同名不抹去另一个路君",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "minimum_capacity_does_not_imply_exactly_twenty",
+      "lean_definition": "StarRail.WardanceA7Checks.minimum_capacity_does_not_imply_exactly_twenty",
+      "source_refs": [
+        "q3854L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "21容量构成不是恰好20反例",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "scheduled_escape_does_not_establish_escape_completed",
+      "lean_definition": "StarRail.WardanceA7Checks.scheduled_escape_does_not_establish_escape_completed",
+      "source_refs": [
+        "q3854L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "转述撤离命令不证明逃离已经发生",
+      "assumptions": [
+        "伪装职业及亲属称呼不当成真实身份；计划与实际分离，保持三月行动视角。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
