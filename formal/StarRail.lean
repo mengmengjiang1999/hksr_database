@@ -969,3 +969,7 @@ import StarRail.PenaconyBanana14281
 import StarRail.PenaconyBanana14281Extra
 import StarRail.PenaconyBanana1Graph
 import StarRail.PenaconyBanana1Checks
+import StarRail.PenaconyBanana24326
+import StarRail.PenaconyBanana24326Extra
+import StarRail.PenaconyBanana2Graph
+import StarRail.PenaconyBanana2Checks
