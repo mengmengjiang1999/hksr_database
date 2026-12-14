@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "promise_to_fight_does_not_require_a_current_master_pair",
+      "lean_definition": "StarRail.GrailNight7Checks.promise_to_fight_does_not_require_a_current_master_pair",
+      "source_refs": [
+        "bw101648L19Ref0",
+        "bw101648L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非主从关系与为其作战誓约相容",
+      "assumptions": [
+        "来源区分战友和御主，不强用战斗支持定义主从"
+      ]
+    },
+    {
+      "id": "treating_every_supporter_as_servant_creates_an_extra_conflict",
+      "lean_definition": "StarRail.GrailNight7Checks.treating_every_supporter_as_servant_creates_an_extra_conflict",
+      "source_refs": [
+        "bw101648L19Ref0",
+        "bw101648L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若强加为之作战即主从才冲突",
+      "assumptions": [
+        "额外从支持到身份桥不是源文本规则"
+      ]
+    },
+    {
+      "id": "all_lost_treasures_returned_does_not_include_unfound_herb",
+      "lean_definition": "StarRail.GrailNight7Checks.all_lost_treasures_returned_does_not_include_unfound_herb",
+      "source_refs": [
+        "bw101648L30Ref0",
+        "bw101648L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已失财宝全归与未得灵草相容",
+      "assumptions": [
+        "非空已失财宝域，灵草尚未显现不能自动归入已失集合"
+      ]
+    },
+    {
+      "id": "original_goal_is_specifically_the_unmanifested_herb",
+      "lean_definition": "StarRail.GrailNight7Checks.original_goal_is_specifically_the_unmanifested_herb",
+      "source_refs": [
+        "bw101648L30Ref0",
+        "bw101648L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨句目标共指为不老不死灵草",
+      "assumptions": [
+        "精确等号来自31接句，未补目标取得历史"
+      ]
+    },
+    {
+      "id": "herb_in_lost_treasury_requires_an_additional_classification_bridge",
+      "lean_definition": "StarRail.GrailNight7Checks.herb_in_lost_treasury_requires_an_additional_classification_bridge",
+      "source_refs": [
+        "bw101648L30Ref0",
+        "bw101648L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全回财宝与未见目标需归类桥才冲突",
+      "assumptions": [
+        "必须额外灵草属于已失财宝且回收意味着曾显现"
+      ]
+    },
+    {
+      "id": "current_treasure_and_final_emptiness_have_a_joint_temporal_model",
+      "lean_definition": "StarRail.GrailNight7Checks.current_treasure_and_final_emptiness_have_a_joint_temporal_model",
+      "source_refs": [
+        "bw101648L30Ref0",
+        "bw101648L38Ref0",
+        "bw101648L41Ref0",
+        "bw101648L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前财宝归位与最终无所有分时相容",
+      "assumptions": [
+        "当前非空真实财宝见证，最终预测没有前移为当前清零"
+      ]
+    },
+    {
+      "id": "final_emptiness_cannot_be_moved_to_the_present_without_persistence",
+      "lean_definition": "StarRail.GrailNight7Checks.final_emptiness_cannot_be_moved_to_the_present_without_persistence",
+      "source_refs": [
+        "bw101648L30Ref0",
+        "bw101648L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "反向用终局预测清空现在需持存假设",
+      "assumptions": [
+        "未来持存桥显式且非原文给定"
+      ]
+    },
+    {
+      "id": "every_seeker_gets_something_but_no_particular_wish_is_named",
+      "lean_definition": "StarRail.GrailNight7Checks.every_seeker_gets_something_but_no_particular_wish_is_named",
+      "source_refs": [
+        "bw101648L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有所求皆有所得仅某种收获",
+      "assumptions": [
+        "∃所得，不能换成∀心愿全实现"
+      ]
+    },
+    {
+      "id": "getting_insight_without_immortality_satisfies_the_closing_claim",
+      "lean_definition": "StarRail.GrailNight7Checks.getting_insight_without_immortality_satisfies_the_closing_claim",
+      "source_refs": [
+        "bw101648L30Ref0",
+        "bw101648L31Ref0",
+        "bw101648L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未得不死灵草但有领悟满足结案主张",
+      "assumptions": [
+        "同一非空String模型，非每条源独立模型拼接"
+      ]
+    },
+    {
+      "id": "closing_the_case_does_not_complete_xiuyes_personal_journey",
+      "lean_definition": "StarRail.GrailNight7Checks.closing_the_case_does_not_complete_xiuyes_personal_journey",
+      "source_refs": [
+        "bw101648L51Ref0",
+        "bw101648L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "案情结案与朽叶旅途未终同时成立",
+      "assumptions": [
+        "对象不同，不能用片尾结案回答其个人未决问题"
+      ]
+    },
+    {
+      "id": "inability_to_make_layered_drink_activates_only_fallback_request",
+      "lean_definition": "StarRail.GrailNight7Checks.inability_to_make_layered_drink_activates_only_fallback_request",
+      "source_refs": [
+        "bw101648L25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "盐川层次不能做到才点招牌",
+      "assumptions": [
+        "请求内容采用不省略条件，未从记账倒推做不了"
+      ]
+    },
+    {
+      "id": "recording_saline_order_does_not_prove_drink_delivered",
+      "lean_definition": "StarRail.GrailNight7Checks.recording_saline_order_does_not_prove_drink_delivered",
+      "source_refs": [
+        "bw101648L25Ref0",
+        "bw101648L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记作生理盐水不证明已实际送达",
+      "assumptions": [
+        "注文/言语与服务事件不同，未制造无声的动作事实"
+      ]
+    },
+    {
+      "id": "interpreting_silent_chimera_does_not_supply_its_exact_words",
+      "lean_definition": "StarRail.GrailNight7Checks.interpreting_silent_chimera_does_not_supply_its_exact_words",
+      "source_refs": [
+        "bw101648L33Ref0",
+        "bw101648LT1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对沉默的提问解释不补奇美拉逐字发言",
+      "assumptions": [
+        "梗概可概述安慰，但不能作为对话直接引文，也不补绿色旧识实名"
+      ]
+    }
+  ]
+}

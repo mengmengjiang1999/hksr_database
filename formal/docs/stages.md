@@ -240,7 +240,8 @@
 | 幻造：圣杯战争·西风之花海 | 1 篇，552 条组合记录，15 条剧情定理 | `42c9860` | [#234](https://github.com/mengmengjiang1999/hksr_database/pull/234)，基于 #233 | [132 项测试、99025 条声明审计通过](continuance-night-west-acceptance.md) |
 | 幻造：圣杯战争·命运之长夜 | 1 篇，226 条组合记录，13 条剧情定理 | `52126ba` | [#235](https://github.com/mengmengjiang1999/hksr_database/pull/235)，基于 #234 | [132 项测试、99301 条声明审计通过](continuance-night-night-acceptance.md) |
 | 幻造：圣杯战争·无限之剑制 | 1 篇，152 条组合记录，12 条剧情定理 | `e12f548` | [#236](https://github.com/mengmengjiang1999/hksr_database/pull/236)，基于 #235 | [132 项测试、99496 条声明审计通过](continuance-night-infinite-acceptance.md) |
-| 幻造：圣杯战争·黎明之金星 | 1 篇，125 条组合记录，13 条剧情定理 | `lean/06-08-06-morning` | 基于 #236 单独交付 | [132 项测试、99679 条声明审计通过](continuance-night-morning-acceptance.md) |
+| 幻造：圣杯战争·黎明之金星 | 1 篇，125 条组合记录，13 条剧情定理 | `406d470` | [#237](https://github.com/mengmengjiang1999/hksr_database/pull/237)，基于 #236 | [132 项测试、99679 条声明审计通过](continuance-night-morning-acceptance.md) |
+| 幻造：圣杯战争·破晓以后 | 1 篇，42 条组合记录，13 条剧情定理 | `lean/06-08-07-after` | 基于 #237 单独交付 | [132 项测试、99768 条声明审计通过](continuance-night-after-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

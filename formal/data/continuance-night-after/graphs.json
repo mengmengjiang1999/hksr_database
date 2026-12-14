@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "stage": "continuance-night-after",
+  "graphs": [],
+  "totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "display_structure": {
+    "source_key": "bwiki:sr:oldid:101648",
+    "title": "破晓以后",
+    "raw_sha256": "9a60e133b9c96c5601a33d6529adb970fedcfd5db9e0c9f515ff7933959b4bc1",
+    "exported_graph_sha256": "835cd22774705da032d61bcbfc3e34ffd32da0d3c44aaf9d2115281916346f82",
+    "structure_warnings": [],
+    "policy": "Ordered DOM display selectors only. Groups and paths use zero-based indices, options use one-based ordinals.",
+    "groups": [
+      "/document[1]/html[1]/body[1]/div[2]/div[2]/div[4]/div[5]/div[1]/div[10]/div[1]"
+    ],
+    "bounds": [
+      2
+    ],
+    "paths": [
+      [],
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "block_path_indices": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "conditional_blocks": 2,
+    "media_elements": 7
+  }
+}
