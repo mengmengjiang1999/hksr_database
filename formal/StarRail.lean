@@ -524,3 +524,7 @@ import StarRail.AmphoreusChariot6659
 import StarRail.AmphoreusChariot6659Extra
 import StarRail.AmphoreusChariotGraph
 import StarRail.AmphoreusChariotChecks
+import StarRail.AmphoreusPetals6664
+import StarRail.AmphoreusPetals6664Extra
+import StarRail.AmphoreusPetalsGraph
+import StarRail.AmphoreusPetalsChecks

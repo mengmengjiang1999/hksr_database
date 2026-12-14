@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "travel_not_less_than_ninety_seven",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.travel_not_less_than_ninety_seven",
+      "source_refs": [
+        "q6664L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三月遍历时长不能低于原文97天",
+      "assumptions": [
+        "同一计时对象，未附加日历换算或把阅读顺序当时间顺序 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "at_least_three_not_two",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.at_least_three_not_two",
+      "source_refs": [
+        "q6664L66Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少三位排除至多两位的强候选",
+      "assumptions": [
+        "姬子推断内容须显式采纳，不将堪比令使偷换为真正令使 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "visible_trace_excludes_ordinary_under_report",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.visible_trace_excludes_ordinary_under_report",
+      "source_refs": [
+        "q6664L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "镜中留痕者在所报规则下非普通命途者",
+      "assumptions": [
+        "黑天鹅经姬子转述；非普通不推出星神 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sword_returns_after_departure",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.sword_returns_after_departure",
+      "source_refs": [
+        "q6664L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仪式剑回起点预测保留昔涟离去条件",
+      "assumptions": [
+        "旧回忆域，不与当前逆行顺序混淆 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "half_turn_not_zero",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.half_turn_not_zero",
+      "source_refs": [
+        "q6664L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "数字视觉读取指定180度非零转向",
+      "assumptions": [
+        "并未由算术证明093字体旋转一定等于EGO 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "anchoring_suffices_for_closure",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.anchoring_suffices_for_closure",
+      "source_refs": [
+        "q6664L209Ref0",
+        "q6664L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "留下最初记忆足以闭合锚定的预测",
+      "assumptions": [
+        "不取反推出不留下必毁灭；原文仅可能 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cycle_events_need_no_divine_guidance",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.cycle_events_need_no_divine_guidance",
+      "source_refs": [
+        "q6664L355Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前因果循环事件不依靠神指引",
+      "assumptions": [
+        "只保留该循环范围，不禁止宇宙存在神 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "epics_eight_and_thirteen_make_two_elevens",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.epics_eight_and_thirteen_make_two_elevens",
+      "source_refs": [
+        "q6664L399Ref0",
+        "q6664L400Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "1+8+13=2×11的原文算术桥接",
+      "assumptions": [
+        "是书写中的数字，未把数字仪式当物理因果 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wished_day_is_one_after_eleven",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.wished_day_is_one_after_eleven",
+      "source_refs": [
+        "q6664L404Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "许愿日为十一月十二日",
+      "assumptions": [
+        "愿望日期非已发生事件日期 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wish_covers_each_lit_seed",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.wish_covers_each_lit_seed",
+      "source_refs": [
+        "q6664L404Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿望覆盖每枚历世点燃火种",
+      "assumptions": [
+        "∀火种且需相关sort，未推实际泼洒 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pink_duration_in_imitation",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.pink_duration_in_imitation",
+      "source_refs": [
+        "q6664L405Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拟声预测粉色持续13秒",
+      "assumptions": [
+        "须有人具知晓故事前提，不直接当银河观测 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_cause_plurality_claim",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.first_cause_plurality_claim",
+      "source_refs": [
+        "q6664L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第一因及爱作为第一因不唯一的拟声主张",
+      "assumptions": [
+        "作者层主张而非宇宙既定公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "imitated_prediction_not_actual_galaxy",
+      "lean_definition": "StarRail.AmphoreusPetalsChecks.imitated_prediction_not_actual_galaxy",
+      "source_refs": [
+        "q6659L320Ref0",
+        "q6664L401Ref0",
+        "q6664L405Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拟声续写预测可真而实际银河变色为假",
+      "assumptions": [
+        "显式单元素反例模型；不宣告实际没变色，也不因附录写作推原主书被改写 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
