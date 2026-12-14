@@ -480,3 +480,7 @@ import StarRail.AmphoreusMemokeeper5947
 import StarRail.AmphoreusMemokeeper5947Extra
 import StarRail.AmphoreusMemokeeperGraph
 import StarRail.AmphoreusMemokeeperChecks
+import StarRail.AmphoreusSolar7160
+import StarRail.AmphoreusSolar7160Extra
+import StarRail.AmphoreusSolarGraph
+import StarRail.AmphoreusSolarChecks

@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "one_window",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.one_window",
+      "source_refs": [
+        "q7160L6Ref0",
+        "q7160L7Ref0",
+        "q7160L8Ref0",
+        "q7160L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "密钥期限未知，抽离承诺与一次机会并存",
+      "assumptions": [
+        "只限该方式"
+      ]
+    },
+    {
+      "id": "temporary_alliance",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.temporary_alliance",
+      "source_refs": [
+        "q7160L12Ref0",
+        "q7160L14Ref0",
+        "q7160L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "临时合作与立场未变",
+      "assumptions": [
+        "区分协议、向导身份和阵营"
+      ]
+    },
+    {
+      "id": "lone_rescuer",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.lone_rescuer",
+      "source_refs": [
+        "q7160L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能带回二人的人只能是丹恒",
+      "assumptions": [
+        "仅在丹恒相信的备选世界"
+      ]
+    },
+    {
+      "id": "attention",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.attention",
+      "source_refs": [
+        "q7160L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "意图染指实验的变量属于关注范围",
+      "assumptions": [
+        "采纳赞达尔评价"
+      ]
+    },
+    {
+      "id": "two_accounts",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.two_accounts",
+      "source_refs": [
+        "q5947L16Ref0",
+        "q7160L55Ref0",
+        "q7160L56Ref0",
+        "q7160LT2Ref2"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "心识消失、逃脱后变化和梗概对读",
+      "assumptions": [
+        "不将不同批次全体等同"
+      ]
+    },
+    {
+      "id": "three_paths",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.three_paths",
+      "source_refs": [
+        "q7160L37Ref0",
+        "q7160L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三命途再交汇才触发所列预测的条件推理",
+      "assumptions": [
+        "采纳赞达尔说法和预言"
+      ]
+    },
+    {
+      "id": "cliff_count",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.cliff_count",
+      "source_refs": [
+        "q7160L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "云崖见证概数为三千万",
+      "assumptions": [
+        "不作总轮次精确测量"
+      ]
+    },
+    {
+      "id": "blood_accounts",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.blood_accounts",
+      "source_refs": [
+        "q7160L71Ref0",
+        "q7160L83Ref0",
+        "q7160L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "金血创伤、神血赐福与丹恒转述并列",
+      "assumptions": [
+        "不推断所有金血成分相同"
+      ]
+    },
+    {
+      "id": "locating",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.locating",
+      "source_refs": [
+        "q7160L84Ref0",
+        "q7160L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "定位请求与所需极暴烈意志并列",
+      "assumptions": [
+        "必要条件不反推成功"
+      ]
+    },
+    {
+      "id": "hypotheses",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.hypotheses",
+      "source_refs": [
+        "q7160L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "消逝和清醒分别有可及的备选情境",
+      "assumptions": [
+        "无需同一世界"
+      ]
+    },
+    {
+      "id": "dawn",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.dawn",
+      "source_refs": [
+        "q7160L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能照破长夜者是黎明盛怒",
+      "assumptions": [
+        "限定丹恒信念"
+      ]
+    },
+    {
+      "id": "different_calls",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.different_calls",
+      "source_refs": [
+        "q7160L89Ref0",
+        "q7160L111Ref0",
+        "q7160L112Ref0",
+        "q7160LT2Ref5"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赞达尔呼唤无回应与回应丹恒可同时成立",
+      "assumptions": [
+        "呼唤者不同"
+      ]
+    },
+    {
+      "id": "memory_recovery",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.memory_recovery",
+      "source_refs": [
+        "q7160L117Ref0",
+        "q7160L132Ref0",
+        "q7160L133Ref0",
+        "q7160L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忘却自述、记忆深藏与再次苏醒分阶段",
+      "assumptions": [
+        "未假定永久丢失"
+      ]
+    },
+    {
+      "id": "explicit_dissent",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.explicit_dissent",
+      "source_refs": [
+        "q7160L124Ref0",
+        "q7160L125Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒否认只能铸成恶念",
+      "assumptions": [
+        "将简短否定读为针对前句，双方判断不可同时采信"
+      ]
+    },
+    {
+      "id": "hero_witness",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.hero_witness",
+      "source_refs": [
+        "q7160L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄明确提出仍存在的英雄见证",
+      "assumptions": [
+        "不外推全体存活"
+      ]
+    },
+    {
+      "id": "all_dead_test",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.all_dead_test",
+      "source_refs": [
+        "q7160L126Ref0",
+        "q7160L141Ref0",
+        "q7160L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全死与英雄仍在何时冲突",
+      "assumptions": [
+        "须对齐认识范围与时点，死亡与仍存在互斥，并同时采纳两段话"
+      ]
+    },
+    {
+      "id": "change_of_scope",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.change_of_scope",
+      "source_refs": [
+        "q7160L126Ref0",
+        "q7160L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若保留两种说法且死与仍在互斥，则至少一个英雄在前述范围外",
+      "assumptions": [
+        "不替来源裁定心理状态同一"
+      ]
+    },
+    {
+      "id": "dawn_vow",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.dawn_vow",
+      "source_refs": [
+        "q7160L143Ref0",
+        "q7160L151Ref0",
+        "q7160L152Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "罪恶容器的条件意图及明天预测",
+      "assumptions": [
+        "不由条件句判定身世"
+      ]
+    },
+    {
+      "id": "passage",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.passage",
+      "source_refs": [
+        "q7160LT2Ref7",
+        "q7160L165Ref0",
+        "q7160L166Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "金光开启入口及指路送行",
+      "assumptions": [
+        "开路有梗概独立依据"
+      ]
+    },
+    {
+      "id": "divergence",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.divergence",
+      "source_refs": [
+        "q7160L162Ref0",
+        "q7160L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "荒笛陨落异常与三月关联分开",
+      "assumptions": [
+        "归因需要额外猜测"
+      ]
+    },
+    {
+      "id": "self_interest",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.self_interest",
+      "source_refs": [
+        "q7160L88Ref0",
+        "q7160L174Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无利和两全其美何时冲突",
+      "assumptions": [
+        "要求评价针对同一利益、行动及时间，且两全其美排除百害无利"
+      ]
+    },
+    {
+      "id": "incomplete_disclosure",
+      "lean_definition": "StarRail.AmphoreusSolarChecks.incomplete_disclosure",
+      "source_refs": [
+        "q7160L176Ref0",
+        "q7160L180Ref0",
+        "q7160L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尚未说谎不排除只展示部分真相",
+      "assumptions": [
+        "保留尚未获证与捕捉到线索的区别"
+      ]
+    }
+  ]
+}
