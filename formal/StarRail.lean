@@ -424,3 +424,7 @@ import StarRail.AmphoreusMother5642
 import StarRail.AmphoreusMother5642Extra
 import StarRail.AmphoreusMotherGraph
 import StarRail.AmphoreusMotherChecks
+import StarRail.AmphoreusHomeland5665
+import StarRail.AmphoreusHomeland5665Extra
+import StarRail.AmphoreusHomelandGraph
+import StarRail.AmphoreusHomelandChecks
