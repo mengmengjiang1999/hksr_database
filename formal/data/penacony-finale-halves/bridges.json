@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "each_district_fused_with_dreammaster",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.each_district_fused_with_dreammaster",
+      "source_refs": [
+        "q6755L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦主融汇涵盖各匹诺康尼地段",
+      "assumptions": [
+        "角色说明不是自然公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dreammaster_still_requires_key",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.dreammaster_still_requires_key",
+      "source_refs": [
+        "q6755L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦主亲开锁仍需特定光锥",
+      "assumptions": [
+        "不由自身记忆或自身身份推出可免钥匙 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "deserter_scope_identifies_ar214",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.deserter_scope_identifies_ar214",
+      "source_refs": [
+        "q6755L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所述帝国叛逃范围唯一AR214",
+      "assumptions": [
+        "不永久否认别的时代逃离者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "outside_armor_requires_cabin",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.outside_armor_requires_cabin",
+      "source_refs": [
+        "q6755L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未驾火萤IV要求待舱",
+      "assumptions": [
+        "要求不同于实际已待舱 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "missing_both_supports_worsens_condition",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.missing_both_supports_worsens_condition",
+      "source_refs": [
+        "q6755L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "装甲与休眠舱均缺失才推出进一步恶化",
+      "assumptions": [
+        "两项合取不能降成任缺一项 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "literal_leaving_conflicts_with_survival",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.literal_leaving_conflicts_with_survival",
+      "source_refs": [
+        "q6755L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离群即已死强读与存活候选冲突",
+      "assumptions": [
+        "同一时点同对象sort和离群、非已死前提显式 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "process_leaving_does_not_imply_already_dead",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.process_leaving_does_not_imply_already_dead",
+      "source_refs": [
+        "q6755L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "衰亡过程读法不蕴含已经死亡",
+      "assumptions": [
+        "显式模型保留离群且开始不可逆衰亡但非已死 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ar214_death_conflicts_with_broad_scope_only_via_bridge",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.ar214_death_conflicts_with_broad_scope_only_via_bridge",
+      "source_refs": [
+        "q6749L165Ref0",
+        "q6755L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "AR214死亡与全域无死亡候选需时间范围桥接",
+      "assumptions": [
+        "不同对象/机制/时点不自动等同；梦域较弱读法还需梦内归属 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wounds_do_not_support_entropy_cause",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.wounds_do_not_support_entropy_cause",
+      "source_refs": [
+        "q6755L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "致死创伤与非失熵死并列",
+      "assumptions": [
+        "未仅由伤痕推凶手身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "crossing_requires_acheron",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.crossing_requires_acheron",
+      "source_refs": [
+        "q6755L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨死亡需要黄泉在场",
+      "assumptions": [
+        "必要不等于在场必安全 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sword_risk_triggers_protective_duty",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.sword_risk_triggers_protective_duty",
+      "source_refs": [
+        "q6755L190Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拔刀可能触发不许主角在场义务",
+      "assumptions": [
+        "不是已拔刀或实际主角不在场 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "last_survivor_task_requires_nihility_event",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.last_survivor_task_requires_nihility_event",
+      "source_refs": [
+        "q6755L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后幸存者任务需虚无淹没一切前件",
+      "assumptions": [
+        "不把条件任务当当前宇宙已全灭 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "protection_keeps_feasibility_condition",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.protection_keeps_feasibility_condition",
+      "source_refs": [
+        "q6755L271Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保护要求保留做得到条件",
+      "assumptions": [
+        "未无条件强化能力 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "guilt_dream_conflict_needs_same_dream_mechanism",
+      "lean_definition": "StarRail.PenaconyFinale4Checks.guilt_dream_conflict_needs_same_dream_mechanism",
+      "source_refs": [
+        "q6742L166Ref0",
+        "q6755L224Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仍梦到死者与做梦机能未恢复须机制同义桥接才冲突",
+      "assumptions": [
+        "睡眠能力/入梦窗口/内疚回忆可能不同，不静默混同 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

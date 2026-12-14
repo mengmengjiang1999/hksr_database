@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "stage": "penacony-finale-halves",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:6755",
+      "title": "分成两半的迷梦",
+      "raw_sha256": "ec61fb16123523040b94b103e91271900592b6ad228368137af26152f2b357ca",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "7811437af02de8b19d32c7f7f932dad99bc362578268f8aa938856c305c4f815",
+      "roots": [
+        "v197iqvu5fT1767842791720"
+      ],
+      "nodes": [
+        {
+          "id": "v197iqvu5fT1767842791720",
+          "successors": [
+            "0z2p4orapm8hT1767842855615",
+            "v8j296ygejT1767842855956",
+            "1dwd051oaibT1767842856254"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "0z2p4orapm8hT1767842855615",
+          "successors": [
+            "1dwd051oaibT1767842856254"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "v8j296ygejT1767842855956",
+          "successors": [
+            "1dwd051oaibT1767842856254"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "1dwd051oaibT1767842856254",
+          "successors": [
+            "pvyok0g2nzeT1767842897064",
+            "a4fqu10dnkjT1767842897448"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "pvyok0g2nzeT1767842897064",
+          "successors": [
+            "hq8anl8u5crT1767842906091"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "a4fqu10dnkjT1767842897448",
+          "successors": [
+            "hq8anl8u5crT1767842906091"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "hq8anl8u5crT1767842906091",
+          "successors": [
+            "kzg3klg0wqaT1767842915924",
+            "gn2vs8lox88T1767842916276"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "kzg3klg0wqaT1767842915924",
+          "successors": [
+            "fw2q5u4gkglT1767842940180"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "gn2vs8lox88T1767842916276",
+          "successors": [
+            "fw2q5u4gkglT1767842940180"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "fw2q5u4gkglT1767842940180",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 10,
+        "edge_count": 13,
+        "roots": [
+          "v197iqvu5fT1767842791720"
+        ],
+        "terminals": [
+          "fw2q5u4gkglT1767842940180"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "v197iqvu5fT1767842791720": [
+            "v197iqvu5fT1767842791720"
+          ],
+          "0z2p4orapm8hT1767842855615": [
+            "v197iqvu5fT1767842791720",
+            "0z2p4orapm8hT1767842855615"
+          ],
+          "v8j296ygejT1767842855956": [
+            "v197iqvu5fT1767842791720",
+            "v8j296ygejT1767842855956"
+          ],
+          "1dwd051oaibT1767842856254": [
+            "v197iqvu5fT1767842791720",
+            "1dwd051oaibT1767842856254"
+          ],
+          "pvyok0g2nzeT1767842897064": [
+            "v197iqvu5fT1767842791720",
+            "1dwd051oaibT1767842856254",
+            "pvyok0g2nzeT1767842897064"
+          ],
+          "a4fqu10dnkjT1767842897448": [
+            "v197iqvu5fT1767842791720",
+            "1dwd051oaibT1767842856254",
+            "a4fqu10dnkjT1767842897448"
+          ],
+          "hq8anl8u5crT1767842906091": [
+            "v197iqvu5fT1767842791720",
+            "1dwd051oaibT1767842856254",
+            "pvyok0g2nzeT1767842897064",
+            "hq8anl8u5crT1767842906091"
+          ],
+          "kzg3klg0wqaT1767842915924": [
+            "v197iqvu5fT1767842791720",
+            "1dwd051oaibT1767842856254",
+            "pvyok0g2nzeT1767842897064",
+            "hq8anl8u5crT1767842906091",
+            "kzg3klg0wqaT1767842915924"
+          ],
+          "gn2vs8lox88T1767842916276": [
+            "v197iqvu5fT1767842791720",
+            "1dwd051oaibT1767842856254",
+            "pvyok0g2nzeT1767842897064",
+            "hq8anl8u5crT1767842906091",
+            "gn2vs8lox88T1767842916276"
+          ],
+          "fw2q5u4gkglT1767842940180": [
+            "v197iqvu5fT1767842791720",
+            "1dwd051oaibT1767842856254",
+            "pvyok0g2nzeT1767842897064",
+            "hq8anl8u5crT1767842906091",
+            "kzg3klg0wqaT1767842915924",
+            "fw2q5u4gkglT1767842940180"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 10,
+    "edges": 13
+  }
+}
