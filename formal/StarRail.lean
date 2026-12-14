@@ -436,3 +436,7 @@ import StarRail.AmphoreusCreation5695
 import StarRail.AmphoreusCreation5695Extra
 import StarRail.AmphoreusCreationGraph
 import StarRail.AmphoreusCreationChecks
+import StarRail.AmphoreusYears5757
+import StarRail.AmphoreusYears5757Extra
+import StarRail.AmphoreusYearsGraph
+import StarRail.AmphoreusYearsChecks
