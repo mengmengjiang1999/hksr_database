@@ -740,3 +740,7 @@ import StarRail.PlanarcadiaChips38102
 import StarRail.PlanarcadiaChips38102Extra
 import StarRail.PlanarcadiaChips3Graph
 import StarRail.PlanarcadiaChips3Checks
+import StarRail.PlanarcadiaChips48104
+import StarRail.PlanarcadiaChips48104Extra
+import StarRail.PlanarcadiaChips4Graph
+import StarRail.PlanarcadiaChips4Checks

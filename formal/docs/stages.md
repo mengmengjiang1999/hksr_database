@@ -164,7 +164,8 @@
 | 鸣笛于归寂之时·舞台春秋 | 1 篇，898 条组合记录，16 条剧情定理 | `fe2a193` | [#158](https://github.com/mengmengjiang1999/hksr_database/pull/158)，基于 #157 | [132 项测试、74305 条声明审计通过](planarcadia-show-stage-acceptance.md) |
 | 挥掷千星的筹码·为何一切尚未消失？ | 1 篇，295 条组合记录，17 条剧情定理 | `139d887` | [#159](https://github.com/mengmengjiang1999/hksr_database/pull/159)，基于 #158 | [132 项测试、74644 条声明审计通过](planarcadia-chips-vanish-acceptance.md) |
 | 挥掷千星的筹码·世界饥饿剧场 | 1 篇，153 条组合记录，15 条剧情定理 | `b7e4440` | [#160](https://github.com/mengmengjiang1999/hksr_database/pull/160)，基于 #159 | [132 项测试、74834 条声明审计通过](planarcadia-chips-hunger-acceptance.md) |
-| 挥掷千星的筹码·关于他人的痛苦 | 1 篇，455 条组合记录，17 条剧情定理 | `lean/05-06-03-suffering` | 基于 #160 单独交付 | [132 项测试、75335 条声明审计通过](planarcadia-chips-suffering-acceptance.md) |
+| 挥掷千星的筹码·关于他人的痛苦 | 1 篇，455 条组合记录，17 条剧情定理 | `0adba57` | [#161](https://github.com/mengmengjiang1999/hksr_database/pull/161)，基于 #160 | [132 项测试、75335 条声明审计通过](planarcadia-chips-suffering-acceptance.md) |
+| 挥掷千星的筹码·艺术的共谋，图像的肉身 | 1 篇，416 条组合记录，16 条剧情定理 | `lean/05-06-04-art` | 基于 #161 单独交付 | [132 项测试、75795 条声明审计通过](planarcadia-chips-art-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
