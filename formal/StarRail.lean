@@ -448,3 +448,7 @@ import StarRail.AmphoreusWax5779
 import StarRail.AmphoreusWax5779Extra
 import StarRail.AmphoreusWaxGraph
 import StarRail.AmphoreusWaxChecks
+import StarRail.AmphoreusWind5774
+import StarRail.AmphoreusWind5774Extra
+import StarRail.AmphoreusWindGraph
+import StarRail.AmphoreusWindChecks
