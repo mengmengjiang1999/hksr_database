@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-welcome-reproduction",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:6996",
+      "title": "机械复制时代的艺术作品",
+      "raw_sha256": "6f6ec0fa5847c5ddf969710b08993ecf168ba76421172f86aee47673db0d3845",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "7e8adcac0d7ef12410cf1c753964325a9e49c544a4f815415f8710945308b7b7",
+      "roots": [
+        "eyxdbwz52quT1772179536351"
+      ],
+      "nodes": [
+        {
+          "id": "eyxdbwz52quT1772179536351",
+          "successors": [
+            "jqj5nyrm73eT1772179682372",
+            "hxyhgjy46xT1772179682747"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "jqj5nyrm73eT1772179682372",
+          "successors": [
+            "7py91ato05eT1772179698161"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "hxyhgjy46xT1772179682747",
+          "successors": [
+            "7py91ato05eT1772179698161"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "7py91ato05eT1772179698161",
+          "successors": [
+            "b6sxvtk7fjT1772179779621"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "b6sxvtk7fjT1772179779621",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 5,
+        "edge_count": 5,
+        "roots": [
+          "eyxdbwz52quT1772179536351"
+        ],
+        "terminals": [
+          "b6sxvtk7fjT1772179779621"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "eyxdbwz52quT1772179536351": [
+            "eyxdbwz52quT1772179536351"
+          ],
+          "jqj5nyrm73eT1772179682372": [
+            "eyxdbwz52quT1772179536351",
+            "jqj5nyrm73eT1772179682372"
+          ],
+          "hxyhgjy46xT1772179682747": [
+            "eyxdbwz52quT1772179536351",
+            "hxyhgjy46xT1772179682747"
+          ],
+          "7py91ato05eT1772179698161": [
+            "eyxdbwz52quT1772179536351",
+            "jqj5nyrm73eT1772179682372",
+            "7py91ato05eT1772179698161"
+          ],
+          "b6sxvtk7fjT1772179779621": [
+            "eyxdbwz52quT1772179536351",
+            "jqj5nyrm73eT1772179682372",
+            "7py91ato05eT1772179698161",
+            "b6sxvtk7fjT1772179779621"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 5,
+    "edges": 5
+  }
+}
