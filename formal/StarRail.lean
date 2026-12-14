@@ -889,3 +889,7 @@ import StarRail.WardanceA43848
 import StarRail.WardanceA43848Extra
 import StarRail.WardanceA4Graph
 import StarRail.WardanceA4Checks
+import StarRail.WardanceA53852
+import StarRail.WardanceA53852Extra
+import StarRail.WardanceA5Graph
+import StarRail.WardanceA5Checks
