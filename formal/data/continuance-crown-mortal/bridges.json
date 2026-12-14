@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "matched_fire_records_yield_only_suspicion",
+      "lean_definition": "StarRail.Crown2Checks.matched_fire_records_yield_only_suspicion",
+      "source_refs": [
+        "q2532L531Ref0",
+        "q2532L532Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灭火记录相近只能有理由怀疑相关",
+      "assumptions": [
+        "不是两案同犯或既定因果 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_known_location_not_no_location",
+      "lean_definition": "StarRail.Crown2Checks.no_known_location_not_no_location",
+      "source_refs": [
+        "q2532L715Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真理医生不知道受害者所在",
+      "assumptions": [
+        "否定存在已知地点，不等于没有真实位置 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "safety_report_has_two_distinct_claims",
+      "lean_definition": "StarRail.Crown2Checks.safety_report_has_two_distinct_claims",
+      "source_refs": [
+        "q2532L753Ref0",
+        "q2532L771Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "螺丝说传走且无生命危险",
+      "assumptions": [
+        "与追踪旁白未知为不同认知层，不用未知否定安全 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "contact_report_places_asta_inside_station",
+      "lean_definition": "StarRail.Crown2Checks.contact_report_places_asta_inside_station",
+      "source_refs": [
+        "q2532L754Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实际接触后判断仍站内",
+      "assumptions": [
+        "人物调查结论需明确采用，不将之前猜测同步视为已证实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "finding_fire_predicts_recovery_method",
+      "lean_definition": "StarRail.Crown2Checks.finding_fire_predicts_recovery_method",
+      "source_refs": [
+        "q2532L760Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "找到火后预测有方法接回",
+      "assumptions": [
+        "不由可找方法推出当下已救回 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "extinguishing_fire_is_sufficient_for_plot_end",
+      "lean_definition": "StarRail.Crown2Checks.extinguishing_fire_is_sufficient_for_plot_end",
+      "source_refs": [
+        "q2532L763Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "冥火灭则阴谋破",
+      "assumptions": [
+        "不能反推阴谋破必所有火种消失 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "folding_space_needs_parameter_change",
+      "lean_definition": "StarRail.Crown2Checks.folding_space_needs_parameter_change",
+      "source_refs": [
+        "q2532L764Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "参数修改才使折叠空间可限火路线",
+      "assumptions": [
+        "可封不等于当前已完成所有封存 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rescue_and_fire_escape_are_distinct_outcomes",
+      "lean_definition": "StarRail.Crown2Checks.rescue_and_fire_escape_are_distinct_outcomes",
+      "source_refs": [
+        "q2532L807Ref0",
+        "q2532L808Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救到艾丝妲与冥火逃走可并存",
+      "assumptions": [
+        "救人不等于已收容火 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "later_containment_does_not_erase_earlier_escape",
+      "lean_definition": "StarRail.Crown2Checks.later_containment_does_not_erase_earlier_escape",
+      "source_refs": [
+        "q2532L808Ref0",
+        "q2532L970Ref0",
+        "q2532L971Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先逃后另一处被收容",
+      "assumptions": [
+        "早晚为显式两个状态，不强设瞬时同一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "third_party_intervention_is_claimed",
+      "lean_definition": "StarRail.Crown2Checks.third_party_intervention_is_claimed",
+      "source_refs": [
+        "q2532L984Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "医生自述取得火种并干涉传送",
+      "assumptions": [
+        "不同于无名网络用户自动身份合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "counterfactual_rescue_has_feasible_selected_witness",
+      "lean_definition": "StarRail.Crown2Checks.counterfactual_rescue_has_feasible_selected_witness",
+      "source_refs": [
+        "q2532L984Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未干预的反事实有可行前件时才有选定后果见证",
+      "assumptions": [
+        "使用counterfactualFrame.nonempty_of_possible；不能靠空状态或不可行前件证明实际全员获救，结论不指当前受害者已死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "standing_requires_previous_fall_and_no_help",
+      "lean_definition": "StarRail.Crown2Checks.standing_requires_previous_fall_and_no_help",
+      "source_refs": [
+        "q2532L993Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "站起的必要条件为先跌且无人扶",
+      "assumptions": [
+        "人物哲学判断显式采纳，不作为现实教育或伤害建议 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "enlightenment_requires_self_questioning",
+      "lean_definition": "StarRail.Crown2Checks.enlightenment_requires_self_questioning",
+      "source_refs": [
+        "q2532L997Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凡人开悟需要自我求索",
+      "assumptions": [
+        "单向必要条件，不声称质疑必开悟 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "correlation_report_does_not_identify_culprit",
+      "lean_definition": "StarRail.Crown2Checks.correlation_report_does_not_identify_culprit",
+      "source_refs": [
+        "q2532L531Ref0",
+        "q2532L532Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可疑关联话语不证明同一凶手",
+      "assumptions": [
+        "非空全sort反例，仅非蕴含 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
