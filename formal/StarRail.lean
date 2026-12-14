@@ -1045,3 +1045,7 @@ import StarRail.CityChallenge1102144
 import StarRail.CityChallenge1102144Extra
 import StarRail.CityChallenge1Graph
 import StarRail.CityChallenge1Checks
+import StarRail.CityChallenge28139
+import StarRail.CityChallenge28139Extra
+import StarRail.CityChallenge2Graph
+import StarRail.CityChallenge2Checks

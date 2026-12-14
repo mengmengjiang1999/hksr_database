@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "three_days_cloud_at_most_seven_point_seven_seven_six_billion",
+      "lean_definition": "StarRail.CityChallenge2Checks.three_days_cloud_at_most_seven_point_seven_seven_six_billion",
+      "source_refs": [
+        "q8139L11Ref0",
+        "q8139L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三天钱云最大77.76亿",
+      "assumptions": [
+        "同一云、86400秒/日、以给出速率积分的外部单位桥；不计其它花钱渠道 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cloud_alone_cannot_clear_twenty_billion",
+      "lean_definition": "StarRail.CityChallenge2Checks.cloud_alone_cannot_clear_twenty_billion",
+      "source_refs": [
+        "q8139L11Ref0",
+        "q8139L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "天气卡独自不足清空200亿",
+      "assumptions": [
+        "由真正上限及期限推导，不因7.716的近似舍入制造矛盾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shops_even_sixtyeight_hours_insufficient",
+      "lean_definition": "StarRail.CityChallenge2Checks.shops_even_sixtyeight_hours_insufficient",
+      "source_refs": [
+        "q8139L112Ref0",
+        "q8139L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按1.5亿/时即满68时仍至多102亿",
+      "assumptions": [
+        "余时不到68由外部cap保守放宽为68，不强整数化系统时 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "quoted_travel_packages_total_two_billion",
+      "lean_definition": "StarRail.CityChallenge2Checks.quoted_travel_packages_total_two_billion",
+      "source_refs": [
+        "q8139L136Ref0",
+        "q8139L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两旅行套餐标价合20亿",
+      "assumptions": [
+        "报价合计而非已实际扣款20亿，优惠未披露 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "listed_big_quotes_not_complete_daily_total",
+      "lean_definition": "StarRail.CityChallenge2Checks.listed_big_quotes_not_complete_daily_total",
+      "source_refs": [
+        "q8139L84Ref0",
+        "q8139L109Ref0",
+        "q8139L136Ref0",
+        "q8139L138Ref0",
+        "q8139L148Ref0",
+        "q8139L228Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选五大报价总28.2亿，与日报相差59.96亿",
+      "assumptions": [
+        "仅报价和报表算术，不认未列差额即造假或真实额外交易；还有其它收购和投资 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "exact_eighty_eight_conflicts_with_same_day_exact_report",
+      "lean_definition": "StarRail.CityChallenge2Checks.exact_eighty_eight_conflicts_with_same_day_exact_report",
+      "source_refs": [
+        "q8139L228Ref0",
+        "q8139L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "88亿精确读法与88.16亿同口径冲突",
+      "assumptions": [
+        "仅选择237精确候选并采纳两证言；不据此断定错误 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rounded_day_eighty_eight_is_compatible",
+      "lean_definition": "StarRail.CityChallenge2Checks.rounded_day_eighty_eight_is_compatible",
+      "source_refs": [
+        "q8139L228Ref0",
+        "q8139L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按亿四舍五入的88亿兼容",
+      "assumptions": [
+        "区间87.5亿≤x<88.5亿，精度桥明确；原句未强制某种舍入法 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "deposit_forfeiture_requires_itinerary_breach",
+      "lean_definition": "StarRail.CityChallenge2Checks.deposit_forfeiture_requires_itinerary_breach",
+      "source_refs": [
+        "q8139L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "行程违约才触发定金不可退",
+      "assumptions": [
+        "不扩为无条件全款没收 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_past_five_season_was_last",
+      "lean_definition": "StarRail.CityChallenge2Checks.every_past_five_season_was_last",
+      "source_refs": [
+        "q8139L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所指过去五赛季逐季垫底",
+      "assumptions": [
+        "限定过去窗口，不预测所有未来 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_contracted_drivers_left",
+      "lean_definition": "StarRail.CityChallenge2Checks.all_contracted_drivers_left",
+      "source_refs": [
+        "q8139L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "该队签约车手皆离队",
+      "assumptions": [
+        "不推未来不可招聘或目前全球无车手 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "decimal_day_approximation_is_not_exact_duration",
+      "lean_definition": "StarRail.CityChallenge2Checks.decimal_day_approximation_is_not_exact_duration",
+      "source_refs": [
+        "q8139L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "满速200亿时长在7.716与7.717天间",
+      "assumptions": [
+        "使用源200亿和3万/秒，近似读数非精确7.716；无整数日假定 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "deposit_clause_not_full_price_forfeiture",
+      "lean_definition": "StarRail.CityChallenge2Checks.deposit_clause_not_full_price_forfeiture",
+      "source_refs": [
+        "q8139L138Ref0",
+        "q8139LO55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全款没收请求不能倒灌合同",
+      "assumptions": [
+        "实际定金条件可满足但全款必没收为假 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "gift_intention_not_actual_gift_violation",
+      "lean_definition": "StarRail.CityChallenge2Checks.gift_intention_not_actual_gift_violation",
+      "source_refs": [
+        "q8139L40Ref0",
+        "q8139L231Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赏罚分配意图与禁赠协议不足断已违规",
+      "assumptions": [
+        "需已转账、属直接无偿赠予、无例外桥，均未由本段保证 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "near_bankruptcy_not_completed_bankruptcy",
+      "lean_definition": "StarRail.CityChallenge2Checks.near_bankruptcy_not_completed_bankruptcy",
+      "source_refs": [
+        "q8139L147Ref0",
+        "q8139L161Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "濒破产与比喻说破产车队不自动法律已破产",
+      "assumptions": [
+        "采用过往战绩/车手离开/濒破产真实公式仍无完成破产结论 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
