@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "supply",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.supply",
+      "source_refs": [
+        "q5001L56Ref0",
+        "q5001L68Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原初十二瓶与现存三瓶相差九瓶，余量占四分之一",
+      "assumptions": [
+        "原数为传闻，采纳后才能比较，无法判断其余九瓶去向"
+      ]
+    },
+    {
+      "id": "diplomatic_gift",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.diplomatic_gift",
+      "source_refs": [
+        "q5000L152Ref0",
+        "q5001L75Ref0",
+        "q5001L110Ref0",
+        "q5001L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "礼物备妥、列车饮酒限制、收礼和改日议盟分开",
+      "assumptions": [
+        "采纳前节转述，收礼不等于饮用"
+      ]
+    },
+    {
+      "id": "no_alignment",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.no_alignment",
+      "source_refs": [
+        "q5001L72Ref0",
+        "q5001L79Ref0",
+        "q5001L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅表达结盟意向，丹恒愿帮助逐火同时无意站队",
+      "assumptions": [
+        "仅并列双方意向和承诺"
+      ]
+    },
+    {
+      "id": "healed_scope",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.healed_scope",
+      "source_refs": [
+        "q5001L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若仍未痊愈，按风堇陈述便不在她受托照料的伤者中",
+      "assumptions": [
+        "仅以受托照料者为范围"
+      ]
+    },
+    {
+      "id": "spindle",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.spindle",
+      "source_refs": [
+        "q5001L148Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "纺锤象征阿格莱雅到场，遇到为难时依嘱出示",
+      "assumptions": [
+        "不设物与人同一"
+      ]
+    },
+    {
+      "id": "door_threshold",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.door_threshold",
+      "source_refs": [
+        "q5001L188Ref0",
+        "q5001L495Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缇安承诺与遐蝶嘱咐同一限定，遵守时开门排除非紧急情形",
+      "assumptions": [
+        "明确假设承诺得到遵守"
+      ]
+    },
+    {
+      "id": "door_cost",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.door_cost",
+      "source_refs": [
+        "q5001L187Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每次使用百界门均会损害缇安身体",
+      "assumptions": [
+        "采用遐蝶的全称判断并提供一次使用事件"
+      ]
+    },
+    {
+      "id": "promise_to_help",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.promise_to_help",
+      "source_refs": [
+        "q5001L247Ref0",
+        "q5001L248Ref0",
+        "q5001L249Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不再叫粉色小狗会触发迷迷协助回忆的承诺",
+      "assumptions": [
+        "没有保证实际找回记忆"
+      ]
+    },
+    {
+      "id": "thread_conditions",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.thread_conditions",
+      "source_refs": [
+        "q5001L341Ref0",
+        "q5001L355Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "金丝共鸣需念祷词，没有勾勒则看不见灵魂残影",
+      "assumptions": [
+        "分别列出两条前提"
+      ]
+    },
+    {
+      "id": "voting_scope",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.voting_scope",
+      "source_refs": [
+        "q5001L482Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "逐火议题上的公民大会投票对应那刻夏的反对票",
+      "assumptions": [
+        "仅核对该议题"
+      ]
+    },
+    {
+      "id": "pact",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.pact",
+      "source_refs": [
+        "q5001L486Ref0",
+        "q5001L487Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "善意泰坦提供支持，黄金裔承诺仅最后一刻回收，欧洛尼斯的情况另述",
+      "assumptions": [
+        "采纳双方承诺，另保留缇安对例外情形的判断"
+      ]
+    },
+    {
+      "id": "traced_objects",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.traced_objects",
+      "source_refs": [
+        "q5001L149Ref0",
+        "q5001L330Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "引纬的勾勒规则与后来复述一致",
+      "assumptions": [
+        "对象须在树庭周遭且属已形或未形之物"
+      ]
+    },
+    {
+      "id": "soul_conjecture",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.soul_conjecture",
+      "source_refs": [
+        "q5001L537Ref0",
+        "q5001L542Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曾有恻隐、终至魂息离体与被吞噬后无灵魂的推测分列",
+      "assumptions": [
+        "最后一项须引入遐蝶猜测且确认对象被吞噬"
+      ]
+    },
+    {
+      "id": "recorded_instructions",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.recorded_instructions",
+      "source_refs": [
+        "q5001L561Ref0",
+        "q5001L563Ref0",
+        "q5001L1214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预录信息要求回收遗体，现实中那刻夏仍自称幸存者",
+      "assumptions": [
+        "在录制情境采纳读取条件和回收指令，不能将指令当作死亡事实"
+      ]
+    },
+    {
+      "id": "instructor",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.instructor",
+      "source_refs": [
+        "q5001L593Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若能亲自讲解，可依遐蝶的条件判断推知仍然活着",
+      "assumptions": [
+        "需要本人实际讲解"
+      ]
+    },
+    {
+      "id": "successive_debates",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.successive_debates",
+      "source_refs": [
+        "q5001L672Ref0",
+        "q5001L673Ref0",
+        "q5001L675Ref0",
+        "q5001L677Ref0",
+        "q5001L678Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "届次数字保证两场不同，未召开的一届无胜者，上一届白厄夺冠并已连胜十届",
+      "assumptions": [
+        "依卡吕普索澄清，把上届读为第七百五十一届"
+      ]
+    },
+    {
+      "id": "escape_requirements",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.escape_requirements",
+      "source_refs": [
+        "q5001L822Ref0",
+        "q5001L826Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "现身需要帮助，脱险要求替卡吕普索夺回正身",
+      "assumptions": [
+        "分别假设现身与逃脱，不倒置条件"
+      ]
+    },
+    {
+      "id": "definition_of_lie",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.definition_of_lie",
+      "source_refs": [
+        "q5001L837Ref0",
+        "q5001L838Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若把剪接事实算谎言，采信从未说谎将排除过去剪接事实",
+      "assumptions": [
+        "需把遐蝶的评价应用到卡吕普索的断言，保留未来承诺"
+      ]
+    },
+    {
+      "id": "butterfly_trial",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.butterfly_trial",
+      "source_refs": [
+        "q5001L925Ref0",
+        "q5001L1069Ref0",
+        "q5001L1070Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若通过的是神蝶考验，可按传说推得已证明无私之爱",
+      "assumptions": [
+        "需桥接两处考验，未推出充分性"
+      ]
+    },
+    {
+      "id": "route_to_crown",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.route_to_crown",
+      "source_refs": [
+        "q5001L1021Ref0",
+        "q5001L1040Ref0",
+        "q5001L1047Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按指定方法采火并献给神蝶即可前往王座",
+      "assumptions": [
+        "采到余火还需要指定方式和供奉前提"
+      ]
+    },
+    {
+      "id": "alias_check",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.alias_check",
+      "source_refs": [
+        "q5001L1087Ref0",
+        "q5001L1089Ref0",
+        "q5001L1092Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "美狄亚与卡吕普索之名可区分，当前形貌者揭示为瑟希斯",
+      "assumptions": [
+        "仅揭示本次出场身份"
+      ]
+    },
+    {
+      "id": "two_rescue_reports",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.two_rescue_reports",
+      "source_refs": [
+        "q5001L679Ref0",
+        "q5001L1109Ref0",
+        "q5001L1210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前后救人陈述与那刻夏本人恢复说话分列",
+      "assumptions": [
+        "不把那刻夏与瑟希斯全局等同"
+      ]
+    },
+    {
+      "id": "three_parts",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.three_parts",
+      "source_refs": [
+        "q5001L1104Ref0",
+        "q5001L1105Ref0",
+        "q5001L1214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "火种三份分别位于金枝誓言、琥珀和那刻夏躯壳，另有身负一颗的陈述",
+      "assumptions": [
+        "部分数与整颗数是不同度量，不直接加减"
+      ]
+    },
+    {
+      "id": "restoration",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.restoration",
+      "source_refs": [
+        "q5001L1112Ref0",
+        "q5001L1116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拼合与铸成各有后果，能交锋不等于获胜",
+      "assumptions": [
+        "分别假设已拼合、已铸成"
+      ]
+    },
+    {
+      "id": "emergency_opening",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.emergency_opening",
+      "source_refs": [
+        "q5001L188Ref0",
+        "q5001L495Ref0",
+        "q5001L1204Ref0",
+        "q5001L1220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采纳开门自述后，承诺内容成立等价于不能认定并非万不得已",
+      "assumptions": [
+        "使用双重否定，不把歉意视为违约证明"
+      ]
+    },
+    {
+      "id": "rescue_counterfactual",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.rescue_counterfactual",
+      "source_refs": [
+        "q5001L1202Ref0",
+        "q5001L1205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若不出手便无法生还且已经安全抵达，不能认定缇安未出手",
+      "assumptions": [
+        "另需反事实中心性与生还死亡互斥，仍不直接认定符合承诺"
+      ]
+    },
+    {
+      "id": "family_visit",
+      "lean_definition": "StarRail.AmphoreusGroveChecks.family_visit",
+      "source_refs": [
+        "q5001L1218Ref0",
+        "q5001L1234Ref0",
+        "q5001L1237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先慰问再面见是两分支相同的计划，家属知情权是那刻夏主张",
+      "assumptions": [
+        "未认定已经慰问或已获准"
+      ]
+    }
+  ]
+}
