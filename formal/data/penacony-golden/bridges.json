@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "both_balance_menus_are_complementary",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.both_balance_menus_are_complementary",
+      "source_refs": [
+        "q2679LO4Ref0",
+        "q2679LO5Ref0",
+        "q2679LO24Ref0",
+        "q2679LO25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤的预算和游乐代币各有花光与未花光的互斥分支。",
+      "assumptions": [
+        "每对在相同余额状态求值，两笔资源彼此独立。"
+      ]
+    },
+    {
+      "id": "token_amount_agrees",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.token_amount_agrees",
+      "source_refs": [
+        "q2679L118Ref0",
+        "q2679L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "管理员说明和实际领取都是十枚代币。",
+      "assumptions": [
+        "仅比较枚数，不将两个描述相加。"
+      ]
+    },
+    {
+      "id": "knowledge_rules_out_unspent_path",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.knowledge_rules_out_unspent_path",
+      "source_refs": [
+        "q2679LO24Ref0",
+        "q2679LO25Ref0",
+        "q2679L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知道代币已花光时不能仍处于未用完分支。",
+      "assumptions": [
+        "知识有事实性，时间与代币账户对齐。"
+      ]
+    },
+    {
+      "id": "local_status_conflicts_if_aligned",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.local_status_conflicts_if_aligned",
+      "source_refs": [
+        "q2679LO31Ref0",
+        "q2679L148Ref0",
+        "q2683L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤先肯定至少现在是本地人，后又否认。按同一时点同一词义采纳有冲突。",
+      "assumptions": [
+        "选了对应问句，视两次回答为真且本地人含义未变。"
+      ]
+    },
+    {
+      "id": "legal_identity_and_nonlocal_origin",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.legal_identity_and_nonlocal_origin",
+      "source_refs": [
+        "q2679L146Ref0",
+        "q2679L148Ref0",
+        "q2683L181Ref0",
+        "q2683L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤拥有合法身份、并非本地人和隐瞒某事可以共存。",
+      "assumptions": [
+        "在同一解释中采用后来的澄清，不采纳本地人自述。"
+      ]
+    },
+    {
+      "id": "bird_without_shared_visibility",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.bird_without_shared_visibility",
+      "source_refs": [
+        "q2679L78Ref0",
+        "q2679L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "叙述中的小鸟飞走和流萤没看见它相容。",
+      "assumptions": [
+        "检验流萤猜测的内容，观察能力随人而异。"
+      ]
+    },
+    {
+      "id": "restoration_with_no_completed_action",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.restoration_with_no_completed_action",
+      "source_refs": [
+        "q2683L79Ref0",
+        "q2683L95Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若未完成卡通行动却已复原，按所述规则就需要再次触碰电视。",
+      "assumptions": [
+        "条件推理中复原与规则针对同一次变身，不断言未完成路线实际发生。"
+      ]
+    },
+    {
+      "id": "later_touch_requirement_suffices_for_earlier_rule",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.later_touch_requirement_suffices_for_earlier_rule",
+      "source_refs": [
+        "q2683L79Ref0",
+        "q2683L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后段要求再触碰电视的条件能满足前段的二选一必要条件。",
+      "assumptions": [
+        "在后段所指的当前状态比较同一电视和同一次复原。"
+      ]
+    },
+    {
+      "id": "all_three_counts_meet_the_threshold",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.all_three_counts_meet_the_threshold",
+      "source_refs": [
+        "q2680L43Ref0",
+        "q2680LO36Ref0",
+        "q2680LO37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三份、四份、五份均满足契约中的最低数量。",
+      "assumptions": [
+        "采用至少三份读法，并假定已帮助解忧。"
+      ]
+    },
+    {
+      "id": "exact_three_would_reject_the_full_set",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.exact_three_would_reject_the_full_set",
+      "source_refs": [
+        "q2680L43Ref0",
+        "q2680LO36Ref0",
+        "q2680L143Ref0",
+        "q2680L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若读成只能恰好三份，将排除五份时的交差分支。",
+      "assumptions": [
+        "五份选项与统计对应相同一次交差。"
+      ]
+    },
+    {
+      "id": "twenty_periods_agree_with_ten_millennia",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.twenty_periods_agree_with_ten_millennia",
+      "source_refs": [
+        "q2680L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二十个五百年与一万年一致。",
+      "assumptions": [
+        "比较梦泡角色对同一囚禁期的两个计量。"
+      ]
+    },
+    {
+      "id": "strict_plural_duration_conflict",
+      "lean_definition": "StarRail.PenaconyGoldenChecks.strict_plural_duration_conflict",
+      "source_refs": [
+        "q2680L122Ref0",
+        "q2680L125Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在和平应答中，若数万年严格指至少两万年，与此前一万年冲突。",
+      "assumptions": [
+        "指同一囚禁期且对数万年作严格下界解读。未合并另一支的战斗回应。"
+      ]
+    }
+  ]
+}

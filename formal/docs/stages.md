@@ -16,7 +16,8 @@
 | 云树百丈蔽重楼 | 5 篇，840 条组合记录，12 条剧情定理 | `0038927` | [#10](https://github.com/mengmengjiang1999/hksr_database/pull/10)，基于 #9 | [90 项测试、10192 条声明审计通过](luofu-tower-acceptance.md) |
 | 劫波渡尽战云收 | 1 篇，542 条组合记录，12 条剧情定理 | `7967d37` | [#11](https://github.com/mengmengjiang1999/hksr_database/pull/11)，基于 #10 | [90 项测试、10759 条声明审计通过](luofu-farewell-acceptance.md) |
 | 喧哗与骚动·跃迁与初梦 | 2 篇，250 条组合记录，14 条剧情定理 | `020734b` | [#12](https://github.com/mengmengjiang1999/hksr_database/pull/12)，基于 #11 | [94 项测试、11074 条声明审计通过](penacony-arrival-acceptance.md) |
-| 喧哗与骚动·酒店与入梦 | 2 篇，682 条组合记录，12 条剧情定理 | `lean/03-01-02-reverie-hotel` | 基于 #12 单独交付 | [94 项测试、11796 条声明审计通过](penacony-reverie-acceptance.md) |
+| 喧哗与骚动·酒店与入梦 | 2 篇，682 条组合记录，12 条剧情定理 | `89c933f` | [#13](https://github.com/mengmengjiang1999/hksr_database/pull/13)，基于 #12 | [94 项测试、11796 条声明审计通过](penacony-reverie-acceptance.md) |
+| 喧哗与骚动·黄金的时刻 | 3 篇，593 条组合记录，12 条剧情定理 | `lean/03-01-03-golden-hour` | 基于 #13 单独交付 | [94 项测试、12421 条声明审计通过](penacony-golden-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

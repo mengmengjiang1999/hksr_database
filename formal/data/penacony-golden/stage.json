@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "penacony-golden",
+  "scope": "喧哗与骚动·黄金的时刻",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2679",
+      "raw_sha256": "a87b4456f2d1a11c4d4c0836aa6eda442cfa0ed2db0fc1d80c05ba48cebe4797",
+      "readings": "penacony-golden/2679.txt",
+      "namespace": "StarRail.PenaconyGolden2679",
+      "extra_namespace": "StarRail.PenaconyGolden2679Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2683",
+      "raw_sha256": "698599a06b070170470d43a37187e70c2d56ecb15ffdda62ba922f7968212874",
+      "readings": "penacony-golden/2683.txt",
+      "namespace": "StarRail.PenaconyGolden2683",
+      "extra_namespace": "StarRail.PenaconyGolden2683Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2680",
+      "raw_sha256": "d5dcbacb15f7c9102bb69977fc9e66c257a0fc29ef31cb454defa5e8ce7a63fc",
+      "readings": "penacony-golden/2680.txt",
+      "namespace": "StarRail.PenaconyGolden2680",
+      "extra_namespace": "StarRail.PenaconyGolden2680Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json"
+  ],
+  "graph_data": "penacony-golden/graphs.json",
+  "graph_namespace": "StarRail.PenaconyGoldenGraph",
+  "bridge_data": "penacony-golden/bridges.json"
+}
