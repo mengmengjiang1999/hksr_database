@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "penacony-tender",
+  "scope": "喧哗与骚动·夜色名为温柔",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2684",
+      "raw_sha256": "a3ab2544063cc47f8a98c8e4ad395b00227708e03f41abcf13af997179aa1586",
+      "readings": "penacony-tender/2684.txt",
+      "namespace": "StarRail.PenaconyTender2684",
+      "extra_namespace": "StarRail.PenaconyTender2684Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json"
+  ],
+  "graph_data": "penacony-tender/graphs.json",
+  "graph_namespace": "StarRail.PenaconyTenderGraph",
+  "bridge_data": "penacony-tender/bridges.json"
+}

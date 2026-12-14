@@ -140,3 +140,7 @@ import StarRail.PenaconyGolden2680
 import StarRail.PenaconyGolden2680Extra
 import StarRail.PenaconyGoldenGraph
 import StarRail.PenaconyGoldenChecks
+import StarRail.PenaconyTender2684
+import StarRail.PenaconyTender2684Extra
+import StarRail.PenaconyTenderGraph
+import StarRail.PenaconyTenderChecks
