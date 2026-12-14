@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "body_chemistry_claim_is_conditional",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.body_chemistry_claim_is_conditional",
+      "source_refs": [
+        "q4335L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "化学情绪为角色条件观点",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "gun_burst_analogy_requires_right_timing",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.gun_burst_analogy_requires_right_timing",
+      "source_refs": [
+        "q4335L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "炸膛比喻限定时机",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_club_mastermind_is_not_a_named_accusation",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.unknown_club_mastermind_is_not_a_named_accusation",
+      "source_refs": [
+        "q4335L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幕后未知不补博士身份",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "action_is_bait_forecast_condition",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.action_is_bait_forecast_condition",
+      "source_refs": [
+        "q4335L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "动手引幕后仅预测",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seeing_true_monkey_requires_assistant_link_in_report",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.seeing_true_monkey_requires_assistant_link_in_report",
+      "source_refs": [
+        "q4335L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见猴必要链接方向",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "insufficient_knowledge_blocks_link_in_membership_claim",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.insufficient_knowledge_blocks_link_in_membership_claim",
+      "source_refs": [
+        "q4335L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "了解不足不能链接不推充分了解就能链接",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "venting_to_receptivity_chain_needs_both_teaching_claims",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.venting_to_receptivity_chain_needs_both_teaching_claims",
+      "source_refs": [
+        "q4335L156Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两步骤同源教学链需两内容都采用",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "guessed_inaudible_teaching_is_not_actual_hearing",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.guessed_inaudible_teaching_is_not_actual_hearing",
+      "source_refs": [
+        "q4335L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "听不到的猜测与真实听见分离",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dream_monkey_transformation_does_not_physically_regress_waking_body",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.dream_monkey_transformation_does_not_physically_regress_waking_body",
+      "source_refs": [
+        "q4335L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦猴化不等于现实身体退化",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "memory_age_estimate_is_at_least_ten_years",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.memory_age_estimate_is_at_least_ten_years",
+      "source_refs": [
+        "q4335L259Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少10年非精确年龄",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "grasped_target_removes_aim_fear_in_boothill_claim",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.grasped_target_removes_aim_fear_in_boothill_claim",
+      "source_refs": [
+        "q4335L289Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已抓目标使不怕打不准",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "recovered_hearing_and_moral_discrimination_are_both_reported",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.recovered_hearing_and_moral_discrimination_are_both_reported",
+      "source_refs": [
+        "q4335L294Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "恢复听觉与辨善恶都是后段证言",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_killing_burden_rule_is_speakers_expectation",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.first_killing_burden_rule_is_speakers_expectation",
+      "source_refs": [
+        "q4335L299Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初次杀人心理负担为期待",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "membership_impersonation_does_not_merge_boothill_and_march",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.membership_impersonation_does_not_merge_boothill_and_march",
+      "source_refs": [
+        "q4335L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "冒用三月名字不合并两人",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "childlike_mind_claim_and_hearing_discrimination_can_coexist",
+      "lean_definition": "StarRail.PenaconyBanana5Checks.childlike_mind_claim_and_hearing_discrimination_can_coexist",
+      "source_refs": [
+        "q4335L261Ref0",
+        "q4335L294Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "孩童心智与听觉辨善恶可兼容",
+      "assumptions": [
+        "叙事阶段与言语力保留；梦中不完全退化不是独立过去波提欧人物。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
