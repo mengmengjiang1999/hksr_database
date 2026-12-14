@@ -9,6 +9,7 @@ from collections import deque
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 
 QUESTS = ('2200', '2199', '2198', '2197', '2241', '2240')
@@ -123,7 +124,9 @@ def assemble(repo):
 def literal(value): return json.dumps(value, ensure_ascii=False)
 def listing(values): return '[' + ', '.join(literal(x) for x in values) + ']'
 
-def render(data, header):
+def render(data, header, namespace='StarRail.StoryGraph'):
+    if not re.fullmatch(r'StarRail\.[A-Z][A-Za-z0-9_]*', namespace):
+        raise ValueError('invalid graph namespace')
     lines=[header.rstrip(), '', '-- BEGIN GENERATED SOURCE GRAPH DATA',
            'set_option maxRecDepth 20000', 'set_option maxHeartbeats 0', '']
     names=[]
@@ -157,7 +160,7 @@ def render(data, header):
               '  g.nodes.foldl (fun count node => count + (g.successors node).length) 0', '',
               'theorem archived_node_total :', '    (sourceGraphs.map (fun g => g.nodes.length)).sum = '+str(data['totals']['nodes'])+' := by', '  decide', '',
               'theorem archived_edge_total :', '    (sourceGraphs.map edgeCount).sum = '+str(data['totals']['edges'])+' := by', '  decide', '',
-              'end StarRail.StoryGraph', '']
+              'end ' + namespace, '']
     return '\n'.join(lines)
 
 def main():

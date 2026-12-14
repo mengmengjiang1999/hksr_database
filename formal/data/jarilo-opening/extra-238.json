@@ -1,0 +1,911 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:238"
+  ],
+  "review_metadata": {
+    "reviewer": "assistant /root/clauses_a",
+    "date": "2026-12-14",
+    "method": "逐段审读全部115段及逐个29非空选项、2模板块；同话轮复合子句组合AST，未知保持未知，计数阈值/数词读法明示。",
+    "limits": "reported是证言归属不是世界公理；选项按selected分支局部采纳；情节图不是时间全序；数值阈值需章节解释外部固定。"
+  },
+  "blocks": [
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0000/data/text",
+      "kind": "template_prose",
+      "sha256": "d373b4058188534934231028756273f05ba64ebc5ac472bcc913fbab31d42705",
+      "units": [
+        {
+          "id": "j238Extra0P0Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P1Unit",
+          "start": 4,
+          "end": 14,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P2Unit",
+          "start": 15,
+          "end": 19,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P3Unit",
+          "start": 20,
+          "end": 25,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P4Unit",
+          "start": 26,
+          "end": 30,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P5Unit",
+          "start": 31,
+          "end": 35,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P6Unit",
+          "start": 36,
+          "end": 40,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P7Unit",
+          "start": 41,
+          "end": 42,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P8Unit",
+          "start": 43,
+          "end": 47,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P9Unit",
+          "start": 48,
+          "end": 94,
+          "status": "formalized",
+          "note": "模板重复叙述增加独立精确定位，内容同对白，不视重复出现为独立佐证。列车搁浅与白色星球空间位置由叙述给出；阻塞归因明确归姬子说法。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra0P9"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "j238Extra0P10Unit",
+          "start": 95,
+          "end": 121,
+          "status": "formalized",
+          "note": "模板重复叙述增加独立精确定位，内容同对白，不视重复出现为独立佐证。继续旅程必须清除本次阻塞，必要方向，不等同物理取走星核是唯一方法。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra0P10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "j238Extra0P11Unit",
+          "start": 122,
+          "end": 166,
+          "status": "formalized",
+          "note": "模板重复叙述增加独立精确定位，内容同对白，不视重复出现为独立佐证。按本话轮语境组合表达；人物证言、计划与问题不自动成为现实世界真值。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra0P11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "j238Extra0P12Unit",
+          "start": 167,
+          "end": 169,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra0P13Unit",
+          "start": 170,
+          "end": 192,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0001/data/content/0000/content",
+      "kind": "template_prose",
+      "sha256": "4415e74cb6b7b8eaa53df7c8d4d3a0522721b4ce60244b49d9957c3a3919e293",
+      "units": [
+        {
+          "id": "j238Extra1P0Unit",
+          "start": 0,
+          "end": 4,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        },
+        {
+          "id": "j238Extra1P1Unit",
+          "start": 5,
+          "end": 17,
+          "status": "nontruth",
+          "note": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "游戏界面元数据/奖励或任务步骤导航，属于呈现层；任务目标标签不证明目标已实现。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:lxtixhfhsrhT1704858523207/option",
+      "kind": "player_option",
+      "sha256": "b43eaa0d65c32f2284bed12a9c654c7f41c193a2af7855154c2663e3d056230f",
+      "units": [
+        {
+          "id": "j238Extra2Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "确认无限期计划；问题不推出实际永远无法离开。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra2"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:lpnmy0tjeqaT1704858522463/option",
+      "kind": "player_option",
+      "sha256": "81016d2435f82df1cd54d8eace05e1538be68e041739993bc5d060b297a3be1e",
+      "units": [
+        {
+          "id": "j238Extra3Unit",
+          "start": 0,
+          "end": 3,
+          "status": "formalized",
+          "note": "请求异常解释。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra3"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:apd8h3xf6yoT1704858565751/option",
+      "kind": "player_option",
+      "sha256": "924f0d3c3ddc168e222d8440ba3e9844f549c27bedf23e044c44f01a007f2fc9",
+      "units": [
+        {
+          "id": "j238Extra4Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "星核本质提问。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra4"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:daf0q4typdiT1704858564895/option",
+      "kind": "player_option",
+      "sha256": "41e8dff2316eb206def3ee130f2bd29edd084b5eeda11c399222123f8932b5e7",
+      "units": [
+        {
+          "id": "j238Extra5Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "处理本次阻塞的行动建议问题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra5"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:1dfqg5v9p9hT1704858602695/option",
+      "kind": "player_option",
+      "sha256": "1dd679d650b164d1e51ea06a584e510765e62e4ea47241c13710fde31258b96e",
+      "units": [
+        {
+          "id": "j238Extra6Unit",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "宇宙侠客自我形象评价，不补正式组织职业。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra6"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:csaa6tybqxfT1704858601095/option",
+      "kind": "player_option",
+      "sha256": "9bbac999e8eb65375ed443831da2c58277742be33d2280eeb7068180008eb7fa",
+      "units": [
+        {
+          "id": "j238Extra7Unit",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "询问相关受灾世界人群自救能力；反问不直接断言他们无能力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra7"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:qrwsytj5omoT1704858600311/option",
+      "kind": "player_option",
+      "sha256": "97666f4c216faeb4cdf611027a4098f8fa6f96c683e39ab00bc5794b6ce88717",
+      "units": [
+        {
+          "id": "j238Extra8Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "请求接续解释姬子前话。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra8"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:t43cbdss3uhT1704858653255/option",
+      "kind": "player_option",
+      "sha256": "a3cb0f51dce2da9171870e7a437cdabf785ed510004ef02ee5a45e291c72651e",
+      "units": [
+        {
+          "id": "j238Extra9Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "主角当前困意自述。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra9"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:9b4xw4wkjpqT1704858652246/option",
+      "kind": "player_option",
+      "sha256": "03579649245c420ba3962b412cfbf5d595c96f236f7d6c8a3d030445df24f919",
+      "units": [
+        {
+          "id": "j238Extra10Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "选择原因提问。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:zvunens0q1qT1704858651590/option",
+      "kind": "player_option",
+      "sha256": "21c72d3dde7ae9c15035b4278c0897b61c590b259cde26209564121350802c5f",
+      "units": [
+        {
+          "id": "j238Extra11Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "确认留守成人是否同行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:75gscfnlo8oT1704858920551/option",
+      "kind": "player_option",
+      "sha256": "b74b8b2ebccfda33abcbd8e07091d5a68196f443237165d80ed96aad68c776c0",
+      "units": [
+        {
+          "id": "j238Extra12Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "丹恒未参加聚集的原因提问，不扩大到从未和乘员在一起。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:t6ek1wo346T1704858919807/option",
+      "kind": "player_option",
+      "sha256": "03bf62a23b5031b8dd8d974eb59e8530958e96b0575d8677161dd132a552ff7c",
+      "units": [
+        {
+          "id": "j238Extra13Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "当前体感良好自述，不保证无任何生理变化。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3vy0eos2co9T1704858957247/option",
+      "kind": "player_option",
+      "sha256": "1118436cbf53c4d1c04b73f2c6ac44dcf5ce16488a221f2d1561a9ae435a1fe4",
+      "units": [
+        {
+          "id": "j238Extra14Unit",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "提出仅丹恒三月两人行动的替代安排，不把提议当已批准计划。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:4gsjnelgc8uT1704858956175/option",
+      "kind": "player_option",
+      "sha256": "959df86b4e35d47cf2e289b3a66f9d6e5dadc2a339f26e8b671295c09d385c08",
+      "units": [
+        {
+          "id": "j238Extra15Unit",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "转述姬子的三人同去意向。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra15"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:9o14ws9o7cjT1704859016431/option",
+      "kind": "player_option",
+      "sha256": "54fb8f17c21466072b89d484306b8c0ce329ef1a6a6315c3d8918009469428b6",
+      "units": [
+        {
+          "id": "j238Extra16Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "好像缺少激情是观察猜测，不确认内在无动机。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra16"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:ma0290gflz9T1704859015507/option",
+      "kind": "player_option",
+      "sha256": "d1f2c51178fa48ca31eec0fee1d911c7e5d5b8f901da679bc7c3a7cf270c4ec0",
+      "units": [
+        {
+          "id": "j238Extra17Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "另一选项评价与上一选项互斥选择，不共同当作世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:n8vo3iae4kT1704859049871/option",
+      "kind": "player_option",
+      "sha256": "c3f65b8ec002c22c1d093454dcdbcbc09ded05bd7eb78fdf3e3a8250cff0a658",
+      "units": [
+        {
+          "id": "j238Extra18Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "延迟出发请求；该原始图节点无successor，不伪造回边。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra18"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:2fo3qc1dj4lT1704859049215/option",
+      "kind": "player_option",
+      "sha256": "58d9d4f88fbba2f00904bca4c52534fcff162c7c92b7cc886b66d0f452a65a5c",
+      "units": [
+        {
+          "id": "j238Extra19Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "准备就绪自述。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0rg8w84js52bT1704859082831/option",
+      "kind": "player_option",
+      "sha256": "b8111efbc85a49c47909c4962e6a652b02d49be71c1aa5a89a8658854c16324d",
+      "units": [
+        {
+          "id": "j238Extra20Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "故乡猜想，不确认归属。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra20"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:gwhum593r1eT1704859081943/option",
+      "kind": "player_option",
+      "sha256": "adbdb4c7cc4d8c94abe6d1adcfbd3d762aba90a0ccd3cdbd90c072318e65e6de",
+      "units": [
+        {
+          "id": "j238Extra21Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "只有亲自确认才知道是否故乡，保留必要条件及是/否两向知识，不推出已确认。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0cfkngwywpprT1704859123863/option",
+      "kind": "player_option",
+      "sha256": "e0d2790fd8eba181b59c6c024b43faba22907b396c9be2b32419736f57a2db81",
+      "units": [
+        {
+          "id": "j238Extra22Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "迟疑语调仍提出出发。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra22"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:l9ui69sr0xT1704859122535/option",
+      "kind": "player_option",
+      "sha256": "92ae3e5dcae9a53056d19b3106de1996e8c400c410dfd1c96cb651012cfebc4c",
+      "units": [
+        {
+          "id": "j238Extra23Unit",
+          "start": 0,
+          "end": 3,
+          "status": "formalized",
+          "note": "热情语调提出出发。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra23"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0folery0vfT1704859121719/option",
+      "kind": "player_option",
+      "sha256": "f0f0665e0a69c08888c3252e4588492414e62eb2a101e0b2a5a81f3189d824bf",
+      "units": [
+        {
+          "id": "j238Extra24Unit",
+          "start": 0,
+          "end": 3,
+          "status": "formalized",
+          "note": "平静语调提出出发。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra24"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:zkjzwalqdiT1704859163023/option",
+      "kind": "player_option",
+      "sha256": "d64582bcf23433a3a04849fa58e601bdc1cbe9469eb10eba236be412d19d0182",
+      "units": [
+        {
+          "id": "j238Extra25Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "体感不很冷，不否定环境寒冷。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra25"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:1208olkmitqT1704859161763/option",
+      "kind": "player_option",
+      "sha256": "49ab73835e88905713d3f889d5dffc0178cf6601b1acd91b244df7e7917d9334",
+      "units": [
+        {
+          "id": "j238Extra26Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "观察当前地表冰雪。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra26"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3d4rqmq9tvaT1704859207239/option",
+      "kind": "player_option",
+      "sha256": "ce681c41b5b2689d620fa6b224f2bbfdeeb30e26071c34e2d161fc30b957f86f",
+      "units": [
+        {
+          "id": "j238Extra27Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "对仍需步行路段的评价；不填距离或已走完。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra27"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:j0svwhkukvnT1704859206429/option",
+      "kind": "player_option",
+      "sha256": "6f2f254494a318473751371293e252914bdebd3100892016f87f64140ec2b8d5",
+      "units": [
+        {
+          "id": "j238Extra28Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "询问未直接落目的地的理由，不陈述该动作发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra28"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yaa8w92vbbT1704862694572/option",
+      "kind": "player_option",
+      "sha256": "3a91837deb3f7120847fee09b1b58cee7ffa8cfcae1d5339468892214cacc4d4",
+      "units": [
+        {
+          "id": "j238Extra29Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "建议己方不要惹麻烦，后接三月拒绝保证。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra29"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0ujlkx9dv08T1704862693812/option",
+      "kind": "player_option",
+      "sha256": "5de47026b0f7aed2978df03ac5e1f5ae3f48ec115645b9d36db31bf3baa88875",
+      "units": [
+        {
+          "id": "j238Extra30Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "复述三月前话的条件性预测，不保证已伤害任何人。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238Extra30"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    }
+  ]
+}

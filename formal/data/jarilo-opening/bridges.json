@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "iceExternalMeltingConflict",
+      "source_refs": ["q2240ClauseRef457", "tr2587D013Ref", "tr2587D016Ref"],
+      "lean_definition": "StarRail.CrossChapterIce.adopted_reports_conflict_under_external_melting",
+      "status": "candidate_interpretation",
+      "reading": "同时采纳瓦尔特的六相冰规则与三月的真实化冰救援回忆，明确同一冰、化冰造成形变及方法属于外界干扰后，导出条件冲突。",
+      "assumptions": [
+        "角色证言需要显式采用；不把说过某句直接变成世界真值。",
+        "同一封存冰和六相冰的局部指称对齐由解释指定。",
+        "MeltingChangesShape与MeltingMethodIsExternal是明确桥接前提，原文没有披露救援方法。",
+        "两个回忆段来自同一任务的替代分支，不按两份独立证言计数。"
+      ]
+    },
+    {
+      "id": "iceUnknownMethodCompatibility",
+      "source_refs": ["q2240ClauseRef457", "tr2587D013Ref"],
+      "lean_definition": "StarRail.CrossChapterIce.compatible_without_external_method_classification",
+      "status": "candidate_interpretation",
+      "reading": "保留同一冰、实际化冰、形变、救援和真实外界干扰实例；不确定融冰办法是否属于外界时，两条实际公式仍有共同模型。",
+      "assumptions": [
+        "该见证不是官方确认了一种非外界机制，只说明现有前提不足以推出矛盾。",
+        "候选中另有属于外界而不改形的干扰，避免用空干扰域逃避规则。",
+        "人物与方法用匿名候选索引，不把未具名第三人擅补为帕姆。"
+      ]
+    },
+    {
+      "id": "routeClearingNecessaryNotSufficient",
+      "source_refs": ["j238N14P006Ref"],
+      "lean_definition": "StarRail.JariloChecks.clearing_does_not_force_departure",
+      "status": "candidate_interpretation",
+      "reading": "原句将清障规定为继续旅程的必要条件；存在符合原句且清障已完成、旅程尚未继续的候选情形。",
+      "assumptions": [
+        "规则内容需要显式采纳，实际清障和离站状态不从这句说明中凭空推出。",
+        "候选只反驳清障充分性，不断言剧情中存在额外障碍。"
+      ]
+    },
+    {
+      "id": "indefinitePlanAllowsFiniteActualVisit",
+      "source_refs": ["j238N00P005Ref"],
+      "lean_definition": "StarRail.JariloChecks.indefinite_plan_does_not_imply_permanent_stay",
+      "status": "candidate_interpretation",
+      "reading": "原计划7天、修订计划未定截止日，与后来在有限时间实际结束停靠可以同时成立。",
+      "assumptions": [
+        "计划状态与实际状态显式区分，时间域包含全部整数。",
+        "visitEndsAt 表示实际结束事件，独立于 fixedDepartureTime 的计划日期。",
+        "见证中的9天是候选赋值，不是剧情日期，也不是原句推出后来已经离站。"
+      ]
+    }
+  ]
+}

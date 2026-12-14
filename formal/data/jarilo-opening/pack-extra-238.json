@@ -1,0 +1,1752 @@
+{
+  "schema_version": 1,
+  "relations": {
+    "strandedOutside": 2,
+    "blocks": 2,
+    "continuesJourney": 1,
+    "cleared": 1,
+    "speakWith": 2,
+    "travelTogether": 1,
+    "complete": 2,
+    "fixedDepartureTime": 2,
+    "describes": 2,
+    "natureOf": 2,
+    "perform": 2,
+    "heroicAdventurerIdentity": 1,
+    "knowsHowToSelfRescue": 1,
+    "meaningOf": 2,
+    "slightlySleepy": 1,
+    "reasonFor": 2,
+    "feelsWellAfter": 2,
+    "assignTo": 2,
+    "showsEnthusiasm": 1,
+    "fullOfEnthusiasm": 1,
+    "waitBrieflyFor": 2,
+    "readyToDepart": 1,
+    "hometownOf": 2,
+    "personallyChecked": 2,
+    "departNow": 2,
+    "feelsVeryCold": 2,
+    "iceSnowLandscape": 1,
+    "toDestination": 1,
+    "walkAlong": 2,
+    "reasonAgainst": 2,
+    "causesTrouble": 1,
+    "troubles": 2,
+    "unfortunateOutcomeFor": 1
+  },
+  "measures": {},
+  "sorts": [
+    "Action",
+    "AffectedWorldResident",
+    "Description",
+    "Meaning",
+    "Nature",
+    "PotentialTroublemaker",
+    "Reason",
+    "RouteSegment",
+    "Time"
+  ],
+  "records": [
+    {
+      "id": "j238Extra0P9",
+      "source_refs": [
+        "j238Extra0P9Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:template-summary",
+        "perspective": "narrator",
+        "branch": "tab:0000/part:0000/data/text:summary"
+      },
+      "status": "formalized",
+      "reading": "模板重复叙述增加独立精确定位，内容同对白，不视重复出现为独立佐证。列车搁浅与白色星球空间位置由叙述给出；阻塞归因明确归姬子说法。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "strandedOutside",
+          "args": [
+            {
+              "const": "星穹列车"
+            },
+            {
+              "const": "雅利洛-Ⅵ"
+            }
+          ]
+        },
+        "right": {
+          "op": "ascription",
+          "force": "hearsay",
+          "speaker": {
+            "const": "叙述者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "ascription",
+            "force": "assertion",
+            "speaker": {
+              "const": "姬子"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "blocks",
+              "args": [
+                {
+                  "const": "星核影响"
+                },
+                {
+                  "const": "列车前进路线"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "j238Extra0P10",
+      "source_refs": [
+        "j238Extra0P10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:template-summary",
+        "perspective": "narrator",
+        "branch": "tab:0000/part:0000/data/text:summary"
+      },
+      "status": "formalized",
+      "reading": "模板重复叙述增加独立精确定位，内容同对白，不视重复出现为独立佐证。继续旅程必须清除本次阻塞，必要方向，不等同物理取走星核是唯一方法。",
+      "formula": {
+        "op": "implies",
+        "left": {
+          "op": "pred",
+          "name": "continuesJourney",
+          "args": [
+            {
+              "const": "星穹列车"
+            }
+          ]
+        },
+        "right": {
+          "op": "pred",
+          "name": "cleared",
+          "args": [
+            {
+              "const": "星核造成的轨道阻塞"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "j238Extra0P11",
+      "source_refs": [
+        "j238Extra0P11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:template-summary",
+        "perspective": "narrator",
+        "branch": "tab:0000/part:0000/data/text:summary"
+      },
+      "status": "formalized",
+      "reading": "模板重复叙述增加独立精确定位，内容同对白，不视重复出现为独立佐证。按本话轮语境组合表达；人物证言、计划与问题不自动成为现实世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "ascription",
+          "force": "intention",
+          "speaker": {
+            "const": "姬子"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "speakWith",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "丹恒"
+              }
+            ]
+          }
+        },
+        "right": {
+          "op": "ascription",
+          "force": "wish",
+          "speaker": {
+            "const": "姬子"
+          },
+          "addressee": null,
+          "body": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "travelTogether",
+              "args": [
+                {
+                  "const": "雅利洛开拓三人组"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "complete",
+              "args": [
+                {
+                  "const": "雅利洛开拓三人组"
+                },
+                {
+                  "const": "雅利洛-Ⅵ开拓之旅"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "j238Extra2",
+      "source_refs": [
+        "j238Extra2Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:lxtixhfhsrhT1704858523207/option:selected"
+      },
+      "status": "formalized",
+      "reading": "确认无限期计划；问题不推出实际永远无法离开。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "exists",
+            "sort": "Time",
+            "var": "end",
+            "body": {
+              "op": "pred",
+              "name": "fixedDepartureTime",
+              "args": [
+                {
+                  "const": "星穹列车"
+                },
+                {
+                  "var": "end"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra3",
+      "source_refs": [
+        "j238Extra3Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:lpnmy0tjeqaT1704858522463/option:selected"
+      },
+      "status": "formalized",
+      "reading": "请求异常解释。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Description",
+          "var": "desc",
+          "body": {
+            "op": "pred",
+            "name": "describes",
+            "args": [
+              {
+                "var": "desc"
+              },
+              {
+                "const": "当前空间异常"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra4",
+      "source_refs": [
+        "j238Extra4Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:apd8h3xf6yoT1704858565751/option:selected"
+      },
+      "status": "formalized",
+      "reading": "星核本质提问。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Nature",
+          "var": "nature",
+          "body": {
+            "op": "pred",
+            "name": "natureOf",
+            "args": [
+              {
+                "var": "nature"
+              },
+              {
+                "const": "星核"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra5",
+      "source_refs": [
+        "j238Extra5Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:daf0q4typdiT1704858564895/option:selected"
+      },
+      "status": "formalized",
+      "reading": "处理本次阻塞的行动建议问题。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Action",
+          "var": "action",
+          "body": {
+            "op": "ascription",
+            "force": "obligation",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "perform",
+              "args": [
+                {
+                  "const": "列车组"
+                },
+                {
+                  "var": "action"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra6",
+      "source_refs": [
+        "j238Extra6Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:1dfqg5v9p9hT1704858602695/option:selected"
+      },
+      "status": "formalized",
+      "reading": "宇宙侠客自我形象评价，不补正式组织职业。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "heroicAdventurerIdentity",
+          "args": [
+            {
+              "const": "列车组"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra7",
+      "source_refs": [
+        "j238Extra7Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:csaa6tybqxfT1704858601095/option:selected"
+      },
+      "status": "formalized",
+      "reading": "询问相关受灾世界人群自救能力；反问不直接断言他们无能力。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "AffectedWorldResident",
+          "var": "person",
+          "body": {
+            "op": "not",
+            "arg": {
+              "op": "pred",
+              "name": "knowsHowToSelfRescue",
+              "args": [
+                {
+                  "var": "person"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra8",
+      "source_refs": [
+        "j238Extra8Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:qrwsytj5omoT1704858600311/option:selected"
+      },
+      "status": "formalized",
+      "reading": "请求接续解释姬子前话。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Meaning",
+          "var": "meaning",
+          "body": {
+            "op": "pred",
+            "name": "meaningOf",
+            "args": [
+              {
+                "var": "meaning"
+              },
+              {
+                "const": "姬子拔除源头发言"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra9",
+      "source_refs": [
+        "j238Extra9Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:t43cbdss3uhT1704858653255/option:selected"
+      },
+      "status": "formalized",
+      "reading": "主角当前困意自述。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "slightlySleepy",
+          "args": [
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra10",
+      "source_refs": [
+        "j238Extra10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:9b4xw4wkjpqT1704858652246/option:selected"
+      },
+      "status": "formalized",
+      "reading": "选择原因提问。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Reason",
+          "var": "reason",
+          "body": {
+            "op": "pred",
+            "name": "reasonFor",
+            "args": [
+              {
+                "var": "reason"
+              },
+              {
+                "const": "姬子选三人同行"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra11",
+      "source_refs": [
+        "j238Extra11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:zvunens0q1qT1704858651590/option:selected"
+      },
+      "status": "formalized",
+      "reading": "确认留守成人是否同行。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "travelTogether",
+            "args": [
+              {
+                "const": "姬子与瓦尔特"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra12",
+      "source_refs": [
+        "j238Extra12Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:75gscfnlo8oT1704858920551/option:selected"
+      },
+      "status": "formalized",
+      "reading": "丹恒未参加聚集的原因提问，不扩大到从未和乘员在一起。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Reason",
+          "var": "reason",
+          "body": {
+            "op": "pred",
+            "name": "reasonFor",
+            "args": [
+              {
+                "var": "reason"
+              },
+              {
+                "const": "丹恒未与乘员聚在一起"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra13",
+      "source_refs": [
+        "j238Extra13Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:t6ek1wo346T1704858919807/option:selected"
+      },
+      "status": "formalized",
+      "reading": "当前体感良好自述，不保证无任何生理变化。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "feelsWellAfter",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "本次跃迁"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra14",
+      "source_refs": [
+        "j238Extra14Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:3vy0eos2co9T1704858957247/option:selected"
+      },
+      "status": "formalized",
+      "reading": "提出仅丹恒三月两人行动的替代安排，不把提议当已批准计划。",
+      "formula": {
+        "op": "ascription",
+        "force": "invitation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "assignTo",
+            "args": [
+              {
+                "const": "本次开拓之旅"
+              },
+              {
+                "const": "丹恒"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "assignTo",
+              "args": [
+                {
+                  "const": "本次开拓之旅"
+                },
+                {
+                  "const": "三月七"
+                }
+              ]
+            },
+            "right": {
+              "op": "not",
+              "arg": {
+                "op": "pred",
+                "name": "assignTo",
+                "args": [
+                  {
+                    "const": "本次开拓之旅"
+                  },
+                  {
+                    "const": "开拓者"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra15",
+      "source_refs": [
+        "j238Extra15Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:4gsjnelgc8uT1704858956175/option:selected"
+      },
+      "status": "formalized",
+      "reading": "转述姬子的三人同去意向。",
+      "formula": {
+        "op": "ascription",
+        "force": "hearsay",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "ascription",
+          "force": "intention",
+          "speaker": {
+            "const": "姬子"
+          },
+          "addressee": null,
+          "body": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "assignTo",
+              "args": [
+                {
+                  "const": "本次开拓之旅"
+                },
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "assignTo",
+                "args": [
+                  {
+                    "const": "本次开拓之旅"
+                  },
+                  {
+                    "const": "丹恒"
+                  }
+                ]
+              },
+              "right": {
+                "op": "pred",
+                "name": "assignTo",
+                "args": [
+                  {
+                    "const": "本次开拓之旅"
+                  },
+                  {
+                    "const": "三月七"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra16",
+      "source_refs": [
+        "j238Extra16Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:9o14ws9o7cjT1704859016431/option:selected"
+      },
+      "status": "formalized",
+      "reading": "好像缺少激情是观察猜测，不确认内在无动机。",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "showsEnthusiasm",
+            "args": [
+              {
+                "const": "丹恒"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra17",
+      "source_refs": [
+        "j238Extra17Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:ma0290gflz9T1704859015507/option:selected"
+      },
+      "status": "formalized",
+      "reading": "另一选项评价与上一选项互斥选择，不共同当作世界事实。",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "fullOfEnthusiasm",
+          "args": [
+            {
+              "const": "丹恒"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra18",
+      "source_refs": [
+        "j238Extra18Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:n8vo3iae4kT1704859049871/option:selected"
+      },
+      "status": "formalized",
+      "reading": "延迟出发请求；该原始图节点无successor，不伪造回边。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "waitBrieflyFor",
+          "args": [
+            {
+              "const": "三月七"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra19",
+      "source_refs": [
+        "j238Extra19Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:2fo3qc1dj4lT1704859049215/option:selected"
+      },
+      "status": "formalized",
+      "reading": "准备就绪自述。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "readyToDepart",
+          "args": [
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra20",
+      "source_refs": [
+        "j238Extra20Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:0rg8w84js52bT1704859082831/option:selected"
+      },
+      "status": "formalized",
+      "reading": "故乡猜想，不确认归属。",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "hometownOf",
+          "args": [
+            {
+              "const": "雅利洛-Ⅵ"
+            },
+            {
+              "const": "三月七"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra21",
+      "source_refs": [
+        "j238Extra21Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:gwhum593r1eT1704859081943/option:selected"
+      },
+      "status": "formalized",
+      "reading": "只有亲自确认才知道是否故乡，保留必要条件及是/否两向知识，不推出已确认。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "implies",
+          "left": {
+            "op": "or",
+            "left": {
+              "op": "knows",
+              "agent": {
+                "const": "三月七"
+              },
+              "body": {
+                "op": "pred",
+                "name": "hometownOf",
+                "args": [
+                  {
+                    "const": "雅利洛-Ⅵ"
+                  },
+                  {
+                    "const": "三月七"
+                  }
+                ]
+              }
+            },
+            "right": {
+              "op": "knows",
+              "agent": {
+                "const": "三月七"
+              },
+              "body": {
+                "op": "not",
+                "arg": {
+                  "op": "pred",
+                  "name": "hometownOf",
+                  "args": [
+                    {
+                      "const": "雅利洛-Ⅵ"
+                    },
+                    {
+                      "const": "三月七"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "right": {
+            "op": "pred",
+            "name": "personallyChecked",
+            "args": [
+              {
+                "const": "三月七"
+              },
+              {
+                "const": "雅利洛是否故乡"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra22",
+      "source_refs": [
+        "j238Extra22Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:0cfkngwywpprT1704859123863/option:selected"
+      },
+      "status": "formalized",
+      "reading": "迟疑语调仍提出出发。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "departNow",
+          "args": [
+            {
+              "const": "雅利洛开拓三人组"
+            },
+            {
+              "const": "雅利洛-Ⅵ"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra23",
+      "source_refs": [
+        "j238Extra23Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:l9ui69sr0xT1704859122535/option:selected"
+      },
+      "status": "formalized",
+      "reading": "热情语调提出出发。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "departNow",
+          "args": [
+            {
+              "const": "雅利洛开拓三人组"
+            },
+            {
+              "const": "雅利洛-Ⅵ"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra24",
+      "source_refs": [
+        "j238Extra24Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:y0folery0vfT1704859121719/option:selected"
+      },
+      "status": "formalized",
+      "reading": "平静语调提出出发。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "departNow",
+          "args": [
+            {
+              "const": "雅利洛开拓三人组"
+            },
+            {
+              "const": "雅利洛-Ⅵ"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra25",
+      "source_refs": [
+        "j238Extra25Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:zkjzwalqdiT1704859163023/option:selected"
+      },
+      "status": "formalized",
+      "reading": "体感不很冷，不否定环境寒冷。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "feelsVeryCold",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "当前地表"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra26",
+      "source_refs": [
+        "j238Extra26Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:1208olkmitqT1704859161763/option:selected"
+      },
+      "status": "formalized",
+      "reading": "观察当前地表冰雪。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "iceSnowLandscape",
+          "args": [
+            {
+              "const": "当前着陆地"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra27",
+      "source_refs": [
+        "j238Extra27Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:3d4rqmq9tvaT1704859207239/option:selected"
+      },
+      "status": "formalized",
+      "reading": "对仍需步行路段的评价；不填距离或已走完。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "RouteSegment",
+          "var": "segment",
+          "body": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "toDestination",
+              "args": [
+                {
+                  "var": "segment"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "obligation",
+              "speaker": {
+                "const": "开拓者"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "walkAlong",
+                "args": [
+                  {
+                    "const": "雅利洛开拓三人组"
+                  },
+                  {
+                    "var": "segment"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra28",
+      "source_refs": [
+        "j238Extra28Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:j0svwhkukvnT1704859206429/option:selected"
+      },
+      "status": "formalized",
+      "reading": "询问未直接落目的地的理由，不陈述该动作发生。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Reason",
+          "var": "reason",
+          "body": {
+            "op": "pred",
+            "name": "reasonAgainst",
+            "args": [
+              {
+                "var": "reason"
+              },
+              {
+                "const": "直接降落目的地"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra29",
+      "source_refs": [
+        "j238Extra29Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:yaa8w92vbbT1704862694572/option:selected"
+      },
+      "status": "formalized",
+      "reading": "建议己方不要惹麻烦，后接三月拒绝保证。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "causesTrouble",
+            "args": [
+              {
+                "const": "雅利洛开拓三人组"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    },
+    {
+      "id": "j238Extra30",
+      "source_refs": [
+        "j238Extra30Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q238:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:0ujlkx9dv08T1704862693812/option:selected"
+      },
+      "status": "formalized",
+      "reading": "复述三月前话的条件性预测，不保证已伤害任何人。",
+      "formula": {
+        "op": "ascription",
+        "force": "prediction",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "PotentialTroublemaker",
+          "var": "person",
+          "body": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "troubles",
+              "args": [
+                {
+                  "var": "person"
+                },
+                {
+                  "const": "雅利洛开拓三人组"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "unfortunateOutcomeFor",
+              "args": [
+                {
+                  "var": "person"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在这个玩家选项被选择时采纳该话语发生；保留原始speaker=null。选项可用不等于实际全都说出，自述不自动升为世界事实。"
+    }
+  ],
+  "references": [
+    {
+      "id": "j238Extra0P9Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "列车搁浅在了一颗白色星球的外空间。根据姬子的说法，是「星核」带来的影响阻塞了列车的前进路线。",
+      "start": 48,
+      "end": 94,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra0P10Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "想要继续旅程的话，就必须清除「星核」造成的轨道阻塞。",
+      "start": 95,
+      "end": 121,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra0P11Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "姬子想让你去找丹恒聊聊，她希望你们三人能结伴成行，完成这一次对雅利洛-Ⅵ的「开拓之旅」。",
+      "start": 122,
+      "end": 166,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra2Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:lxtixhfhsrhT1704858523207/option",
+      "quote": "无限期？",
+      "start": 0,
+      "end": 4,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra3Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:lpnmy0tjeqaT1704858522463/option",
+      "quote": "异常？",
+      "start": 0,
+      "end": 3,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra4Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:apd8h3xf6yoT1704858565751/option",
+      "quote": "「星核」究竟是什么呢？",
+      "start": 0,
+      "end": 11,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra5Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:daf0q4typdiT1704858564895/option",
+      "quote": "我们该怎么办…",
+      "start": 0,
+      "end": 7,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra6Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:1dfqg5v9p9hT1704858602695/option",
+      "quote": "我们其实是行侠仗义的宇宙侠客！",
+      "start": 0,
+      "end": 15,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra7Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:csaa6tybqxfT1704858601095/option",
+      "quote": "那些世界的人不懂得自救吗？",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra8Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:qrwsytj5omoT1704858600311/option",
+      "quote": "姬子这话的意思是…",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra9Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:t43cbdss3uhT1704858653255/option",
+      "quote": "我有点困…",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra10Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:9b4xw4wkjpqT1704858652246/option",
+      "quote": "为什么选我们？",
+      "start": 0,
+      "end": 7,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra11Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:zvunens0q1qT1704858651590/option",
+      "quote": "你们不一起去吗？",
+      "start": 0,
+      "end": 8,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra12Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:75gscfnlo8oT1704858920551/option",
+      "quote": "你怎么没和大家在一起？",
+      "start": 0,
+      "end": 11,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra13Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:t6ek1wo346T1704858919807/option",
+      "quote": "我感觉还好。",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra14Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3vy0eos2co9T1704858957247/option",
+      "quote": "你和三月七两个人去好不好？",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra15Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:4gsjnelgc8uT1704858956175/option",
+      "quote": "姬子想让你我和三月同去。",
+      "start": 0,
+      "end": 12,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra16Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:9o14ws9o7cjT1704859016431/option",
+      "quote": "他好像没什么激情…",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra17Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:ma0290gflz9T1704859015507/option",
+      "quote": "他好像干劲满满。",
+      "start": 0,
+      "end": 8,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra18Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:n8vo3iae4kT1704859049871/option",
+      "quote": "再等我一下…",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra19Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:2fo3qc1dj4lT1704859049215/option",
+      "quote": "准备好了！",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra20Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0rg8w84js52bT1704859082831/option",
+      "quote": "说不定这就是你的老家。",
+      "start": 0,
+      "end": 11,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra21Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:gwhum593r1eT1704859081943/option",
+      "quote": "得亲自确认过才知道。",
+      "start": 0,
+      "end": 10,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra22Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0cfkngwywpprT1704859123863/option",
+      "quote": "走…吧…",
+      "start": 0,
+      "end": 4,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra23Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:l9ui69sr0xT1704859122535/option",
+      "quote": "走吧！",
+      "start": 0,
+      "end": 3,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra24Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0folery0vfT1704859121719/option",
+      "quote": "走吧。",
+      "start": 0,
+      "end": 3,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra25Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:zkjzwalqdiT1704859163023/option",
+      "quote": "也不是很冷嘛。",
+      "start": 0,
+      "end": 7,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra26Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:1208olkmitqT1704859161763/option",
+      "quote": "还真是冰天雪地呀。",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra27Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3d4rqmq9tvaT1704859207239/option",
+      "quote": "居然还要步行一段路…",
+      "start": 0,
+      "end": 10,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra28Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:j0svwhkukvnT1704859206429/option",
+      "quote": "何不直接降落在目的地？",
+      "start": 0,
+      "end": 11,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra29Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yaa8w92vbbT1704862694572/option",
+      "quote": "我们别找麻烦就好…",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    },
+    {
+      "id": "j238Extra30Ref",
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0ujlkx9dv08T1704862693812/option",
+      "quote": "算他倒霉！",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "source_speaker": null
+    }
+  ]
+}

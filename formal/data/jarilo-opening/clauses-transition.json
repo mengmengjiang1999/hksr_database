@@ -1,0 +1,2022 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2587"
+  ],
+  "review_metadata": {
+    "date": "2026-12-14",
+    "reviewer": "assistant /root/clauses_c",
+    "method": "逐一审读81段对白，显式赋予组合公式或对话功能处置；不使用未匹配默认分类，未匹配段落令生成失败。",
+    "limits": "仅按本地Wiki转录；出处与AST合法不等于语义忠实或角色证言全真。保留玩家分支、当时/现在、预测/执行和不同冰块。",
+    "independent_review": "B复核后修正知识时点、持续封存区间、匿名第三人区别、化冰先后、时间已逝、比较量值与附条件承诺作用域；精确引文和来源定位不变。"
+  },
+  "paragraphs": [
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0000",
+      "sha256": "8eedf88732e6931ad48af1a3bdf67bd2ebaae7f8086c65a04eb1bd07fa3e0c45",
+      "units": [
+        {
+          "id": "tr2587D000U00",
+          "start": 0,
+          "end": 4,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0001",
+      "sha256": "4b8a4ddd0cf9700c00203c8ac05075f418e4812c4aa6d905a53c576aa8b5d08a",
+      "units": [
+        {
+          "id": "tr2587D001U00",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "开拓者复述新接触的宇宙概念，属于内心话题提示，不独立肯定新的世界命题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "开拓者复述新接触的宇宙概念，属于内心话题提示，不独立肯定新的世界命题。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0002",
+      "sha256": "a43fc0016ab59d6969c43df5f3163f31b60bce62fb4eaa636203e2dbc369e2de",
+      "units": [
+        {
+          "id": "tr2587D002U00",
+          "start": 0,
+          "end": 10,
+          "status": "nontruth",
+          "note": "开拓者复述新接触的宇宙概念，属于内心话题提示，不独立肯定新的世界命题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "开拓者复述新接触的宇宙概念，属于内心话题提示，不独立肯定新的世界命题。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0003",
+      "sha256": "213d9c812c2197917ee19f01da906fa5d9bbf9a8b2bd4008e5489893de022de5",
+      "units": [
+        {
+          "id": "tr2587D003U00",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "开拓者复述新接触的宇宙概念，属于内心话题提示，不独立肯定新的世界命题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "开拓者复述新接触的宇宙概念，属于内心话题提示，不独立肯定新的世界命题。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0004",
+      "sha256": "17e793f984c5b80b959a0b4944d535770e63fcfdcb1444f7a09b29754f01f8b2",
+      "units": [
+        {
+          "id": "tr2587D004U00",
+          "start": 0,
+          "end": 19,
+          "status": "formalized",
+          "note": "比喻式困惑，不将当前世界判为真实拍摄片场。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D004"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0005",
+      "sha256": "7548d73747139a70345ebb7dbbe399e5cf76d2998185e935f68f5bb3a1c6c55b",
+      "units": [
+        {
+          "id": "tr2587D005U00",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "残句仍明确包含星核在身体内的既有事实；不补省略结论。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D005"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0006",
+      "sha256": "bb85bea378faa386cff3e38d737367e64a9385d50d4186af13c1e7ef3d3e8a90",
+      "units": [
+        {
+          "id": "tr2587D006U00",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "是否抓星星的问句，不等于确实抓到星体。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D006"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0007",
+      "sha256": "b8018152994d4a996d7560aaa58a853ab2a2cab1e75705ee59362a3860ec6cab",
+      "units": [
+        {
+          "id": "tr2587D007U00",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "三月过去有伸手抓看似星光的经历，具体目标由后文说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D007"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:rgl52ic57lT1710327812154/dialogue/p:0008",
+      "sha256": "a2b59eaa7e5e080ea0b398e28cbaf7660db510074baebd6eab37dc9461657859",
+      "units": [
+        {
+          "id": "tr2587D008U00",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "灯与星星的纠正限过去那次伸手目标，不是全局否认宇宙有星星。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D008"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:pfivxyia49eT1710327867940/dialogue/p:0000",
+      "sha256": "d4d724c4e954804ffea1100f00fc9c6f4389a23830952c936922049a1fb7d000",
+      "units": [
+        {
+          "id": "tr2587D009U00",
+          "start": 0,
+          "end": 51,
+          "status": "formalized",
+          "note": "苏醒时的表象、伸手动作、实际灯具分别表示；不从表象推出真的抓过星体。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D009"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:pfivxyia49eT1710327867940/dialogue/p:0001",
+      "sha256": "d5e0b548a3fde77058132d9358fd9d28120be4ac5a7df7cb55997728f2f36eda",
+      "units": [
+        {
+          "id": "tr2587D010U00",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "全部当时列车组成员观看，不扩为历史及未来每位乘客。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D010"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D010U01",
+          "start": 21,
+          "end": 30,
+          "status": "formalized",
+          "note": "全部当时列车组成员观看，不扩为历史及未来每位乘客。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D010"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:kpy1cvabpnT1710327886887/dialogue/p:0000",
+      "sha256": "2282d1509eaa94af8344a39c4afc6156d2d44d86893a06744ffcd399a01e273a",
+      "units": [
+        {
+          "id": "tr2587D011U00",
+          "start": 0,
+          "end": 16,
+          "status": "nontruth",
+          "note": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:kpy1cvabpnT1710327886887/dialogue/p:0001",
+      "sha256": "19c473acc837bc4db2f9e3c1ae388afee99c6d198f4b46b817260714e1ae6ed8",
+      "units": [
+        {
+          "id": "tr2587D012U00",
+          "start": 0,
+          "end": 34,
+          "status": "formalized",
+          "note": "最初封存至被列车打捞前的非空时段内，一直封在大冰块里并随冰宇宙漂流；时间域只限该段，不包含打捞之后，也不声称她保有亲历记忆。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D012"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:kpy1cvabpnT1710327886887/dialogue/p:0002",
+      "sha256": "eff082e06f79c45efcd44df6584a5839197c43172ac2c6f15c82e2f381b39698",
+      "units": [
+        {
+          "id": "tr2587D013U00",
+          "start": 0,
+          "end": 39,
+          "status": "modeled_unknown",
+          "note": "三月明确说救援者先想办法把冰化掉，随后才救出她；化冰先于获救，不是仅由获救猜出的事实。第三位协助者与姬子、瓦尔特均不同但保留匿名存在，方法未披露，不默认帕姆或普通热融化。两分支是同一回忆的重复，不构成独立证言。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D013"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ojg3b62web9T1710327892944/dialogue/p:0000",
+      "sha256": "866a060f76a98ec47d767b9773ac895cdde0ce311fb973084bd5673c9567bec3",
+      "units": [
+        {
+          "id": "tr2587D014U00",
+          "start": 0,
+          "end": 54,
+          "status": "modeled_unknown",
+          "note": "围观比喻不把三月分类外星物种；知识模态在三月苏醒时评估，当时成员不知道她来历，不等于当前或永远无人知道。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D014"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ojg3b62web9T1710327892944/dialogue/p:0001",
+      "sha256": "c301181038b29d81ee3e9cdee044a9e016f8433eecfa34c3addda5303a1c5eab",
+      "units": [
+        {
+          "id": "tr2587D015U00",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "最初封存至被列车打捞前的非空时段内，一直封在大冰块里并随冰宇宙漂流；时间域只限该段，不包含打捞之后，也不声称她保有亲历记忆。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D015"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D015U01",
+          "start": 10,
+          "end": 40,
+          "status": "formalized",
+          "note": "最初封存至被列车打捞前的非空时段内，一直封在大冰块里并随冰宇宙漂流；时间域只限该段，不包含打捞之后，也不声称她保有亲历记忆。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D015"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ojg3b62web9T1710327892944/dialogue/p:0002",
+      "sha256": "eff082e06f79c45efcd44df6584a5839197c43172ac2c6f15c82e2f381b39698",
+      "units": [
+        {
+          "id": "tr2587D016U00",
+          "start": 0,
+          "end": 39,
+          "status": "modeled_unknown",
+          "note": "三月明确说救援者先想办法把冰化掉，随后才救出她；化冰先于获救，不是仅由获救猜出的事实。第三位协助者与姬子、瓦尔特均不同但保留匿名存在，方法未披露，不默认帕姆或普通热融化。两分支是同一回忆的重复，不构成独立证言。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D016"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:gyvje0c50l4T1710327928981/dialogue/p:0000",
+      "sha256": "d0a7eae58abc070fb11751645894345b099044f77710f2580f3fdbe9b70a8adb",
+      "units": [
+        {
+          "id": "tr2587D017U00",
+          "start": 0,
+          "end": 9,
+          "status": "modeled_unknown",
+          "note": "以前全不记得限其初醒前个人经历，不否认后来听闻或叙述这些事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D017"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D017U01",
+          "start": 9,
+          "end": 21,
+          "status": "modeled_unknown",
+          "note": "以前全不记得限其初醒前个人经历，不否认后来听闻或叙述这些事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D017"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:gyvje0c50l4T1710327928981/dialogue/p:0001",
+      "sha256": "a1f9217d83bbac1409180d660cb975b7818bb9b74e52baffa4ae06f5902a1463",
+      "units": [
+        {
+          "id": "tr2587D018U00",
+          "start": 0,
+          "end": 32,
+          "status": "modeled_unknown",
+          "note": "身份、旧名、来源分别未知；现在名字纪念唤醒日期，未擅定年份、历法或冰封时长。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D018"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D018U01",
+          "start": 32,
+          "end": 61,
+          "status": "modeled_unknown",
+          "note": "身份、旧名、来源分别未知；现在名字纪念唤醒日期，未擅定年份、历法或冰封时长。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D018"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:gyvje0c50l4T1710327928981/dialogue/p:0002",
+      "sha256": "3009bb009a7091487de4f7682fe53f6ddc769dbf16e64abbfa43e6a341ba5b2e",
+      "units": [
+        {
+          "id": "tr2587D019U00",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "留车与随车旅行是行为，找到过去仍是愿望，不等于已有答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D019"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D019U01",
+          "start": 24,
+          "end": 40,
+          "status": "formalized",
+          "note": "留车与随车旅行是行为，找到过去仍是愿望，不等于已有答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D019"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:gyvje0c50l4T1710327928981/dialogue/p:0003",
+      "sha256": "09d62aea5a6eabd22466a34e6ad9f8c5021875fe72cc61197cba7e7e7ec63512",
+      "units": [
+        {
+          "id": "tr2587D020U00",
+          "start": 0,
+          "end": 15,
+          "status": "nontruth",
+          "note": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:cnopzznsmaqT1710327949193/dialogue/p:0000",
+      "sha256": "0807bac04e3b149080e96fdcfc2a78c1bb59337df5653d6c8080ba3b5ece2101",
+      "units": [
+        {
+          "id": "tr2587D021U00",
+          "start": 0,
+          "end": 12,
+          "status": "modeled_unknown",
+          "note": "承接被冰冻之前的事完全不记得，范围由该分支问题限定。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D021"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:cnopzznsmaqT1710327949193/dialogue/p:0001",
+      "sha256": "a1f9217d83bbac1409180d660cb975b7818bb9b74e52baffa4ae06f5902a1463",
+      "units": [
+        {
+          "id": "tr2587D022U00",
+          "start": 0,
+          "end": 32,
+          "status": "modeled_unknown",
+          "note": "身份、旧名、来源分别未知；现在名字纪念唤醒日期，未擅定年份、历法或冰封时长。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D022"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D022U01",
+          "start": 32,
+          "end": 61,
+          "status": "modeled_unknown",
+          "note": "身份、旧名、来源分别未知；现在名字纪念唤醒日期，未擅定年份、历法或冰封时长。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D022"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:cnopzznsmaqT1710327949193/dialogue/p:0002",
+      "sha256": "3009bb009a7091487de4f7682fe53f6ddc769dbf16e64abbfa43e6a341ba5b2e",
+      "units": [
+        {
+          "id": "tr2587D023U00",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "留车与随车旅行是行为，找到过去仍是愿望，不等于已有答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D023"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D023U01",
+          "start": 24,
+          "end": 40,
+          "status": "formalized",
+          "note": "留车与随车旅行是行为，找到过去仍是愿望，不等于已有答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D023"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:cnopzznsmaqT1710327949193/dialogue/p:0003",
+      "sha256": "09d62aea5a6eabd22466a34e6ad9f8c5021875fe72cc61197cba7e7e7ec63512",
+      "units": [
+        {
+          "id": "tr2587D024U00",
+          "start": 0,
+          "end": 15,
+          "status": "nontruth",
+          "note": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0000",
+      "sha256": "489ef6aa92fbb585e33d8f44f95271e038780552c848ff3ddf99c3d716f72827",
+      "units": [
+        {
+          "id": "tr2587D025U00",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "三月说明话题由她主动提出；安慰语不改变此前未知状态。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D025"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0001",
+      "sha256": "02d333db15d9e0cd361e951e7cfb9cfa26a8e2d4c751b99119dc86ada5e2d425",
+      "units": [
+        {
+          "id": "tr2587D026U00",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "劝开心与难得体验的评价，不作具体乘车概率。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D026"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D026U01",
+          "start": 12,
+          "end": 28,
+          "status": "formalized",
+          "note": "劝开心与难得体验的评价，不作具体乘车概率。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D026"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0002",
+      "sha256": "ea87df0df6ffc1133402c3fa2a92e83ff3d430d2af5ef36f662fac509c7d7bd5",
+      "units": [
+        {
+          "id": "tr2587D027U00",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "列车长到达，角色称呼按明确帕姆上下文。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D027"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0003",
+      "sha256": "05a84ecb7566817735b86ad50c1ca18d29053be5338a1a8de845e38e0ea2a7f0",
+      "units": [
+        {
+          "id": "tr2587D028U00",
+          "start": 0,
+          "end": 29,
+          "status": "formalized",
+          "note": "已驶出安全范围是当前事件；十分钟是该次通报的预测延迟，不保证实际跃迁绝对时刻。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D028"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0004",
+      "sha256": "43ca6dd7aa04060ae155f0a654c6a0e8c9890f4cdd8409f42bd6da1e8c59a026",
+      "units": [
+        {
+          "id": "tr2587D029U00",
+          "start": 0,
+          "end": 19,
+          "status": "formalized",
+          "note": "两位指本次三月与开拓者；安全指令不证明已就座，也不证明已经震动。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D029"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0005",
+      "sha256": "455fa5375b70bd5c1487a2339ae7a579b87d23a93b1c8d5e96f2b319093255a6",
+      "units": [
+        {
+          "id": "tr2587D030U00",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "多次经验不赋精确次数；自认无需提醒不等于已经掌握站稳。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D030"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D030U01",
+          "start": 22,
+          "end": 32,
+          "status": "formalized",
+          "note": "多次经验不赋精确次数；自认无需提醒不等于已经掌握站稳。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D030"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0006",
+      "sha256": "c3216c94deaa3960e03c9c1ffe83d19be3cff14162fd81846a905555651992e3",
+      "units": [
+        {
+          "id": "tr2587D031U00",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "每次限定帕姆谈到的既往跃迁，不预判尚未发生的当前跃迁。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D031"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0007",
+      "sha256": "00cff7a54130bee71cc63d5115a212bc8fb09999f3f1ce8a78b573e04b60d9ce",
+      "units": [
+        {
+          "id": "tr2587D032U00",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "百折不挠是坚持评价，不断言恰好失败一百次。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D032"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:vrj3mx52t3T1710327999842/dialogue/p:0000",
+      "sha256": "02d333db15d9e0cd361e951e7cfb9cfa26a8e2d4c751b99119dc86ada5e2d425",
+      "units": [
+        {
+          "id": "tr2587D033U00",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "劝开心与难得体验的评价，不作具体乘车概率。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D033"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D033U01",
+          "start": 12,
+          "end": 28,
+          "status": "formalized",
+          "note": "劝开心与难得体验的评价，不作具体乘车概率。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D033"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:vrj3mx52t3T1710327999842/dialogue/p:0001",
+      "sha256": "ea87df0df6ffc1133402c3fa2a92e83ff3d430d2af5ef36f662fac509c7d7bd5",
+      "units": [
+        {
+          "id": "tr2587D034U00",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "列车长到达，角色称呼按明确帕姆上下文。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D034"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:vrj3mx52t3T1710327999842/dialogue/p:0002",
+      "sha256": "05a84ecb7566817735b86ad50c1ca18d29053be5338a1a8de845e38e0ea2a7f0",
+      "units": [
+        {
+          "id": "tr2587D035U00",
+          "start": 0,
+          "end": 29,
+          "status": "formalized",
+          "note": "已驶出安全范围是当前事件；十分钟是该次通报的预测延迟，不保证实际跃迁绝对时刻。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D035"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:vrj3mx52t3T1710327999842/dialogue/p:0003",
+      "sha256": "43ca6dd7aa04060ae155f0a654c6a0e8c9890f4cdd8409f42bd6da1e8c59a026",
+      "units": [
+        {
+          "id": "tr2587D036U00",
+          "start": 0,
+          "end": 19,
+          "status": "formalized",
+          "note": "两位指本次三月与开拓者；安全指令不证明已就座，也不证明已经震动。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D036"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:vrj3mx52t3T1710327999842/dialogue/p:0004",
+      "sha256": "455fa5375b70bd5c1487a2339ae7a579b87d23a93b1c8d5e96f2b319093255a6",
+      "units": [
+        {
+          "id": "tr2587D037U00",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "多次经验不赋精确次数；自认无需提醒不等于已经掌握站稳。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D037"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D037U01",
+          "start": 22,
+          "end": 32,
+          "status": "formalized",
+          "note": "多次经验不赋精确次数；自认无需提醒不等于已经掌握站稳。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D037"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:vrj3mx52t3T1710327999842/dialogue/p:0005",
+      "sha256": "c3216c94deaa3960e03c9c1ffe83d19be3cff14162fd81846a905555651992e3",
+      "units": [
+        {
+          "id": "tr2587D038U00",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "每次限定帕姆谈到的既往跃迁，不预判尚未发生的当前跃迁。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D038"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:vrj3mx52t3T1710327999842/dialogue/p:0006",
+      "sha256": "00cff7a54130bee71cc63d5115a212bc8fb09999f3f1ce8a78b573e04b60d9ce",
+      "units": [
+        {
+          "id": "tr2587D039U00",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "百折不挠是坚持评价，不断言恰好失败一百次。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D039"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0000",
+      "sha256": "465a51f499992340e4d45697407cb2097eefb22cf80bfe760c66e035734a5010",
+      "units": [
+        {
+          "id": "tr2587D040U00",
+          "start": 0,
+          "end": 12,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0001",
+      "sha256": "3dc255de61955b4f539913b7666923821ec14db0f208d1589a9d4610369d450e",
+      "units": [
+        {
+          "id": "tr2587D041U00",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "索要果汁，不等于帕姆已交付。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D041"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D041U01",
+          "start": 17,
+          "end": 21,
+          "status": "formalized",
+          "note": "索要果汁，不等于帕姆已交付。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D041"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0002",
+      "sha256": "e18052333b3888d9b32ce90c6f1e286d7cf1f96474125c0c7c317edd887e0ceb",
+      "units": [
+        {
+          "id": "tr2587D042U00",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "五分钟是后一次通报；等跃迁后再谈饮料是要求，不能把10与5当同一时点冲突。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D042"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D042U01",
+          "start": 16,
+          "end": 33,
+          "status": "formalized",
+          "note": "五分钟是后一次通报；等跃迁后再谈饮料是要求，不能把10与5当同一时点冲突。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D042"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0003",
+      "sha256": "f0b2bc201095661aa416d60ee7f2ea64f1dcdc42b08b8ce5fb64dad9a8d8c79e",
+      "units": [
+        {
+          "id": "tr2587D043U00",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "三月自述口渴。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D043"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0004",
+      "sha256": "15ee070dfe9aa9a395f82a2a71091ec24c2dbfabea28f21380505cf533df6257",
+      "units": [
+        {
+          "id": "tr2587D044U00",
+          "start": 0,
+          "end": 12,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0005",
+      "sha256": "8cc16a04093ea7d7e82d502227654f0e0175de468004fc96265607bf4ce5c0ac",
+      "units": [
+        {
+          "id": "tr2587D045U00",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "安慰与试验意图；没证明最终站稳。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D045"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D045U01",
+          "start": 13,
+          "end": 25,
+          "status": "formalized",
+          "note": "安慰与试验意图；没证明最终站稳。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D045"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0006",
+      "sha256": "753e3b42de63bb1d391beba866bcc328ff2b67ca9a1b9a57afd60af18aed6b37",
+      "units": [
+        {
+          "id": "tr2587D046U00",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "玩家祝愿，不当成功事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D046"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0007",
+      "sha256": "8152c6643d20f883dacac248c93d2c2fe7e55fa008888c1ed962f7c4d463d672",
+      "units": [
+        {
+          "id": "tr2587D047U00",
+          "start": 0,
+          "end": 18,
+          "status": "formalized",
+          "note": "感觉抓住诀窍是自我判断；感谢不增加成功证据。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D047"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0008",
+      "sha256": "b3a6fcc52637ecb3c28de0a1f6c56926b4dfa3c26273c10138250997e84814a1",
+      "units": [
+        {
+          "id": "tr2587D048U00",
+          "start": 0,
+          "end": 37,
+          "status": "formalized",
+          "note": "技巧是三月观点，不升级成现实力学定律或所有姿势均安全。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D048"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0009",
+      "sha256": "c4256e17a486d355486fdfed166074137799070c9ab6c4b027de9edddf995e07",
+      "units": [
+        {
+          "id": "tr2587D049U00",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "提醒避免受伤，不断言已经受伤。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D049"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0010",
+      "sha256": "19b8c8be078d31628845ae59c87e9e07d54118577f5fd777602f5ed6ada20999",
+      "units": [
+        {
+          "id": "tr2587D050U00",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "体格自述与冰会保护的预测；不把保护等同绝无痛感。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D050"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0011",
+      "sha256": "a10467c634a670e2d3024064e80a601d5b596cd67cebb7baff775dba84f6f285",
+      "units": [
+        {
+          "id": "tr2587D051U00",
+          "start": 0,
+          "end": 27,
+          "status": "formalized",
+          "note": "危险时下意识造冰托住是习惯性预测规则；每次可以是不同冰块，不与封存冰刚性等同。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D051"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0012",
+      "sha256": "27548cfe5799276e3fd003fa9c2cf0416ee315db1eb9d58dd909eeee9cda2ac7",
+      "units": [
+        {
+          "id": "tr2587D052U00",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "有些适用的比较情形下，摔在自己造的冰上的疼痛程度高于摔在地上；比较情形存在，不断言发生两次真实摔倒或落差完全相同，不把疼痛等同受伤程度。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D052"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0013",
+      "sha256": "152376e6dfa9453ebee17f77045220d765a8882eb603c06b8e9fc27fb4b6ef2d",
+      "units": [
+        {
+          "id": "tr2587D053U00",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "玩家评价，不否定三月可以喜欢挑战。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D053"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0014",
+      "sha256": "a75852f75a9eed874afb865b144fce2fd733868526bcc182fc96df55a81e9177",
+      "units": [
+        {
+          "id": "tr2587D054U00",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "自得其乐评价。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D054"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0015",
+      "sha256": "4ab6cfaf1cf340b58d00097a6e105c6f3965694707c9a0cfee99675c9c44b52c",
+      "units": [
+        {
+          "id": "tr2587D055U00",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "闲下来容易多想，保留倾向，不量化为无例外必然。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D055"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0016",
+      "sha256": "ea8633dcbf9069ae6ad0957f878340b9493d070940f937da908a1ebdd87dcc12",
+      "units": [
+        {
+          "id": "tr2587D056U00",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "不要管及坐稳扶好的请求分开。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D056"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0017",
+      "sha256": "a0c7a5313ebbd31f7b10eb06f66749d7c8a0921cb1c10e7d33e34db823156301",
+      "units": [
+        {
+          "id": "tr2587D057U00",
+          "start": 0,
+          "end": 11,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0018",
+      "sha256": "97107e946c48ad2c0af86f0d545b88babc3c79b378f24255071d6144ebb31bc7",
+      "units": [
+        {
+          "id": "tr2587D058U00",
+          "start": 0,
+          "end": 30,
+          "status": "formalized",
+          "note": "下一目的地和编号明确；小是定性大小，未设直径。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D058"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0019",
+      "sha256": "87e82fcdb0a144b4b823460f0392396916d593257e25cea52090de3af28ced2d",
+      "units": [
+        {
+          "id": "tr2587D059U00",
+          "start": 0,
+          "end": 18,
+          "status": "formalized",
+          "note": "上次访问是数千年前；郁葱及美丽来自当时记录，不能用作当前地表状态。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D059"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D059U01",
+          "start": 18,
+          "end": 44,
+          "status": "formalized",
+          "note": "上次访问是数千年前；郁葱及美丽来自当时记录，不能用作当前地表状态。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D059"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0020",
+      "sha256": "8388a46f57f2f6dbe6f5b51d4624c3a5d60532e69ab1431acc4ca148cb57b6e6",
+      "units": [
+        {
+          "id": "tr2587D060U00",
+          "start": 0,
+          "end": 32,
+          "status": "formalized",
+          "note": "距智库上次访问记录已过去漫长岁月；姬子认为可能发生大变迁，不预先肯定冰封、灾变原因或变化程度。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D060"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0021",
+      "sha256": "6c365b1049bcee5cf43f0cc2e0cf362d863a88658e54af7c89dab6ebc00a3275",
+      "units": [
+        {
+          "id": "tr2587D061U00",
+          "start": 0,
+          "end": 12,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0022",
+      "sha256": "b1ae061feced0771414f88e8497ac5b119fb1cf8adb71e5c75dbd2214d13c32b",
+      "units": [
+        {
+          "id": "tr2587D062U00",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "初见新奇与会习惯的经验预测；未给时长或生理定律。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D062"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D062U01",
+          "start": 11,
+          "end": 30,
+          "status": "formalized",
+          "note": "初见新奇与会习惯的经验预测；未给时长或生理定律。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D062"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0023",
+      "sha256": "7079e8eba8ec1dbb0a8bd093b746ba21d3671ad00019e3753f966f80f5f83e8a",
+      "units": [
+        {
+          "id": "tr2587D063U00",
+          "start": 0,
+          "end": 39,
+          "status": "modeled_unknown",
+          "note": "瓦尔特已经作出附条件承诺：开拓者有兴趣，就在以后讲解；是否有兴趣不影响本次承诺已说出。原理没有在本句披露，承诺不等于实际已讲解。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D063"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0024",
+      "sha256": "225476836e04f2bbcc592345d765113ce04f1672c9e61e79769e591b556473db",
+      "units": [
+        {
+          "id": "tr2587D064U00",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "指令与瓦尔特所述减轻眩晕能力；不当执行结果。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D064"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "tr2587D064U01",
+          "start": 9,
+          "end": 27,
+          "status": "formalized",
+          "note": "指令与瓦尔特所述减轻眩晕能力；不当执行结果。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D064"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0025",
+      "sha256": "f64b4cfd54d64fd8a0244b6a19809b9c5f835e7e4162ef90e97a312e7b5def81",
+      "units": [
+        {
+          "id": "tr2587D065U00",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0026",
+      "sha256": "db7cd23f0e2c1d6034acea4dd1bfb9787515c6a4686a6b45c4da3b662fe71428",
+      "units": [
+        {
+          "id": "tr2587D066U00",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "仅紧闭，不能自动译作反锁。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D066"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:ylj1sxrue7T1710854249383/dialogue/p:0027",
+      "sha256": "1f516fb8c42948f82e9e7df9d88b4fc45e2f7902ee19ff7a643684abf2d8561e",
+      "units": [
+        {
+          "id": "tr2587D067U00",
+          "start": 0,
+          "end": 19,
+          "status": "formalized",
+          "note": "是否丹恒反锁是推测性疑问，不生成责任事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D067"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:tphwqrhjtaqT1710854290851/dialogue/p:0000",
+      "sha256": "cb1e8f5c27d1b9313040e0a6a6850be58f37690c590df4e20a5c0fa3479e416b",
+      "units": [
+        {
+          "id": "tr2587D068U00",
+          "start": 0,
+          "end": 5,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:tphwqrhjtaqT1710854290851/dialogue/p:0001",
+      "sha256": "17a0d614ac45e294fb8af073f53bac6338055683642f285adf784446fbedc535",
+      "units": [
+        {
+          "id": "tr2587D069U00",
+          "start": 0,
+          "end": 20,
+          "status": "formalized",
+          "note": "舒适评价和坐上后易困的体验预测，不声明开拓者已经睡着。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D069"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0000",
+      "sha256": "8eedf88732e6931ad48af1a3bdf67bd2ebaae7f8086c65a04eb1bd07fa3e0c45",
+      "units": [
+        {
+          "id": "tr2587D070U00",
+          "start": 0,
+          "end": 4,
+          "status": "nontruth",
+          "note": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "演出标签、任务导航或可选交互提示；不把可执行步骤当作已经发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0001",
+      "sha256": "e2c59c5865dce4bf1e5b37e1a7a990f34ea7f59c046056d830ee7443c7dd9b9a",
+      "units": [
+        {
+          "id": "tr2587D071U00",
+          "start": 0,
+          "end": 10,
+          "status": "nontruth",
+          "note": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "话题衔接、情绪感叹或呼语，没有新的世界状态承诺。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0002",
+      "sha256": "bab066e01581aeef732aa5aa3c681e4c5a184185ceea7cd6bfe6142a4cbf5a38",
+      "units": [
+        {
+          "id": "tr2587D072U00",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "当前乘客就座指令，不推出三月执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D072"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0003",
+      "sha256": "4862117f3f1257d8115de88aa5bbbbc1bad6ff80757ee26d88939e618503f44c",
+      "units": [
+        {
+          "id": "tr2587D073U00",
+          "start": 0,
+          "end": 32,
+          "status": "candidate_readings",
+          "note": "重复自我鼓励可按愿望或自信预测理解，两者都不保证实际不会摔倒。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D073"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0004",
+      "sha256": "11826282dbd04aea62f93c37798963a1f8e83a7f518b648f383a4ee716d004c1",
+      "units": [
+        {
+          "id": "tr2587D074U00",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "即将开始不是已完成跃迁。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D074"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0005",
+      "sha256": "997c9931389cbf878dd9eaad947546a55e1914d287c6e7b2c29bf07efb687534",
+      "units": [
+        {
+          "id": "tr2587D075U00",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "全体做好准备的请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D075"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0006",
+      "sha256": "55ea37a42131cf997d6630a28d152f50e6385c1d1554060d5100ec23c976d01e",
+      "units": [
+        {
+          "id": "tr2587D076U00",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "帕姆说出的倒数数值与顺序位置；不凭单个数字断言经过同等秒数或银河时间。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D076"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0007",
+      "sha256": "df664923bc1bd5e95057797f81f852506437bb863db378b3142c201f7165f812",
+      "units": [
+        {
+          "id": "tr2587D077U00",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "帕姆说出的倒数数值与顺序位置；不凭单个数字断言经过同等秒数或银河时间。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D077"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0008",
+      "sha256": "c275e19379b31bfcfa605750a71342c73f3c83bbb586cc65f022d66ed4f8fd5a",
+      "units": [
+        {
+          "id": "tr2587D078U00",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "帕姆说出的倒数数值与顺序位置；不凭单个数字断言经过同等秒数或银河时间。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D078"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0009",
+      "sha256": "1e8bacf8c972df10f59babe3818768a5efef4760abd490b7da917c591b8a67e7",
+      "units": [
+        {
+          "id": "tr2587D079U00",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "帕姆说出的倒数数值与顺序位置；不凭单个数字断言经过同等秒数或银河时间。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D079"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0010",
+      "sha256": "16f7c910fa8282a0179b74272d9d55a53bd7b339a1821d54a1bb414272819e52",
+      "units": [
+        {
+          "id": "tr2587D080U00",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "帕姆说出的倒数数值与顺序位置；不凭单个数字断言经过同等秒数或银河时间。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "tr2587D080"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    }
+  ]
+}
