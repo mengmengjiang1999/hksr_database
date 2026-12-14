@@ -14,3 +14,5 @@ import StarRail
 #check StarRail.SunChecks.public_story_does_not_force_sealer_identity
 #check StarRail.SunChecks.cold_wave_conflict_if_identified
 #check StarRail.SunChecks.weaker_answer_allows_cold_wave_to_disappear
+#check StarRail.SunChecks.temporalWaves_step_1_2
+#check StarRail.SunChecks.temporalWaves_successive_contents_have_model

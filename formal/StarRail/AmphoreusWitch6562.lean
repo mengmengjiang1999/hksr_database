@@ -3402,15 +3402,15 @@ def q6562L280Record : SourceReading :=
 theorem q6562L280_contents_closed : q6562L280Record.ContentsClosed := by decide
 
 def q6562L281 : StarRail.Rich.Formula :=
-  .at "往昔第二异常同次日志" (.ascription .assertion (.const "系统δme13") (none) (.intEq (.measure "格式化显示值千分之一百分点/1" [(.const "当前进程")]) (.lit 94423)))
+  .at "往昔第二异常同次日志" (.at "格式化读数281" (.ascription .assertion (.const "系统δme13") (none) (.intEq (.measure "格式化显示值千分之一百分点/1" [(.const "当前进程")]) (.lit 94423))))
 
 def q6562L281Record : SourceReading :=
   { id := "q6562L281",
     sourceRefs := ["q6562L281Ref0"],
     scope := ⟨"hsr-mainline-3.7", "q6562L:node:6o5n9ouk0zbT1762667512367", "reported:δ-me13", "node:6o5n9ouk0zbT1762667512367"⟩,
-    reading := "@往昔第二异常同次日志:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 94423))", status := .formalized,
+    reading := "@往昔第二异常同次日志:(@格式化读数281:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 94423)))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@往昔第二异常同次日志:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 94423))", content := q6562L281 }] }
+    alternatives := [{ id := "selected", reason := "@往昔第二异常同次日志:(@格式化读数281:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 94423)))", content := q6562L281 }] }
 
 theorem q6562L281_contents_closed : q6562L281Record.ContentsClosed := by decide
 
@@ -3480,15 +3480,15 @@ def q6562L286Record : SourceReading :=
 theorem q6562L286_contents_closed : q6562L286Record.ContentsClosed := by decide
 
 def q6562L287 : StarRail.Rich.Formula :=
-  .at "往昔第二异常同次日志" (.ascription .assertion (.const "系统δme13") (none) (.intEq (.measure "格式化显示值千分之一百分点/1" [(.const "当前进程")]) (.lit 96024)))
+  .at "往昔第二异常同次日志" (.at "格式化读数287" (.ascription .assertion (.const "系统δme13") (none) (.intEq (.measure "格式化显示值千分之一百分点/1" [(.const "当前进程")]) (.lit 96024))))
 
 def q6562L287Record : SourceReading :=
   { id := "q6562L287",
     sourceRefs := ["q6562L287Ref0"],
     scope := ⟨"hsr-mainline-3.7", "q6562L:node:6o5n9ouk0zbT1762667512367", "reported:δ-me13", "node:6o5n9ouk0zbT1762667512367"⟩,
-    reading := "@往昔第二异常同次日志:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 96024))", status := .formalized,
+    reading := "@往昔第二异常同次日志:(@格式化读数287:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 96024)))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@往昔第二异常同次日志:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 96024))", content := q6562L287 }] }
+    alternatives := [{ id := "selected", reason := "@往昔第二异常同次日志:(@格式化读数287:(S系统δme13:(#格式化显示值千分之一百分点 当前进程 96024)))", content := q6562L287 }] }
 
 theorem q6562L287_contents_closed : q6562L287Record.ContentsClosed := by decide
 

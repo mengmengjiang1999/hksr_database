@@ -3662,15 +3662,15 @@ def q5693L314Record : SourceReading :=
 theorem q5693L314_contents_closed : q5693L314Record.ContentsClosed := by decide
 
 def q5693L315 : StarRail.Rich.Formula :=
-  .at "第108642次回归" (.intEq (.measure "战斗血量百分数/1" [(.const "迈德漠斯")]) (.lit 30))
+  .at "第108642次回归" (.at "迈德漠斯血量读数315" (.intEq (.measure "战斗血量百分数/1" [(.const "迈德漠斯")]) (.lit 30)))
 
 def q5693L315Record : SourceReading :=
   { id := "q5693L315",
     sourceRefs := ["q5693L315Ref0"],
     scope := ⟨"hsr-mainline-3.4", "q5693L:node:2mpw5k4mm8hT1752311363438", "narrator", "node:2mpw5k4mm8hT1752311363438"⟩,
-    reading := "@第108642次回归:(#战斗血量百分数 迈德漠斯 30)", status := .formalized,
+    reading := "@第108642次回归:(@迈德漠斯血量读数315:(#战斗血量百分数 迈德漠斯 30))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@第108642次回归:(#战斗血量百分数 迈德漠斯 30)", content := q5693L315 }] }
+    alternatives := [{ id := "selected", reason := "@第108642次回归:(@迈德漠斯血量读数315:(#战斗血量百分数 迈德漠斯 30))", content := q5693L315 }] }
 
 theorem q5693L315_contents_closed : q5693L315Record.ContentsClosed := by decide
 
@@ -3701,15 +3701,15 @@ def q5693L318Record : SourceReading :=
 theorem q5693L318_contents_closed : q5693L318Record.ContentsClosed := by decide
 
 def q5693L319 : StarRail.Rich.Formula :=
-  .at "第108642次回归" (.intEq (.measure "战斗血量百分数/1" [(.const "迈德漠斯")]) (.lit 1))
+  .at "第108642次回归" (.at "迈德漠斯血量读数319" (.intEq (.measure "战斗血量百分数/1" [(.const "迈德漠斯")]) (.lit 1)))
 
 def q5693L319Record : SourceReading :=
   { id := "q5693L319",
     sourceRefs := ["q5693L319Ref0"],
     scope := ⟨"hsr-mainline-3.4", "q5693L:node:2mpw5k4mm8hT1752311363438", "narrator", "node:2mpw5k4mm8hT1752311363438"⟩,
-    reading := "@第108642次回归:(#战斗血量百分数 迈德漠斯 1)", status := .formalized,
+    reading := "@第108642次回归:(@迈德漠斯血量读数319:(#战斗血量百分数 迈德漠斯 1))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@第108642次回归:(#战斗血量百分数 迈德漠斯 1)", content := q5693L319 }] }
+    alternatives := [{ id := "selected", reason := "@第108642次回归:(@迈德漠斯血量读数319:(#战斗血量百分数 迈德漠斯 1))", content := q5693L319 }] }
 
 theorem q5693L319_contents_closed : q5693L319Record.ContentsClosed := by decide
 
@@ -4286,15 +4286,15 @@ def q5693L370Record : SourceReading :=
 theorem q5693L370_contents_closed : q5693L370Record.ContentsClosed := by decide
 
 def q5693L371 : StarRail.Rich.Formula :=
-  .at "第2003432次回归" (.conj (.pred "施放/2" [(.const "遐蝶"), (.const "于痛苦芬芳中死去")]) (.intEq (.measure "本场施放次序/1" [(.const "当前技能")]) (.lit 1)))
+  .at "第2003432次回归" (.at "遐蝶本场首次施放" (.conj (.pred "施放/2" [(.const "遐蝶"), (.const "于痛苦芬芳中死去")]) (.intEq (.measure "本场施放次序/1" [(.const "当前技能")]) (.lit 1))))
 
 def q5693L371Record : SourceReading :=
   { id := "q5693L371",
     sourceRefs := ["q5693L371Ref0"],
     scope := ⟨"hsr-mainline-3.4", "q5693L:node:2mpw5k4mm8hT1752311363438", "narrator", "node:2mpw5k4mm8hT1752311363438"⟩,
-    reading := "@第2003432次回归:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 1)", status := .formalized,
+    reading := "@第2003432次回归:(@遐蝶本场首次施放:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 1))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@第2003432次回归:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 1)", content := q5693L371 }] }
+    alternatives := [{ id := "selected", reason := "@第2003432次回归:(@遐蝶本场首次施放:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 1))", content := q5693L371 }] }
 
 theorem q5693L371_contents_closed : q5693L371Record.ContentsClosed := by decide
 
@@ -4351,15 +4351,15 @@ def q5693L376Record : SourceReading :=
 theorem q5693L376_contents_closed : q5693L376Record.ContentsClosed := by decide
 
 def q5693L377 : StarRail.Rich.Formula :=
-  .at "第2003432次回归" (.conj (.pred "施放/2" [(.const "遐蝶"), (.const "于痛苦芬芳中死去")]) (.intEq (.measure "本场施放次序/1" [(.const "当前技能")]) (.lit 2)))
+  .at "第2003432次回归" (.at "遐蝶本场再次施放" (.conj (.pred "施放/2" [(.const "遐蝶"), (.const "于痛苦芬芳中死去")]) (.intEq (.measure "本场施放次序/1" [(.const "当前技能")]) (.lit 2))))
 
 def q5693L377Record : SourceReading :=
   { id := "q5693L377",
     sourceRefs := ["q5693L377Ref0"],
     scope := ⟨"hsr-mainline-3.4", "q5693L:node:2mpw5k4mm8hT1752311363438", "narrator", "node:2mpw5k4mm8hT1752311363438"⟩,
-    reading := "@第2003432次回归:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 2)", status := .formalized,
+    reading := "@第2003432次回归:(@遐蝶本场再次施放:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 2))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@第2003432次回归:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 2)", content := q5693L377 }] }
+    alternatives := [{ id := "selected", reason := "@第2003432次回归:(@遐蝶本场再次施放:(施放 遐蝶 于痛苦芬芳中死去&#本场施放次序 当前技能 2))", content := q5693L377 }] }
 
 theorem q5693L377_contents_closed : q5693L377Record.ContentsClosed := by decide
 

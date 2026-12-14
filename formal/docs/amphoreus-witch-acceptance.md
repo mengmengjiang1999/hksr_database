@@ -13,7 +13,9 @@
 
 ## 一致性检查
 
-本节有 [16 条剧情定理](../StarRail/AmphoreusWitchChecks.lean)。每项的引用与前提见[桥接清单](../data/amphoreus-witch/bridges.json)。
+本节有 [19 条剧情定理](../StarRail/AmphoreusWitchChecks.lean)。每项的引用与前提见[桥接清单](../data/amphoreus-witch/bridges.json)。
+
+第 281、287 段已按[连续读数复核](measure-times.md)区分时点，追加 3 条定理。下文原验收计数为当时快照。
 
 - 区分数据库理论、童话和角色自述。继承者的属性传递不把继承者和原始人类合成同一人物。
 - “只有诗人知晓”的强读需要额外确认谁知晓、两次所指诗人是否一致，才会引出冲突。

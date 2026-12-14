@@ -17,3 +17,6 @@ import StarRail
 #check StarRail.AmphoreusWitchChecks.all_incarnations_notified
 #check StarRail.AmphoreusWitchChecks.promised_external_block
 #check StarRail.AmphoreusWitchChecks.identity_transfers_reported_birth_denial
+#check StarRail.AmphoreusWitchChecks.temporalFormat_step_1_2
+#check StarRail.AmphoreusWitchChecks.temporalFormat_successive_contents_have_model
+#check StarRail.AmphoreusWitchChecks.temporalFormat_utterance_is_not_measure_truth

@@ -176,4 +176,50 @@ theorem substantive_template_tombstone_not_death :
   change (("姬子受咒参赛成长时父未露面/0" ≠ "姬子已死亡/0" ∧
     "姬子留己名墓碑且成列车领航员/0" ≠ "姬子已死亡/0") ∧ True) ∧ ¬("姬子已死亡/0" ≠ "姬子已死亡/0")
   decide
+
+/-- 漫画议价先报3000再报30000信用点；邀请内容不等于成交或付款 -/
+def temporalComicContent1 := (reported q7182L475 "不死途" .invitation [.atLabel "漫画首次报价", .right]).get (by decide)
+def temporalComicState1 := (m.atState s "漫画首次报价")
+def temporalComicContent2 := (reported q7182L478 "不死途" .invitation [.atLabel "漫画再次报价", .left]).get (by decide)
+def temporalComicState2 := (m.atState s "漫画再次报价")
+theorem temporalComic_step_1_2
+    (a : temporalComicContent1.Holds m env (temporalComicState1 m s))
+    (b : temporalComicContent2.Holds m env (temporalComicState2 m s)) :
+    m.intMeasure (temporalComicState2 m s) "信用点报价/1" [m.denote "这本漫画"] - m.intMeasure (temporalComicState1 m s) "信用点报价/1" [m.denote "这本漫画"] = 27000 ∧ temporalComicState1 m s ≠ temporalComicState2 m s := by
+  have ha : m.intMeasure (temporalComicState1 m s) "信用点报价/1" [m.denote "这本漫画"] = 3000 := a
+  have hb : m.intMeasure (temporalComicState2 m s) "信用点报价/1" [m.denote "这本漫画"] = 30000 := b
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+def temporalComicModel : Model Unit String where
+  denote _ := ()
+  inSort _ _ _ := False
+  relation _ _ _ := True
+  intMeasure time _ _ := if time = "漫画首次报价" then 3000 else if time = "漫画再次报价" then 30000 else 0
+  atState _ label := label
+  epistemicReach _ _ _ := False
+  beliefReach _ _ _ := False
+  ascribe _ _ _ _ _ _ := True
+  counterfactualFrame := CounterfactualFrame.allAntecedent String
+
+theorem temporalComic_successive_contents_have_model :
+    temporalComicContent1.Holds temporalComicModel (fun _ => ()) (temporalComicState1 temporalComicModel "root") ∧ temporalComicContent2.Holds temporalComicModel (fun _ => ()) (temporalComicState2 temporalComicModel "root") := by
+  change ((3000 : Int) = 3000) ∧ ((30000 : Int) = 30000)
+  decide
+
+def temporalComicSpeechOnly : Model Unit String :=
+  { temporalComicModel with intMeasure := fun _ _ _ => 0 }
+
+theorem temporalComic_utterance_is_not_measure_truth :
+    q7182L475.Holds temporalComicSpeechOnly (fun _ => ()) "root" ∧
+    ¬ temporalComicContent1.Holds temporalComicSpeechOnly (fun _ => ()) (temporalComicState1 temporalComicSpeechOnly "root") := by
+  change ((True ∧ True) ∧ True) ∧ ¬ ((0 : Int) = 3000)
+  decide
+
+theorem temporalComic_alternate_branch_reuses_same_offer_sequence :
+    q7182L475 = q7182L484 ∧ q7182L478 = q7182L487 := ⟨rfl, rfl⟩
+
 end StarRail.PlanarcadiaTrial1Checks

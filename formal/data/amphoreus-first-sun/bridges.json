@@ -324,6 +324,66 @@
       "assumptions": [
         "不把承载本轮十二枚的预测直接代入累计量"
       ]
+    },
+    {
+      "id": "temporalHealth_step_1_2",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.temporalHealth_step_1_2",
+      "source_refs": [
+        "q5693L315Ref0",
+        "q5693L319Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同次战斗血量30%到1%下降29个百分点；不是同一时点两个血量；检验数值差与时点不能合并",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalHealth_successive_contents_have_model",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.temporalHealth_successive_contents_have_model",
+      "source_refs": [
+        "q5693L315Ref0",
+        "q5693L319Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同次战斗血量30%到1%下降29个百分点；不是同一时点两个血量；构造不同状态下全部读数共存的模型",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalCasts_step_1_2",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.temporalCasts_step_1_2",
+      "source_refs": [
+        "q5693L371Ref0",
+        "q5693L377Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同场技能首次与第二次施放属于两个事件时点；检验数值差与时点不能合并",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalCasts_successive_contents_have_model",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.temporalCasts_successive_contents_have_model",
+      "source_refs": [
+        "q5693L371Ref0",
+        "q5693L377Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同场技能首次与第二次施放属于两个事件时点；构造不同状态下全部读数共存的模型",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
     }
   ]
 }

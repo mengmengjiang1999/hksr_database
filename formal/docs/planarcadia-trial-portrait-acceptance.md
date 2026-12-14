@@ -13,7 +13,9 @@
 
 ## 一致性检查
 
-本节有 [16 条剧情定理](../StarRail/PlanarcadiaTrial1Checks.lean)。每项的引用与前提见[桥接清单](../data/planarcadia-trial-portrait/bridges.json)。
+本节有 [20 条剧情定理](../StarRail/PlanarcadiaTrial1Checks.lean)。每项的引用与前提见[桥接清单](../data/planarcadia-trial-portrait/bridges.json)。
+
+第 475、478、484、487 段已按[连续读数复核](measure-times.md)区分时点，追加 4 条定理。下文原验收计数为当时快照。
 
 - 对照灾异评级、失控条件与波及范围。保留可能性并给出反例，说明风险不能直接当成实际灭绝。
 - 一个人最多一次与举办过两场游戏分别计数。机铠员工占 16% 并不意味着只有十六名机铠员工。

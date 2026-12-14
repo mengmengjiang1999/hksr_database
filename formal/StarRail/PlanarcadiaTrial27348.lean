@@ -10279,15 +10279,15 @@ def q7348L857Record : SourceReading :=
 theorem q7348L857_contents_closed : q7348L857Record.ContentsClosed := by decide
 
 def q7348L858 : StarRail.Rich.Formula :=
-  .at "列车离后" (.ascription .invitation (.const "真珠") (none) (.intEq (.measure "信用点报价/1" [(.const "合作报酬")]) (.lit 100000000)))
+  .at "列车离后" (.at "合作首次报价" (.ascription .invitation (.const "真珠") (none) (.intEq (.measure "信用点报价/1" [(.const "合作报酬")]) (.lit 100000000))))
 
 def q7348L858Record : SourceReading :=
   { id := "q7348L858",
     sourceRefs := ["q7348L858Ref0"],
     scope := ⟨"hsr-mainline-4.1", "q7348L:node:y2jy89blztdT1777126456280", "reported:真珠", "node:y2jy89blztdT1777126456280"⟩,
-    reading := "@列车离后:(J真珠:#信用点报价 合作报酬 100000000)", status := .formalized,
+    reading := "@列车离后:(@合作首次报价:(J真珠:#信用点报价 合作报酬 100000000))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@列车离后:(J真珠:#信用点报价 合作报酬 100000000)", content := q7348L858 }] }
+    alternatives := [{ id := "selected", reason := "@列车离后:(@合作首次报价:(J真珠:#信用点报价 合作报酬 100000000))", content := q7348L858 }] }
 
 theorem q7348L858_contents_closed : q7348L858Record.ContentsClosed := by decide
 
@@ -10305,15 +10305,15 @@ def q7348L859Record : SourceReading :=
 theorem q7348L859_contents_closed : q7348L859Record.ContentsClosed := by decide
 
 def q7348L860 : StarRail.Rich.Formula :=
-  .at "列车离后" (.conj (.ascription .invitation (.const "真珠") (none) (.intEq (.measure "信用点报价/1" [(.const "合作报酬")]) (.lit 300000000))) (.knows (.const "真珠") (.pred "侦探需钱冷冻睡眠赡兄弟遗属治活人/0" [])))
+  .at "列车离后" (.at "合作再次报价" (.conj (.ascription .invitation (.const "真珠") (none) (.intEq (.measure "信用点报价/1" [(.const "合作报酬")]) (.lit 300000000))) (.knows (.const "真珠") (.pred "侦探需钱冷冻睡眠赡兄弟遗属治活人/0" []))))
 
 def q7348L860Record : SourceReading :=
   { id := "q7348L860",
     sourceRefs := ["q7348L860Ref0"],
     scope := ⟨"hsr-mainline-4.1", "q7348L:node:y2jy89blztdT1777126456280", "reported:真珠", "node:y2jy89blztdT1777126456280"⟩,
-    reading := "@列车离后:(J真珠:#信用点报价 合作报酬 300000000&K真珠:侦探需钱冷冻睡眠赡兄弟遗属治活人)", status := .formalized,
+    reading := "@列车离后:(@合作再次报价:(J真珠:#信用点报价 合作报酬 300000000&K真珠:侦探需钱冷冻睡眠赡兄弟遗属治活人))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@列车离后:(J真珠:#信用点报价 合作报酬 300000000&K真珠:侦探需钱冷冻睡眠赡兄弟遗属治活人)", content := q7348L860 }] }
+    alternatives := [{ id := "selected", reason := "@列车离后:(@合作再次报价:(J真珠:#信用点报价 合作报酬 300000000&K真珠:侦探需钱冷冻睡眠赡兄弟遗属治活人))", content := q7348L860 }] }
 
 theorem q7348L860_contents_closed : q7348L860Record.ContentsClosed := by decide
 
@@ -10344,15 +10344,15 @@ def q7348L862Record : SourceReading :=
 theorem q7348L862_contents_closed : q7348L862Record.ContentsClosed := by decide
 
 def q7348L863 : StarRail.Rich.Formula :=
-  .at "列车离后" (.conj (.conj (.ascription .invitation (.const "真珠") (none) (.intEq (.measure "信用点报价/1" [(.const "合作报酬")]) (.lit 500000000))) (.ascription .permission (.const "真珠") (none) (.pred "可假计算错给十亿/0" []))) (.ascription .request (.const "真珠") (none) (.pred "钱或答案择一/0" [])))
+  .at "列车离后" (.at "合作第三次报价" (.conj (.conj (.ascription .invitation (.const "真珠") (none) (.intEq (.measure "信用点报价/1" [(.const "合作报酬")]) (.lit 500000000))) (.ascription .permission (.const "真珠") (none) (.pred "可假计算错给十亿/0" []))) (.ascription .request (.const "真珠") (none) (.pred "钱或答案择一/0" []))))
 
 def q7348L863Record : SourceReading :=
   { id := "q7348L863",
     sourceRefs := ["q7348L863Ref0"],
     scope := ⟨"hsr-mainline-4.1", "q7348L:node:y2jy89blztdT1777126456280", "reported:真珠", "node:y2jy89blztdT1777126456280"⟩,
-    reading := "@列车离后:(J真珠:#信用点报价 合作报酬 500000000&A真珠:可假计算错给十亿&R真珠:钱或答案择一)", status := .formalized,
+    reading := "@列车离后:(@合作第三次报价:(J真珠:#信用点报价 合作报酬 500000000&A真珠:可假计算错给十亿&R真珠:钱或答案择一))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@列车离后:(J真珠:#信用点报价 合作报酬 500000000&A真珠:可假计算错给十亿&R真珠:钱或答案择一)", content := q7348L863 }] }
+    alternatives := [{ id := "selected", reason := "@列车离后:(@合作第三次报价:(J真珠:#信用点报价 合作报酬 500000000&A真珠:可假计算错给十亿&R真珠:钱或答案择一))", content := q7348L863 }] }
 
 theorem q7348L863_contents_closed : q7348L863Record.ContentsClosed := by decide
 

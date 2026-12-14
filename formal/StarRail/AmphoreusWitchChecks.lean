@@ -116,4 +116,47 @@ theorem identity_transfers_reported_birth_denial (previous : S)
   have eq : m.denote "现昔涟" = m.denote "德谬歌" := now.1.1
   rw [eq]
   exact old
+
+/-- 同次日志先后显示94.423%和96.024%；采用报告内容时相差1601个千分之一百分点 -/
+def temporalFormatContent1 := (reported q6562L281 "系统δme13" .assertion [.atLabel "往昔第二异常同次日志", .atLabel "格式化读数281"]).get (by decide)
+def temporalFormatState1 := (m.atState (m.atState s "往昔第二异常同次日志") "格式化读数281")
+def temporalFormatContent2 := (reported q6562L287 "系统δme13" .assertion [.atLabel "往昔第二异常同次日志", .atLabel "格式化读数287"]).get (by decide)
+def temporalFormatState2 := (m.atState (m.atState s "往昔第二异常同次日志") "格式化读数287")
+theorem temporalFormat_step_1_2
+    (a : temporalFormatContent1.Holds m env (temporalFormatState1 m s))
+    (b : temporalFormatContent2.Holds m env (temporalFormatState2 m s)) :
+    m.intMeasure (temporalFormatState2 m s) "格式化显示值千分之一百分点/1" [m.denote "当前进程"] - m.intMeasure (temporalFormatState1 m s) "格式化显示值千分之一百分点/1" [m.denote "当前进程"] = 1601 ∧ temporalFormatState1 m s ≠ temporalFormatState2 m s := by
+  have ha : m.intMeasure (temporalFormatState1 m s) "格式化显示值千分之一百分点/1" [m.denote "当前进程"] = 94423 := a
+  have hb : m.intMeasure (temporalFormatState2 m s) "格式化显示值千分之一百分点/1" [m.denote "当前进程"] = 96024 := b
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+def temporalFormatModel : Model Unit String where
+  denote _ := ()
+  inSort _ _ _ := False
+  relation _ _ _ := True
+  intMeasure time _ _ := if time = "格式化读数281" then 94423 else if time = "格式化读数287" then 96024 else 0
+  atState _ label := label
+  epistemicReach _ _ _ := False
+  beliefReach _ _ _ := False
+  ascribe _ _ _ _ _ _ := True
+  counterfactualFrame := CounterfactualFrame.allAntecedent String
+
+theorem temporalFormat_successive_contents_have_model :
+    temporalFormatContent1.Holds temporalFormatModel (fun _ => ()) (temporalFormatState1 temporalFormatModel "root") ∧ temporalFormatContent2.Holds temporalFormatModel (fun _ => ()) (temporalFormatState2 temporalFormatModel "root") := by
+  change ((94423 : Int) = 94423) ∧ ((96024 : Int) = 96024)
+  decide
+
+def temporalFormatSpeechOnly : Model Unit String :=
+  { temporalFormatModel with intMeasure := fun _ _ _ => 0 }
+
+theorem temporalFormat_utterance_is_not_measure_truth :
+    q6562L281.Holds temporalFormatSpeechOnly (fun _ => ()) "root" ∧
+    ¬ temporalFormatContent1.Holds temporalFormatSpeechOnly (fun _ => ()) (temporalFormatState1 temporalFormatSpeechOnly "root") := by
+  change True ∧ ¬ ((0 : Int) = 94423)
+  decide
+
 end StarRail.AmphoreusWitchChecks

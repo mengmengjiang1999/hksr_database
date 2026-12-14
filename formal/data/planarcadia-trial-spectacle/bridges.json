@@ -183,6 +183,81 @@
       "assumptions": [
         "直接见证418两先后读数共存，前两值不作同物同刻事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
       ]
+    },
+    {
+      "id": "temporalCooperation_step_1_2",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.temporalCooperation_step_1_2",
+      "source_refs": [
+        "q7348L858Ref0",
+        "q7348L860Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合作议价1亿、3亿、5亿分三次；不把可填10亿许可并成实际报价或付款；检验数值差与时点不能合并",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalCooperation_step_2_3",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.temporalCooperation_step_2_3",
+      "source_refs": [
+        "q7348L860Ref0",
+        "q7348L863Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合作议价1亿、3亿、5亿分三次；不把可填10亿许可并成实际报价或付款；检验数值差与时点不能合并",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalCooperation_step_1_3",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.temporalCooperation_step_1_3",
+      "source_refs": [
+        "q7348L858Ref0",
+        "q7348L863Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合作议价1亿、3亿、5亿分三次；不把可填10亿许可并成实际报价或付款；检验数值差与时点不能合并",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalCooperation_successive_contents_have_model",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.temporalCooperation_successive_contents_have_model",
+      "source_refs": [
+        "q7348L858Ref0",
+        "q7348L860Ref0",
+        "q7348L863Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合作议价1亿、3亿、5亿分三次；不把可填10亿许可并成实际报价或付款；构造不同状态下全部读数共存的模型",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalCooperation_utterance_is_not_measure_truth",
+      "lean_definition": "StarRail.PlanarcadiaTrial2Checks.temporalCooperation_utterance_is_not_measure_truth",
+      "source_refs": [
+        "q7348L858Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "时间修订后仍保留言语非事实性；说出该读数或报价并不强迫内容为真",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
     }
   ]
 }
