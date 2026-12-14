@@ -432,3 +432,7 @@ import StarRail.AmphoreusFirstSun5693
 import StarRail.AmphoreusFirstSun5693Extra
 import StarRail.AmphoreusFirstSunGraph
 import StarRail.AmphoreusFirstSunChecks
+import StarRail.AmphoreusCreation5695
+import StarRail.AmphoreusCreation5695Extra
+import StarRail.AmphoreusCreationGraph
+import StarRail.AmphoreusCreationChecks

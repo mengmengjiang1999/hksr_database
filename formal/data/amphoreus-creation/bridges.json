@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "two_scopes",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.two_scopes",
+      "source_refs": [
+        "q5695L10Ref0",
+        "q5695L11Ref0",
+        "q5695L37Ref0",
+        "q5695L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "燃尽万物与燃尽自己一切分属不同条件",
+      "assumptions": [
+        "同样问愿不愿成为烈阳，代价的范围不同"
+      ]
+    },
+    {
+      "id": "face_and_name",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.face_and_name",
+      "source_refs": [
+        "q5695L16Ref0",
+        "q5695L17Ref0",
+        "q5695L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相貌与非唯一称号",
+      "assumptions": [
+        "不能仅凭相貌或名号判定同一个体"
+      ]
+    },
+    {
+      "id": "legacy",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.legacy",
+      "source_refs": [
+        "q5695L41Ref0",
+        "q5695L47Ref0",
+        "q5695L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所有未见终点的朋友及两项交付请求",
+      "assumptions": [
+        "所赠之物未由请求本身指定"
+      ]
+    },
+    {
+      "id": "perfect_number",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.perfect_number",
+      "source_refs": [
+        "q5695L61Ref0",
+        "q5695L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "33550336 是完全数",
+      "assumptions": [
+        "按正真因数互异且和为自身的定义，以因数分解和完整性证明核对"
+      ]
+    },
+    {
+      "id": "verdict",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.verdict",
+      "source_refs": [
+        "q5695L61Ref0",
+        "q5695L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种解读均包含独立可证的算术主张",
+      "assumptions": [
+        "序数取自白厄，完全数评价由来古士提出"
+      ]
+    },
+    {
+      "id": "no_change",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.no_change",
+      "source_refs": [
+        "q5695L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从未改变的强读法排除任何反例",
+      "assumptions": [
+        "须能指出已过轮回中的具体状态变化"
+      ]
+    },
+    {
+      "id": "score_at_end",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.score_at_end",
+      "source_refs": [
+        "q5695L61Ref0",
+        "q5695L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "终结序数与比分中白厄一侧相同",
+      "assumptions": [
+        "来古士一侧为零，非取胜条件已经达到"
+      ]
+    },
+    {
+      "id": "enough_to_win",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.enough_to_win",
+      "source_refs": [
+        "q5695L74Ref0",
+        "q5695L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "得到一分便足够的条件",
+      "assumptions": [
+        "只在达到一分前提下得出结论"
+      ]
+    },
+    {
+      "id": "aftermath",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.aftermath",
+      "source_refs": [
+        "q5695L84Ref0",
+        "q5695L85Ref0",
+        "q5695L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两人均不认可来古士由此死亡",
+      "assumptions": [
+        "场中动作与不可杀死的立场分开"
+      ]
+    },
+    {
+      "id": "changed_war",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.changed_war",
+      "source_refs": [
+        "q5693L82Ref0",
+        "q5693L84Ref0",
+        "q5695L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原历史与重演对从未改变的挑战",
+      "assumptions": [
+        "若两次持火者的不同构成状态变化，则只能排除强读法"
+      ]
+    },
+    {
+      "id": "new_light",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.new_light",
+      "source_refs": [
+        "q5693L508Ref0",
+        "q5695L91Ref0",
+        "q5695L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二千三百五十七万次回归的火苗回忆",
+      "assumptions": [
+        "以所报轮次对照，未把比喻计为新增火种"
+      ]
+    },
+    {
+      "id": "four_counts",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.four_counts",
+      "source_refs": [
+        "q5665L817Ref0",
+        "q5695L61Ref0",
+        "q5695L122Ref0",
+        "q5695L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本轮序数、终结、音频计数和告别记忆一致",
+      "assumptions": [
+        "只对照数值，音频播放时点未定"
+      ]
+    },
+    {
+      "id": "spelling",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.spelling",
+      "source_refs": [
+        "q5665L892Ref0",
+        "q5695L116Ref0",
+        "q5695L117Ref0",
+        "q5695L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同名白厄相关的两个标识大小写不同",
+      "assumptions": [
+        "保留原稿，逐字符小写化后比较，未对所有标识强加同一性"
+      ]
+    },
+    {
+      "id": "progress_display",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.progress_display",
+      "source_refs": [
+        "q5695L99Ref0",
+        "q5695L144Ref0",
+        "q5695L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实验异常与终端显示进度",
+      "assumptions": [
+        "词条更新并非全部实验完成，界面时点另记"
+      ]
+    },
+    {
+      "id": "factors",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.factors",
+      "source_refs": [
+        "q5695L119Ref0",
+        "q5695L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十二组因子与突出因子的唯一性",
+      "assumptions": [
+        "组与个体的计量单位不相同"
+      ]
+    },
+    {
+      "id": "external_variable",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.external_variable",
+      "source_refs": [
+        "q5695L109Ref0",
+        "q5695L128Ref0",
+        "q5695L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最晚命途与额外变量",
+      "assumptions": [
+        "保留为未知管理员音频所述"
+      ]
+    },
+    {
+      "id": "recovered",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.recovered",
+      "source_refs": [
+        "q5642L102Ref0",
+        "q5695L160Ref0",
+        "q5695L161Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前失忆与记忆终于完整",
+      "assumptions": [
+        "以昔涟和往昔的涟漪同指为前提，记忆分时"
+      ]
+    },
+    {
+      "id": "waits",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.waits",
+      "source_refs": [
+        "q5695L170Ref0",
+        "q5695L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迄今唯一等到与以后每轮都会等待",
+      "assumptions": [
+        "等到和等待有别，不以未来承诺保证达成"
+      ]
+    },
+    {
+      "id": "silent_promise",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.silent_promise",
+      "source_refs": [
+        "q5695L176Ref0",
+        "q5695L177Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "请求许诺又称无需说出",
+      "assumptions": [
+        "不推开拓者已明确说出誓词"
+      ]
+    },
+    {
+      "id": "two_farewells",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.two_farewells",
+      "source_refs": [
+        "q5695L166Ref0",
+        "q5695L167Ref0",
+        "q5695L170Ref0",
+        "q5695L172Ref0",
+        "q5695L179Ref0",
+        "q5695L180Ref0",
+        "q5695L181Ref0",
+        "q5695L184Ref0",
+        "q5695L186Ref0",
+        "q5695L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段告别的十四条公式逐项相同",
+      "assumptions": [
+        "不同来源段落均保留，不计为两次离别"
+      ]
+    },
+    {
+      "id": "arrival_after_request",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.arrival_after_request",
+      "source_refs": [
+        "q5693L616Ref0",
+        "q5695L158Ref0",
+        "q5695L168Ref0",
+        "q5695L197Ref0",
+        "q5695L198Ref0",
+        "q5695L199Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上节返程请求与本节实际抵达",
+      "assumptions": [
+        "区分安全处、跨时预测与正文落点"
+      ]
+    },
+    {
+      "id": "different_questions",
+      "lean_definition": "StarRail.AmphoreusCreationChecks.different_questions",
+      "source_refs": [
+        "q5695L200Ref0",
+        "q5695L201Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "邂逅还是重逢",
+      "assumptions": [
+        "两句是不同的提问，不替角色选择答案"
+      ]
+    }
+  ]
+}
