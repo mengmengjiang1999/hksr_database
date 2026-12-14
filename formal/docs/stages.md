@@ -119,7 +119,8 @@
 | 记忆是梦的开场白·树上的灾兆 | 1 篇，263 条组合记录，13 条剧情定理 | `e7c6b3f` | [#113](https://github.com/mengmengjiang1999/hksr_database/pull/113)，基于 #112 | [107 项测试、57567 条声明审计通过](penacony-finale-omen-acceptance.md) |
 | 记忆是梦的开场白·世间的每一个清晨 | 1 篇，455 条组合记录，16 条剧情定理 | `b9120e2` | [#114](https://github.com/mengmengjiang1999/hksr_database/pull/114)，基于 #113 | [107 项测试、58061 条声明审计通过](penacony-finale-mornings-acceptance.md) |
 | 记忆是梦的开场白·终将实现的 | 1 篇，239 条组合记录，16 条剧情定理 | `dbb2140` | [#115](https://github.com/mengmengjiang1999/hksr_database/pull/115)，基于 #114 | [107 项测试、58340 条声明审计通过](penacony-finale-fulfilled-acceptance.md) |
-| 欢迎来到乐园·幻月是慈悲的女王 | 1 篇，369 条组合记录，14 条剧情定理 | `lean/05-01-01-moon` | 基于 #115 单独交付 | [109 项测试、58749 条声明审计通过](planarcadia-welcome-moon-acceptance.md) |
+| 欢迎来到乐园·幻月是慈悲的女王 | 1 篇，369 条组合记录，14 条剧情定理 | `db1fd0c` | [#116](https://github.com/mengmengjiang1999/hksr_database/pull/116)，基于 #115 | [109 项测试、58749 条声明审计通过](planarcadia-welcome-moon-acceptance.md) |
+| 欢迎来到乐园·一座幻造城市的拓扑学结构 | 1 篇，523 条组合记录，14 条剧情定理 | `lean/05-01-02-topology` | 基于 #116 单独交付 | [109 项测试、59307 条声明审计通过](planarcadia-welcome-topology-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
