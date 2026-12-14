@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "different_evidence",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.different_evidence",
+      "source_refs": [
+        "q5006L277Ref0",
+        "q5007L6Ref0",
+        "q5007L7Ref0",
+        "q5007L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命运重渊最后目击记录与赶到后的搜寻结果并列",
+      "assumptions": [
+        "未找到缇安且感应微弱不证明其死亡"
+      ]
+    },
+    {
+      "id": "two_teams",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.two_teams",
+      "source_refs": [
+        "q5007L14Ref0",
+        "q5007L15Ref0",
+        "q5007L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "搜寻与追击两队分工，缇宁留守接应",
+      "assumptions": [
+        "按计划和意向，不预设完成"
+      ]
+    },
+    {
+      "id": "warning_scope",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.warning_scope",
+      "source_refs": [
+        "q5007L22Ref0",
+        "q5007L23Ref0",
+        "q5007L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处斥候转述同一警告，白厄另有不可轻敌的条件",
+      "assumptions": [
+        "分别给出急进与黑潮关联前提"
+      ]
+    },
+    {
+      "id": "plan_conditions",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.plan_conditions",
+      "source_refs": [
+        "q5007L52Ref0",
+        "q5007L57Ref0",
+        "q5007L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "悬锋城、迷迷的作用和利用取火种动机的计划相接",
+      "assumptions": [
+        "采纳白厄条件判断，未推出已经成功"
+      ]
+    },
+    {
+      "id": "battle_and_senate",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.battle_and_senate",
+      "source_refs": [
+        "q5007L102Ref0",
+        "q5007L112Ref0",
+        "q5007L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三条分支共享战果可作底牌的预测",
+      "assumptions": [
+        "须另有战果前提"
+      ]
+    },
+    {
+      "id": "ability",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.ability",
+      "source_refs": [
+        "q5007L126Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "争取时间可以让缇宝开门",
+      "assumptions": [
+        "只推能力"
+      ]
+    },
+    {
+      "id": "protective_oath",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.protective_oath",
+      "source_refs": [
+        "q5007L130Ref0",
+        "q5007L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "计划无法保证安全，保护承诺仅约束受伤先后",
+      "assumptions": [
+        "须采纳承诺内容和先后顺序的前提"
+      ]
+    },
+    {
+      "id": "withdrawal",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.withdrawal",
+      "source_refs": [
+        "q5007LO12Ref0",
+        "q5007L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两读都明确交锋后心力不支时可退出，宽读还接受选项原话",
+      "assumptions": [
+        "给出心力不支条件，不将其视为唯一许可前提"
+      ]
+    },
+    {
+      "id": "fallback",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.fallback",
+      "source_refs": [
+        "q5007L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "退出后另寻办法是两读共有意向",
+      "assumptions": [
+        "假设开拓者已退出"
+      ]
+    },
+    {
+      "id": "permission_scope",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.permission_scope",
+      "source_refs": [
+        "q5007LO12Ref0",
+        "q5007L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使心力不支时可以退出且退出后另寻他法，随时退出权仍可真可假",
+      "assumptions": [
+        "对共同许可和意向构造局部模型，未引入额外规范"
+      ]
+    },
+    {
+      "id": "dialogue_converges",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.dialogue_converges",
+      "source_refs": [
+        "q5007LO11Ref0",
+        "q5007LO12Ref0",
+        "q5007L134Ref0",
+        "q5007L135Ref0",
+        "q5007L137Ref0",
+        "q5007L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种不同选项后相同的致谢祝愿不能证明选项相同",
+      "assumptions": [
+        "比较公式，不把两个选择都当发生"
+      ]
+    },
+    {
+      "id": "later_encounter",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.later_encounter",
+      "source_refs": [
+        "q5007L176Ref0",
+        "q5007L177Ref0",
+        "q5007L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌请求须未来战场相见且其已站到逐火对立面",
+      "assumptions": [
+        "白厄承诺保留原条件，不推出条件已满足"
+      ]
+    },
+    {
+      "id": "appeal",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.appeal",
+      "source_refs": [
+        "q5007L181Ref0",
+        "q5007L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "陷入绝境时祈祷及呼唤新神",
+      "assumptions": [
+        "两句均为指示，未保证援助"
+      ]
+    },
+    {
+      "id": "evacuation",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.evacuation",
+      "source_refs": [
+        "q5007L65Ref0",
+        "q5007L193Ref0",
+        "q5007L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若得手指众人夺回火种，门径开启和撤离指令可衔接",
+      "assumptions": [
+        "采用相关预测，众人撤离指令与对手无逃脱手段的预测对象不同"
+      ]
+    },
+    {
+      "id": "earlier_and_later",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.earlier_and_later",
+      "source_refs": [
+        "q5053L264Ref0",
+        "q5007L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "将先前尚有理智与后来陨落压到同一时刻会触发条件冲突",
+      "assumptions": [
+        "需额外规定两状态互斥且同一时刻，未据此判为文案错误"
+      ]
+    },
+    {
+      "id": "new_title",
+      "lean_definition": "StarRail.AmphoreusRivalsChecks.new_title",
+      "source_refs": [
+        "q5007L216Ref0",
+        "q5007L217Ref0",
+        "q5007L229Ref0",
+        "q5007L232Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新王及神位称呼与万敌继任宣言相接",
+      "assumptions": [
+        "不把后继者等同于前任泰坦"
+      ]
+    }
+  ]
+}
