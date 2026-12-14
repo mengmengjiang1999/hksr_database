@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "approximate_population_bounds_are_ordered",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.approximate_population_bounds_are_ordered",
+      "source_refs": [
+        "q7486L1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "近似人数下阈值小于上阈值，不任定容差得强比例",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "simultaneous_cases_transform_in_statistical_report",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.simultaneous_cases_transform_in_statistical_report",
+      "source_refs": [
+        "q7486L1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "统计报告所述同时病变者转为丰饶之民",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "optional_disaster_report_repeats_same_content",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.optional_disaster_report_repeats_same_content",
+      "source_refs": [
+        "q7486L54Ref0",
+        "q7486L1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可选报告同内容不计独立第二波证据",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "elio_future_sight_does_not_imply_aeon_interference_control",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.elio_future_sight_does_not_imply_aeon_interference_control",
+      "source_refs": [
+        "q7486L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能见未来与无法应对星神干涉不是互否",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "network_freedom_requires_pearl_consent_in_her_rule",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.network_freedom_requires_pearl_consent_in_her_rule",
+      "source_refs": [
+        "q7486L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "银狼能力自述与真珠权限必要条件分层",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unresolved_root_cause_prevents_ending_chaos",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.unresolved_root_cause_prevents_ending_chaos",
+      "source_refs": [
+        "q7486L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未理清症结则无法根除",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "investigation_triggers_temporary_tolerance_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.investigation_triggers_temporary_tolerance_promise",
+      "source_refs": [
+        "q7486L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "默许仅追查交换期间",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "safe_zone_definition_monitors_building_occupants",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.safe_zone_definition_monitors_building_occupants",
+      "source_refs": [
+        "q7486L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安全定义为监管非零病者",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_speakers_agree_on_twenty_three_second_error",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.two_speakers_agree_on_twenty_three_second_error",
+      "source_refs": [
+        "q7486L32Ref0",
+        "q7486L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两来源23秒数值一致，不直接证明两计时对象同一",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "kafka_itinerary_is_ten_days_not_current_task_duration",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.kafka_itinerary_is_ten_days_not_current_task_duration",
+      "source_refs": [
+        "q7486L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十日行程不推乐园任务整体十天",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "relayed_elio_command_is_not_kafkas_own_prediction",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.relayed_elio_command_is_not_kafkas_own_prediction",
+      "source_refs": [
+        "q7486L42Ref0",
+        "q7486L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "艾利欧命令由卡芙卡转述不改成预测必胜",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "irony_probability_guess_is_below_half",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.irony_probability_guess_is_below_half",
+      "source_refs": [
+        "q7486L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "9%为真珠猜测非测量客观概率",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "monitored_safe_zone_can_still_contain_patients",
+      "lean_definition": "StarRail.PlanarcadiaLaugh8Checks.monitored_safe_zone_can_still_contain_patients",
+      "source_refs": [
+        "q7486L2Ref0",
+        "q7486L25Ref0",
+        "q7486L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "具体模型说明监管安全区与内有患者可并存",
+      "assumptions": [
+        "明确采用来源和角色内容；近似阈值不是自由可事后调参的证据；反模型只检验推论强度 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
