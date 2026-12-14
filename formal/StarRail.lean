@@ -276,3 +276,7 @@ import StarRail.AmphoreusRust5057
 import StarRail.AmphoreusRust5057Extra
 import StarRail.AmphoreusRustGraph
 import StarRail.AmphoreusRustChecks
+import StarRail.AmphoreusThreads5149
+import StarRail.AmphoreusThreads5149Extra
+import StarRail.AmphoreusThreadsGraph
+import StarRail.AmphoreusThreadsChecks
