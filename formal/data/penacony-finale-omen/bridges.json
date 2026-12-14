@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "opposing_plan_requires_emissary",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.opposing_plan_requires_emissary",
+      "source_refs": [
+        "q7118L58Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "应对梦主计划需令使出手",
+      "assumptions": [
+        "不反转任何令使出现均能解决 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_dreamers_welcomed_in_claim",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.all_dreamers_welcomed_in_claim",
+      "source_refs": [
+        "q7118L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦主从不拒逐梦者的全称主张",
+      "assumptions": [
+        "包含恶徒仍为其自述，不默认可信 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_choice_keeps_same_time_condition",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.repeated_choice_keeps_same_time_condition",
+      "source_refs": [
+        "q7118L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一彼时彼刻再临才选相同",
+      "assumptions": [
+        "不禁止获新信息后作不同选择 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rewriting_requires_abandoning_desire",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.rewriting_requires_abandoning_desire",
+      "source_refs": [
+        "q7118L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命运改写要求背弃真正渴求",
+      "assumptions": [
+        "保留必要方向及角色哲学主张 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "abandoning_desire_changes_fate",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.abandoning_desire_changes_fate",
+      "source_refs": [
+        "q7118L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "弃渴求会使个人命运不同",
+      "assumptions": [
+        "被改写与会不同未暗作同义iff 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_everyone_surrenders_has_witness",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.not_everyone_surrenders_has_witness",
+      "source_refs": [
+        "q7118L227Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "并非人人投降可推出有人不投降",
+      "assumptions": [
+        "量词否定准确，不变为人人不投降 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "inability_to_burn_does_not_cancel_stay_promise",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.inability_to_burn_does_not_cancel_stay_promise",
+      "source_refs": [
+        "q7118L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能先烧律令仍不逃的承诺",
+      "assumptions": [
+        "不是强制当前死亡事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "doom_prediction_is_scoped_to_living_sort",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.doom_prediction_is_scoped_to_living_sort",
+      "source_refs": [
+        "q7118L245Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "毁灭预言实例化到此灾祸域活物",
+      "assumptions": [
+        "未来且场景域，不是当前全宇宙已死 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "swarm_wish_requires_origin_deception_and_location",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.swarm_wish_requires_origin_deception_and_location",
+      "source_refs": [
+        "q7118L258Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同源行者、受骗死地及星核前求生共同触发蝗灾",
+      "assumptions": [
+        "不把普通求生普遍转成蝗灾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "absent_firefly_alternative_keeps_branch_condition",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.absent_firefly_alternative_keeps_branch_condition",
+      "source_refs": [
+        "q7118L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤未入局星核爆裂方案不与实际入局合取",
+      "assumptions": [
+        "前件明确，预言非实际事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "literal_universal_stars_quote_conflicts_with_nonempty_ownership",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.literal_universal_stars_quote_conflicts_with_nonempty_ownership",
+      "source_refs": [
+        "q7118L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "众星属全体又不属任一的字面引句有条件冲突",
+      "assumptions": [
+        "需非空人物域与全称所有权，哲学引文不当宇宙归属事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "literal_universal_love_quote_excludes_universal_lover",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.literal_universal_love_quote_excludes_universal_lover",
+      "source_refs": [
+        "q7118L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "爱所有人则不爱任何人的强引句排除全爱者",
+      "assumptions": [
+        "非空目标和全爱前提显式，未用它否认其他章节爱之表达 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "oak_soul_count_is_positive",
+      "lean_definition": "StarRail.PenaconyFinale6Checks.oak_soul_count_is_positive",
+      "source_refs": [
+        "q7118L266Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "107336橡木灵魂数为正",
+      "assumptions": [
+        "不推出该时点107336具现实肉身 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
