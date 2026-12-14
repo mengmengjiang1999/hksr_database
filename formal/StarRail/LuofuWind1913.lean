@@ -711,15 +711,15 @@ def q1913L61Record : SourceReading :=
 theorem q1913L61_contents_closed : q1913L61Record.ContentsClosed := by decide
 
 def q1913L62 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "颤抖打开手机/1" [(.const "开拓者")]) (.neg (.knows (.const "开拓者") (.existsE "价格" "p" (.pred "仙舟商品价格/1" [(.var "p")]))))) (.ascription .wish (.const "开拓者") (none) (.neg (.pred "过贵/1" [(.const "当前货物")])))
+  .conj (.conj (.pred "颤抖打开手机/1" [(.const "开拓者")]) (.neg (.existsE "价格" "p" (.knows (.const "开拓者") (.pred "仙舟商品价格/1" [(.var "p")]))))) (.ascription .wish (.const "开拓者") (none) (.neg (.pred "过贵/1" [(.const "当前货物")])))
 
 def q1913L62Record : SourceReading :=
   { id := "q1913L62",
     sourceRefs := ["q1913L62Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1913L:node:sjwa6lrjrj8T1703059858893", "narrator", "inline:sjwa6lrjrj8T1703059858893:60"⟩,
-    reading := "颤抖打开手机 开拓者&!K开拓者:E价格,p:仙舟商品价格 $p&W开拓者:!过贵 当前货物", status := .formalized,
+    reading := "颤抖打开手机 开拓者&!E价格,p:K开拓者:仙舟商品价格 $p&W开拓者:!过贵 当前货物", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "颤抖打开手机 开拓者&!K开拓者:E价格,p:仙舟商品价格 $p&W开拓者:!过贵 当前货物", content := q1913L62 }] }
+    alternatives := [{ id := "selected", reason := "颤抖打开手机 开拓者&!E价格,p:K开拓者:仙舟商品价格 $p&W开拓者:!过贵 当前货物", content := q1913L62 }] }
 
 theorem q1913L62_contents_closed : q1913L62Record.ContentsClosed := by decide
 

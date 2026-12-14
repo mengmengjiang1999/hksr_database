@@ -35,15 +35,15 @@ def q272L3Record : SourceReading :=
 theorem q272L3_contents_closed : q272L3Record.ContentsClosed := by decide
 
 def q272L4 : StarRail.Rich.Formula :=
-  .conj (.conj (.neg (.knows (.const "开拓者") (.existsE "办法" "m" (.pred "可穿越禁区/1" [(.var "m")])))) (.pred "寄望/2" [(.const "开拓小队"), (.const "希露瓦")])) (.ascription .evaluation (.const "无署名") (none) (.pred "天才/1" [(.const "希露瓦")]))
+  .conj (.conj (.neg (.existsE "办法" "m" (.knows (.const "开拓者") (.pred "可穿越禁区/1" [(.var "m")])))) (.pred "寄望/2" [(.const "开拓小队"), (.const "希露瓦")])) (.ascription .evaluation (.const "无署名") (none) (.pred "天才/1" [(.const "希露瓦")]))
 
 def q272L4Record : SourceReading :=
   { id := "q272L4",
     sourceRefs := ["q272L4Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q272L:node:ql4o4rmi0ynT1705037962468", "narrator", "node:ql4o4rmi0ynT1705037962468"⟩,
-    reading := "?!K开拓者:E办法,m:可穿越禁区 $m&寄望 开拓小队 希露瓦&V无署名:天才 希露瓦", status := .modeledUnknown,
+    reading := "?!E办法,m:K开拓者:可穿越禁区 $m&寄望 开拓小队 希露瓦&V无署名:天才 希露瓦", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K开拓者:E办法,m:可穿越禁区 $m&寄望 开拓小队 希露瓦&V无署名:天才 希露瓦", content := q272L4 }] }
+    alternatives := [{ id := "selected", reason := "?!E办法,m:K开拓者:可穿越禁区 $m&寄望 开拓小队 希露瓦&V无署名:天才 希露瓦", content := q272L4 }] }
 
 theorem q272L4_contents_closed : q272L4Record.ContentsClosed := by decide
 

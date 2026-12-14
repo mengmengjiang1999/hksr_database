@@ -984,15 +984,15 @@ def q1925L84Record : SourceReading :=
 theorem q1925L84_contents_closed : q1925L84Record.ContentsClosed := by decide
 
 def q1925L85 : StarRail.Rich.Formula :=
-  .conj (.conj (.neg (.knows (.const "布洛妮娅") (.existsE "事件" "e" (.pred "发生于/2" [(.var "e"), (.const "可可利亚态度转变")])))) (.ascription .question (.const "布洛妮娅") (none) (.existsE "原因" "r" (.pred "导致/2" [(.var "r"), (.const "可可利亚态度转变")])))) (.ascription .obligation (.const "布洛妮娅") (none) (.forallE "军人" "x" (.neg (.pred "过度揣摩命令/1" [(.var "x")]))))
+  .conj (.conj (.neg (.existsE "事件" "e" (.knows (.const "布洛妮娅") (.pred "发生于/2" [(.var "e"), (.const "可可利亚态度转变")])))) (.ascription .question (.const "布洛妮娅") (none) (.existsE "原因" "r" (.pred "导致/2" [(.var "r"), (.const "可可利亚态度转变")])))) (.ascription .obligation (.const "布洛妮娅") (none) (.forallE "军人" "x" (.neg (.pred "过度揣摩命令/1" [(.var "x")]))))
 
 def q1925L85Record : SourceReading :=
   { id := "q1925L85",
     sourceRefs := ["q1925L85Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1925L:node:cl5tl03x52hT1704955397027", "reported:布洛妮娅", "node:cl5tl03x52hT1704955397027"⟩,
-    reading := "?!K:E事件,e:发生于 $e 可可利亚态度转变&Q:E原因,r:导致 $r 可可利亚态度转变&D:F军人,x:!过度揣摩命令 $x", status := .modeledUnknown,
+    reading := "?!E事件,e:K:发生于 $e 可可利亚态度转变&Q:E原因,r:导致 $r 可可利亚态度转变&D:F军人,x:!过度揣摩命令 $x", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K:E事件,e:发生于 $e 可可利亚态度转变&Q:E原因,r:导致 $r 可可利亚态度转变&D:F军人,x:!过度揣摩命令 $x", content := q1925L85 }] }
+    alternatives := [{ id := "selected", reason := "?!E事件,e:K:发生于 $e 可可利亚态度转变&Q:E原因,r:导致 $r 可可利亚态度转变&D:F军人,x:!过度揣摩命令 $x", content := q1925L85 }] }
 
 theorem q1925L85_contents_closed : q1925L85Record.ContentsClosed := by decide
 
@@ -1205,15 +1205,15 @@ def q1925L102Record : SourceReading :=
 theorem q1925L102_contents_closed : q1925L102Record.ContentsClosed := by decide
 
 def q1925L103 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.neg (.knows (.const "布洛妮娅") (.existsE "时长" "d" (.pred "距上次散步/2" [(.const "布洛妮娅"), (.var "d")])))) (.pred "散步于/2" [(.const "布洛妮娅"), (.const "陌生地点")])) (.pred "同行/2" [(.const "布洛妮娅"), (.const "新识同伴")])) (.pred "未预期/2" [(.const "布洛妮娅"), (.const "当前散步")])
+  .conj (.conj (.conj (.neg (.existsE "时长" "d" (.knows (.const "布洛妮娅") (.pred "距上次散步/2" [(.const "布洛妮娅"), (.var "d")])))) (.pred "散步于/2" [(.const "布洛妮娅"), (.const "陌生地点")])) (.pred "同行/2" [(.const "布洛妮娅"), (.const "新识同伴")])) (.pred "未预期/2" [(.const "布洛妮娅"), (.const "当前散步")])
 
 def q1925L103Record : SourceReading :=
   { id := "q1925L103",
     sourceRefs := ["q1925L103Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1925L:node:rcnywn0z6keT1704955519133", "reported:布洛妮娅", "node:rcnywn0z6keT1704955519133"⟩,
-    reading := "?!K布洛妮娅:E时长,d:距上次散步 布洛妮娅 $d&散步于 布洛妮娅 陌生地点&同行 布洛妮娅 新识同伴&未预期 布洛妮娅 当前散步", status := .modeledUnknown,
+    reading := "?!E时长,d:K布洛妮娅:距上次散步 布洛妮娅 $d&散步于 布洛妮娅 陌生地点&同行 布洛妮娅 新识同伴&未预期 布洛妮娅 当前散步", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K布洛妮娅:E时长,d:距上次散步 布洛妮娅 $d&散步于 布洛妮娅 陌生地点&同行 布洛妮娅 新识同伴&未预期 布洛妮娅 当前散步", content := q1925L103 }] }
+    alternatives := [{ id := "selected", reason := "?!E时长,d:K布洛妮娅:距上次散步 布洛妮娅 $d&散步于 布洛妮娅 陌生地点&同行 布洛妮娅 新识同伴&未预期 布洛妮娅 当前散步", content := q1925L103 }] }
 
 theorem q1925L103_contents_closed : q1925L103Record.ContentsClosed := by decide
 

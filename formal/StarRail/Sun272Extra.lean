@@ -308,15 +308,15 @@ def q272LO24Record : SourceReading :=
 theorem q272LO24_contents_closed : q272LO24Record.ContentsClosed := by decide
 
 def q272LT1Part1 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.conj (.conj (.conj (.conj (.pred "避过/2" [(.const "开拓小队"), (.const "城内铁卫眼线")]) (.pred "到达/2" [(.const "开拓小队"), (.const "禁区大道")])) (.pred "邻接/2" [(.const "当前大道"), (.const "军事禁区")])) (.pred "最森严戒备/2" [(.const "铁卫禁区"), (.const "贝洛伯格")])) (.ascription .question (.const "无署名") (none) (.pred "能穿越/2" [(.const "开拓小队"), (.const "禁区大门")]))) (.ascription .question (.const "无署名") (none) (.existsE "办法" "m" (.pred "可不惊动抵达/3" [(.var "m"), (.const "铁卫"), (.const "目的地")])))) (.neg (.knows (.const "开拓者") (.existsE "办法" "m" (.pred "可穿越禁区/1" [(.var "m")]))))) (.pred "寄望/2" [(.const "开拓小队"), (.const "希露瓦")])
+  .conj (.conj (.conj (.conj (.conj (.conj (.conj (.pred "避过/2" [(.const "开拓小队"), (.const "城内铁卫眼线")]) (.pred "到达/2" [(.const "开拓小队"), (.const "禁区大道")])) (.pred "邻接/2" [(.const "当前大道"), (.const "军事禁区")])) (.pred "最森严戒备/2" [(.const "铁卫禁区"), (.const "贝洛伯格")])) (.ascription .question (.const "无署名") (none) (.pred "能穿越/2" [(.const "开拓小队"), (.const "禁区大门")]))) (.ascription .question (.const "无署名") (none) (.existsE "办法" "m" (.pred "可不惊动抵达/3" [(.var "m"), (.const "铁卫"), (.const "目的地")])))) (.neg (.existsE "办法" "m" (.knows (.const "开拓者") (.pred "可穿越禁区/1" [(.var "m")]))))) (.pred "寄望/2" [(.const "开拓小队"), (.const "希露瓦")])
 
 def q272LT1Part1Record : SourceReading :=
   { id := "q272LT1Part1",
     sourceRefs := ["q272LT1Ref9", "q272LT1Ref10", "q272LT1Ref11"],
     scope := ⟨"hsr-mainline-1.0", "q272L:template:T1", "interpretation:task-description", "T1"⟩,
-    reading := "避过 开拓小队 城内铁卫眼线&到达 开拓小队 禁区大道&邻接 当前大道 军事禁区&最森严戒备 铁卫禁区 贝洛伯格&Q无署名:能穿越 开拓小队 禁区大门&Q无署名:E办法,m:可不惊动抵达 $m 铁卫 目的地&!K开拓者:E办法,m:可穿越禁区 $m&寄望 开拓小队 希露瓦", status := .formalized,
+    reading := "避过 开拓小队 城内铁卫眼线&到达 开拓小队 禁区大道&邻接 当前大道 军事禁区&最森严戒备 铁卫禁区 贝洛伯格&Q无署名:能穿越 开拓小队 禁区大门&Q无署名:E办法,m:可不惊动抵达 $m 铁卫 目的地&!E办法,m:K开拓者:可穿越禁区 $m&寄望 开拓小队 希露瓦", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "避过 开拓小队 城内铁卫眼线&到达 开拓小队 禁区大道&邻接 当前大道 军事禁区&最森严戒备 铁卫禁区 贝洛伯格&Q无署名:能穿越 开拓小队 禁区大门&Q无署名:E办法,m:可不惊动抵达 $m 铁卫 目的地&!K开拓者:E办法,m:可穿越禁区 $m&寄望 开拓小队 希露瓦", content := q272LT1Part1 }] }
+    alternatives := [{ id := "selected", reason := "避过 开拓小队 城内铁卫眼线&到达 开拓小队 禁区大道&邻接 当前大道 军事禁区&最森严戒备 铁卫禁区 贝洛伯格&Q无署名:能穿越 开拓小队 禁区大门&Q无署名:E办法,m:可不惊动抵达 $m 铁卫 目的地&!E办法,m:K开拓者:可穿越禁区 $m&寄望 开拓小队 希露瓦", content := q272LT1Part1 }] }
 
 theorem q272LT1Part1_contents_closed : q272LT1Part1Record.ContentsClosed := by decide
 

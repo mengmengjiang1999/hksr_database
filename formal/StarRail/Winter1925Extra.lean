@@ -230,15 +230,15 @@ def q1925LO17Record : SourceReading :=
 theorem q1925LO17_contents_closed : q1925LO17Record.ContentsClosed := by decide
 
 def q1925LO18 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.neg (.knows (.const "开拓者") (.existsE "把握程度" "d" (.pred "阻止寒潮把握/2" [(.const "开拓小队"), (.var "d")]))))
+  .ascription .assertion (.const "开拓者") (none) (.neg (.existsE "把握程度" "d" (.knows (.const "开拓者") (.pred "阻止寒潮把握/2" [(.const "开拓小队"), (.var "d")]))))
 
 def q1925LO18Record : SourceReading :=
   { id := "q1925LO18",
     sourceRefs := ["q1925LO18Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1925L:node:0ahb66lkjdq6T1704955362452", "interpretation:player-option", "selected:0ahb66lkjdq6T1704955362452"⟩,
-    reading := "?S:!K开拓者:E把握程度,d:阻止寒潮把握 开拓小队 $d", status := .modeledUnknown,
+    reading := "?S:!E把握程度,d:K开拓者:阻止寒潮把握 开拓小队 $d", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?S:!K开拓者:E把握程度,d:阻止寒潮把握 开拓小队 $d", content := q1925LO18 }] }
+    alternatives := [{ id := "selected", reason := "?S:!E把握程度,d:K开拓者:阻止寒潮把握 开拓小队 $d", content := q1925LO18 }] }
 
 theorem q1925LO18_contents_closed : q1925LO18Record.ContentsClosed := by decide
 

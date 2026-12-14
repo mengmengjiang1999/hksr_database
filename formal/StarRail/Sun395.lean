@@ -1218,15 +1218,15 @@ def q395L104Record : SourceReading :=
 theorem q395L104_contents_closed : q395L104Record.ContentsClosed := by decide
 
 def q395L105 : StarRail.Rich.Formula :=
-  .conj (.conj (.implies (.neg (.pred "存在/1" [(.const "贝洛伯格人民")])) (.neg (.pred "有存在意义/1" [(.const "银鬃铁卫")]))) (.pred "目的/2" [(.const "对裂界作战"), (.const "存护")])) (.neg (.knows (.const "杰帕德") (.existsE "意义" "m" (.pred "当前对小队战斗意义/1" [(.var "m")]))))
+  .conj (.conj (.implies (.neg (.pred "存在/1" [(.const "贝洛伯格人民")])) (.neg (.pred "有存在意义/1" [(.const "银鬃铁卫")]))) (.pred "目的/2" [(.const "对裂界作战"), (.const "存护")])) (.neg (.existsE "意义" "m" (.knows (.const "杰帕德") (.pred "当前对小队战斗意义/1" [(.var "m")]))))
 
 def q395L105Record : SourceReading :=
   { id := "q395L105",
     sourceRefs := ["q395L105Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q395L:node:zc8yw6zrdhfT1705040700334", "reported:杰帕德", "node:zc8yw6zrdhfT1705040700334"⟩,
-    reading := "?(!存在 贝洛伯格人民>!有存在意义 银鬃铁卫)&目的 对裂界作战 存护&!K杰帕德:E意义,m:当前对小队战斗意义 $m", status := .modeledUnknown,
+    reading := "?(!存在 贝洛伯格人民>!有存在意义 银鬃铁卫)&目的 对裂界作战 存护&!E意义,m:K杰帕德:当前对小队战斗意义 $m", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?(!存在 贝洛伯格人民>!有存在意义 银鬃铁卫)&目的 对裂界作战 存护&!K杰帕德:E意义,m:当前对小队战斗意义 $m", content := q395L105 }] }
+    alternatives := [{ id := "selected", reason := "?(!存在 贝洛伯格人民>!有存在意义 银鬃铁卫)&目的 对裂界作战 存护&!E意义,m:K杰帕德:当前对小队战斗意义 $m", content := q395L105 }] }
 
 theorem q395L105_contents_closed : q395L105Record.ContentsClosed := by decide
 

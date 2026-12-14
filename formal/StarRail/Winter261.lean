@@ -789,7 +789,7 @@ def q261L67Record : SourceReading :=
 theorem q261L67_contents_closed : q261L67Record.ContentsClosed := by decide
 
 def q261L68 : StarRail.Rich.Formula :=
-  .conj (.implies (.conj (.pred "存在/1" [(.const "星核")]) (.pred "引来/2" [(.const "星核"), (.const "灾厄")])) (.neg (.knows (.const "可可利亚") (.existsE "关系" "r" (.pred "关联于/3" [(.var "r"), (.const "星核灾害"), (.const "开拓小队")]))))) (.neg (.believes (.const "可可利亚") (.existsE "人" "x" (.conj (.pred "费力帮助/2" [(.var "x"), (.const "不相干世界")]) (.pred "毫无所图/1" [(.var "x")])))))
+  .conj (.implies (.conj (.pred "存在/1" [(.const "星核")]) (.pred "引来/2" [(.const "星核"), (.const "灾厄")])) (.neg (.existsE "关系" "r" (.knows (.const "可可利亚") (.pred "关联于/3" [(.var "r"), (.const "星核灾害"), (.const "开拓小队")]))))) (.neg (.believes (.const "可可利亚") (.existsE "人" "x" (.conj (.pred "费力帮助/2" [(.var "x"), (.const "不相干世界")]) (.pred "毫无所图/1" [(.var "x")])))))
 
 def q261L68Record : SourceReading :=
   { id := "q261L68",
