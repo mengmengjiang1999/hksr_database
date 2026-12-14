@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "remaining_and_total_difference",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.remaining_and_total_difference",
+      "source_refs": [
+        "q6659L156Ref0",
+        "q6659L418Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "997其余个体与全体1000的数值差3",
+      "assumptions": [
+        "仅数值，不自动证明实际集合分割或召唤发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_seed_is_collected",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.each_seed_is_collected",
+      "source_refs": [
+        "q6659L251Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所有翁法罗斯种子都收在最初果实",
+      "assumptions": [
+        "不推种子已经是真生命或发芽 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "literal_dream_conflicts_with_revelation",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.literal_dream_conflicts_with_revelation",
+      "source_refs": [
+        "q6659L238Ref0",
+        "q6659L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦的世界事实强读与尾声揭示冲突",
+      "assumptions": [
+        "早先是开拓者信念；只有额外当成事实才冲突 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "after_departure_no_revision",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.after_departure_no_revision",
+      "source_refs": [
+        "q6659L320Ref0",
+        "q6659L319Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离开之后无人能修订",
+      "assumptions": [
+        "不能回写离开前末笔 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "after_departure_no_continuation",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.after_departure_no_continuation",
+      "source_refs": [
+        "q6659L320Ref0",
+        "q6659L319Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离开之后无人能续写",
+      "assumptions": [
+        "人物sort及离开条件显式 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "appendix_requires_both_request_conditions",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.appendix_requires_both_request_conditions",
+      "source_refs": [
+        "q6659L584Ref0",
+        "q6659L585Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "附录请求依赖已读且愿原谅",
+      "assumptions": [
+        "请求不等于实际附加 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "appendix_conflict_needs_overbroad_continuation_bridge",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.appendix_conflict_needs_overbroad_continuation_bridge",
+      "source_refs": [
+        "q6659L320Ref0",
+        "q6659L584Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "附录与完本限制只有过宽续写解释才冲突",
+      "assumptions": [
+        "把附录操作映射成同一主书续写并转移时点是额外桥接，可拒绝 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fourth_moment_not_single_instant",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.fourth_moment_not_single_instant",
+      "source_refs": [
+        "q6659L593Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第四时刻是事件集合非瞬间",
+      "assumptions": [
+        "不因战胜铁墓就判全部第四时刻结束 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ascension_only_at_end",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.ascension_only_at_end",
+      "source_refs": [
+        "q6659L618Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "贯彻信念下飞升只能在时间尽头",
+      "assumptions": [
+        "保留必要方向 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ascension_projects_memory",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.ascension_projects_memory",
+      "source_refs": [
+        "q6659L619Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来飞升后记忆贯穿过去",
+      "assumptions": [
+        "未来本体与过去记忆投影不强合一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_currently_known_future_god",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.no_currently_known_future_god",
+      "source_refs": [
+        "q6659L622Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当下没有已知成神者身份",
+      "assumptions": [
+        "未知不等于无人可能成神 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "exactly_one_route",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.exactly_one_route",
+      "source_refs": [
+        "q6659L644Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两路恰一正确的析取与互斥",
+      "assumptions": [
+        "不推出第一或第二已经被黑塔知道正确 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_route_disconnects_current_causality",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.first_route_disconnects_current_causality",
+      "source_refs": [
+        "q6659L635Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第一路仅断开当下昔涟与此世界因果",
+      "assumptions": [
+        "不泛化其他时间的昔涟 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "divine_voice_is_self_address",
+      "lean_definition": "StarRail.AmphoreusChariotChecks.divine_voice_is_self_address",
+      "source_refs": [
+        "q6620L69Ref0",
+        "q6659L678Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "神明耳语解释被昔涟自言自语揭示修正",
+      "assumptions": [
+        "额外假设两声音实体不同才冲突；早期看法不是世界公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

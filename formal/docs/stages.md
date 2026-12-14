@@ -107,7 +107,8 @@
 | 成为昨日的明天·星路长驰，穹宇远征 | 1 篇，147 条组合记录，20 条剧情定理 | `22670b8` | [#101](https://github.com/mengmengjiang1999/hksr_database/pull/101)，基于 #100 | [107 项测试、51919 条声明审计通过](amphoreus-expedition-acceptance.md) |
 | 成为昨日的明天·魔女的孤诣课题 | 1 篇，751 条组合记录，16 条剧情定理 | `7ff3888` | [#102](https://github.com/mengmengjiang1999/hksr_database/pull/102)，基于 #101 | [107 项测试、52714 条声明审计通过](amphoreus-witch-acceptance.md) |
 | 成为昨日的明天·英雄啊，归以凡身向侵晨 | 1 篇，1289 条组合记录，14 条剧情定理 | `585ad60` | [#103](https://github.com/mengmengjiang1999/hksr_database/pull/103)，基于 #102 | [107 项测试、54040 条声明审计通过](amphoreus-mortals-acceptance.md) |
-| 成为昨日的明天·纸页啊，镌留记忆的涟漪 | 1 篇，413 条组合记录，14 条剧情定理 | `lean/04-08-05-pages` | 基于 #103 单独交付 | [107 项测试、54489 条声明审计通过](amphoreus-pages-acceptance.md) |
+| 成为昨日的明天·纸页啊，镌留记忆的涟漪 | 1 篇，413 条组合记录，14 条剧情定理 | `059cdb9` | [#104](https://github.com/mengmengjiang1999/hksr_database/pull/104)，基于 #103 | [107 项测试、54489 条声明审计通过](amphoreus-pages-acceptance.md) |
+| 成为昨日的明天·银辇啊，挽别那人间史诗 | 1 篇，803 条组合记录，14 条剧情定理 | `lean/04-08-06-chariot` | 基于 #104 单独交付 | [107 项测试、55328 条声明审计通过](amphoreus-chariot-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
