@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "coreflames",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.coreflames",
+      "source_refs": [
+        "q5181L84Ref0",
+        "q5181L189Ref0",
+        "q5419L1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前章交付与取火，本章确认两枚火种已归位",
+      "assumptions": [
+        "归位来自后文，不由取火直接推得"
+      ]
+    },
+    {
+      "id": "census",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.census",
+      "source_refs": [
+        "q5419L3Ref0",
+        "q5419L4Ref0",
+        "q5419L5Ref0",
+        "q5419L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十尊归火加两尊未归与十二星辰及十二神对应",
+      "assumptions": [
+        "以丹恒的未归总数和开篇归火数作同口径比较"
+      ]
+    },
+    {
+      "id": "witness_count",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.witness_count",
+      "source_refs": [
+        "q5419L5Ref0",
+        "q5419L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "亲历四次擢升与四次离别，少于十尊殒落",
+      "assumptions": [
+        "仅检验数值，不把亲历直接等同所有泰坦更替"
+      ]
+    },
+    {
+      "id": "farewell_wish",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.farewell_wish",
+      "source_refs": [
+        "q5419L31Ref0",
+        "q5419L32Ref0",
+        "q5181LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "留在花海与西风尽头再会的愿望",
+      "assumptions": [
+        "回看既往选择，未断言已经重逢"
+      ]
+    },
+    {
+      "id": "staged_appearance",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.staged_appearance",
+      "source_refs": [
+        "q5419L93Ref0",
+        "q5419L109Ref0",
+        "q5419L112Ref0",
+        "q5419L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "脚步声与当前盗火外观由赛飞儿诱导",
+      "assumptions": [
+        "仅限这个场景，不建立全局身份等式"
+      ]
+    },
+    {
+      "id": "believed_lie",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.believed_lie",
+      "source_refs": [
+        "q5419L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受影响者都相信时假象可能成真",
+      "assumptions": [
+        "信念限定当前受众，可能性按赛飞儿可及状态解释"
+      ]
+    },
+    {
+      "id": "failed_possibility",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.failed_possibility",
+      "source_refs": [
+        "q5419L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若没有任何成真可能则至少有一人未确信",
+      "assumptions": [
+        "须否定一切可及的成真状态，仅仅尚未发生不够"
+      ]
+    },
+    {
+      "id": "readings",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.readings",
+      "source_refs": [
+        "q5419L148Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种亡于分文的解释共享与贪婪同行的预言",
+      "assumptions": [
+        "分别取微薄钱财和身无分文，比较语义结构"
+      ]
+    },
+    {
+      "id": "self_defence",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.self_defence",
+      "source_refs": [
+        "q5419L149Ref0",
+        "q5419L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赛飞儿规避预言的三重辩解",
+      "assumptions": [
+        "三项前提分别是持续敛财、未因欲害人、继续当前路径"
+      ]
+    },
+    {
+      "id": "clash",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.clash",
+      "source_refs": [
+        "q5419L148Ref0",
+        "q5419L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "身无分文读法与持续敛财可免贫穷何时冲突",
+      "assumptions": [
+        "仅取第二读，采纳双方内容且免贫穷覆盖死亡时点"
+      ]
+    },
+    {
+      "id": "taboo",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.taboo",
+      "source_refs": [
+        "q5419L164Ref0",
+        "q5419L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "学者归因与不另寻归路的条件",
+      "assumptions": [
+        "前者放在多数学者的信念内，归火可解诅咒须另给"
+      ]
+    },
+    {
+      "id": "permission",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.permission",
+      "source_refs": [
+        "q5419L171Ref0",
+        "q5419L173Ref0",
+        "q5419L174Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已扫描、能进一步检修与许可分开",
+      "assumptions": [
+        "须判断无误，实施还需丹恒许可，许可本身不保证成功"
+      ]
+    },
+    {
+      "id": "distinct_conditions",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.distinct_conditions",
+      "source_refs": [
+        "q5419L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "给时间与提早归程之间缺少完成环节",
+      "assumptions": [
+        "可以完修与实际完修是两个不同前件"
+      ]
+    },
+    {
+      "id": "one_question",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.one_question",
+      "source_refs": [
+        "q5419L181Ref0",
+        "q5419L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上下两段组成同一问题",
+      "assumptions": [
+        "不是两次独立提议"
+      ]
+    },
+    {
+      "id": "proposed_route",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.proposed_route",
+      "source_refs": [
+        "q5419L181Ref0",
+        "q5419L182Ref0",
+        "q5419L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开路绕过神罚时问题归结为是否愿意退出援助",
+      "assumptions": [
+        "接受来古士的能力声明和前件对应，仅化简问句，不代替作答"
+      ]
+    },
+    {
+      "id": "neutrality",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.neutrality",
+      "source_refs": [
+        "q5419L193Ref0",
+        "q5419L197Ref0",
+        "q5419L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来古士声称中立并承诺不出手",
+      "assumptions": [
+        "与丹恒认为对方需要援助并列，不据此背书中立立场"
+      ]
+    },
+    {
+      "id": "clarification",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.clarification",
+      "source_refs": [
+        "q5419L195Ref0",
+        "q5419L196Ref0",
+        "q5419L202Ref0",
+        "q5419L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一对四的求助问句指向四名来人",
+      "assumptions": [
+        "在场面难看假设下化简问句，未断言已提供援助"
+      ]
+    },
+    {
+      "id": "simultaneous",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.simultaneous",
+      "source_refs": [
+        "q5419L157Ref0",
+        "q5419L204Ref0",
+        "q5419L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "数日后两处场景同时展开",
+      "assumptions": [
+        "白厄面对的对象限过去幻影"
+      ]
+    },
+    {
+      "id": "training_progress",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.training_progress",
+      "source_refs": [
+        "q5419L216Ref0",
+        "q5419L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当下能承受与数月前可能昏迷",
+      "assumptions": [
+        "后者只在反事实选择的情境断言"
+      ]
+    },
+    {
+      "id": "motivation",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.motivation",
+      "source_refs": [
+        "q5419L235Ref0",
+        "q5419L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者亲历试炼与白厄的动机",
+      "assumptions": [
+        "将不再因仇恨失职视为承诺"
+      ]
+    },
+    {
+      "id": "parallel_text",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.parallel_text",
+      "source_refs": [
+        "q5419L235Ref0",
+        "q5419L245Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "固定她与动态代词只在少女载体下字面相同",
+      "assumptions": [
+        "两处命题相同，未据此认定某人选择了少女载体"
+      ]
+    },
+    {
+      "id": "fixed_vessel",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.fixed_vessel",
+      "source_refs": [
+        "q5419L235Ref0",
+        "q5419L245Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后续任何选择尝试都保持同一玩家形象与指称",
+      "assumptions": [
+        "沿用已启用载体，两个段落在该设置中语义等价"
+      ]
+    },
+    {
+      "id": "parallel_options",
+      "lean_definition": "StarRail.AmphoreusStarlightChecks.parallel_options",
+      "source_refs": [
+        "q5419LO30Ref0",
+        "q5419LO31Ref0",
+        "q5419L235Ref0",
+        "q5419L245Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个段落属不同选项并有相同后继",
+      "assumptions": [
+        "只比较源图结构，无两位开拓者"
+      ]
+    }
+  ]
+}

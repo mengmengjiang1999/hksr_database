@@ -70,7 +70,8 @@
 | 走过安眠地的花丛·公民啊，倾听那汹涌潮声 | 1 篇，242 条组合记录，21 条剧情定理 | `b9d46fb` | [#64](https://github.com/mengmengjiang1999/hksr_database/pull/64)，基于 #63 | [100 项测试、36898 条声明审计通过](amphoreus-senate-acceptance.md) |
 | 走过安眠地的花丛·学者啊，于真理门前再会 | 1 篇，230 条组合记录，24 条剧情定理 | `28d058a` | [#65](https://github.com/mengmengjiang1999/hksr_database/pull/65)，基于 #64 | [100 项测试、37198 条声明审计通过](amphoreus-truth-acceptance.md) |
 | 走过安眠地的花丛·归程啊，莫向来时路回首 | 1 篇，96 条组合记录，21 条剧情定理 | `5e24d3b` | [#66](https://github.com/mengmengjiang1999/hksr_database/pull/66)，基于 #65 | [100 项测试、37347 条声明审计通过](amphoreus-return-acceptance.md) |
-| 走过安眠地的花丛·魔女的镜中回天 | 1 篇，104 条组合记录，17 条剧情定理 | `lean/04-03-13-mirror` | 基于 #66 单独交付 | [100 项测试、37500 条声明审计通过](amphoreus-mirror-acceptance.md) |
+| 走过安眠地的花丛·魔女的镜中回天 | 1 篇，104 条组合记录，17 条剧情定理 | `5543b04` | [#67](https://github.com/mengmengjiang1999/hksr_database/pull/67)，基于 #66 | [100 项测试、37500 条声明审计通过](amphoreus-mirror-acceptance.md) |
+| 在黎明升起时坠落·星空啊，为纷乱千念濯洗 | 1 篇，295 条组合记录，23 条剧情定理 | `lean/04-04-01-starlight` | 基于 #67 单独交付 | [100 项测试、37864 条声明审计通过](amphoreus-starlight-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
