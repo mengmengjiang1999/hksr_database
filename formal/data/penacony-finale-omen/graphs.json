@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "penacony-finale-omen",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7118",
+      "title": "树上的灾兆",
+      "raw_sha256": "f03b426ced3a3efdbc884c9f5e8e289d519b8b1b469d1557209c31c0c1aeb634",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "9fe104a4edf5073813b591edc9c7a33102424fb7ebcd4fbdaffe56c2d9c07598",
+      "roots": [
+        "ipnbxirah6T1774676770700"
+      ],
+      "nodes": [
+        {
+          "id": "ipnbxirah6T1774676770700",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "ipnbxirah6T1774676770700"
+        ],
+        "terminals": [
+          "ipnbxirah6T1774676770700"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "ipnbxirah6T1774676770700": [
+            "ipnbxirah6T1774676770700"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
