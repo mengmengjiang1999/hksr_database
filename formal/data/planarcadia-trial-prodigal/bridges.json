@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "applause_needs_new_story",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.applause_needs_new_story",
+      "source_refs": [
+        "q7179L126Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "喝彩必要条件",
+      "assumptions": [
+        "单独背景断言不再错入前件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "story_absence_prevents_applause",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.story_absence_prevents_applause",
+      "source_refs": [
+        "q7179L126Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "必要条件的逆否",
+      "assumptions": [
+        "非新故事必成功 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unappealing_comic_hard_to_survive",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.unappealing_comic_hard_to_survive",
+      "source_refs": [
+        "q7179L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不迎合读者的生存困难",
+      "assumptions": [
+        "困难不等于已腰斩 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "inconsistent_character_loses_popularity",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.inconsistent_character_loses_popularity",
+      "source_refs": [
+        "q7179L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "违背形象的人气后果",
+      "assumptions": [
+        "背景约束事实与条件分开 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_decline_excludes_offbrand_behavior",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.no_decline_excludes_offbrand_behavior",
+      "source_refs": [
+        "q7179L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无下降的逆否",
+      "assumptions": [
+        "仍以采用虚照一般化为前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wishes_constrain_their_masters",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.wishes_constrain_their_masters",
+      "source_refs": [
+        "q7179L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每位谒者兼为主人和受缚者",
+      "assumptions": [
+        "家族笔记经姬子转述，双层采用 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "masters_must_satisfy_carried_wishes",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.masters_must_satisfy_carried_wishes",
+      "source_refs": [
+        "q7179L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "满足所承载愿望的规范",
+      "assumptions": [
+        "所承愿望未必私人愿望 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "love_and_hate_both_control_wishes",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.love_and_hate_both_control_wishes",
+      "source_refs": [
+        "q7179L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "爱恨两种愿力路径",
+      "assumptions": [
+        "不强行两者互斥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ancestor_view_cure_conflict_requires_same_power_time_scope",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.ancestor_view_cure_conflict_requires_same_power_time_scope",
+      "source_refs": [
+        "q7179L158Ref0",
+        "q7182L257Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "弘对神不能解咒与姬子后世克服的候选冲突",
+      "assumptions": [
+        "同一诅咒、克服等于解除、同一神力机制与跨时代全称读法，均压入明确identification桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "curse_testimonies_compatible_without_identity_bridge",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.curse_testimonies_compatible_without_identity_bridge",
+      "source_refs": [
+        "q7179L157Ref0",
+        "q7179L158Ref0",
+        "q7182L257Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有同义同机制桥的联合相容见证",
+      "assumptions": [
+        "见证仅说明两不同原子可共存，不宣称事实真伪 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "alternative_contract_quotes_not_both_executed",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.alternative_contract_quotes_not_both_executed",
+      "source_refs": [
+        "q7179L139Ref0",
+        "q7179L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五五与三七是报价分支不是同时成交",
+      "assumptions": [
+        "反例不把选择分支合为已执行契约 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "stay_until_moon_change_not_depart_after",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.stay_until_moon_change_not_depart_after",
+      "source_refs": [
+        "q7179L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "暂留意图不推出期限到必走",
+      "assumptions": [
+        "未添行动兑现公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shelter_counterfactual_not_actual_imprisonment",
+      "lean_definition": "StarRail.PlanarcadiaTrial4Checks.shelter_counterfactual_not_actual_imprisonment",
+      "source_refs": [
+        "q7179L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "庇护辩解反事实不等于现实囚禁",
+      "assumptions": [
+        "显式非空且sound的反事实选择框架；缺居中公理时实际前件不使实际世界自动被选中 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
