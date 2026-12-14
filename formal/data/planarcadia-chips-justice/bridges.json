@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "one_minute_allowance_numerically_matches_sixty_seconds_with_unit_factor",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.one_minute_allowance_numerically_matches_sixty_seconds_with_unit_factor",
+      "source_refs": [
+        "q8103L23Ref0",
+        "q8103L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分钟与秒显式系数60仅比较数值非两个事件同一",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "compelling_proposal_only_gives_support_opportunity",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.compelling_proposal_only_gives_support_opportunity",
+      "source_refs": [
+        "q8103L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "精彩只提供获支持机会",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "third_proposal_removes_forced_binary_choice_in_forecast",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.third_proposal_removes_forced_binary_choice_in_forecast",
+      "source_refs": [
+        "q8103L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第三方案解除二选一预测",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "restart_plan_requires_planarcadia_survival",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.restart_plan_requires_planarcadia_survival",
+      "source_refs": [
+        "q8103L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重启方案以前提乐园存在为必要条件",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "company_support_promise_requires_approval_by_party",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.company_support_promise_requires_approval_by_party",
+      "source_refs": [
+        "q8103L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公司帮助仍须当事人认可",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "real_vote_content_is_traditional_projects_support_for_express",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.real_vote_content_is_traditional_projects_support_for_express",
+      "source_refs": [
+        "q8103L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真实在田投票与伪峰会分开",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "final_vote_cannot_be_attributed_to_staged_actor",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.final_vote_cannot_be_attributed_to_staged_actor",
+      "source_refs": [
+        "q8103L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "源归属不允许伪扮演者提取真实票",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pearl_full_disclosure_is_limited_to_information_she_knows",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.pearl_full_disclosure_is_limited_to_information_she_knows",
+      "source_refs": [
+        "q8103L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全部披露限定已知情报",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "killing_intention_requires_both_truth_and_transgression",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.killing_intention_requires_both_truth_and_transgression",
+      "source_refs": [
+        "q8103L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "杀人意图双条件未判已执行",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_paragraphs_preserve_one_complete_conditional_intention",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.two_paragraphs_preserve_one_complete_conditional_intention",
+      "source_refs": [
+        "q8103L79Ref0",
+        "q8103L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨句条件相同避免后半句无条件化",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "help_request_keeps_problem_condition",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.help_request_keeps_problem_condition",
+      "source_refs": [
+        "q8103L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有事才联系请求",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "manuscript_reminder_is_requested_after_settlement",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.manuscript_reminder_is_requested_after_settlement",
+      "source_refs": [
+        "q8103L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尘埃落定才催稿",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "adopted_identity_claim_allows_equality_symmetry",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.adopted_identity_claim_allows_equality_symmetry",
+      "source_refs": [
+        "q8103L174Ref0",
+        "q8103L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "身份等式须明确采纳断言内容",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lack_of_amusement_matches_intent_only_under_xuzhao_evaluation",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.lack_of_amusement_matches_intent_only_under_xuzhao_evaluation",
+      "source_refs": [
+        "q8103L176Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不欢愉反应评价仍属虚照",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "gift_exhaustion_and_stellaron_question_do_not_confirm_gift_identity",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.gift_exhaustion_and_stellaron_question_do_not_confirm_gift_identity",
+      "source_refs": [
+        "q8103L132Ref0",
+        "q8103L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "礼物耗尽与星核问句不确认同一",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "identity_self_assertion_alone_is_not_factive",
+      "lean_definition": "StarRail.PlanarcadiaChips5Checks.identity_self_assertion_alone_is_not_factive",
+      "source_refs": [
+        "q8103L174Ref0",
+        "q8103L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自称阿哈不是无条件事实公理",
+      "assumptions": [
+        "显式采纳内容；反模型只检验言语非事实性，未宣称角色说谎。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
