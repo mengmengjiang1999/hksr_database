@@ -240,3 +240,9 @@ import StarRail.PenaconyAwakening4543
 import StarRail.PenaconyAwakening4543Extra
 import StarRail.PenaconyAwakeningGraph
 import StarRail.PenaconyAwakeningChecks
+import StarRail.PenaconyEcho4547
+import StarRail.PenaconyEcho4547Extra
+import StarRail.PenaconyEcho4548
+import StarRail.PenaconyEcho4548Extra
+import StarRail.PenaconyEchoGraph
+import StarRail.PenaconyEchoChecks

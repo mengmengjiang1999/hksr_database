@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "three_paths_one_identified",
+      "lean_definition": "StarRail.PenaconyEchoChecks.three_paths_one_identified",
+      "source_refs": [
+        "q3699L179Ref0",
+        "q4547L10Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处提及的命途数都为三，姬子转述其中之一为智识。",
+      "assumptions": [
+        "比较两处数字，保留其他命途未知。"
+      ]
+    },
+    {
+      "id": "trace_excludes_ordinary",
+      "lean_definition": "StarRail.PenaconyEchoChecks.trace_excludes_ordinary",
+      "source_refs": [
+        "q4547L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "留下痕迹的命途行者不是普通行者。",
+      "assumptions": [
+        "采信螺丝咕姆的判断，不自动推出某人为令使或星神。"
+      ]
+    },
+    {
+      "id": "distinct_units",
+      "lean_definition": "StarRail.PenaconyEchoChecks.distinct_units",
+      "source_refs": [
+        "q4547LO17Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三人四对眼睛所用单位不同，数字相差一。",
+      "assumptions": [
+        "仅限该选项表述，不按眼睛对数虚增人数。"
+      ]
+    },
+    {
+      "id": "near_death_and_survival",
+      "lean_definition": "StarRail.PenaconyEchoChecks.near_death_and_survival",
+      "source_refs": [
+        "q4547L306Ref0",
+        "q4547L308Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "濒死、幸存、依常理无法恢复与天才介入出现在同一叙述。",
+      "assumptions": [
+        "按瓦尔特陈述的相对时序解读，不自动指认天才。"
+      ]
+    },
+    {
+      "id": "rescue_rules_out_total_death",
+      "lean_definition": "StarRail.PenaconyEchoChecks.rescue_rules_out_total_death",
+      "source_refs": [
+        "q4547L285Ref0",
+        "q4547L292Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若救治确实有效且反事实选取满足中心性，排除当时彻底死亡。",
+      "assumptions": [
+        "采用阮梅的反事实，额外假定感谢救命足以排除无能为力，且当前状态在满足前件时被选取。"
+      ]
+    },
+    {
+      "id": "treatment_aim_and_lasting_wound",
+      "lean_definition": "StarRail.PenaconyEchoChecks.treatment_aim_and_lasting_wound",
+      "source_refs": [
+        "q4547L289Ref0",
+        "q4547L290Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尾巴优化为避免创伤复燃，创伤仍会相随。",
+      "assumptions": [
+        "采信阮梅在苏醒时的说明，不把治疗目的提升为永久治愈。"
+      ]
+    },
+    {
+      "id": "four_gift_branches_stop",
+      "lean_definition": "StarRail.PenaconyEchoChecks.four_gift_branches_stop",
+      "source_refs": [
+        "q4548LO5Ref0",
+        "q4548L31Ref0",
+        "q4548LO7Ref0",
+        "q4548L35Ref0",
+        "q4548LO8Ref0",
+        "q4548L37Ref0",
+        "q4548LO11Ref0",
+        "q4548L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四个礼物选项与各自回应在同一节点，图上没有后继。",
+      "assumptions": [
+        "只检验源图，不推断是否可重选。"
+      ]
+    },
+    {
+      "id": "three_parallel_recollections",
+      "lean_definition": "StarRail.PenaconyEchoChecks.three_parallel_recollections",
+      "source_refs": [
+        "q4548L61Ref0",
+        "q4548L62Ref0",
+        "q4548L63Ref0",
+        "q4548L71Ref0",
+        "q4548L72Ref0",
+        "q4548L73Ref0",
+        "q4548L81Ref0",
+        "q4548L82Ref0",
+        "q4548L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初见的三条路线均保留同样的三段取代时点回忆。",
+      "assumptions": [
+        "对比公式，三次出现不作三份独立证据。"
+      ]
+    },
+    {
+      "id": "timing_is_not_known",
+      "lean_definition": "StarRail.PenaconyEchoChecks.timing_is_not_known",
+      "source_refs": [
+        "q4548L61Ref0",
+        "q4548L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "取代发生得更早与尚未知确切时间并存。",
+      "assumptions": [
+        "采纳停云的比较，未给三月七一行补入具体时点。"
+      ]
+    },
+    {
+      "id": "chase_only_in_prior_belief",
+      "lean_definition": "StarRail.PenaconyEchoChecks.chase_only_in_prior_belief",
+      "source_refs": [
+        "q4548L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "追捕卡芙卡时被替换只是三月七先前的猜想。",
+      "assumptions": [
+        "仅在她先前信念的可及状态内引用。"
+      ]
+    },
+    {
+      "id": "different_journey_no_encounter",
+      "lean_definition": "StarRail.PenaconyEchoChecks.different_journey_no_encounter",
+      "source_refs": [
+        "q4548L110Ref0",
+        "q4548L111Ref0",
+        "q4548L112Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若有暂缓行程且在外求助的可行情境，选取的情境中可以没有相遇。",
+      "assumptions": [
+        "采信停云回答，显式要求反事实前件可行。"
+      ]
+    },
+    {
+      "id": "homecoming_pledge",
+      "lean_definition": "StarRail.PenaconyEchoChecks.homecoming_pledge",
+      "source_refs": [
+        "q4548L218Ref0",
+        "q4548L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回家意愿触发驭空力排众议的承诺。",
+      "assumptions": [
+        "假定承诺兑现，两段共用完整条件。"
+      ]
+    },
+    {
+      "id": "part_of_the_same_person",
+      "lean_definition": "StarRail.PenaconyEchoChecks.part_of_the_same_person",
+      "source_refs": [
+        "q4548L226Ref0",
+        "q4548L227Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未归的面相也是此前专注一类记忆的停云的一部分。",
+      "assumptions": [
+        "同一面相及其归属可回溯至此前的分裂状态。"
+      ]
+    },
+    {
+      "id": "person_returned_with_facet_still_away",
+      "lean_definition": "StarRail.PenaconyEchoChecks.person_returned_with_facet_still_away",
+      "source_refs": [
+        "q4547L207Ref0",
+        "q4548L226Ref0",
+        "q4548L227Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三月七所说停云回来与面相尚未全归相容。",
+      "assumptions": [
+        "构造两个不同面相的模型，人的归来不要求所有面相一同归来。"
+      ]
+    }
+  ]
+}
