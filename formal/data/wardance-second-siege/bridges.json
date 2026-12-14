@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "earlier_signal_capture_precedes_total_disconnection",
+      "lean_definition": "StarRail.WardanceB4Checks.earlier_signal_capture_precedes_total_disconnection",
+      "source_refs": [
+        "q4241L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "彻底失联前已捕信号",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blind_pursuit_predicted_to_reverse_hunter_and_prey",
+      "lean_definition": "StarRail.WardanceB4Checks.blind_pursuit_predicted_to_reverse_hunter_and_prey",
+      "source_refs": [
+        "q4241L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "盲追可反成猎物",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failing_single_strike_has_predicted_uncontrolled_consequence",
+      "lean_definition": "StarRail.WardanceB4Checks.failing_single_strike_has_predicted_uncontrolled_consequence",
+      "source_refs": [
+        "q4241L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "必须一击否则乱局为预测",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "suppressing_news_is_not_an_order_closing_port",
+      "lean_definition": "StarRail.WardanceB4Checks.suppressing_news_is_not_an_order_closing_port",
+      "source_refs": [
+        "q4241L20Ref0",
+        "q4241L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "封消息与封港不同",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "plan_followers_return_to_confirm_harbor_under_prediction",
+      "lean_definition": "StarRail.WardanceB4Checks.plan_followers_return_to_confirm_harbor_under_prediction",
+      "source_refs": [
+        "q4241L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "守旧计划者返港仅条件预测",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lone_guard_breaks_pair_rule_only_if_patrolling",
+      "lean_definition": "StarRail.WardanceB4Checks.lone_guard_breaks_pair_rule_only_if_patrolling",
+      "source_refs": [
+        "q4241L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "单人不必巡逻所以不能直接定冒牌",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "real_artisan_reports_no_closure_only_anomaly_check",
+      "lean_definition": "StarRail.WardanceB4Checks.real_artisan_reports_no_closure_only_anomaly_check",
+      "source_refs": [
+        "q4241L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真实匠人查异常未封港",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "escaped_accomplice_was_allowed_out_and_expected_to_lead_trackers",
+      "lean_definition": "StarRail.WardanceB4Checks.escaped_accomplice_was_allowed_out_and_expected_to_lead_trackers",
+      "source_refs": [
+        "q4241L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "逃者未被抓因刻意放行跟踪",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "grew_up_under_borisin_does_not_identify_feixiao_as_borisin",
+      "lean_definition": "StarRail.WardanceB4Checks.grew_up_under_borisin_does_not_identify_feixiao_as_borisin",
+      "source_refs": [
+        "q4241L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "生活在步离群不改狐人种族",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_all_foxians_are_born_on_xianzhou",
+      "lean_definition": "StarRail.WardanceB4Checks.not_all_foxians_are_born_on_xianzhou",
+      "source_refs": [
+        "q4241L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否定全称可证一例非仙舟出生",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "later_location_found_does_not_undo_prior_signal_loss",
+      "lean_definition": "StarRail.WardanceB4Checks.later_location_found_does_not_undo_prior_signal_loss",
+      "source_refs": [
+        "q4241L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后找到位置不否先失联",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "thirty_year_rescue_story_keeps_explicit_historical_state",
+      "lean_definition": "StarRail.WardanceB4Checks.thirty_year_rescue_story_keeps_explicit_historical_state",
+      "source_refs": [
+        "q4241L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三十年前方壶历史与当前分开",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "limited_foxian_healing_is_distinct_from_borisin_blessing_claim",
+      "lean_definition": "StarRail.WardanceB4Checks.limited_foxian_healing_is_distinct_from_borisin_blessing_claim",
+      "source_refs": [
+        "q4241L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "狐人自愈有限不是绝对无自愈",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "moonrage_injury_cause_is_reported_internal_overload",
+      "lean_definition": "StarRail.WardanceB4Checks.moonrage_injury_cause_is_reported_internal_overload",
+      "source_refs": [
+        "q4241L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失控伤源为内力过载的报告",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "leader_and_two_chanting_voices_share_normative_maxim",
+      "lean_definition": "StarRail.WardanceB4Checks.leader_and_two_chanting_voices_share_normative_maxim",
+      "source_refs": [
+        "q4241L167Ref0",
+        "q4241L196Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "古训由不同人复诵仍规范不等永生定理",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blood_sharing_and_infection_are_commands_not_universal_events",
+      "lean_definition": "StarRail.WardanceB4Checks.blood_sharing_and_infection_are_commands_not_universal_events",
+      "source_refs": [
+        "q4241L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "传染是命令不推每个对象已转化",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "narrated_bite_and_transformation_refer_to_same_individual",
+      "lean_definition": "StarRail.WardanceB4Checks.narrated_bite_and_transformation_refer_to_same_individual",
+      "source_refs": [
+        "q4241L183Ref0",
+        "q4241L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "明确咬者受者和该个体随后转化",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "single_transformation_does_not_prove_every_foxian_transforms",
+      "lean_definition": "StarRail.WardanceB4Checks.single_transformation_does_not_prove_every_foxian_transforms",
+      "source_refs": [
+        "q4241L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "单例转化不能全称传染或永久性",
+      "assumptions": [
+        "回忆/当前、伪官/真官及实际单例/全称规则各分；采信是显式前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
