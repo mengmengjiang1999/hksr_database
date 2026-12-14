@@ -268,14 +268,17 @@ def compile_task(snapshot, text, prefix, version, label_readings=None, inline_ch
                      perspective=perspective, branch=("selected:" if option else "node:") + node if node else key)
         if key in inline:
             scope["branch"] = f"inline:{node}:{inline[key]}"
-        segments = list(spans(row, content))
         if key == "T1" and "任务描述\n" in row["text"] and "\n奖励\n" in row["text"]:
-            if len(segments) != 1:
-                raise ValueError("task description already has metadata boundaries")
             start = row["text"].index("任务描述\n") + len("任务描述\n")
             end = row["text"].index("\n奖励\n", start)
-            segments = [(0, start, "-任务名称、区域、类别和等级等界面信息"),
-                        (start, end, content), (end, len(row["text"]), "-奖励列表")]
+            # Search only within the description. A matching title or reward
+            # must not capture an anchor or silently drop a reviewed clause.
+            body = {"text": row["text"][start:end]}
+            segments = [(0, start, "-任务名称、区域、类别和等级等界面信息")]
+            segments.extend((start + lo, start + hi, expr) for lo, hi, expr in spans(body, content))
+            segments.append((end, len(row["text"]), "-奖励列表"))
+        else:
+            segments = list(spans(row, content))
         for seq, (start, end, expr) in enumerate(segments):
             rid = prefix + key + (f"Part{seq}" if len(segments) > 1 else "")
             links = dict(legacy=[], rich=[], bridges=[], discourse=None)
