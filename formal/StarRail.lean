@@ -368,3 +368,7 @@ import StarRail.AmphoreusSenate5204
 import StarRail.AmphoreusSenate5204Extra
 import StarRail.AmphoreusSenateGraph
 import StarRail.AmphoreusSenateChecks
+import StarRail.AmphoreusTruth5181
+import StarRail.AmphoreusTruth5181Extra
+import StarRail.AmphoreusTruthGraph
+import StarRail.AmphoreusTruthChecks

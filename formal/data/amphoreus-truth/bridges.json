@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "soul",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.soul",
+      "source_refs": [
+        "q5181L4Ref0",
+        "q5181L5Ref0",
+        "q5181L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灵魂完满和力量来源的不同解释",
+      "assumptions": [
+        "完满来自遐蝶观察，牵引力和两种缘由各自按猜测处理"
+      ]
+    },
+    {
+      "id": "promised_touch",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.promised_touch",
+      "source_refs": [
+        "q5181L15Ref0",
+        "q5181L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新世界未来接触的性质",
+      "assumptions": [
+        "只量化未来的接触与拥抱"
+      ]
+    },
+    {
+      "id": "farewell",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.farewell",
+      "source_refs": [
+        "q5181L20Ref0",
+        "q5181L21Ref0",
+        "q5181L23Ref0",
+        "q5181L24Ref0",
+        "q5181L26Ref0",
+        "q5181L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶与开拓者相拥后告别",
+      "assumptions": [
+        "叙述中的少女指遐蝶，冥界归处为她的承诺"
+      ]
+    },
+    {
+      "id": "duty",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.duty",
+      "source_refs": [
+        "q5181L50Ref0",
+        "q5181L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅灵魂稀薄仍负有引领义务",
+      "assumptions": [
+        "白厄还未成长为预言领袖"
+      ]
+    },
+    {
+      "id": "single_rescue",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.single_rescue",
+      "source_refs": [
+        "q5181L71Ref0",
+        "q5181L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "千年间亲手留住的唯一生命",
+      "assumptions": [
+        "只含主动挽回生命者，采用阿格莱雅的说法"
+      ]
+    },
+    {
+      "id": "manifestation",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.manifestation",
+      "source_refs": [
+        "q5181L89Ref0",
+        "q5181L90Ref0",
+        "q5181L95Ref0",
+        "q5181L96Ref0",
+        "q5181L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "神性回响、泰坦语言与缇宁的转述",
+      "assumptions": [
+        "采纳那刻夏对显现的判断和缇宁的翻译，不确认实体在场"
+      ]
+    },
+    {
+      "id": "memory_loss",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.memory_loss",
+      "source_refs": [
+        "q5181L107Ref0",
+        "q5181L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成神后失忆不排除后来找回记忆的信心",
+      "assumptions": [
+        "采纳白厄的条件预测及那刻夏的自我评估"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.reconstitution",
+      "source_refs": [
+        "q5204L211Ref0",
+        "q5181L119Ref0",
+        "q5181L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄保存记忆、重塑众人与引导重逢",
+      "assumptions": [
+        "接受大会上的主张和后续承诺，均未验证履行"
+      ]
+    },
+    {
+      "id": "identity_dispute",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.identity_dispute",
+      "source_refs": [
+        "q5181L110Ref0",
+        "q5181L111Ref0",
+        "q5181L153Ref0",
+        "q5181L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重塑物与原物的严格同一性分歧",
+      "assumptions": [
+        "不相等仅在白厄的信念可及状态、理论成立且是对应重塑物时推出"
+      ]
+    },
+    {
+      "id": "planting",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.planting",
+      "source_refs": [
+        "q5181L114Ref0",
+        "q5181L116Ref0",
+        "q5181L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "智种论中灵魂、肉体诞生和他人记忆",
+      "assumptions": [
+        "只在采纳该理论且肉体诞生时得到种入他人记忆的见证"
+      ]
+    },
+    {
+      "id": "persistence",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.persistence",
+      "source_refs": [
+        "q5181L118Ref0",
+        "q5181L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "消灭存在以毁灭世界为必要条件，白厄是带完美记忆存续的候选",
+      "assumptions": [
+        "取世界未毁且白厄为人，不由存在反推唯一"
+      ]
+    },
+    {
+      "id": "origin_unknown",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.origin_unknown",
+      "source_refs": [
+        "q5181L182Ref0",
+        "q5181L183Ref0",
+        "q5181L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有那刻夏能确认的最初智种宿主",
+      "assumptions": [
+        "每名候选都有知识可及的反例，不否定实际存在宿主"
+      ]
+    },
+    {
+      "id": "last_scene",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.last_scene",
+      "source_refs": [
+        "q5181L172Ref0",
+        "q5181L189Ref0",
+        "q5181LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "试炼通过、取出火种、身躯消殒",
+      "assumptions": [
+        "身躯消殒来自任务概述，无额外灵魂结论"
+      ]
+    },
+    {
+      "id": "march",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.march",
+      "source_refs": [
+        "q5181L194Ref0",
+        "q5181L197Ref0",
+        "q5181L199Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三月七存活与初醒失忆",
+      "assumptions": [
+        "仅比较两次情形，初次打捞和当前分时"
+      ]
+    },
+    {
+      "id": "short_memory",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.short_memory",
+      "source_refs": [
+        "q5181L205Ref0",
+        "q5181L206Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "短暂记忆不同于完全失去记忆机能",
+      "assumptions": [
+        "保留传闻不足一秒，不强转零秒"
+      ]
+    },
+    {
+      "id": "faculties",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.faculties",
+      "source_refs": [
+        "q5181L207Ref0",
+        "q5181L211Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记忆机能丧失的两种后果",
+      "assumptions": [
+        "受命途影响丧失机能须属一般机能丧失，不能由冰晶倒推原因"
+      ]
+    },
+    {
+      "id": "two_accounts",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.two_accounts",
+      "source_refs": [
+        "q5181L114Ref0",
+        "q5181L209Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "智种理论与忆庭信条的重合部分",
+      "assumptions": [
+        "同一对象须同时在两个论域内，分别采纳两条说法"
+      ]
+    },
+    {
+      "id": "sole_mirror",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.sole_mirror",
+      "source_refs": [
+        "q5181L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一映照媒介排除其他媒介",
+      "assumptions": [
+        "限定黑天鹅陈述的映照方式，不推出占有权"
+      ]
+    },
+    {
+      "id": "conditional_risk",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.conditional_risk",
+      "source_refs": [
+        "q5181L219Ref0",
+        "q5181L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先掌握奥秘后可能改造别界",
+      "assumptions": [
+        "接受猜测且前件成立才推出存在可能状态"
+      ]
+    },
+    {
+      "id": "suspicion",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.suspicion",
+      "source_refs": [
+        "q5181L201Ref0",
+        "q5181L202Ref0",
+        "q5181L224Ref0",
+        "q5181L225Ref0",
+        "q5181L226Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "组织的能力、两种力量读法与劫持疑点",
+      "assumptions": [
+        "未把能力当作实施证据，保留作案者未知"
+      ]
+    },
+    {
+      "id": "retraction",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.retraction",
+      "source_refs": [
+        "q5181L233Ref0",
+        "q5181L234Ref0",
+        "q5181L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "部分收回与新观测",
+      "assumptions": [
+        "未说明撤回范围，浮黎目光不证明劫持者身份"
+      ]
+    },
+    {
+      "id": "paired_scene",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.paired_scene",
+      "source_refs": [
+        "q5181L84Ref0",
+        "q5181L85Ref0",
+        "q5181L86Ref0",
+        "q5181L87Ref0",
+        "q5181L88Ref0",
+        "q5181L89Ref0",
+        "q5181L90Ref0",
+        "q5181L91Ref0",
+        "q5181L92Ref0",
+        "q5181L94Ref0",
+        "q5181L95Ref0",
+        "q5181L96Ref0",
+        "q5181L97Ref0",
+        "q5181L98Ref0",
+        "q5181L99Ref0",
+        "q5181L100Ref0",
+        "q5181L101Ref0",
+        "q5181L102Ref0",
+        "q5181L103Ref0",
+        "q5181L104Ref0",
+        "q5181L105Ref0",
+        "q5181L106Ref0",
+        "q5181L107Ref0",
+        "q5181L108Ref0",
+        "q5181L109Ref0",
+        "q5181L110Ref0",
+        "q5181L111Ref0",
+        "q5181L112Ref0",
+        "q5181L113Ref0",
+        "q5181L114Ref0",
+        "q5181L115Ref0",
+        "q5181L116Ref0",
+        "q5181L117Ref0",
+        "q5181L118Ref0",
+        "q5181L119Ref0",
+        "q5181L120Ref0",
+        "q5181L121Ref0",
+        "q5181L123Ref0",
+        "q5181L124Ref0",
+        "q5181L125Ref0",
+        "q5181L126Ref0",
+        "q5181L127Ref0",
+        "q5181L128Ref0",
+        "q5181L129Ref0",
+        "q5181L130Ref0",
+        "q5181L131Ref0",
+        "q5181L132Ref0",
+        "q5181L133Ref0",
+        "q5181L134Ref0",
+        "q5181L135Ref0",
+        "q5181L137Ref0",
+        "q5181L138Ref0",
+        "q5181L139Ref0",
+        "q5181L140Ref0",
+        "q5181L141Ref0",
+        "q5181L142Ref0",
+        "q5181L143Ref0",
+        "q5181L144Ref0",
+        "q5181L145Ref0",
+        "q5181L146Ref0",
+        "q5181L147Ref0",
+        "q5181L148Ref0",
+        "q5181L149Ref0",
+        "q5181L150Ref0",
+        "q5181L151Ref0",
+        "q5181L152Ref0",
+        "q5181L153Ref0",
+        "q5181L154Ref0",
+        "q5181L155Ref0",
+        "q5181L156Ref0",
+        "q5181L157Ref0",
+        "q5181L158Ref0",
+        "q5181L159Ref0",
+        "q5181L160Ref0",
+        "q5181L161Ref0",
+        "q5181L162Ref0",
+        "q5181L163Ref0",
+        "q5181L164Ref0",
+        "q5181L166Ref0",
+        "q5181L167Ref0",
+        "q5181L168Ref0",
+        "q5181L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段献火场景的四十一对命题公式逐一相等",
+      "assumptions": [
+        "每段另有两次沉默，不将平行分支计作两次事件"
+      ]
+    },
+    {
+      "id": "rite",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.rite",
+      "source_refs": [
+        "q5181LO1Ref0",
+        "q5181LO2Ref0",
+        "q5181LO3Ref0",
+        "q5181LO4Ref0",
+        "q5181LO5Ref0",
+        "q5181LO6Ref0",
+        "q5181L84Ref0",
+        "q5181L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "献火和告别选项经过两段并行场景均接入致敬",
+      "assumptions": [
+        "按归档源图核对可达关系"
+      ]
+    },
+    {
+      "id": "handover",
+      "lean_definition": "StarRail.AmphoreusTruthChecks.handover",
+      "source_refs": [
+        "q5182L85Ref0",
+        "q5182L103Ref0",
+        "q5181LT1Ref9",
+        "q5181L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "携火人选和交付吻合",
+      "assumptions": [
+        "永居为先前承诺，本节概述只说明将返回维持流转"
+      ]
+    }
+  ]
+}
