@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "stage": "penacony-dewlight",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:2740",
+      "title": "泄密的心",
+      "raw_sha256": "620441a12c6fa122e59fce6a9b3b92faf1e1331eed8a0696800901b42344d0fa",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "9eb35a201da0d0276c9ded67fffa4b646162026fb884760d9b67973335f9cd61",
+      "roots": [
+        "htbjo1ylswgT1715156419906"
+      ],
+      "nodes": [
+        {
+          "id": "htbjo1ylswgT1715156419906",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "htbjo1ylswgT1715156419906"
+        ],
+        "terminals": [
+          "htbjo1ylswgT1715156419906"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "htbjo1ylswgT1715156419906": [
+            "htbjo1ylswgT1715156419906"
+          ]
+        }
+      }
+    },
+    {
+      "source_key": "mihoyo_wiki:2741",
+      "title": "所有悲伤的故事",
+      "raw_sha256": "558e8512fd576b069fe76aa581ffe418c69d3b13255988e822561dc045f8a91c",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "45f851500c64dab254a0f1690e96f9a2a0f23e0a4ac090d9d2cc7f92a402ab6c",
+      "roots": [
+        "660s616lpkdT1715157248623"
+      ],
+      "nodes": [
+        {
+          "id": "660s616lpkdT1715157248623",
+          "successors": [
+            "w5ct55uzj5eT1715158189496"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "w5ct55uzj5eT1715158189496",
+          "successors": [
+            "pix0favl2pdT1715158282704"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "pix0favl2pdT1715158282704",
+          "successors": [
+            "9zdz5a1rvwkT1715158506075"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "9zdz5a1rvwkT1715158506075",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 4,
+        "edge_count": 3,
+        "roots": [
+          "660s616lpkdT1715157248623"
+        ],
+        "terminals": [
+          "9zdz5a1rvwkT1715158506075"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "660s616lpkdT1715157248623": [
+            "660s616lpkdT1715157248623"
+          ],
+          "w5ct55uzj5eT1715158189496": [
+            "660s616lpkdT1715157248623",
+            "w5ct55uzj5eT1715158189496"
+          ],
+          "pix0favl2pdT1715158282704": [
+            "660s616lpkdT1715157248623",
+            "w5ct55uzj5eT1715158189496",
+            "pix0favl2pdT1715158282704"
+          ],
+          "9zdz5a1rvwkT1715158506075": [
+            "660s616lpkdT1715157248623",
+            "w5ct55uzj5eT1715158189496",
+            "pix0favl2pdT1715158282704",
+            "9zdz5a1rvwkT1715158506075"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 5,
+    "edges": 3
+  }
+}

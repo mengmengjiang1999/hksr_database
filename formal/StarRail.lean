@@ -168,3 +168,9 @@ import StarRail.PenaconyDoors2739
 import StarRail.PenaconyDoors2739Extra
 import StarRail.PenaconyDoorsGraph
 import StarRail.PenaconyDoorsChecks
+import StarRail.PenaconyDewlight2740
+import StarRail.PenaconyDewlight2740Extra
+import StarRail.PenaconyDewlight2741
+import StarRail.PenaconyDewlight2741Extra
+import StarRail.PenaconyDewlightGraph
+import StarRail.PenaconyDewlightChecks

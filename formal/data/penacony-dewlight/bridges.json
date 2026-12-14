@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "letter_selects_internal_possibility",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.letter_selects_internal_possibility",
+      "source_refs": [
+        "q2740L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知更鸟选中家族内部高位者的解释。",
+      "assumptions": [
+        "在来信内容中提取调查结论，不排他也不指定个人。"
+      ]
+    },
+    {
+      "id": "power_needed_without_rank",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.power_needed_without_rank",
+      "source_refs": [
+        "q2740L58Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若确有叛徒，未居高位者须有深不可测的实力。",
+      "assumptions": [
+        "采纳黄泉条件，确认成员资格。"
+      ]
+    },
+    {
+      "id": "hypothesis_reconsidered",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.hypothesis_reconsidered",
+      "source_refs": [
+        "q2740L73Ref0",
+        "q2740L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "海洋关联从最初的猜测修订为整理后只见两例并排除该假说。",
+      "assumptions": [
+        "只采纳后注的结论，初注核对发言类型。"
+      ]
+    },
+    {
+      "id": "roster_tie_requirement",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.roster_tie_requirement",
+      "source_refs": [
+        "q2740L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未检查领带五次就不能工作。",
+      "assumptions": [
+        "采纳名单对珀西个人的描述。"
+      ]
+    },
+    {
+      "id": "destruction_conflict_if_total",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.destruction_conflict_if_total",
+      "source_refs": [
+        "q2741L119Ref0",
+        "q2741L120Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若童年毁坏意味着同一件遗衣已毁，两人陈述冲突。",
+      "assumptions": [
+        "要求同一物件和相同意义上的毁坏持续至今。"
+      ]
+    },
+    {
+      "id": "worn_out_but_preserved",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.worn_out_but_preserved",
+      "source_refs": [
+        "q2741L119Ref0",
+        "q2741L120Ref0",
+        "q2741L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按损坏但未灭失解读，破布仍可保存。",
+      "assumptions": [
+        "同一件衣服，无法穿用不排除保存。"
+      ]
+    },
+    {
+      "id": "appearance_can_vanish_while_fragments_remain",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.appearance_can_vanish_while_fragments_remain",
+      "source_refs": [
+        "q2741L168Ref0",
+        "q2741L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "基石形象消失与碎片仍在珠宝中相容。",
+      "assumptions": [
+        "仅区分形象和实物。"
+      ]
+    },
+    {
+      "id": "cost_and_diminished_effect",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.cost_and_diminished_effect",
+      "source_refs": [
+        "q2741L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "骗过家族要付代价，碎裂后效能降低仍可够用。",
+      "assumptions": [
+        "若确已骗过家族，足够限定为砂金所指的用途。"
+      ]
+    },
+    {
+      "id": "literal_everyone_conflicts",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.literal_everyone_conflicts",
+      "source_refs": [
+        "q2741L317Ref0",
+        "q2741L318Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若把所有人理解为逐人全称，且承认问句的预设，就产生冲突。",
+      "assumptions": [
+        "砂金属于当前梦中人，另采纳他不喜欢美梦的预设。"
+      ]
+    },
+    {
+      "id": "generic_allows_exception",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.generic_allows_exception",
+      "source_refs": [
+        "q2741L317Ref0",
+        "q2741L318Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "泛称允许砂金这一例外。",
+      "assumptions": [
+        "普遍喜欢作独立谓词，例示两人喜欢而砂金不喜欢。"
+      ]
+    },
+    {
+      "id": "incompatible_answers_about_whereabouts",
+      "lean_definition": "StarRail.PenaconyDewlightChecks.incompatible_answers_about_whereabouts",
+      "source_refs": [
+        "q2741L321Ref0",
+        "q2741L322Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "亲人所在之地的两句回答不能共同成立。",
+      "assumptions": [
+        "把砂金和幻影的陈述内容取在同一认识状态和同一地点范围。"
+      ]
+    }
+  ]
+}
