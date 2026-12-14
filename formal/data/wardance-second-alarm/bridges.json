@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "purchased_tickets_trigger_predicted_boarding_notice",
+      "lean_definition": "StarRail.WardanceB1Checks.purchased_tickets_trigger_predicted_boarding_notice",
+      "source_refs": [
+        "q4242L5Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "票务通知为预测流程非已通知",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_day_plan_contains_four_defender_matches",
+      "lean_definition": "StarRail.WardanceB1Checks.first_day_plan_contains_four_defender_matches",
+      "source_refs": [
+        "q4242L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四场为首日赛程安排",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yanqing_reports_withdrawal_despite_prior_preparation",
+      "lean_definition": "StarRail.WardanceB1Checks.yanqing_reports_withdrawal_despite_prior_preparation",
+      "source_refs": [
+        "q4242L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "彦卿退出安排不抹此前准备",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "public_safety_and_captain_duty_precede_tournament_honor",
+      "lean_definition": "StarRail.WardanceB1Checks.public_safety_and_captain_duty_precede_tournament_honor",
+      "source_refs": [
+        "q4242L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安危与骁卫职责优先",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "delayed_capture_predicts_hoolay_rampage",
+      "lean_definition": "StarRail.WardanceB1Checks.delayed_capture_predicts_hoolay_rampage",
+      "source_refs": [
+        "q4242L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不速捕呼雷才触发肆虐预测",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yanqing_not_eating_is_reported_before_meal",
+      "lean_definition": "StarRail.WardanceB1Checks.yanqing_not_eating_is_reported_before_meal",
+      "source_refs": [
+        "q4242L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未饮食先于现被要求吃饭",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "meal_interval_prediction_does_not_supply_minutes",
+      "lean_definition": "StarRail.WardanceB1Checks.meal_interval_prediction_does_not_supply_minutes",
+      "source_refs": [
+        "q4242L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一顿饭不补分钟或必然因果",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "huaiyan_command_is_temporary_and_consensual",
+      "lean_definition": "StarRail.WardanceB1Checks.huaiyan_command_is_temporary_and_consensual",
+      "source_refs": [
+        "q4242L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "怀炎为临时受共识指挥",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "restored_prison_communications_follow_earlier_sealing",
+      "lean_definition": "StarRail.WardanceB1Checks.restored_prison_communications_follow_earlier_sealing",
+      "source_refs": [
+        "q4242L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "恢复通讯不同于早先断联时刻",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "three_shichen_is_remaining_schedule_not_elapsed_time",
+      "lean_definition": "StarRail.WardanceB1Checks.three_shichen_is_remaining_schedule_not_elapsed_time",
+      "source_refs": [
+        "q4242L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个时辰为计划剩余",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "at_least_two_objecting_camps_remains_inside_huaiyan_belief",
+      "lean_definition": "StarRail.WardanceB1Checks.at_least_two_objecting_camps_remains_inside_huaiyan_belief",
+      "source_refs": [
+        "q4242L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少两阵营保留在信念世界",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lockdown_panic_prediction_requires_announcement",
+      "lean_definition": "StarRail.WardanceB1Checks.lockdown_panic_prediction_requires_announcement",
+      "source_refs": [
+        "q4242L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "戒严恐慌为条件预测",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hunting_and_normal_appearance_are_joint_orders",
+      "lean_definition": "StarRail.WardanceB1Checks.hunting_and_normal_appearance_are_joint_orders",
+      "source_refs": [
+        "q4242L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "搜捕和表面正常共同规范",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "march_represents_disciple_role_without_nationality_change",
+      "lean_definition": "StarRail.WardanceB1Checks.march_represents_disciple_role_without_nationality_change",
+      "source_refs": [
+        "q4242L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "弟子身份不是籍贯变更",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yunlis_lockdown_proposal_is_not_enacted_policy",
+      "lean_definition": "StarRail.WardanceB1Checks.yunlis_lockdown_proposal_is_not_enacted_policy",
+      "source_refs": [
+        "q4242L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "戒严无限延期提议不代表实施",
+      "assumptions": [
+        "开拓者到40后三月视角分离；规范、安排、角色判断与实际结果分开。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
