@@ -224,3 +224,9 @@ import StarRail.PenaconySettlement3692
 import StarRail.PenaconySettlement3692Extra
 import StarRail.PenaconySettlementGraph
 import StarRail.PenaconySettlementChecks
+import StarRail.PenaconyBells3697
+import StarRail.PenaconyBells3697Extra
+import StarRail.PenaconyBells3698
+import StarRail.PenaconyBells3698Extra
+import StarRail.PenaconyBellsGraph
+import StarRail.PenaconyBellsChecks

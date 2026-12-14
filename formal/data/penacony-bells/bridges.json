@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "contradictory_exact_durations",
+      "lean_definition": "StarRail.PenaconyBellsChecks.contradictory_exact_durations",
+      "source_refs": [
+        "q3697L104Ref0",
+        "q3697L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同次追捕的单一精确时长不能同时为 22 年和 20 年。",
+      "assumptions": [
+        "同时采信沃克与翡翠的数字，假定同一对象、起止点和计年口径，不作约数处理。"
+      ]
+    },
+    {
+      "id": "two_testimonies_can_coexist",
+      "lean_definition": "StarRail.PenaconyBellsChecks.two_testimonies_can_coexist",
+      "source_refs": [
+        "q3697L104Ref0",
+        "q3697L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个陈述本身可以同时存在。",
+      "assumptions": [
+        "构造只承认两处实际发言的模型，未把双方发言内容同时设为真。"
+      ]
+    },
+    {
+      "id": "duration_difference",
+      "lean_definition": "StarRail.PenaconyBellsChecks.duration_difference",
+      "source_refs": [
+        "q3697L104Ref0",
+        "q3697L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若将两份内容放在不同状态，给出的时长相差两年。",
+      "assumptions": [
+        "不推定追捕分期、两人说话相隔两年或具体谁有误。"
+      ]
+    },
+    {
+      "id": "suspicion_needs_factivity_for_conflict",
+      "lean_definition": "StarRail.PenaconyBellsChecks.suspicion_needs_factivity_for_conflict",
+      "source_refs": [
+        "q3697L146Ref0",
+        "q3697L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤对交易意图的猜测在额外采信前提下才与翡翠否认相冲突。",
+      "assumptions": [
+        "采信否认，且流萤信念的可及状态中包含当前状态。"
+      ]
+    },
+    {
+      "id": "lost_experts_leave_hope_open",
+      "lean_definition": "StarRail.PenaconyBellsChecks.lost_experts_leave_hope_open",
+      "source_refs": [
+        "q3697L142Ref0",
+        "q3697L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知情且有治愈能力的人已不在，翡翠仍提及希望。",
+      "assumptions": [
+        "接受翡翠对已知人员的陈述，保留希望的可能语气。"
+      ]
+    },
+    {
+      "id": "protection_changed",
+      "lean_definition": "StarRail.PenaconyBellsChecks.protection_changed",
+      "source_refs": [
+        "q3698L230Ref0",
+        "q3698L231Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "以前的承诺依托秩序，如今保护已失。",
+      "assumptions": [
+        "采纳知更鸟群讯，不把承诺视作现在仍生效的规则。"
+      ]
+    },
+    {
+      "id": "count_once",
+      "lean_definition": "StarRail.PenaconyBellsChecks.count_once",
+      "source_refs": [
+        "q3698L267Ref0",
+        "q3698L276Ref0",
+        "q3698L285Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑天鹅三个分支的计数均为 131。",
+      "assumptions": [
+        "取任一群讯内容，避免重复计数。"
+      ]
+    },
+    {
+      "id": "progress_by_round",
+      "lean_definition": "StarRail.PenaconyBellsChecks.progress_by_round",
+      "source_refs": [
+        "q3698L240Ref0",
+        "q3698L241Ref0",
+        "q3698L267Ref0",
+        "q3698L276Ref0",
+        "q3698L285Ref0",
+        "q3698L291Ref0",
+        "q3698L292Ref0",
+        "q3698L305Ref0",
+        "q3698L315Ref0",
+        "q3698L316Ref0",
+        "q3698L348Ref0",
+        "q3698L353Ref0",
+        "q3698L354Ref0",
+        "q3698L369Ref0",
+        "q3698L377Ref0",
+        "q3698L378Ref0",
+        "q3698L388Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "各轮群讯数字加一与界面进度之差相等，末轮按目标补齐，五轮相差五只。",
+      "assumptions": [
+        "顺序按调查轮次，每轮取一个群讯数；最后一轮对比目标而非未展示的终值。算术不能证明补差对象的身份或集合互斥。"
+      ]
+    },
+    {
+      "id": "original_target_and_later_total",
+      "lean_definition": "StarRail.PenaconyBellsChecks.original_target_and_later_total",
+      "source_refs": [
+        "q3698L223Ref0",
+        "q3698L240Ref0",
+        "q3698L402Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "早期声称的数量与初始界面目标一样，后来给出的总数多一。",
+      "assumptions": [
+        "区分最初目标、较晚总数两类字段，仅比较群讯数字。"
+      ]
+    },
+    {
+      "id": "stated_limit_is_shorter",
+      "lean_definition": "StarRail.PenaconyBellsChecks.stated_limit_is_shorter",
+      "source_refs": [
+        "q3698L190Ref0",
+        "q3698L403Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "花火后来的说法所给时间长于口头时限。",
+      "assumptions": [
+        "比较最初数字与后来账号自述，不引入真实钟速。"
+      ]
+    },
+    {
+      "id": "consistent_display_offsets",
+      "lean_definition": "StarRail.PenaconyBellsChecks.consistent_display_offsets",
+      "source_refs": [
+        "q3698L442Ref0",
+        "q3698L476Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段对应的前后读数分别相差 54 秒。",
+      "assumptions": [
+        "按分秒转为秒，不推出剧情实际用时。"
+      ]
+    },
+    {
+      "id": "predictions_agree",
+      "lean_definition": "StarRail.PenaconyBellsChecks.predictions_agree",
+      "source_refs": [
+        "q3688L53Ref0",
+        "q3698L521Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处剧本预测的死亡次数一致。",
+      "assumptions": [
+        "仅比较预测，不与死亡方式和实际次数混同。"
+      ]
+    },
+    {
+      "id": "dive_and_possible_return",
+      "lean_definition": "StarRail.PenaconyBellsChecks.dive_and_possible_return",
+      "source_refs": [
+        "q3698L524Ref0",
+        "q3698L526Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "承受重压可下潜，平安返回仍只是可能。",
+      "assumptions": [
+        "前者用充分条件，后者保留在流萤的可及状态中。"
+      ]
+    },
+    {
+      "id": "fireworks_and_rescue",
+      "lean_definition": "StarRail.PenaconyBellsChecks.fireworks_and_rescue",
+      "source_refs": [
+        "q3698L543Ref0",
+        "q3698L548Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后文记录烟花与接住开拓者两个结果。",
+      "assumptions": [
+        "按现场叙述，不从先前威胁增补其他后果。"
+      ]
+    }
+  ]
+}

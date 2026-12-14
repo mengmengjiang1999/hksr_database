@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "penacony-bells",
+  "scope": "再见，匹诺康尼·报酬与黎明",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:3697",
+      "raw_sha256": "718c526bd6075072f44c1431b1826b63be624dca2b3d114357fd2caf082a441d",
+      "readings": "penacony-bells/3697.txt",
+      "namespace": "StarRail.PenaconyBells3697",
+      "extra_namespace": "StarRail.PenaconyBells3697Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:3698",
+      "raw_sha256": "9e94a0a54023705c1a8b4b811f0e1d0aa11d4b4fccc8b4fd05bacf5e76fbde56",
+      "readings": "penacony-bells/3698.txt",
+      "namespace": "StarRail.PenaconyBells3698",
+      "extra_namespace": "StarRail.PenaconyBells3698Extra",
+      "label_readings": {
+        "附注": "炸弹内纸条附注",
+        "又注": "炸弹内纸条又注"
+      }
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json",
+    "penacony-stage/stage.json",
+    "penacony-watchmaker/stage.json",
+    "penacony-ascent/stage.json",
+    "penacony-eighth/stage.json",
+    "penacony-settlement/stage.json"
+  ],
+  "graph_data": "penacony-bells/graphs.json",
+  "graph_namespace": "StarRail.PenaconyBellsGraph",
+  "bridge_data": "penacony-bells/bridges.json"
+}
