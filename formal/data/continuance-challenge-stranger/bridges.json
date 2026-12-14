@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "robin_repeats_the_offer",
+      "lean_definition": "StarRail.CityChallenge1Checks.robin_repeats_the_offer",
+      "source_refs": [
+        "bw102144L83Ref0",
+        "bw102144L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种问答里知更鸟的协助请求一致。",
+      "assumptions": [
+        "比较分支后件，不合并选择。"
+      ]
+    },
+    {
+      "id": "entry_assistance_is_conditional",
+      "lean_definition": "StarRail.CityChallenge1Checks.entry_assistance_is_conditional",
+      "source_refs": [
+        "bw102144L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有安排空间才应用沟通资格承诺。",
+      "assumptions": [
+        "展示分支并采纳承诺，不推已取得资格。"
+      ]
+    },
+    {
+      "id": "view_goal_doubles_the_record",
+      "lean_definition": "StarRail.CityChallenge1Checks.view_goal_doubles_the_record",
+      "source_refs": [
+        "bw102144L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目标播放量为既往最高播放量两倍。",
+      "assumptions": [
+        "采用帖子所述纪录与目标，不认为已达成。"
+      ]
+    },
+    {
+      "id": "audiences_and_view_counts_are_separate_despite_numeric_equality",
+      "lean_definition": "StarRail.CityChallenge1Checks.audiences_and_view_counts_are_separate_despite_numeric_equality",
+      "source_refs": [
+        "bw102144L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "粉丝数与既往最高播放次数数值相同。",
+      "assumptions": [
+        "仅比较自述数字，不等同用户与播放行为。"
+      ]
+    },
+    {
+      "id": "the_maxim_has_an_antecedent",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_maxim_has_an_antecedent",
+      "source_refs": [
+        "bw102144L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最先亮底牌者会最快输。",
+      "assumptions": [
+        "采用砂金警句并满足限定条件。"
+      ]
+    },
+    {
+      "id": "seventy_two_hours_span_three_twenty_four_hour_days",
+      "lean_definition": "StarRail.CityChallenge1Checks.seventy_two_hours_span_three_twenty_four_hour_days",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "七十二小时等于三个二十四小时。",
+      "assumptions": [
+        "按文本给出的小时与日数核算。"
+      ]
+    },
+    {
+      "id": "the_deposit_matches_the_target",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_deposit_matches_the_target",
+      "source_refs": [
+        "bw102144L237Ref0",
+        "bw102144L245Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "小勤报到账与目标消费金额相等。",
+      "assumptions": [
+        "同一挑战信用点，未视作已经消费。"
+      ]
+    },
+    {
+      "id": "the_after_tax_prize_is_five_times_the_target",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_after_tax_prize_is_five_times_the_target",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "税后奖赏是目标的五倍。",
+      "assumptions": [
+        "比较本次两项金额，未认为已经获得。"
+      ]
+    },
+    {
+      "id": "success_requires_timing_and_compliance",
+      "lean_definition": "StarRail.CityChallenge1Checks.success_requires_timing_and_compliance",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成功需要按期完成并遵守全部限制，二者合取也充分。",
+      "assumptions": [
+        "采用书面成功定义的两个方向。"
+      ]
+    },
+    {
+      "id": "the_written_promise_depends_on_compliance",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_written_promise_depends_on_compliance",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按期达标并守约触发不可撤销赠予承诺。",
+      "assumptions": [
+        "采用成功条件及奖励承诺，未将承诺升级为实付。"
+      ]
+    },
+    {
+      "id": "the_oral_promise_mentions_value_preservation",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_oral_promise_mentions_value_preservation",
+      "source_refs": [
+        "bw102144L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "口头许诺的是保值。",
+      "assumptions": [
+        "按口头条件假设花尽，未将保值与不可撤销等同。"
+      ]
+    },
+    {
+      "id": "a_failure_is_a_timeout_or_has_a_specific_violation",
+      "lean_definition": "StarRail.CityChallenge1Checks.a_failure_is_a_timeout_or_has_a_specific_violation",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失败对应超时或至少违反一条限制。",
+      "assumptions": [
+        "采用书面失败定义的两个方向。"
+      ]
+    },
+    {
+      "id": "a_single_breach_triggers_the_repayment_clause",
+      "lean_definition": "StarRail.CityChallenge1Checks.a_single_breach_triggers_the_repayment_clause",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "违反任一项协议限制即可触发全额返还要求。",
+      "assumptions": [
+        "给出属于限制域的具体条款及违反事实，按虚构规则推演。"
+      ]
+    },
+    {
+      "id": "the_full_amount_is_due_in_a_third_of_the_challenge_window",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_full_amount_is_due_in_a_third_of_the_challenge_window",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "偿还额等于最初额度，时限是挑战时长的三分之一。",
+      "assumptions": [
+        "核对书面数量，两个期限的起点不同。"
+      ]
+    },
+    {
+      "id": "a_purchase_outside_the_city_cannot_count",
+      "lean_definition": "StarRail.CityChallenge1Checks.a_purchase_outside_the_city_cannot_count",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "城外消费不能计入。",
+      "assumptions": [
+        "按所列地理限制，给出不在行政区内的消费。"
+      ]
+    },
+    {
+      "id": "either_long_term_value_or_asset_status_suffices",
+      "lean_definition": "StarRail.CityChallenge1Checks.either_long_term_value_or_asset_status_suffices",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有长期价值或可视为资产任一项即受禁购条款限制。",
+      "assumptions": [
+        "按虚构挑战规则，不代替实际审核判断。"
+      ]
+    },
+    {
+      "id": "nonpersonal_compensation_needs_a_legitimate_worker_and_price_bound",
+      "lean_definition": "StarRail.CityChallenge1Checks.nonpersonal_compensation_needs_a_legitimate_worker_and_price_bound",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非自用劳务支出须有对应合法雇工，报酬不能远超市价。",
+      "assumptions": [
+        "采纳消费主体限制，明确本次、非自用和劳务范围。"
+      ]
+    },
+    {
+      "id": "the_shares_exhaust_the_whole",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_shares_exhaust_the_whole",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两方平均分配份额合计千分之一千。",
+      "assumptions": [
+        "按列示比例，不推已有收入。"
+      ]
+    },
+    {
+      "id": "confidentiality_before_both_publication_events",
+      "lean_definition": "StarRail.CityChallenge1Checks.confidentiality_before_both_publication_events",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "签约后、两种公开均未发生时，不得向任何第三方透露。",
+      "assumptions": [
+        "采纳两条文本规则，分开第三条公开和全网公开两个时间界限。"
+      ]
+    },
+    {
+      "id": "the_term_ends_at_full_release",
+      "lean_definition": "StarRail.CityChallenge1Checks.the_term_ends_at_full_release",
+      "source_refs": [
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已经全网公开的时刻不属于保密期。",
+      "assumptions": [
+        "采用明确的终止条件，不推首发必然等于全网公开。"
+      ]
+    }
+  ]
+}
