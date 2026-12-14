@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "jade_comes_from_the_luofu",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.jade_comes_from_the_luofu",
+      "source_refs": [
+        "q1903L309Ref0",
+        "q2882L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两章的赠予事件在赠者、受赠者及信物上吻合。",
+      "assumptions": [
+        "把列车组与列车团规范为同一受赠群体。"
+      ]
+    },
+    {
+      "id": "ranger_response",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.ranger_response",
+      "source_refs": [
+        "q2882L10Ref0",
+        "q2882L33Ref0",
+        "q2882L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按波提欧自报身份可实例化游侠准则和问答保证。",
+      "assumptions": [
+        "采纳自报身份、保证与准则，确认属人。"
+      ]
+    },
+    {
+      "id": "common_floor_without_shared_creed",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.common_floor_without_shared_creed",
+      "source_refs": [
+        "q2882L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "共同底线不要求共同信念。",
+      "assumptions": [
+        "采用波提欧说明，不把个人没有信念当结论。"
+      ]
+    },
+    {
+      "id": "button_timing_is_a_request",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.button_timing_is_a_request",
+      "source_refs": [
+        "q2881L72Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "等候开幕与高潮时一起按下是花火的请求内容。",
+      "assumptions": [
+        "只查请求的时间与行为，不推出发生。"
+      ]
+    },
+    {
+      "id": "alias_of_the_wearer",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.alias_of_the_wearer",
+      "source_refs": [
+        "q2742L296Ref0",
+        "q2880L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "揭甲场景里的穿戴者另有萨姆之名，属于星核猎手。",
+      "assumptions": [
+        "采用流萤介绍，对揭露的同一穿戴者代换，不把装甲等同穿戴者。"
+      ]
+    },
+    {
+      "id": "distinct_counts_at_same_scene",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.distinct_counts_at_same_scene",
+      "source_refs": [
+        "q2882L68Ref0",
+        "q2882L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦主说一次，黄泉纠正为两次，两值无法同时成立。",
+      "assumptions": [
+        "对同一次事件采用相同计数口径，均按精确数理解。"
+      ]
+    },
+    {
+      "id": "disguise_with_two_mistaken_observers",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.disguise_with_two_mistaken_observers",
+      "source_refs": [
+        "q2881LT1Ref11",
+        "q2881L37Ref0",
+        "q2881L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "花火伪装时两方都可误认她为知更鸟，而二人仍不相同。",
+      "assumptions": [
+        "街头来客为随状态变化的描述，宾客和猎犬的信念可错。"
+      ]
+    },
+    {
+      "id": "pierced_and_alive",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.pierced_and_alive",
+      "source_refs": [
+        "q2880L13Ref0",
+        "q2880L14Ref0",
+        "q2880L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "贯穿、随后完好及仍然活着分别出现在流萤本人的叙述中。",
+      "assumptions": [
+        "采纳此次经历陈述，不推至所有人或其他时空。"
+      ]
+    },
+    {
+      "id": "referral_to_the_reef",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.referral_to_the_reef",
+      "source_refs": [
+        "q2880L67Ref0",
+        "q2880L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤和瓦尔特对转运目的地的判断均指向流梦礁。",
+      "assumptions": [
+        "按双方所称的死亡掳人过程比较。"
+      ]
+    },
+    {
+      "id": "wrong_passenger_does_not_settle_harm",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.wrong_passenger_does_not_settle_harm",
+      "source_refs": [
+        "q2880L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "米沙的说法包含带错人和不害人两个判断。",
+      "assumptions": [
+        "不把错带直接定义为伤害。"
+      ]
+    },
+    {
+      "id": "pod_is_distinct_from_its_occupant_if_so_assumed",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.pod_is_distinct_from_its_occupant_if_so_assumed",
+      "source_refs": [
+        "q2880L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若装甲不同于穿戴者，此前所称医疗舱也不同于流萤。",
+      "assumptions": [
+        "采纳流萤的指认，显式给出不同实体前提。"
+      ]
+    },
+    {
+      "id": "forecast_same_horizon",
+      "lean_definition": "StarRail.PenaconyRobberyChecks.forecast_same_horizon",
+      "source_refs": [
+        "q2880L160Ref0",
+        "q2880L166Ref0",
+        "q2880L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "科玫两次预报都把流梦礁消失放在十系统时后。",
+      "assumptions": [
+        "按同一预测基点读两次内容，米沙质疑不影响预测时间的核对。"
+      ]
+    }
+  ]
+}

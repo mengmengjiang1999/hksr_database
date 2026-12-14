@@ -23,7 +23,8 @@
 | 鸽群中的猫·调查与谈判 | 3 篇，735 条组合记录，14 条剧情定理 | `2b98efa` | [#17](https://github.com/mengmengjiang1999/hksr_database/pull/17)，基于 #16 | [94 项测试、14602 条声明审计通过](penacony-velvet-acceptance.md) |
 | 鸽群中的猫·酒店与证词 | 3 篇，748 条组合记录，12 条剧情定理 | `5b692cd` | [#18](https://github.com/mengmengjiang1999/hksr_database/pull/18)，基于 #17 | [94 项测试、15381 条声明审计通过](penacony-doors-acceptance.md) |
 | 鸽群中的猫·朝露公馆与往事 | 2 篇，508 条组合记录，11 条剧情定理 | `452d183` | [#19](https://github.com/mengmengjiang1999/hksr_database/pull/19)，基于 #18 | [94 项测试、15920 条声明审计通过](penacony-dewlight-acceptance.md) |
-| 鸽群中的猫·行过死荫之地 | 1 篇，339 条组合记录，11 条剧情定理 | `lean/03-02-04-shadow` | 基于 #19 单独交付 | [94 项测试、16287 条声明审计通过](penacony-shadow-acceptance.md) |
+| 鸽群中的猫·行过死荫之地 | 1 篇，339 条组合记录，11 条剧情定理 | `4b5e0d9` | [#20](https://github.com/mengmengjiang1999/hksr_database/pull/20)，基于 #19 | [94 项测试、16287 条声明审计通过](penacony-shadow-acceptance.md) |
+| 在我们的时代里·列车与归途 | 3 篇，470 条组合记录，12 条剧情定理 | `lean/03-03-01-robbery` | 基于 #20 单独交付 | [94 项测试、16800 条声明审计通过](penacony-robbery-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
