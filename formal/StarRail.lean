@@ -957,3 +957,7 @@ import StarRail.WardanceB124197
 import StarRail.WardanceB124197Extra
 import StarRail.WardanceB12Graph
 import StarRail.WardanceB12Checks
+import StarRail.WardanceB134199
+import StarRail.WardanceB134199Extra
+import StarRail.WardanceB13Graph
+import StarRail.WardanceB13Checks
