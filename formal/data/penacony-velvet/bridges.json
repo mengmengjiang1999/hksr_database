@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "memory_keeper_needs_permission",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.memory_keeper_needs_permission",
+      "source_refs": [
+        "q2731L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未获许可的忆者不能突破防线创造死亡。",
+      "assumptions": [
+        "采纳砂金的限制且对象确为忆者。"
+      ]
+    },
+    {
+      "id": "identifying_a_suspect_needs_a_link",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.identifying_a_suspect_needs_a_link",
+      "source_refs": [
+        "q2731L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按砂金的唯一性说法，已证能突破防线创造死亡的人才可据此指认为黄泉。",
+      "assumptions": [
+        "能力另证，不能把能力直接等同于作案。"
+      ]
+    },
+    {
+      "id": "solving_the_case_gives_leverage",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.solving_the_case_gives_leverage",
+      "source_refs": [
+        "q2731L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "查清知更鸟之死会带来谈判筹码并让家族上桌。",
+      "assumptions": [
+        "采纳砂金的说法且确实查清。"
+      ]
+    },
+    {
+      "id": "order_conflict_if_deliberate",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.order_conflict_if_deliberate",
+      "source_refs": [
+        "q2731L61Ref0",
+        "q2731L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种遇害次序在故意安排且同一严格时序下冲突。",
+      "assumptions": [
+        "同时采纳黑天鹅与姬子的推测，先后均指实际被害顺序，排除相反次序。"
+      ]
+    },
+    {
+      "id": "earlier_robin_with_no_deliberate_plan",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.earlier_robin_with_no_deliberate_plan",
+      "source_refs": [
+        "q2731L61Ref0",
+        "q2731L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仅这两条推测的内容可在知更鸟先遇害且无人刻意安排的模型共存。",
+      "assumptions": [
+        "只检验这两个命题，不断言实际案情。"
+      ]
+    },
+    {
+      "id": "recovery_needs_a_breach",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.recovery_needs_a_breach",
+      "source_refs": [
+        "q2734L3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未能造成足够破绽就不能完成收复。",
+      "assumptions": [
+        "采纳姬子对砂金计划的必要条件。"
+      ]
+    },
+    {
+      "id": "same_decision_before_and_after_optional_talk",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.same_decision_before_and_after_optional_talk",
+      "source_refs": [
+        "q2734L2Ref0",
+        "q2734L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可选对话前后到达、交换情报、接受合作的内容保持相同。",
+      "assumptions": [
+        "只比较叙述的共同部分。"
+      ]
+    },
+    {
+      "id": "no_public_knowledge",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.no_public_knowledge",
+      "source_refs": [
+        "q2734L30Ref0",
+        "q2736L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同时属于两类路人的人不知此处命案，也不知知更鸟遇害。",
+      "assumptions": [
+        "在同一情境采纳三月七和真理医生的说法，限定为两个范围的交集。"
+      ]
+    },
+    {
+      "id": "voice_by_elimination",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.voice_by_elimination",
+      "source_refs": [
+        "q2736L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若排除练歌沙哑及家族异常，按砂金的分析只剩知更鸟自身出问题。",
+      "assumptions": [
+        "两个排除条件均需另证。"
+      ]
+    },
+    {
+      "id": "ownership_dispute",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.ownership_dispute",
+      "source_refs": [
+        "q2736L295Ref0",
+        "q2736L349Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "砂金的回答与托帕拥有黄玉的说法在同石、独占且归属不变时冲突。",
+      "assumptions": [
+        "同时采纳两人所言，要求交出的就是金黄色基石，两位持有人不同且期间唯一归属稳定。"
+      ]
+    },
+    {
+      "id": "display_is_not_one_members_quota",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.display_is_not_one_members_quota",
+      "source_refs": [
+        "q2736L271Ref0",
+        "q2736L326Ref0",
+        "q2736L349Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "桌上展示的枚数不同于托帕个人持有枚数。",
+      "assumptions": [
+        "采纳星期日的传闻及当前托帕的成员身份，展示不推出归属。"
+      ]
+    },
+    {
+      "id": "two_clocks",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.two_clocks",
+      "source_refs": [
+        "q2736L285Ref0",
+        "q2736L360Ref0",
+        "q2736L365Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自证清白为113秒，宣判时暂余系统时数与考验限期一致。",
+      "assumptions": [
+        "采纳星期日说明，按各自单位比较。"
+      ]
+    },
+    {
+      "id": "released_but_confined",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.released_but_confined",
+      "source_refs": [
+        "q2736L365Ref0",
+        "q2736L372Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "宣布自由可与限期内不可离开梦境并列。",
+      "assumptions": [
+        "采纳星期日两段话，未引入自由必可离梦的桥接。"
+      ]
+    },
+    {
+      "id": "conditional_outcomes",
+      "lean_definition": "StarRail.PenaconyVelvetChecks.conditional_outcomes",
+      "source_refs": [
+        "q2736L366Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星期日的两条条件预言给出结果析取。",
+      "assumptions": [
+        "采纳两条条件，不判定考验是否完成。"
+      ]
+    }
+  ]
+}
