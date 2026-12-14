@@ -13,7 +13,9 @@
 
 ## 一致性检查
 
-本节有 [15 条剧情定理](../StarRail/PlanarcadiaTrial2Checks.lean)。每项的引用与前提见[桥接清单](../data/planarcadia-trial-spectacle/bridges.json)。
+本节有 [20 条剧情定理](../StarRail/PlanarcadiaTrial2Checks.lean)。每项的引用与前提见[桥接清单](../data/planarcadia-trial-spectacle/bridges.json)。
+
+第 858、860、863 段已按[连续读数复核](measure-times.md)区分时点，追加 5 条定理。下文原验收计数为当时快照。
 
 - 虚照自称任职的部门与后续否认放在各自证言下。只有额外确认实际职务才产生存在性冲突。
 - 区分量产目标和实际库存、复活和恢复资格。给出异时读数同时成立的模型。

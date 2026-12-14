@@ -23,3 +23,7 @@ import StarRail
 #check StarRail.AmphoreusFirstSunChecks.projection
 #check StarRail.AmphoreusFirstSunChecks.two_directions
 #check StarRail.AmphoreusFirstSunChecks.literal_threshold
+#check StarRail.AmphoreusFirstSunChecks.temporalHealth_step_1_2
+#check StarRail.AmphoreusFirstSunChecks.temporalHealth_successive_contents_have_model
+#check StarRail.AmphoreusFirstSunChecks.temporalCasts_step_1_2
+#check StarRail.AmphoreusFirstSunChecks.temporalCasts_successive_contents_have_model

@@ -114,4 +114,73 @@ theorem successive_readings_are_compatible :
     readings.intMeasure "同步读数二" "同步率百分比/1" [()] := by
   change (((39 : Int) = 39 ∧ (42 : Int) = 42) ∧ True) ∧ (39 : Int) ≠ 42
   decide
+
+/-- 合作议价1亿、3亿、5亿分三次；不把可填10亿许可并成实际报价或付款 -/
+def temporalCooperationContent1 := (reported q7348L858 "真珠" .invitation [.atLabel "列车离后", .atLabel "合作首次报价"]).get (by decide)
+def temporalCooperationState1 := (m.atState (m.atState s "列车离后") "合作首次报价")
+def temporalCooperationContent2 := (reported q7348L860 "真珠" .invitation [.atLabel "列车离后", .atLabel "合作再次报价", .left]).get (by decide)
+def temporalCooperationState2 := (m.atState (m.atState s "列车离后") "合作再次报价")
+def temporalCooperationContent3 := (reported q7348L863 "真珠" .invitation [.atLabel "列车离后", .atLabel "合作第三次报价", .left, .left]).get (by decide)
+def temporalCooperationState3 := (m.atState (m.atState s "列车离后") "合作第三次报价")
+theorem temporalCooperation_step_1_2
+    (a : temporalCooperationContent1.Holds m env (temporalCooperationState1 m s))
+    (b : temporalCooperationContent2.Holds m env (temporalCooperationState2 m s)) :
+    m.intMeasure (temporalCooperationState2 m s) "信用点报价/1" [m.denote "合作报酬"] - m.intMeasure (temporalCooperationState1 m s) "信用点报价/1" [m.denote "合作报酬"] = 200000000 ∧ temporalCooperationState1 m s ≠ temporalCooperationState2 m s := by
+  have ha : m.intMeasure (temporalCooperationState1 m s) "信用点报价/1" [m.denote "合作报酬"] = 100000000 := a
+  have hb : m.intMeasure (temporalCooperationState2 m s) "信用点报价/1" [m.denote "合作报酬"] = 300000000 := b
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+theorem temporalCooperation_step_2_3
+    (a : temporalCooperationContent2.Holds m env (temporalCooperationState2 m s))
+    (b : temporalCooperationContent3.Holds m env (temporalCooperationState3 m s)) :
+    m.intMeasure (temporalCooperationState3 m s) "信用点报价/1" [m.denote "合作报酬"] - m.intMeasure (temporalCooperationState2 m s) "信用点报价/1" [m.denote "合作报酬"] = 200000000 ∧ temporalCooperationState2 m s ≠ temporalCooperationState3 m s := by
+  have ha : m.intMeasure (temporalCooperationState2 m s) "信用点报价/1" [m.denote "合作报酬"] = 300000000 := a
+  have hb : m.intMeasure (temporalCooperationState3 m s) "信用点报价/1" [m.denote "合作报酬"] = 500000000 := b
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+theorem temporalCooperation_step_1_3
+    (a : temporalCooperationContent1.Holds m env (temporalCooperationState1 m s))
+    (b : temporalCooperationContent3.Holds m env (temporalCooperationState3 m s)) :
+    m.intMeasure (temporalCooperationState3 m s) "信用点报价/1" [m.denote "合作报酬"] - m.intMeasure (temporalCooperationState1 m s) "信用点报价/1" [m.denote "合作报酬"] = 400000000 ∧ temporalCooperationState1 m s ≠ temporalCooperationState3 m s := by
+  have ha : m.intMeasure (temporalCooperationState1 m s) "信用点报价/1" [m.denote "合作报酬"] = 100000000 := a
+  have hb : m.intMeasure (temporalCooperationState3 m s) "信用点报价/1" [m.denote "合作报酬"] = 500000000 := b
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+def temporalCooperationModel : Model Unit String where
+  denote _ := ()
+  inSort _ _ _ := False
+  relation _ _ _ := True
+  intMeasure time _ _ := if time = "合作首次报价" then 100000000 else if time = "合作再次报价" then 300000000 else if time = "合作第三次报价" then 500000000 else 0
+  atState _ label := label
+  epistemicReach _ _ _ := False
+  beliefReach _ _ _ := False
+  ascribe _ _ _ _ _ _ := True
+  counterfactualFrame := CounterfactualFrame.allAntecedent String
+
+theorem temporalCooperation_successive_contents_have_model :
+    temporalCooperationContent1.Holds temporalCooperationModel (fun _ => ()) (temporalCooperationState1 temporalCooperationModel "root") ∧ temporalCooperationContent2.Holds temporalCooperationModel (fun _ => ()) (temporalCooperationState2 temporalCooperationModel "root") ∧ temporalCooperationContent3.Holds temporalCooperationModel (fun _ => ()) (temporalCooperationState3 temporalCooperationModel "root") := by
+  change ((100000000 : Int) = 100000000) ∧ ((300000000 : Int) = 300000000) ∧ ((500000000 : Int) = 500000000)
+  decide
+
+def temporalCooperationSpeechOnly : Model Unit String :=
+  { temporalCooperationModel with intMeasure := fun _ _ _ => 0 }
+
+theorem temporalCooperation_utterance_is_not_measure_truth :
+    q7348L858.Holds temporalCooperationSpeechOnly (fun _ => ()) "root" ∧
+    ¬ temporalCooperationContent1.Holds temporalCooperationSpeechOnly (fun _ => ()) (temporalCooperationState1 temporalCooperationSpeechOnly "root") := by
+  change True ∧ ¬ ((0 : Int) = 100000000)
+  decide
+
 end StarRail.PlanarcadiaTrial2Checks

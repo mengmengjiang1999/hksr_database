@@ -529,15 +529,15 @@ def q396L44Record : SourceReading :=
 theorem q396L44_contents_closed : q396L44Record.ContentsClosed := by decide
 
 def q396L45 : StarRail.Rich.Formula :=
-  .intEq (.measure "已击败敌人波次/1" [(.const "当前战斗")]) (.lit 2)
+  .at "当前战斗击败第二波后" (.intEq (.measure "已击败敌人波次/1" [(.const "当前战斗")]) (.lit 2))
 
 def q396L45Record : SourceReading :=
   { id := "q396L45",
     sourceRefs := ["q396L45Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q396L:node:ztlj1160bebT1705041214191", "narrator", "node:ztlj1160bebT1705041214191"⟩,
-    reading := "#已击败敌人波次 当前战斗 2", status := .formalized,
+    reading := "@当前战斗击败第二波后:(#已击败敌人波次 当前战斗 2)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "#已击败敌人波次 当前战斗 2", content := q396L45 }] }
+    alternatives := [{ id := "selected", reason := "@当前战斗击败第二波后:(#已击败敌人波次 当前战斗 2)", content := q396L45 }] }
 
 theorem q396L45_contents_closed : q396L45Record.ContentsClosed := by decide
 
@@ -568,15 +568,15 @@ def q396L47Record : SourceReading :=
 theorem q396L47_contents_closed : q396L47Record.ContentsClosed := by decide
 
 def q396L48 : StarRail.Rich.Formula :=
-  .intEq (.measure "已击败敌人波次/1" [(.const "当前战斗")]) (.lit 3)
+  .at "当前战斗击败第三波后" (.intEq (.measure "已击败敌人波次/1" [(.const "当前战斗")]) (.lit 3))
 
 def q396L48Record : SourceReading :=
   { id := "q396L48",
     sourceRefs := ["q396L48Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q396L:node:ztlj1160bebT1705041214191", "narrator", "node:ztlj1160bebT1705041214191"⟩,
-    reading := "#已击败敌人波次 当前战斗 3", status := .formalized,
+    reading := "@当前战斗击败第三波后:(#已击败敌人波次 当前战斗 3)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "#已击败敌人波次 当前战斗 3", content := q396L48 }] }
+    alternatives := [{ id := "selected", reason := "@当前战斗击败第三波后:(#已击败敌人波次 当前战斗 3)", content := q396L48 }] }
 
 theorem q396L48_contents_closed : q396L48Record.ContentsClosed := by decide
 

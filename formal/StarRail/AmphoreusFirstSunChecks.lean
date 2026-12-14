@@ -334,4 +334,72 @@ theorem literal_threshold (a : totalA.Holds m env (study m s)) :
   rw [n]
   decide
 
+
+/-- 同次战斗血量30%到1%下降29个百分点；不是同一时点两个血量 -/
+def temporalHealthContent1 := q5693L315
+def temporalHealthState1 := (m.atState (m.atState s "第108642次回归") "迈德漠斯血量读数315")
+def temporalHealthContent2 := q5693L319
+def temporalHealthState2 := (m.atState (m.atState s "第108642次回归") "迈德漠斯血量读数319")
+theorem temporalHealth_step_1_2
+    (a : temporalHealthContent1.Holds m env s)
+    (b : temporalHealthContent2.Holds m env s) :
+    m.intMeasure (temporalHealthState2 m s) "战斗血量百分数/1" [m.denote "迈德漠斯"] - m.intMeasure (temporalHealthState1 m s) "战斗血量百分数/1" [m.denote "迈德漠斯"] = -29 ∧ temporalHealthState1 m s ≠ temporalHealthState2 m s := by
+  have ha : m.intMeasure (temporalHealthState1 m s) "战斗血量百分数/1" [m.denote "迈德漠斯"] = 30 := a
+  have hb : m.intMeasure (temporalHealthState2 m s) "战斗血量百分数/1" [m.denote "迈德漠斯"] = 1 := b
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+def temporalHealthModel : Model Unit String where
+  denote _ := ()
+  inSort _ _ _ := False
+  relation _ _ _ := True
+  intMeasure time _ _ := if time = "迈德漠斯血量读数315" then 30 else if time = "迈德漠斯血量读数319" then 1 else 0
+  atState _ label := label
+  epistemicReach _ _ _ := False
+  beliefReach _ _ _ := False
+  ascribe _ _ _ _ _ _ := True
+  counterfactualFrame := CounterfactualFrame.allAntecedent String
+
+theorem temporalHealth_successive_contents_have_model :
+    temporalHealthContent1.Holds temporalHealthModel (fun _ => ()) "root" ∧ temporalHealthContent2.Holds temporalHealthModel (fun _ => ()) "root" := by
+  change ((30 : Int) = 30) ∧ ((1 : Int) = 1)
+  decide
+
+
+/-- 同场技能首次与第二次施放属于两个事件时点 -/
+def temporalCastsContent1 := q5693L371
+def temporalCastsState1 := (m.atState (m.atState s "第2003432次回归") "遐蝶本场首次施放")
+def temporalCastsContent2 := q5693L377
+def temporalCastsState2 := (m.atState (m.atState s "第2003432次回归") "遐蝶本场再次施放")
+theorem temporalCasts_step_1_2
+    (a : temporalCastsContent1.Holds m env s)
+    (b : temporalCastsContent2.Holds m env s) :
+    m.intMeasure (temporalCastsState2 m s) "本场施放次序/1" [m.denote "当前技能"] - m.intMeasure (temporalCastsState1 m s) "本场施放次序/1" [m.denote "当前技能"] = 1 ∧ temporalCastsState1 m s ≠ temporalCastsState2 m s := by
+  have ha : m.intMeasure (temporalCastsState1 m s) "本场施放次序/1" [m.denote "当前技能"] = 1 := a.2
+  have hb : m.intMeasure (temporalCastsState2 m s) "本场施放次序/1" [m.denote "当前技能"] = 2 := b.2
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+def temporalCastsModel : Model Unit String where
+  denote _ := ()
+  inSort _ _ _ := False
+  relation _ _ _ := True
+  intMeasure time _ _ := if time = "遐蝶本场首次施放" then 1 else if time = "遐蝶本场再次施放" then 2 else 0
+  atState _ label := label
+  epistemicReach _ _ _ := False
+  beliefReach _ _ _ := False
+  ascribe _ _ _ _ _ _ := True
+  counterfactualFrame := CounterfactualFrame.allAntecedent String
+
+theorem temporalCasts_successive_contents_have_model :
+    temporalCastsContent1.Holds temporalCastsModel (fun _ => ()) "root" ∧ temporalCastsContent2.Holds temporalCastsModel (fun _ => ()) "root" := by
+  change (True ∧ (1 : Int) = 1) ∧ (True ∧ (2 : Int) = 2)
+  decide
+
 end StarRail.AmphoreusFirstSunChecks

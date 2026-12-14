@@ -194,6 +194,50 @@
       "assumptions": [
         "显式同时采纳身份和早先转述内容，保留其早期场景；不转给原始人类昔涟，不宣告赞达尔说法为真 提取言语内容须显式Holds前提；不从发言推出世界真值。"
       ]
+    },
+    {
+      "id": "temporalFormat_step_1_2",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.temporalFormat_step_1_2",
+      "source_refs": [
+        "q6562L281Ref0",
+        "q6562L287Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同次日志先后显示94.423%和96.024%；采用报告内容时相差1601个千分之一百分点；检验数值差与时点不能合并",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalFormat_successive_contents_have_model",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.temporalFormat_successive_contents_have_model",
+      "source_refs": [
+        "q6562L281Ref0",
+        "q6562L287Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同次日志先后显示94.423%和96.024%；采用报告内容时相差1601个千分之一百分点；构造不同状态下全部读数共存的模型",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalFormat_utterance_is_not_measure_truth",
+      "lean_definition": "StarRail.AmphoreusWitchChecks.temporalFormat_utterance_is_not_measure_truth",
+      "source_refs": [
+        "q6562L281Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "时间修订后仍保留言语非事实性；说出该读数或报价并不强迫内容为真",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "报告或邀请内容须在对应时点显式采纳；说话事件不推出世界数值，也不推出实际付款。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
     }
   ]
 }

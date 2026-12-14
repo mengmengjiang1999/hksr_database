@@ -42,9 +42,9 @@ theorem consecutive_readings_need_distinct_states (after : Sun1922.q1922L184.Hol
 theorem regrouping_requires_a_counting_bridge
     (three : Sun396.q396L48.Holds m env s)
     (one : Sun396.q396L51.Holds m env s)
-    (identify : m.intMeasure s "已击败敌人波次/1" [m.denote "当前战斗"] =
+    (identify : m.intMeasure (m.atState s "当前战斗击败第三波后") "已击败敌人波次/1" [m.denote "当前战斗"] =
       m.intMeasure s "拨次/1" [m.denote "当前敌军"]) : False := by
-  have h : m.intMeasure s "已击败敌人波次/1" [m.denote "当前战斗"] = 3 := three
+  have h : m.intMeasure (m.atState s "当前战斗击败第三波后") "已击败敌人波次/1" [m.denote "当前战斗"] = 3 := three
   have j : m.intMeasure s "拨次/1" [m.denote "当前敌军"] = 1 := one.1
   omega
 
@@ -204,5 +204,39 @@ theorem weaker_answer_allows_cold_wave_to_disappear (a : Assignment String) :
   refine ⟨⟨⟨⟨rfl, rfl⟩, rfl⟩, rfl⟩, ?_, gone, fun h => h.2 gone⟩
   intro both
   exact (by decide : "雅利洛裂界" ≠ "寒潮") (List.cons.inj both.1.2).1
+
+
+/-- 同场战斗两波后与三波后分开计数，不混为同一时点 -/
+def temporalWavesContent1 := Sun396.q396L45
+def temporalWavesState1 := (m.atState s "当前战斗击败第二波后")
+def temporalWavesContent2 := Sun396.q396L48
+def temporalWavesState2 := (m.atState s "当前战斗击败第三波后")
+theorem temporalWaves_step_1_2
+    (a : temporalWavesContent1.Holds m env s)
+    (b : temporalWavesContent2.Holds m env s) :
+    m.intMeasure (temporalWavesState2 m s) "已击败敌人波次/1" [m.denote "当前战斗"] - m.intMeasure (temporalWavesState1 m s) "已击败敌人波次/1" [m.denote "当前战斗"] = 1 ∧ temporalWavesState1 m s ≠ temporalWavesState2 m s := by
+  have ha : m.intMeasure (temporalWavesState1 m s) "已击败敌人波次/1" [m.denote "当前战斗"] = 2 := a
+  have hb : m.intMeasure (temporalWavesState2 m s) "已击败敌人波次/1" [m.denote "当前战斗"] = 3 := b
+  constructor
+  · omega
+  · intro collapse
+    rw [collapse] at ha
+    omega
+
+def temporalWavesModel : Model Unit String where
+  denote _ := ()
+  inSort _ _ _ := False
+  relation _ _ _ := True
+  intMeasure time _ _ := if time = "当前战斗击败第二波后" then 2 else if time = "当前战斗击败第三波后" then 3 else 0
+  atState _ label := label
+  epistemicReach _ _ _ := False
+  beliefReach _ _ _ := False
+  ascribe _ _ _ _ _ _ := True
+  counterfactualFrame := CounterfactualFrame.allAntecedent String
+
+theorem temporalWaves_successive_contents_have_model :
+    temporalWavesContent1.Holds temporalWavesModel (fun _ => ()) "root" ∧ temporalWavesContent2.Holds temporalWavesModel (fun _ => ()) "root" := by
+  change ((2 : Int) = 2) ∧ ((3 : Int) = 3)
+  decide
 
 end StarRail.SunChecks

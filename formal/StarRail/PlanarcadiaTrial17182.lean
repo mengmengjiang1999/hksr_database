@@ -5664,7 +5664,7 @@ def q7182L474Record : SourceReading :=
 theorem q7182L474_contents_closed : q7182L474Record.ContentsClosed := by decide
 
 def q7182L475 : StarRail.Rich.Formula :=
-  .conj (.conj (.ascription .promise (.const "不死途") (none) (.pred "会付钱/0" [])) (.ascription .question (.const "不死途") (none) (.intEq (.measure "信用点原价/1" [(.const "这本漫画")]) (.lit 300)))) (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 3000)))
+  .at "漫画首次报价" (.conj (.conj (.ascription .promise (.const "不死途") (none) (.pred "会付钱/0" [])) (.ascription .question (.const "不死途") (none) (.intEq (.measure "信用点原价/1" [(.const "这本漫画")]) (.lit 300)))) (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 3000))))
 
 def q7182L475Record : SourceReading :=
   { id := "q7182L475",
@@ -5703,7 +5703,7 @@ def q7182L477Record : SourceReading :=
 theorem q7182L477_contents_closed : q7182L477Record.ContentsClosed := by decide
 
 def q7182L478 : StarRail.Rich.Formula :=
-  .conj (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 30000))) (.ascription .assertion (.const "不死途") (none) (.pred "不再加且手头不宽/0" []))
+  .at "漫画再次报价" (.conj (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 30000))) (.ascription .assertion (.const "不死途") (none) (.pred "不再加且手头不宽/0" [])))
 
 def q7182L478Record : SourceReading :=
   { id := "q7182L478",
@@ -5781,7 +5781,7 @@ def q7182L483Record : SourceReading :=
 theorem q7182L483_contents_closed : q7182L483Record.ContentsClosed := by decide
 
 def q7182L484 : StarRail.Rich.Formula :=
-  .conj (.conj (.ascription .promise (.const "不死途") (none) (.pred "会付钱/0" [])) (.ascription .question (.const "不死途") (none) (.intEq (.measure "信用点原价/1" [(.const "这本漫画")]) (.lit 300)))) (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 3000)))
+  .at "漫画首次报价" (.conj (.conj (.ascription .promise (.const "不死途") (none) (.pred "会付钱/0" [])) (.ascription .question (.const "不死途") (none) (.intEq (.measure "信用点原价/1" [(.const "这本漫画")]) (.lit 300)))) (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 3000))))
 
 def q7182L484Record : SourceReading :=
   { id := "q7182L484",
@@ -5820,7 +5820,7 @@ def q7182L486Record : SourceReading :=
 theorem q7182L486_contents_closed : q7182L486Record.ContentsClosed := by decide
 
 def q7182L487 : StarRail.Rich.Formula :=
-  .conj (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 30000))) (.ascription .assertion (.const "不死途") (none) (.pred "不再加且手头不宽/0" []))
+  .at "漫画再次报价" (.conj (.ascription .invitation (.const "不死途") (none) (.intEq (.measure "信用点报价/1" [(.const "这本漫画")]) (.lit 30000))) (.ascription .assertion (.const "不死途") (none) (.pred "不再加且手头不宽/0" [])))
 
 def q7182L487Record : SourceReading :=
   { id := "q7182L487",

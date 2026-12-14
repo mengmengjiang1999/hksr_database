@@ -37,7 +37,8 @@
       "status": "candidate_interpretation",
       "reading": "第三波与第一拨只有在相同口径下才产生数值冲突。",
       "assumptions": [
-        "假设波和拨同单位、同一时段且计数相等。文本未确立这一桥接。"
+        "假设波和拨同单位、同一时段且计数相等。文本未确立这一桥接。",
+        "三波读数位于当前战斗击败第三波后；时间修订不撤销相同口径桥接的额外前提。"
       ]
     },
     {
@@ -176,6 +177,36 @@
       "reading": "若只否定两者都消失，寒潮消失而既有裂界仍在是满足解释。",
       "assumptions": [
         "区分集体否定与分别否定，未断言未来的真实结局。"
+      ]
+    },
+    {
+      "id": "temporalWaves_step_1_2",
+      "lean_definition": "StarRail.SunChecks.temporalWaves_step_1_2",
+      "source_refs": [
+        "q396L45Ref0",
+        "q396L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同场战斗两波后与三波后分开计数，不混为同一时点；检验数值差与时点不能合并",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
+      ]
+    },
+    {
+      "id": "temporalWaves_successive_contents_have_model",
+      "lean_definition": "StarRail.SunChecks.temporalWaves_successive_contents_have_model",
+      "source_refs": [
+        "q396L45Ref0",
+        "q396L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同场战斗两波后与三波后分开计数，不混为同一时点；构造不同状态下全部读数共存的模型",
+      "assumptions": [
+        "时点标签根据本篇连续话轮或战斗触发提示命名，不补具体钟表时刻；不对整张任务图建立时间全序。",
+        "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
+        "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
       ]
     }
   ]
