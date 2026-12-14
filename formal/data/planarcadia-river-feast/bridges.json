@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "repeated_intention_is_same_formula",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.repeated_intention_is_same_formula",
+      "source_refs": [
+        "q8117L28Ref0",
+        "q7656L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "独立快照重复同一意向公式",
+      "assumptions": [
+        "语义相同不推出事件第二次发生；refs仍分别独立核验 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_formation_is_same_formula",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.repeated_formation_is_same_formula",
+      "source_refs": [
+        "q8117L68Ref0",
+        "q7656L277Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一布阵前件结构重复",
+      "assumptions": [
+        "不把两份转录累加成两场布阵 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "personal_choice_and_no_substitution",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.personal_choice_and_no_substitution",
+      "source_refs": [
+        "q8117L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "生死由刃决定且请求银狼不要代决",
+      "assumptions": [
+        "请求须显式采用内容，不断言银狼已遵守 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "extreme_wish_retains_opportunity",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.extreme_wish_retains_opportunity",
+      "source_refs": [
+        "q8117L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "极端代价意愿有机会条件",
+      "assumptions": [
+        "结论仍wish，不记录具体手段、不宣告死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "clock_sound_is_narrated_without_date",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.clock_sound_is_narrated_without_date",
+      "source_refs": [
+        "q8117L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新增整点钟声叙述",
+      "assumptions": [
+        "没有钟点数和日期，不与另一现场强制同步 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sealing_alias_substitution",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.sealing_alias_substitution",
+      "source_refs": [
+        "q8117L47Ref0",
+        "q8117L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已给贪饕奥博洛斯等号可替换封印主体",
+      "assumptions": [
+        "仅绯英引语内容，不因别名称呼证明别的残骸身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "arrival_narration_is_new_local_evidence",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.arrival_narration_is_new_local_evidence",
+      "source_refs": [
+        "q8117L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新增无名客抵达叙述",
+      "assumptions": [
+        "不由之前应到猜测推出抵达 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sleeping_requires_successor_duty",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.sleeping_requires_successor_duty",
+      "source_refs": [
+        "q8117L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "绯英沉睡时须接替看守",
+      "assumptions": [
+        "义务而非某具体接替者已经到岗 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "target_is_lord_while_star_is_not_mission_target",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.target_is_lord_while_star_is_not_mission_target",
+      "source_refs": [
+        "q8117L77Ref0",
+        "q8117L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "法界防归寂与此行不镇压星神",
+      "assumptions": [
+        "不同关系参数范围保留，不据此证明神格分类 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "summary_separately_reports_departure",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.summary_separately_reports_departure",
+      "source_refs": [
+        "q8117LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本任务说明另给实际依提议出发",
+      "assumptions": [
+        "只能采用该source正文内容，不从意图或时态标签推出发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "departure_duty_does_not_itself_prove_departure",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.departure_duty_does_not_itself_prove_departure",
+      "source_refs": [
+        "q8117L45Ref0",
+        "q8117LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "应启程不推出已出发",
+      "assumptions": [
+        "非空全sort模型；与T1明确出发叙述并列，未否定真实出发 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "identity_conjecture_does_not_establish_remains_identity",
+      "lean_definition": "StarRail.PlanarcadiaRiver2Checks.identity_conjecture_does_not_establish_remains_identity",
+      "source_refs": [
+        "q8117L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "兽蜕身份仍猜测",
+      "assumptions": [
+        "非空全sort模型；不把猜测提升同一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
