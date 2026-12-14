@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "wish_fuel_opens_miracle_possibility_only_under_fuel_bridge",
+      "lean_definition": "StarRail.DreamGrail4Checks.wish_fuel_opens_miracle_possibility_only_under_fuel_bridge",
+      "source_refs": [
+        "q5696L17Ref0",
+        "q5696L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿望燃料接替代魔力的奇迹可能",
+      "assumptions": [
+        "需愿望燃料是原命题替代燃料桥；只得可能世界不保证兑现全部愿 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "public_modified_ritual_conflicts_only_if_original_mechanism_identified",
+      "lean_definition": "StarRail.DreamGrail4Checks.public_modified_ritual_conflicts_only_if_original_mechanism_identified",
+      "source_refs": [
+        "q5694L424Ref0",
+        "q5696L18Ref0",
+        "q5696L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公开愿力仪式与原世界保密规则",
+      "assumptions": [
+        "只有把不同仪式机制/公开性范围强同一才冲突 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "claimed_uninjured_covers_scott_only_if_master",
+      "lean_definition": "StarRail.DreamGrail4Checks.claimed_uninjured_covers_scott_only_if_master",
+      "source_refs": [
+        "q5696L66Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "砂金全无伤对斯科特适用需御主归类",
+      "assumptions": [
+        "不自动填事后身份仍属御主的前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "scott_injury_candidate_requires_adopting_guess_and_same_event",
+      "lean_definition": "StarRail.DreamGrail4Checks.scott_injury_candidate_requires_adopting_guess_and_same_event",
+      "source_refs": [
+        "q5696L66Ref0",
+        "q5697L674Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "需久养伤与所有御主无伤候选冲突",
+      "assumptions": [
+        "同时采纳主角猜测和砂金断言，斯科特御主身份、同事件同伤义明确 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "parallel_dialogue_not_independent_second_witness",
+      "lean_definition": "StarRail.DreamGrail4Checks.parallel_dialogue_not_independent_second_witness",
+      "source_refs": [
+        "q5696L66Ref0",
+        "q5696L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "66/69同义平行分支不是独立两证言",
+      "assumptions": [
+        "实际内容定义同一，证据计数不能翻倍 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hearing_whistle_is_condition_for_promised_return",
+      "lean_definition": "StarRail.DreamGrail4Checks.hearing_whistle_is_condition_for_promised_return",
+      "source_refs": [
+        "q5696L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧友听见鸣笛才承诺回来",
+      "assumptions": [
+        "无必然听到/复活断言 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_actual_war_excludes_actual_second",
+      "lean_definition": "StarRail.DreamGrail4Checks.one_actual_war_excludes_actual_second",
+      "source_refs": [
+        "q5696L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "首届即末届实际只有一届",
+      "assumptions": [
+        "不把第一届命名推有第二届 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "recovery_conjecture_and_uninjured_claim_have_no_automatic_conflict",
+      "lean_definition": "StarRail.DreamGrail4Checks.recovery_conjecture_and_uninjured_claim_have_no_automatic_conflict",
+      "source_refs": [
+        "q5697L674Ref0",
+        "q5696L66Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "猜测可错时两源发言无自动冲突",
+      "assumptions": [
+        "模型保真嚎叫/猜测存在和全无伤内容，但不采纳养伤猜测 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "local_last_pair_allows_rider_on_train",
+      "lean_definition": "StarRail.DreamGrail4Checks.local_last_pair_allows_rider_on_train",
+      "source_refs": [
+        "q5696L104Ref0",
+        "q5696L147Ref0",
+        "q5696L149Ref0",
+        "q5696L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "会场最后一对与同时列车Rider兼容",
+      "assumptions": [
+        "不把局部观测域扩大为宇宙全部主从 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "absent_at_reunion_not_unsummoned_everywhere",
+      "lean_definition": "StarRail.DreamGrail4Checks.absent_at_reunion_not_unsummoned_everywhere",
+      "source_refs": [
+        "q5696L127Ref0",
+        "q5696L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不在流梦礁聚会与英灵在列车并存",
+      "assumptions": [
+        "米哈伊尔历史/少年英灵身份仍以来源显示，不强全域不存在 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "interrupted_command_not_universal_inefficacy",
+      "lean_definition": "StarRail.DreamGrail4Checks.interrupted_command_not_universal_inefficacy",
+      "source_refs": [
+        "q5696L56Ref0",
+        "q5696L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "令咒尝试被抢先拉梦不是普遍无效",
+      "assumptions": [
+        "顺序中断未完成实验不能推出所有令咒规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reversible_harm_does_not_prove_no_injury",
+      "lean_definition": "StarRail.DreamGrail4Checks.reversible_harm_does_not_prove_no_injury",
+      "source_refs": [
+        "q5697L674Ref0",
+        "q5697L675Ref0",
+        "q5696L66Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无不可逆伤与养伤可同真却不满足全无伤",
+      "assumptions": [
+        "共同非空模型，不能用675替66偷换无伤定义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "conditional_return_not_guaranteed_reunion",
+      "lean_definition": "StarRail.DreamGrail4Checks.conditional_return_not_guaranteed_reunion",
+      "source_refs": [
+        "q5696L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "条件承诺允许尚未听见/未归",
+      "assumptions": [
+        "不创造听见或实际重逢事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "destruction_is_confirmed_by_resumed_frame",
+      "lean_definition": "StarRail.DreamGrail4Checks.destruction_is_confirmed_by_resumed_frame",
+      "source_refs": [
+        "q5738L675Ref0",
+        "q5738L679Ref0",
+        "q5696L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "毁杯完成由恢复外框后的叙述确认",
+      "assumptions": [
+        "61已将明确解体事件结构化，不从命令直接推出 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_servants_fade_after_cup_disintegration",
+      "lean_definition": "StarRail.DreamGrail4Checks.two_servants_fade_after_cup_disintegration",
+      "source_refs": [
+        "q5696L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "解体后告别消散的明确进程",
+      "assumptions": [
+        "只库丘林/Archer，不推所有从者同时消失 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "three_robin_commands_not_corporate_rights_transfer",
+      "lean_definition": "StarRail.DreamGrail4Checks.three_robin_commands_not_corporate_rights_transfer",
+      "source_refs": [
+        "q5738L539Ref0",
+        "q5738L542Ref0",
+        "q5738L546Ref0",
+        "q5696L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归还名字证明自由与法律商标权分离",
+      "assumptions": [
+        "三令咒不是奥帝已签转让文件，后者仍履约承诺 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
