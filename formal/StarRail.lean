@@ -392,3 +392,7 @@ import StarRail.AmphoreusChest5430
 import StarRail.AmphoreusChest5430Extra
 import StarRail.AmphoreusChestGraph
 import StarRail.AmphoreusChestChecks
+import StarRail.AmphoreusOracle5460
+import StarRail.AmphoreusOracle5460Extra
+import StarRail.AmphoreusOracleGraph
+import StarRail.AmphoreusOracleChecks
