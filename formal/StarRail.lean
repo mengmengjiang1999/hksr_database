@@ -328,3 +328,7 @@ import StarRail.AmphoreusTrail5058
 import StarRail.AmphoreusTrail5058Extra
 import StarRail.AmphoreusTrailGraph
 import StarRail.AmphoreusTrailChecks
+import StarRail.AmphoreusSpindle5160
+import StarRail.AmphoreusSpindle5160Extra
+import StarRail.AmphoreusSpindleGraph
+import StarRail.AmphoreusSpindleChecks

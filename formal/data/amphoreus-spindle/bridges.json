@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "agency",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.agency",
+      "source_refs": [
+        "q5160LT1Ref9",
+        "q5160LT1Ref10"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "决定开拓者命运走向的人只能是开拓者",
+      "assumptions": [
+        "她指同一玩家，未另建角色"
+      ]
+    },
+    {
+      "id": "recollection",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.recollection",
+      "source_refs": [
+        "q5058L45Ref0",
+        "q5160L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开篇回忆保留唯一见证者命题及命运使然",
+      "assumptions": [
+        "沿用旅途成员域，不加入这一摘引未说出的生还条件"
+      ]
+    },
+    {
+      "id": "price_of_divinity",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.price_of_divinity",
+      "source_refs": [
+        "q5160L41Ref0",
+        "q5160L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成为半神的代价和创世终点前的命运绑定分别适用",
+      "assumptions": [
+        "另设成神，所选时段落在两个边界内"
+      ]
+    },
+    {
+      "id": "alternative_candidate",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.alternative_candidate",
+      "source_refs": [
+        "q5160L48Ref0",
+        "q5160L49Ref0",
+        "q5160L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "现标准下唯一可仰赖者和备选征集计划不冲突",
+      "assumptions": [
+        "试炼方案不通时降低标准，别无选择才从祭司与后裔中征集"
+      ]
+    },
+    {
+      "id": "memories_without_contact",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.memories_without_contact",
+      "source_refs": [
+        "q5160L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已有相关记忆不能推出迷迷与欧洛尼斯有相处经历",
+      "assumptions": [
+        "采用迷迷自述，未指定记忆如何取得"
+      ]
+    },
+    {
+      "id": "princess",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.princess",
+      "source_refs": [
+        "q5160L85Ref0",
+        "q5160L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公主离世、复活后失忆与城邦覆灭均在诗中",
+      "assumptions": [
+        "不把寓言诗认作此刻的史实"
+      ]
+    },
+    {
+      "id": "assembly_bounds",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.assembly_bounds",
+      "source_refs": [
+        "q5160L123Ref0",
+        "q5160L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "间隔五至十年，十余次有十一至十九次，首尾间隔数为次数减一",
+      "assumptions": [
+        "整数年及十余次的通常读法，不指定某届年份"
+      ]
+    },
+    {
+      "id": "compatible_schedule",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.compatible_schedule",
+      "source_refs": [
+        "q5160L123Ref0",
+        "q5160L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每七年一届可在百年窗口出现十五届",
+      "assumptions": [
+        "假设首届在窗口起点，例子仅证相容"
+      ]
+    },
+    {
+      "id": "twelve",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.twelve",
+      "source_refs": [
+        "q5006L83Ref0",
+        "q5160L201Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四组三位的数值合计与祷词十二相同",
+      "assumptions": [
+        "仅比较数字，未据此断言各组成员不重叠"
+      ]
+    },
+    {
+      "id": "gold",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.gold",
+      "source_refs": [
+        "q5160L203Ref0",
+        "q5160L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "金血之词在祷文愿望中，缇宁解释为庄重措辞",
+      "assumptions": [
+        "不推出开拓者身体已发生变化"
+      ]
+    },
+    {
+      "id": "single_deficit",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.single_deficit",
+      "source_refs": [
+        "q5160L283Ref0",
+        "q5160L284Ref0",
+        "q5160L286Ref0",
+        "q5160L289Ref0",
+        "q5160L290Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已有资质、力量、意志，所缺一项指未来",
+      "assumptions": [
+        "采纳欧洛尼斯对当前试炼的说明"
+      ]
+    },
+    {
+      "id": "life_and_form",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.life_and_form",
+      "source_refs": [
+        "q5058L502Ref0",
+        "q5160L302Ref0",
+        "q5160L303Ref0",
+        "q5160L304Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "穿过天界时失去生命、当前形体稳固而以记忆行走与试炼预叙分开",
+      "assumptions": [
+        "不由凝视推定天父身份"
+      ]
+    },
+    {
+      "id": "pillar",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.pillar",
+      "source_refs": [
+        "q5160L321Ref0",
+        "q5160L322Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失去支柱才推出法则崩塌与永恒无序",
+      "assumptions": [
+        "假设前件成立"
+      ]
+    },
+    {
+      "id": "time_binds",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.time_binds",
+      "source_refs": [
+        "q5160L336Ref0",
+        "q5160L338Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寄托力量者仍受岁月拘束",
+      "assumptions": [
+        "假定开拓者属于世上存在"
+      ]
+    },
+    {
+      "id": "retrieve_future",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.retrieve_future",
+      "source_refs": [
+        "q5160L339Ref0",
+        "q5160L340Ref0",
+        "q5160L363Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救世界目标要求找回未来且须在第十五门扉时之前",
+      "assumptions": [
+        "接续无署名嘱托，采纳请求内容，不换算时长"
+      ]
+    },
+    {
+      "id": "trial_stages",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.trial_stages",
+      "source_refs": [
+        "q5160L338Ref0",
+        "q5160L364Ref0",
+        "q5160L367Ref0",
+        "q5160L505Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "权力托付、丹恒确认成功、真正试炼与阿格莱雅称完成可分列",
+      "assumptions": [
+        "不把四种表述自动合成同一判据"
+      ]
+    },
+    {
+      "id": "scope_conflict",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.scope_conflict",
+      "source_refs": [
+        "q5160L290Ref0",
+        "q5160L364Ref0",
+        "q5160L505Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若已完成指此时已不缺未来，则与欧洛尼斯的说法不相容",
+      "assumptions": [
+        "额外假定同一时点、同一试炼的强读法"
+      ]
+    },
+    {
+      "id": "observations",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.observations",
+      "source_refs": [
+        "q5160L375Ref0",
+        "q5160L381Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若观察到活跃必已恢复呼吸，两次观察不能合并",
+      "assumptions": [
+        "只在附加解释下排除同一状态，不做独立医学判定"
+      ]
+    },
+    {
+      "id": "hypotheses",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.hypotheses",
+      "source_refs": [
+        "q5160L390Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒先前所信与现时猜测的依存方向相反",
+      "assumptions": [
+        "两者不同时当作事实"
+      ]
+    },
+    {
+      "id": "revised_belief",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.revised_belief",
+      "source_refs": [
+        "q5160L408Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒对星核维生假说的态度变化",
+      "assumptions": [
+        "在前后各自信念中读，未否定星核的一切作用"
+      ]
+    },
+    {
+      "id": "consent",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.consent",
+      "source_refs": [
+        "q5160LO67Ref0",
+        "q5160LO68Ref0",
+        "q5160LO69Ref0",
+        "q5160LO70Ref0",
+        "q5160LO71Ref0",
+        "q5160LO72Ref0",
+        "q5160L480Ref0",
+        "q5160L488Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝分支终止，同意分支后两次选项对应相同灵魂线索",
+      "assumptions": [
+        "仅检验本地源图的选择边及重复话语"
+      ]
+    },
+    {
+      "id": "fleeting_contact",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.fleeting_contact",
+      "source_refs": [
+        "q5160L454Ref0",
+        "q5160L480Ref0",
+        "q5160L484Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初次无获、后来似有线索、断联后无法继续分别有据",
+      "assumptions": [
+        "只在同意路径按三个阶段讨论，线索为遐蝶猜测"
+      ]
+    },
+    {
+      "id": "three_promises",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.three_promises",
+      "source_refs": [
+        "q5160L477Ref0",
+        "q5160L478Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寻找塞纳托斯、带回火种、归还生命属于同一承诺",
+      "assumptions": [
+        "仅检验承诺内容，不认定已经实现"
+      ]
+    },
+    {
+      "id": "candidate",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.candidate",
+      "source_refs": [
+        "q5160L510Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若有可能掌握死亡去向者，按阿格莱雅的判断只能是赛飞儿",
+      "assumptions": [
+        "不引入存在前提"
+      ]
+    },
+    {
+      "id": "not_forever",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.not_forever",
+      "source_refs": [
+        "q5160L506Ref0",
+        "q5160L511Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前奥赫玛有两名欺瞒者与时光尽头无人永远逃离分开",
+      "assumptions": [
+        "个体须分别属于历史人物与此世人"
+      ]
+    },
+    {
+      "id": "different_deadlines",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.different_deadlines",
+      "source_refs": [
+        "q5160L576Ref0",
+        "q5160L577Ref0",
+        "q5160L579Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "瑟希斯的上限、那刻夏的日夜复述和解题时间评价分别保留",
+      "assumptions": [
+        "不推导通用换算率或实际用时"
+      ]
+    },
+    {
+      "id": "blind_faith",
+      "lean_definition": "StarRail.AmphoreusSpindleChecks.blind_faith",
+      "source_refs": [
+        "q5160L586Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若白厄盲信则有相应代价",
+      "assumptions": [
+        "按那刻夏的一般判断，不断言白厄已盲信"
+      ]
+    }
+  ]
+}
