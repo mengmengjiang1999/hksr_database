@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "two_seven_day_claims_do_not_need_one_entity_or_clock",
+      "lean_definition": "StarRail.GrailNight3Checks.two_seven_day_claims_do_not_need_one_entity_or_clock",
+      "source_refs": [
+        "bw107885L104Ref0",
+        "bw101646L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两项七天读数相等不代表同实体同起算点",
+      "assumptions": [
+        "当前契约与伊什塔尔当前愿力的不同measure，状态参数分开"
+      ]
+    },
+    {
+      "id": "sound_blocking_is_sufficient_for_this_barrier",
+      "lean_definition": "StarRail.GrailNight3Checks.sound_blocking_is_sufficient_for_this_barrier",
+      "source_refs": [
+        "bw101646L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "这道结界隔绝声音充分使失效",
+      "assumptions": [
+        "保留具体当前结界，不推一切结界都怕隔音"
+      ]
+    },
+    {
+      "id": "combat_permission_requires_adoption_and_escalation",
+      "lean_definition": "StarRail.GrailNight3Checks.combat_permission_requires_adoption_and_escalation",
+      "source_refs": [
+        "bw101646L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "允许交战的威胁升级条件",
+      "assumptions": [
+        "不是由命令存在直接证明实际已开战"
+      ]
+    },
+    {
+      "id": "commands_do_not_measure_two_hundred_percent_output",
+      "lean_definition": "StarRail.GrailNight3Checks.commands_do_not_measure_two_hundred_percent_output",
+      "source_refs": [
+        "bw101646L83Ref0",
+        "bw101646L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "100/200是两次指令倍率",
+      "assumptions": [
+        "同时说出两次命令不等输出实测、不能相加成300"
+      ]
+    },
+    {
+      "id": "same_name_does_not_identify_original_and_phantom",
+      "lean_definition": "StarRail.GrailNight3Checks.same_name_does_not_identify_original_and_phantom",
+      "source_refs": [
+        "bw101646L133Ref0",
+        "bw101646L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "另一个凛不得与原凛合一",
+      "assumptions": [
+        "源明确另一个实体，不能用同名代替身份等号"
+      ]
+    },
+    {
+      "id": "retreat_does_not_refute_claimed_conditional_ability",
+      "lean_definition": "StarRail.GrailNight3Checks.retreat_does_not_refute_claimed_conditional_ability",
+      "source_refs": [
+        "bw101646L142Ref0",
+        "bw101646L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "撤退与可随时收愿力并不自动矛盾",
+      "assumptions": [
+        "能够不等实际且需愿意前件，凛的虚张声势仍猜测"
+      ]
+    },
+    {
+      "id": "return_on_seventh_day_misses_stated_before_seventh_deadline",
+      "lean_definition": "StarRail.GrailNight3Checks.return_on_seventh_day_misses_stated_before_seventh_deadline",
+      "source_refs": [
+        "bw101646L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第七天前不含第七天当天",
+      "assumptions": [
+        "只在显式战争日序号解释下，不补钟点期限"
+      ]
+    },
+    {
+      "id": "missed_deadline_triggers_adopted_threat_only_conditionally",
+      "lean_definition": "StarRail.GrailNight3Checks.missed_deadline_triggers_adopted_threat_only_conditionally",
+      "source_refs": [
+        "bw101646L185Ref0",
+        "bw101646L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "挑战书威胁须未按期交还",
+      "assumptions": [
+        "朽叶转述与女神预测两层提取均是显式采用"
+      ]
+    },
+    {
+      "id": "reported_threat_itself_is_not_fulfillment",
+      "lean_definition": "StarRail.GrailNight3Checks.reported_threat_itself_is_not_fulfillment",
+      "source_refs": [
+        "bw101646L186Ref0",
+        "bw101646L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "转述未来威胁不是仪式已经启动",
+      "assumptions": [
+        "共有模型保说法存在而实际后果为假"
+      ]
+    },
+    {
+      "id": "genuine_master_distinguishes_pollux_from_sparkle",
+      "lean_definition": "StarRail.GrailNight3Checks.genuine_master_distinguishes_pollux_from_sparkle",
+      "source_refs": [
+        "bw101646L214Ref0",
+        "bw101646L537Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真正御主的正负断言区分两角色",
+      "assumptions": [
+        "同一真实御主谓词和同场景采用条件，非借书契约全无效"
+      ]
+    },
+    {
+      "id": "forced_new_contract_does_not_make_sparkle_genuine_master",
+      "lean_definition": "StarRail.GrailNight3Checks.forced_new_contract_does_not_make_sparkle_genuine_master",
+      "source_refs": [
+        "bw101646L214Ref0",
+        "bw101646L349Ref0",
+        "bw101646L537Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "伪臣之书新契约与真正御主不同",
+      "assumptions": [
+        "共同String模型同时满足三段内容，未删强迫战斗"
+      ]
+    },
+    {
+      "id": "two_cups_cannot_both_be_the_same_unique_cup",
+      "lean_definition": "StarRail.GrailNight3Checks.two_cups_cannot_both_be_the_same_unique_cup",
+      "source_refs": [
+        "bw101646L491Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两盏圣杯排除本次所有杯同一",
+      "assumptions": [
+        "非空两个不同见证，不将两杯误作两场战争"
+      ]
+    },
+    {
+      "id": "body_conversion_and_no_soul_recycling_jointly_satisfiable",
+      "lean_definition": "StarRail.GrailNight3Checks.body_conversion_and_no_soul_recycling_jointly_satisfiable",
+      "source_refs": [
+        "bw107885L310Ref0",
+        "bw101646L535Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幻造身体转魔力与不收灵魂相容",
+      "assumptions": [
+        "转换对象区分；获得战胜力量不等已经赢"
+      ]
+    },
+    {
+      "id": "body_conversion_conflict_needs_body_to_soul_bridge",
+      "lean_definition": "StarRail.GrailNight3Checks.body_conversion_conflict_needs_body_to_soul_bridge",
+      "source_refs": [
+        "bw107885L310Ref0",
+        "bw101646L535Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨节候选冲突需要身体转化等于灵魂回收",
+      "assumptions": [
+        "采用两源且同一杯机制、同一时态；此桥并非原文直接给出"
+      ]
+    },
+    {
+      "id": "selected_fabrication_is_not_a_physics_axiom",
+      "lean_definition": "StarRail.GrailNight3Checks.selected_fabrication_is_not_a_physics_axiom",
+      "source_refs": [
+        "bw101646L420Ref0",
+        "bw101646L421Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已选中的即兴编造也不作宇宙物理公理",
+      "assumptions": [
+        "只选命途质量解释路径，同路径自承编造保留；不混入量子替代选项"
+      ]
+    }
+  ]
+}
