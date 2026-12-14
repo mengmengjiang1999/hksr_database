@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "common_reply_matches_both_local_branches",
+      "lean_definition": "StarRail.HeroStatue2Checks.common_reply_matches_both_local_branches",
+      "source_refs": [
+        "bw77797L16Ref0",
+        "q5695L166Ref0",
+        "q5695L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同文共同回答对应旧源两分支",
+      "assumptions": [
+        "仅公式内容相等，不计两次告别或两个独立见证"
+      ]
+    },
+    {
+      "id": "shared_reply_is_not_conditioned_on_a_chosen_option_in_this_dom",
+      "lean_definition": "StarRail.HeroStatue2Checks.shared_reply_is_not_conditioned_on_a_chosen_option_in_this_dom",
+      "source_refs": [
+        "bw77797L16Ref0",
+        "bw77797LO1Ref0",
+        "bw77797LO2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "BW回答实际在空选项框外",
+      "assumptions": [
+        "尊重DOM，不把外部共同回答强加并不存在的guard；不声称游戏无需做选择"
+      ]
+    },
+    {
+      "id": "one_selected_option_does_not_select_the_other",
+      "lean_definition": "StarRail.HeroStatue2Checks.one_selected_option_does_not_select_the_other",
+      "source_refs": [
+        "bw77797LO1Ref0",
+        "bw77797LO2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一选项不能满足另一选项的显示条件",
+      "assumptions": [
+        "精确四参数selector，同一分析访问，无全局互斥游戏假设"
+      ]
+    },
+    {
+      "id": "a_selected_question_still_needs_its_own_guard",
+      "lean_definition": "StarRail.HeroStatue2Checks.a_selected_question_still_needs_its_own_guard",
+      "source_refs": [
+        "bw77797LO1Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选项问题的采纳保留完整条件",
+      "assumptions": [
+        "采用言语内容和显示条件分别给定，问句不回答自身"
+      ]
+    },
+    {
+      "id": "first_to_have_arrived_and_future_waiting_are_jointly_satisfiable",
+      "lean_definition": "StarRail.HeroStatue2Checks.first_to_have_arrived_and_future_waiting_are_jointly_satisfiable",
+      "source_refs": [
+        "bw77797L20Ref0",
+        "bw77797L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迄今唯一等到与未来继续等待相容",
+      "assumptions": [
+        "共享非空String模型，过去集合、未来轮回域显式分开"
+      ]
+    },
+    {
+      "id": "future_waiting_does_not_make_another_past_arrival",
+      "lean_definition": "StarRail.HeroStatue2Checks.future_waiting_does_not_make_another_past_arrival",
+      "source_refs": [
+        "bw77797L20Ref0",
+        "bw77797L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来等待不补写过去第二次等到",
+      "assumptions": [
+        "等待与已等到不同，未来昔涟不自动入过去集合"
+      ]
+    },
+    {
+      "id": "a_second_completed_past_arrival_needs_explicit_domain_membership",
+      "lean_definition": "StarRail.HeroStatue2Checks.a_second_completed_past_arrival_needs_explicit_domain_membership",
+      "source_refs": [
+        "bw77797L20Ref0",
+        "bw77797L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只有再加过去成员和已等到才能挑战唯一",
+      "assumptions": [
+        "人物不等、过去域成员、完成等到三个前提全部显式"
+      ]
+    },
+    {
+      "id": "current_memory_and_battle_count_agree_in_one_nonempty_model",
+      "lean_definition": "StarRail.HeroStatue2Checks.current_memory_and_battle_count_agree_in_one_nonempty_model",
+      "source_refs": [
+        "bw77797L17Ref0",
+        "bw77795L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两页当前记忆与终结计数同为33550336",
+      "assumptions": [
+        "同一个模型，不混入歌词圆数或未知交接序号"
+      ]
+    },
+    {
+      "id": "completed_synopsis_is_not_entailed_by_a_future_prediction",
+      "lean_definition": "StarRail.HeroStatue2Checks.completed_synopsis_is_not_entailed_by_a_future_prediction",
+      "source_refs": [
+        "bw77797L16Ref0",
+        "bw77797LT2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来融入的发言不自动证明梗概完成体",
+      "assumptions": [
+        "梗概本身可作为编者说法存在而其事件未获采纳"
+      ]
+    },
+    {
+      "id": "adopting_the_synopsis_explicitly_asserts_completion",
+      "lean_definition": "StarRail.HeroStatue2Checks.adopting_the_synopsis_explicitly_asserts_completion",
+      "source_refs": [
+        "bw77797LT2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把消失融合视为完成必须额外采用梗概",
+      "assumptions": [
+        "明确采用梗概内容，不用预测去偷渡实际发生"
+      ]
+    },
+    {
+      "id": "rice_and_wheat_wordings_alone_do_not_force_a_contradiction",
+      "lean_definition": "StarRail.HeroStatue2Checks.rice_and_wheat_wordings_alone_do_not_force_a_contradiction",
+      "source_refs": [
+        "bw77797L34Ref0",
+        "bw77797LT3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "麦田与稻田文字差异尚非无条件逻辑矛盾",
+      "assumptions": [
+        "候选关系容许两个地点标签，模型非源文已规定唯一地理点"
+      ]
+    },
+    {
+      "id": "a_field_conflict_needs_same_scene_unique_place_and_distinct_names",
+      "lean_definition": "StarRail.HeroStatue2Checks.a_field_conflict_needs_same_scene_unique_place_and_distinct_names",
+      "source_refs": [
+        "bw77797L34Ref0",
+        "bw77797LT3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "明确三个桥前提才得到田地冲突",
+      "assumptions": [
+        "同时采用正文描述与梗概；时间对齐；一人同场唯一位置；两名称实体不等"
+      ]
+    },
+    {
+      "id": "pink_hair_and_a_named_synopsis_do_not_force_identity",
+      "lean_definition": "StarRail.HeroStatue2Checks.pink_hair_and_a_named_synopsis_do_not_force_identity",
+      "source_refs": [
+        "bw77797L35Ref0",
+        "bw77797LT3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "粉发女孩和梗概昔涟共指需要解释",
+      "assumptions": [
+        "两个指称不同仍有相容模型，不由发色独立证明角色身份"
+      ]
+    },
+    {
+      "id": "requesting_a_promise_without_words_does_not_record_a_player_vow",
+      "lean_definition": "StarRail.HeroStatue2Checks.requesting_a_promise_without_words_does_not_record_a_player_vow",
+      "source_refs": [
+        "bw77797L26Ref0",
+        "bw77797L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "请求承诺与无需说出不制造玩家誓言",
+      "assumptions": [
+        "言语模型明确拒绝开拓者promise，同时允许涟漪请求和评价"
+      ]
+    },
+    {
+      "id": "the_closing_questions_do_not_choose_encounter_or_reunion",
+      "lean_definition": "StarRail.HeroStatue2Checks.the_closing_questions_do_not_choose_encounter_or_reunion",
+      "source_refs": [
+        "bw77797L36Ref0",
+        "bw77797L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "结尾邂逅/重逢两问不选真值",
+      "assumptions": [
+        "来源问句保留，无事实化或默认重逢答案"
+      ]
+    },
+    {
+      "id": "no_regret_does_not_prove_the_future_request_was_fulfilled",
+      "lean_definition": "StarRail.HeroStatue2Checks.no_regret_does_not_prove_the_future_request_was_fulfilled",
+      "source_refs": [
+        "bw77797L15Ref0",
+        "bw77797L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无遗憾自述不证明已找到未来昔涟",
+      "assumptions": [
+        "不同时间和言语功能，不从情绪完成感推出行动完成"
+      ]
+    }
+  ]
+}
