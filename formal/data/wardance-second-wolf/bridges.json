@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "every_local_borisin_was_knocked_down_not_declared_dead",
+      "lean_definition": "StarRail.WardanceB8Checks.every_local_borisin_was_knocked_down_not_declared_dead",
+      "source_refs": [
+        "q4246L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "地点限定全称击倒不等全死",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "jiaoqiu_treatment_counterfactual_is_about_selected_alternatives",
+      "lean_definition": "StarRail.WardanceB8Checks.jiaoqiu_treatment_counterfactual_is_about_selected_alternatives",
+      "source_refs": [
+        "q4246L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "治疗反事实只约束所选替代世界",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "finding_survivor_triggers_report_request",
+      "lean_definition": "StarRail.WardanceB8Checks.finding_survivor_triggers_report_request",
+      "source_refs": [
+        "q4246L10Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "发现活口才回报请求",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "often_is_not_always_in_feixiao_comportment_description",
+      "lean_definition": "StarRail.WardanceB8Checks.often_is_not_always_in_feixiao_comportment_description",
+      "source_refs": [
+        "q4246L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "经常不等无例外永远如此",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "identified_opponent_is_the_prison_intruder_modu",
+      "lean_definition": "StarRail.WardanceB8Checks.identified_opponent_is_the_prison_intruder_modu",
+      "source_refs": [
+        "q4246L25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "末度身份由貊泽报告",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "modu_claims_receiving_hoolays_blood_without_dose",
+      "lean_definition": "StarRail.WardanceB8Checks.modu_claims_receiving_hoolays_blood_without_dose",
+      "source_refs": [
+        "q4246L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "收到血无擅填剂量或效力",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "moze_plans_joint_fight_not_one_on_one_duel",
+      "lean_definition": "StarRail.WardanceB8Checks.moze_plans_joint_fight_not_one_on_one_duel",
+      "source_refs": [
+        "q4246L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合作放倒非公平单挑",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_meeting_on_battlefield_is_compatible_with_hearing_reports",
+      "lean_definition": "StarRail.WardanceB8Checks.not_meeting_on_battlefield_is_compatible_with_hearing_reports",
+      "source_refs": [
+        "q4246L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未战场谋面仍可听传闻",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "claimed_right_to_reclaim_power_is_hoolays_normative_position",
+      "lean_definition": "StarRail.WardanceB8Checks.claimed_right_to_reclaim_power_is_hoolays_normative_position",
+      "source_refs": [
+        "q4246L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "收回力量为对敌规范诉求",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ship_meeting_is_future_promise",
+      "lean_definition": "StarRail.WardanceB8Checks.ship_meeting_is_future_promise",
+      "source_refs": [
+        "q4246L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "登舰等候仍是未来承诺",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "massacre_and_renewed_red_moon_fire_remain_intentions",
+      "lean_definition": "StarRail.WardanceB8Checks.massacre_and_renewed_red_moon_fire_remain_intentions",
+      "source_refs": [
+        "q4246L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "再燃赤月为意图不证明此前完全停跳",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ship_escape_as_flagship_is_plan_not_completed_escape",
+      "lean_definition": "StarRail.WardanceB8Checks.ship_escape_as_flagship_is_plan_not_completed_escape",
+      "source_refs": [
+        "q4246L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "返乡旗舰计划未完成",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_knocked_down_does_not_entail_all_dead",
+      "lean_definition": "StarRail.WardanceB8Checks.all_knocked_down_does_not_entail_all_dead",
+      "source_refs": [
+        "q4246L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全击倒但尚活模型",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "appearing_projection_does_not_prove_body_teleported_to_market",
+      "lean_definition": "StarRail.WardanceB8Checks.appearing_projection_does_not_prove_body_teleported_to_market",
+      "source_refs": [
+        "q4246L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "虚影出现不推肉身瞬移",
+      "assumptions": [
+        "角色判断、实际动作、投影和实体分开；战胜不擅补死亡过程。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

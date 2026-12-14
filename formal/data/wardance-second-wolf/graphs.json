@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "stage": "wardance-second-wolf",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:4246",
+      "title": "解裂残躯，独狼负隅",
+      "raw_sha256": "df9439b053aef235c8156cc056de72688263723581e81f93b25352e1a865aca5",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "abf455246205a7319d6fd07dd3b0092dccd1709d2abb2a3afabaca477058fc67",
+      "roots": [
+        "c57zu184tfvT1728997700795"
+      ],
+      "nodes": [
+        {
+          "id": "c57zu184tfvT1728997700795",
+          "successors": [
+            "tx7lonbnceT1728997716292",
+            "9bys7ijf91cT1728997716891"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "tx7lonbnceT1728997716292",
+          "successors": [
+            "5eu5c5lc9prT1728997732804",
+            "qzygpje11tT1728997733458",
+            "vfjknwwwj6dT1728997733954"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "9bys7ijf91cT1728997716891",
+          "successors": [
+            "koybb4vhjdjT1728997784930"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "5eu5c5lc9prT1728997732804",
+          "successors": [
+            "koybb4vhjdjT1728997784930"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "qzygpje11tT1728997733458",
+          "successors": [
+            "koybb4vhjdjT1728997784930"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "vfjknwwwj6dT1728997733954",
+          "successors": [
+            "koybb4vhjdjT1728997784930"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "koybb4vhjdjT1728997784930",
+          "successors": [
+            "378vbv3qqieT1728997812508",
+            "16teaooam8aT1728997813161"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "378vbv3qqieT1728997812508",
+          "successors": [
+            "foxf25w5td7T1728997838702"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "16teaooam8aT1728997813161",
+          "successors": [
+            "foxf25w5td7T1728997838702"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "foxf25w5td7T1728997838702",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 10,
+        "edge_count": 13,
+        "roots": [
+          "c57zu184tfvT1728997700795"
+        ],
+        "terminals": [
+          "foxf25w5td7T1728997838702"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "c57zu184tfvT1728997700795": [
+            "c57zu184tfvT1728997700795"
+          ],
+          "tx7lonbnceT1728997716292": [
+            "c57zu184tfvT1728997700795",
+            "tx7lonbnceT1728997716292"
+          ],
+          "9bys7ijf91cT1728997716891": [
+            "c57zu184tfvT1728997700795",
+            "9bys7ijf91cT1728997716891"
+          ],
+          "5eu5c5lc9prT1728997732804": [
+            "c57zu184tfvT1728997700795",
+            "tx7lonbnceT1728997716292",
+            "5eu5c5lc9prT1728997732804"
+          ],
+          "qzygpje11tT1728997733458": [
+            "c57zu184tfvT1728997700795",
+            "tx7lonbnceT1728997716292",
+            "qzygpje11tT1728997733458"
+          ],
+          "vfjknwwwj6dT1728997733954": [
+            "c57zu184tfvT1728997700795",
+            "tx7lonbnceT1728997716292",
+            "vfjknwwwj6dT1728997733954"
+          ],
+          "koybb4vhjdjT1728997784930": [
+            "c57zu184tfvT1728997700795",
+            "9bys7ijf91cT1728997716891",
+            "koybb4vhjdjT1728997784930"
+          ],
+          "378vbv3qqieT1728997812508": [
+            "c57zu184tfvT1728997700795",
+            "9bys7ijf91cT1728997716891",
+            "koybb4vhjdjT1728997784930",
+            "378vbv3qqieT1728997812508"
+          ],
+          "16teaooam8aT1728997813161": [
+            "c57zu184tfvT1728997700795",
+            "9bys7ijf91cT1728997716891",
+            "koybb4vhjdjT1728997784930",
+            "16teaooam8aT1728997813161"
+          ],
+          "foxf25w5td7T1728997838702": [
+            "c57zu184tfvT1728997700795",
+            "9bys7ijf91cT1728997716891",
+            "koybb4vhjdjT1728997784930",
+            "378vbv3qqieT1728997812508",
+            "foxf25w5td7T1728997838702"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 10,
+    "edges": 13
+  }
+}
