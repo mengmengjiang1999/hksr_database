@@ -23,7 +23,8 @@ This is an internal validation adapter; reports call these blocks, not dialogue
 paragraphs, and the real unmodified exports are separately source-verified.
 """
     return [{"source": s["source"], "blocks": [{"kind": "dialogue", "paragraphs": [
-        {"locator": b["locator"], "text": b["text"], "sha256": b["sha256"]}
+        {"locator": b["locator"], "text": b["text"], "sha256": b["sha256"],
+         "source_paragraphs": b.get("paragraphs", [])}
         for b in s["blocks"] if b["kind"] in KINDS and b["text"].strip()]}]}
         for s in snapshots]
 

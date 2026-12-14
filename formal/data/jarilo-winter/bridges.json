@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "distinctRoles",
+      "lean_definition": "StarRail.WinterChecks.unique_undifferentiated_leader_conflict",
+      "source_refs": [
+        "q1926L3Ref0",
+        "q1928L610Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把两处首领采作同一时点同义且唯一的职位时，两人有别导致矛盾。",
+      "assumptions": [
+        "同一解释状态、同一唯一职位、两名角色不同，并采用双方内容。"
+      ]
+    },
+    {
+      "id": "representative",
+      "lean_definition": "StarRail.WinterChecks.reports_fit_public_representative_and_leader",
+      "source_refs": [
+        "q1926L3Ref0",
+        "q1928L610Ref0",
+        "q1929L112Ref0",
+        "q1929L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "明面首领与实际首领分开，奥列格代理娜塔莎，可同时满足四处内容。",
+      "assumptions": [
+        "采用奥列格对代理身份的解释。人名指称保持不变，头衔读法依披露语境变化。"
+      ]
+    },
+    {
+      "id": "oneHeir",
+      "lean_definition": "StarRail.WinterChecks.one_selected_heir",
+      "source_refs": [
+        "q1927L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选中一名有资格的孩子，未承诺只有一名孩子有资格。",
+      "assumptions": [
+        "本轮儿童域和被选谓词限同一轮。"
+      ]
+    },
+    {
+      "id": "bothLevels",
+      "lean_definition": "StarRail.WinterChecks.eligible_children_on_both_levels_tested",
+      "source_refs": [
+        "q1927L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两层的适龄儿童都应受测。",
+      "assumptions": [
+        "在布洛妮娅叙述的选拔规则内推导。"
+      ]
+    },
+    {
+      "id": "secondDoor",
+      "lean_definition": "StarRail.WinterChecks.second_door_authorizer",
+      "source_refs": [
+        "q1928L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二道门的授权者限定为克拉拉。",
+      "assumptions": [
+        "量域限该场景的权限持有人。"
+      ]
+    },
+    {
+      "id": "twoDoors",
+      "lean_definition": "StarRail.WinterChecks.first_door_does_not_grant_second",
+      "source_refs": [
+        "q1928L206Ref0",
+        "q1928L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第一门已开且第二门尚无权限。",
+      "assumptions": [
+        "两个观察对齐到本次尚未取得第二门授权的状态。"
+      ]
+    },
+    {
+      "id": "disclosure",
+      "lean_definition": "StarRail.WinterChecks.disclosure_requires_method",
+      "source_refs": [
+        "q1928L520Ref0",
+        "q1928L522Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公开研究报告要求先找到彻底摧毁星核的方法。",
+      "assumptions": [
+        "限于历史录音中守护者表达的必要条件。"
+      ]
+    },
+    {
+      "id": "forecast",
+      "lean_definition": "StarRail.WinterChecks.forecast_interval_iff",
+      "source_refs": [
+        "q1926L294Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "供能预测的整数区间是224至238天。",
+      "assumptions": [
+        "按平均效率开采，单独采用预测内容，天数取整数。"
+      ]
+    },
+    {
+      "id": "medicine",
+      "lean_definition": "StarRail.WinterChecks.two_halves_account_for_stock",
+      "source_refs": [
+        "q1927L262Ref0",
+        "q394L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "平分提议后希儿报告的两份相加为100%。",
+      "assumptions": [
+        "取同一批止痛剂的份额单位，后续报告作为计算依据。"
+      ]
+    },
+    {
+      "id": "boxing",
+      "lean_definition": "StarRail.WinterChecks.champion_can_get_an_audience",
+      "source_refs": [
+        "q392L63Ref0",
+        "q392L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "桑博的两条条件能推出地火愿见冠军。",
+      "assumptions": [
+        "采纳条件并假设丹恒是冠军，未从愿意见面推得必有星核线索。"
+      ]
+    }
+  ]
+}

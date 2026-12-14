@@ -54,8 +54,22 @@ def validate(ledgers, packs, snapshots, legacy, bridges, require_complete=False)
     resolution_index = {}
 
     def supported(target_refs, key, start, end):
-        return any((refs[r]["source_key"], refs[r]["locator"]) == key and
-                   refs[r]["start"] <= start and refs[r]["end"] >= end for r in target_refs)
+        if any((refs[r]["source_key"], refs[r]["locator"]) == key and
+               refs[r]["start"] <= start and refs[r]["end"] >= end for r in target_refs):
+            return True
+        # A mixed-speaker block cannot be cited wholesale. Its exact paragraph
+        # references must jointly cover the claimed span with no missing text.
+        row = expected[key]
+        missing = {i for i in range(start, end) if not row["text"][i].isspace()}
+        paragraphs = {p["locator"]: p for p in row.get("source_paragraphs", [])}
+        if not missing or not paragraphs:
+            return False
+        for rid in target_refs:
+            ref = refs[rid]
+            p = paragraphs.get(ref["locator"])
+            if p is not None and ref["source_key"] == key[0] and 0 <= ref["start"] < ref["end"] <= len(p["text"]):
+                missing.difference_update(range(p["start"] + ref["start"], p["start"] + ref["end"]))
+        return not missing
 
     for ledger in ledgers:
         if ledger.get("schema_version") != 1:
