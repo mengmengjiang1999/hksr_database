@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-trial-confession",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7178",
+      "title": "一个正义罪人的忏悔",
+      "raw_sha256": "236f34ae90b08d6ff9f5295c5355b8ce1db132522c78ea039b51ff896dbfb604",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "af4e2df3e1305cb866705592618112957a251922fed23971659d5f472e14e9ac",
+      "roots": [
+        "z0uf59t4gpiT1775829563732"
+      ],
+      "nodes": [
+        {
+          "id": "z0uf59t4gpiT1775829563732",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "z0uf59t4gpiT1775829563732"
+        ],
+        "terminals": [
+          "z0uf59t4gpiT1775829563732"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "z0uf59t4gpiT1775829563732": [
+            "z0uf59t4gpiT1775829563732"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
