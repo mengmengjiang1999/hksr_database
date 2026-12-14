@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "compensation_needs_misunderstanding",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.compensation_needs_misunderstanding",
+      "source_refs": [
+        "q6749L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "补偿承诺需误会前件",
+      "assumptions": [
+        "不判定当时已误会 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "visitor_familiarity_covers_related_people",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.visitor_familiarity_covers_related_people",
+      "source_refs": [
+        "q6749L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿拜访活动的相关人事先熟悉",
+      "assumptions": [
+        "嵌套∀活动∀人依赖保留，不全域熟识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "disguise_detection_needs_identity_behavior_bridge",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.disguise_detection_needs_identity_behavior_bridge",
+      "source_refs": [
+        "q6749L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "陌生人玩笑成为伪装鉴别线索",
+      "assumptions": [
+        "显式人物同一意味着同一行为约束，未仅因外形标签就认真星期日 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "further_offence_adds_private_grudge",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.further_offence_adds_private_grudge",
+      "source_refs": [
+        "q6749L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "继续冒犯才附私人仇怨",
+      "assumptions": [
+        "预测非已有全部仇怨 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_dreamer_has_own_purpose",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.each_dreamer_has_own_purpose",
+      "source_refs": [
+        "q6749L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个参与者有其目的",
+      "assumptions": [
+        "∀人∃目的，不强制共同目的 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "accountability_promise_preserves_distrust_condition",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.accountability_promise_preserves_distrust_condition",
+      "source_refs": [
+        "q6749L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "责难承诺保留届时不信条件",
+      "assumptions": [
+        "不从承诺推出大丽花可信 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "deeper_dream_explanation_is_conditional",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.deeper_dream_explanation_is_conditional",
+      "source_refs": [
+        "q6749L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "沉入更深梦解释依赖无死亡说为真",
+      "assumptions": [
+        "流萤猜测非已核实机制 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "received_message_triggers_help_prediction",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.received_message_triggers_help_prediction",
+      "source_refs": [
+        "q6749L214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "银狼收留言后才用援助预测",
+      "assumptions": [
+        "已留言不等于已收到 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "nonexposure_requires_caution",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.nonexposure_requires_caution",
+      "source_refs": [
+        "q6749L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不暴露保证需己方小心",
+      "assumptions": [
+        "不视为无条件安全 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "broad_no_death_conflict_requires_scope_bridge",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.broad_no_death_conflict_requires_scope_bridge",
+      "source_refs": [
+        "q6749L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全地区字面无死亡可与该域真实死亡形成候选冲突",
+      "assumptions": [
+        "需词义范围桥接，未删强读法 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dream_no_death_conflict_requires_dream_membership",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.dream_no_death_conflict_requires_dream_membership",
+      "source_refs": [
+        "q6749L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦中读法额外要求死亡事件在梦内",
+      "assumptions": [
+        "不把域外真实死亡偷移入梦 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "collaboration_does_not_imply_membership",
+      "lean_definition": "StarRail.PenaconyFinale3Checks.collaboration_does_not_imply_membership",
+      "source_refs": [
+        "q6749L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "花火合作者身份不推出正式猎手成员",
+      "assumptions": [
+        "显式一致模型，不引入职业归属事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
