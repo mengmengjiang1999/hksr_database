@@ -249,7 +249,8 @@
 | 亏成首富，从不要钱开始·不要钱挑战•结算日 | 1 篇，454 条组合记录，19 条剧情定理 | `002bc9c` | [#243](https://github.com/mengmengjiang1999/hksr_database/pull/243)，基于 #242 | [132 项测试、101666 条声明审计通过](continuance-challenge-settlement-acceptance.md) |
 | 亏成首富，从不要钱开始·猜赛车挑战•当日 | 1 篇，248 条组合记录，20 条剧情定理 | `a553865` | [#244](https://github.com/mengmengjiang1999/hksr_database/pull/244)，基于 #243 | [132 项测试、101964 条声明审计通过](continuance-challenge-racing-acceptance.md) |
 | 亏成首富，从不要钱开始·挑战结束，然后… | 1 篇，97 条组合记录，19 条剧情定理 | `3c6035b` | [#245](https://github.com/mengmengjiang1999/hksr_database/pull/245)，基于 #244 | [132 项测试、102114 条声明审计通过](continuance-challenge-ending-acceptance.md) |
-| 因为太阳将要毁伤·英雄啊，粉碎那悲哀的造像 | 1 篇，213 条组合记录，18 条剧情定理 | `lean/04-05-06-statue` | 基于 #245 单独交付 | [132 项测试、102384 条声明审计通过](amphoreus-compare-statue-acceptance.md) |
+| 因为太阳将要毁伤·英雄啊，粉碎那悲哀的造像 | 1 篇，213 条组合记录，18 条剧情定理 | `dd23990` | [#246](https://github.com/mengmengjiang1999/hksr_database/pull/246)，基于 #245 | [132 项测试、102384 条声明审计通过](amphoreus-compare-statue-acceptance.md) |
+| 因为太阳将要毁伤·英雄啊，将创世的凯歌奏响 | 1 篇，38 条组合记录，16 条剧情定理 | `lean/04-05-07-anthem` | 基于 #246 单独交付 | [132 项测试、102487 条声明审计通过](amphoreus-compare-anthem-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

@@ -1073,3 +1073,7 @@ import StarRail.HeroStatue177795
 import StarRail.HeroStatue177795Extra
 import StarRail.HeroStatue1Graph
 import StarRail.HeroStatue1Checks
+import StarRail.HeroStatue277797
+import StarRail.HeroStatue277797Extra
+import StarRail.HeroStatue2Graph
+import StarRail.HeroStatue2Checks

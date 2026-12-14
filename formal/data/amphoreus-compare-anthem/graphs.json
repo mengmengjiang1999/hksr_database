@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-compare-anthem",
+  "graphs": [],
+  "totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "display_structure": {
+    "source_key": "bwiki:sr:oldid:77797",
+    "title": "英雄啊，将创世的凯歌奏响",
+    "raw_sha256": "74d11fc389b66909792d69092d4c3fbe54a5f2d1678574e939b6cecd1c73b569",
+    "exported_graph_sha256": "3760298f7b298d81f59934d1b3f4b53619fd4cc9eb30f4bea76bc26ff6fef007",
+    "structure_warnings": [],
+    "policy": "Ordered DOM display selectors only. Groups and paths use zero-based indices, options use one-based ordinals.",
+    "groups": [
+      "/document[1]/html[1]/body[1]/div[2]/div[2]/div[4]/div[5]/div[1]/div[8]/div[1]"
+    ],
+    "bounds": [
+      2
+    ],
+    "paths": [
+      [],
+      [
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "block_path_indices": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "conditional_blocks": 2,
+    "media_elements": 1
+  }
+}
