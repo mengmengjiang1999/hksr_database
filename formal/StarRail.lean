@@ -404,3 +404,7 @@ import StarRail.AmphoreusAscent5486
 import StarRail.AmphoreusAscent5486Extra
 import StarRail.AmphoreusAscentGraph
 import StarRail.AmphoreusAscentChecks
+import StarRail.AmphoreusDescentSong5487
+import StarRail.AmphoreusDescentSong5487Extra
+import StarRail.AmphoreusDescentSongGraph
+import StarRail.AmphoreusDescentSongChecks

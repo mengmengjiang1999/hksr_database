@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "misleading_pledge",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.misleading_pledge",
+      "source_refs": [
+        "q5487L37Ref0",
+        "q5487L41Ref0",
+        "q5487L42Ref0",
+        "q5487L43Ref0",
+        "q5430L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧日许诺与后来查明的意图不同",
+      "assumptions": [
+        "区分历史称号和第二十七位继承人，不将许诺等同行为"
+      ]
+    },
+    {
+      "id": "shared_message",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.shared_message",
+      "source_refs": [
+        "q5487L80Ref0",
+        "q5487L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两人转述同一寄语",
+      "assumptions": [
+        "内容相同不合并说话人"
+      ]
+    },
+    {
+      "id": "later_testimony",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.later_testimony",
+      "source_refs": [
+        "q5487L87Ref0",
+        "q5487L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当事人承认曾任处刑官与当日群体坠落",
+      "assumptions": [
+        "不由命令推断个体死因"
+      ]
+    },
+    {
+      "id": "device_accounts",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.device_accounts",
+      "source_refs": [
+        "q5486L134Ref0",
+        "q5487L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧说可对应新证词中的转述，发明者另有所指",
+      "assumptions": [
+        "对话中的浑象仪为同一器物"
+      ]
+    },
+    {
+      "id": "disputed_gift",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.disputed_gift",
+      "source_refs": [
+        "q5486L134Ref0",
+        "q5487L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "发明与赠予的条件冲突",
+      "assumptions": [
+        "只有另假定凡人发明排除泰坦赠予时才不相容"
+      ]
+    },
+    {
+      "id": "admission",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.admission",
+      "source_refs": [
+        "q5487L111Ref0",
+        "q5487L116Ref0",
+        "q5487L122Ref0",
+        "q5487L125Ref0",
+        "q5487L128Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一求生者陈述金血和过往缺失",
+      "assumptions": [
+        "发言标签切换属局部指代，辩词仍须采信"
+      ]
+    },
+    {
+      "id": "epic",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.epic",
+      "source_refs": [
+        "q5487L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "放生后世代传唱的承诺",
+      "assumptions": [
+        "承诺内容成立且愿意放生，量词限本人后代"
+      ]
+    },
+    {
+      "id": "shared_condition",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.shared_condition",
+      "source_refs": [
+        "q5487L142Ref0",
+        "q5487L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨句共用救世条件",
+      "assumptions": [
+        "不是两次承诺"
+      ]
+    },
+    {
+      "id": "one_descendant",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.one_descendant",
+      "source_refs": [
+        "q5487L142Ref0",
+        "q5487L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "至少一名后代回返的承诺",
+      "assumptions": [
+        "须有神谕成真的可及情形，不给精确概率"
+      ]
+    },
+    {
+      "id": "double_legacy",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.double_legacy",
+      "source_refs": [
+        "q5487L146Ref0",
+        "q5487L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赐福和诅咒同时承受",
+      "assumptions": [
+        "限求生者及其后代，等待是另一承诺"
+      ]
+    },
+    {
+      "id": "corrected_lineage",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.corrected_lineage",
+      "source_refs": [
+        "q5487L152Ref0",
+        "q5487L153Ref0",
+        "q5487L154Ref0",
+        "q5487L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采纳更正后的家系可区分求生者和英雄",
+      "assumptions": [
+        "同一血脉关系下两个人不能同指"
+      ]
+    },
+    {
+      "id": "lineage_tension",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.lineage_tension",
+      "source_refs": [
+        "q5436L53Ref0",
+        "q5486L239Ref0",
+        "q5487L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧认知和新证词的条件冲突",
+      "assumptions": [
+        "若将两次早期自述都当作在当前仍成立的血缘事实才冲突"
+      ]
+    },
+    {
+      "id": "conditional_witness",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.conditional_witness",
+      "source_refs": [
+        "q5487L197Ref0",
+        "q5487L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见证请求有听见的前提",
+      "assumptions": [
+        "没有给出可听性的事实"
+      ]
+    },
+    {
+      "id": "first_battle",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.first_battle",
+      "source_refs": [
+        "q5487L214Ref0",
+        "q5487L224Ref0",
+        "q5487L233Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "首战获胜后风堇接火",
+      "assumptions": [
+        "全域控制气象仍是主观感受"
+      ]
+    },
+    {
+      "id": "two_possibilities",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.two_possibilities",
+      "source_refs": [
+        "q5487L228Ref0",
+        "q5487L229Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄无法确认仪器神力残留",
+      "assumptions": [
+        "以双侧未知为前提，不据此判断仪器已失效"
+      ]
+    },
+    {
+      "id": "hearing_unsettled",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.hearing_unsettled",
+      "source_refs": [
+        "q5460L198Ref0",
+        "q5487L243Ref0",
+        "q5487L244Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后续话音不消除先前对听觉的未知",
+      "assumptions": [
+        "保留事件时点与先前知识状态，未假定复活"
+      ]
+    },
+    {
+      "id": "dawn_echo",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.dawn_echo",
+      "source_refs": [
+        "q5487L240Ref0",
+        "q5487L247Ref0",
+        "q5487L248Ref0",
+        "q5487L250Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "共同的黎明目标和实际平台回溯",
+      "assumptions": [
+        "没有推断回溯的唯一成因"
+      ]
+    },
+    {
+      "id": "weather",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.weather",
+      "source_refs": [
+        "q5486L167Ref0",
+        "q5487L264Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "画壁失效的两次推测",
+      "assumptions": [
+        "不能保证灾变无影响"
+      ]
+    },
+    {
+      "id": "fire_sequence",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.fire_sequence",
+      "source_refs": [
+        "q5419L5Ref0",
+        "q5419L167Ref0",
+        "q5436L188Ref0",
+        "q5487L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十枚已还、两枚未还与第十一枚的序列",
+      "assumptions": [
+        "较早时点计数口径一致，接收不等于归还"
+      ]
+    },
+    {
+      "id": "last_fire",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.last_fire",
+      "source_refs": [
+        "q5460L273Ref0",
+        "q5460L404Ref0",
+        "q5487L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尚需征服的唯一对象与最后一枚火种可分开",
+      "assumptions": [
+        "两泰坦有别，供奉位置按两次证词保留"
+      ]
+    },
+    {
+      "id": "escape_condition",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.escape_condition",
+      "source_refs": [
+        "q5487L266Ref0",
+        "q5487L267Ref0",
+        "q5487L290Ref0",
+        "q5487L291Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "火种响应与逃离条件",
+      "assumptions": [
+        "凡人掌握命运仍需先能逃离"
+      ]
+    },
+    {
+      "id": "still_moving",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.still_moving",
+      "source_refs": [
+        "q5487L304Ref0",
+        "q5487L305Ref0",
+        "q5487L306Ref0",
+        "q5487L307Ref0",
+        "q5487L308Ref0",
+        "q5487L309Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "取火后躯体仍行动",
+      "assumptions": [
+        "未指定控制者或复活方式"
+      ]
+    },
+    {
+      "id": "reversal",
+      "lean_definition": "StarRail.AmphoreusDescentSongChecks.reversal",
+      "source_refs": [
+        "q5487L327Ref0",
+        "q5487L328Ref0",
+        "q5487L338Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否决审判的意图与后续承认",
+      "assumptions": [
+        "末段声音仅作发言来源"
+      ]
+    }
+  ]
+}
