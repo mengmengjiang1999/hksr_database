@@ -256,3 +256,7 @@ import StarRail.AmphoreusDescent5059
 import StarRail.AmphoreusDescent5059Extra
 import StarRail.AmphoreusDescentGraph
 import StarRail.AmphoreusDescentChecks
+import StarRail.AmphoreusPrayers4687
+import StarRail.AmphoreusPrayers4687Extra
+import StarRail.AmphoreusPrayersGraph
+import StarRail.AmphoreusPrayersChecks

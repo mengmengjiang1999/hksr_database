@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "one_manifestation",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.one_manifestation",
+      "source_refs": [
+        "q5059L746Ref0",
+        "q4687LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "击败的是一具分身，与上一节非本尊的说明相容",
+      "assumptions": [
+        "保留任务概要的结果语境"
+      ]
+    },
+    {
+      "id": "oracle_conditions",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.oracle_conditions",
+      "source_refs": [
+        "q4687L54Ref0",
+        "q4687L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "结束神战须有英雄与火种，另有重燃后世界和平的预言",
+      "assumptions": [
+        "取浴场精灵转述的神谕内容，不倒转必要条件"
+      ]
+    },
+    {
+      "id": "exchange_required",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.exchange_required",
+      "source_refs": [
+        "q4687L110Ref0",
+        "q4687L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "交换未完成时尚不能许诺顺利旅程",
+      "assumptions": [
+        "沿用两次陈述的必要条件"
+      ]
+    },
+    {
+      "id": "twelve_and_rebirth",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.twelve_and_rebirth",
+      "source_refs": [
+        "q4687L120Ref0",
+        "q4687L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目标数十二，集齐后预测创世奇迹和世界新生",
+      "assumptions": [
+        "采纳预测并假设已经集齐"
+      ]
+    },
+    {
+      "id": "oath_scope",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.oath_scope",
+      "source_refs": [
+        "q4687LO42Ref0",
+        "q4687LO43Ref0",
+        "q4687LO44Ref0",
+        "q4687L146Ref0",
+        "q4687L784Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "誓言可逐情形实例化，三种承诺内容不同",
+      "assumptions": [
+        "只对誓言采用全称义，不把尽力直接等同履约"
+      ]
+    },
+    {
+      "id": "by_hand",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.by_hand",
+      "source_refs": [
+        "q4687L171Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仅靠人力时丹恒估计修柱要两天或三天",
+      "assumptions": [
+        "把两三天按整数日闭区间解读"
+      ]
+    },
+    {
+      "id": "tablet_limits",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.tablet_limits",
+      "source_refs": [
+        "q4687L223Ref0",
+        "q4687L229Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "城外不能用石版，离开金线范围也不能联络",
+      "assumptions": [
+        "同一地点，独立保留两种限制"
+      ]
+    },
+    {
+      "id": "invented_origin",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.invented_origin",
+      "source_refs": [
+        "q4687L289Ref0",
+        "q4687L295Ref0",
+        "q4687L309Ref0",
+        "q4687L324Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "虚构地名会使自报来历有条件地冲突",
+      "assumptions": [
+        "须采纳两次说辞并假定临时编的地名不可能恰合来历"
+      ]
+    },
+    {
+      "id": "retrieval",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.retrieval",
+      "source_refs": [
+        "q4687L698Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "捞取过往之物可以与时间未倒流并存",
+      "assumptions": [
+        "限缇宝对该神迹的解释"
+      ]
+    },
+    {
+      "id": "four_questions_graph",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.four_questions_graph",
+      "source_refs": [
+        "q4687LO160Ref0",
+        "q4687LO161Ref0",
+        "q4687LO162Ref0",
+        "q4687LO163Ref0",
+        "q4687LO164Ref0",
+        "q4687LO165Ref0",
+        "q4687LO166Ref0",
+        "q4687LO167Ref0",
+        "q4687LO168Ref0",
+        "q4687LO169Ref0",
+        "q4687LO170Ref0",
+        "q4687LO171Ref0",
+        "q4687LO172Ref0",
+        "q4687LO173Ref0",
+        "q4687L893Ref0",
+        "q4687L944Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两组入口各自通向四轮三选项，末轮都连到两种结局",
+      "assumptions": [
+        "只核对导航边，不据可达性断言实际结果"
+      ]
+    },
+    {
+      "id": "one_step_short",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.one_step_short",
+      "source_refs": [
+        "q4687L829Ref0",
+        "q4687L831Ref0",
+        "q4687L833Ref0",
+        "q4687L852Ref0",
+        "q4687L864Ref0",
+        "q4687L876Ref0",
+        "q4687L890Ref0",
+        "q4687L893Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四次裁定合计两步，差一步则通过",
+      "assumptions": [
+        "按指令走步，累计数小于初始距离对应未到背后"
+      ]
+    },
+    {
+      "id": "three_steps",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.three_steps",
+      "source_refs": [
+        "q4687L829Ref0",
+        "q4687L833Ref0",
+        "q4687L856Ref0",
+        "q4687L864Ref0",
+        "q4687L880Ref0",
+        "q4687L888Ref0",
+        "q4687L893Ref0",
+        "q4687L944Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "另一组裁定合计三步，触发旅途终止规则",
+      "assumptions": [
+        "四问结束，走满初距视为到背后，仅推导规则判词"
+      ]
+    },
+    {
+      "id": "declared_count",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.declared_count",
+      "source_refs": [
+        "q4687L829Ref0",
+        "q4687L832Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若颤动不超过两次，按宣告计数未达三步",
+      "assumptions": [
+        "额外假设颤动次数等于实际累计步数"
+      ]
+    },
+    {
+      "id": "deferred_step",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.deferred_step",
+      "source_refs": [
+        "q4687L891Ref0",
+        "q4687L892Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "金线微颤未必立即记步",
+      "assumptions": [
+        "采用第四问暂缓记步的当场裁定"
+      ]
+    },
+    {
+      "id": "failed_but_alive",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.failed_but_alive",
+      "source_refs": [
+        "q4687L945Ref0",
+        "q4687L999Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未通过不能直接推出之后已死",
+      "assumptions": [
+        "采纳未通过判词与白厄事后证言"
+      ]
+    },
+    {
+      "id": "narrowly_survived",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.narrowly_survived",
+      "source_refs": [
+        "q4687L960Ref0",
+        "q4687L972Ref0",
+        "q4687L976Ref0",
+        "q4687L999Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处濒死体验均不要求重生",
+      "assumptions": [
+        "后续仍活着的证言按时间顺序解读"
+      ]
+    },
+    {
+      "id": "both_routes_have_sponsors",
+      "lean_definition": "StarRail.AmphoreusPrayersChecks.both_routes_have_sponsors",
+      "source_refs": [
+        "q4687L916Ref0",
+        "q4687L938Ref0",
+        "q4687L988Ref0",
+        "q4687L1011Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两路各两处均给出两人担保",
+      "assumptions": [
+        "取相同的担保人数陈述，不相加"
+      ]
+    }
+  ]
+}
