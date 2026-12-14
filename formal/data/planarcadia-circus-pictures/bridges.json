@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "the_bait_needs_power",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.the_bait_needs_power",
+      "source_refs": [
+        "bw109049L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若避免饵船一同被吞，依预言可排除动力不足。",
+      "assumptions": [
+        "展示对应问答并采纳其条件预测。"
+      ]
+    },
+    {
+      "id": "the_tracks_need_both_premises_in_the_plan",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.the_tracks_need_both_premises_in_the_plan",
+      "source_refs": [
+        "bw109049L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未败且开拓仍前进可推出银轨不折。",
+      "assumptions": [
+        "展示问答并采纳断言，给出两项前件。"
+      ]
+    },
+    {
+      "id": "successful_plan_has_a_forecast",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.successful_plan_has_a_forecast",
+      "source_refs": [
+        "bw109049L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成功方案导向预期结局。",
+      "assumptions": [
+        "展示问答并采纳预测，另假定成功。"
+      ]
+    },
+    {
+      "id": "role_comparison_is_for_participants",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.role_comparison_is_for_participants",
+      "source_refs": [
+        "bw109049L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "参加游戏的谒者才纳入该比拟。",
+      "assumptions": [
+        "具备嵌套展示条件，采纳评价并给出参与证据。"
+      ]
+    },
+    {
+      "id": "two_distinct_decreases_in_reports",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.two_distinct_decreases_in_reports",
+      "source_refs": [
+        "bw109049L52Ref0",
+        "bw109049L66Ref0",
+        "bw109049L162Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三次距离读数分别减少三十三和六十八光年。",
+      "assumptions": [
+        "按三次报告比较同名区域，不保证仪器准确或间隔相等。"
+      ]
+    },
+    {
+      "id": "the_final_decrease_needs_a_common_target",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.the_final_decrease_needs_a_common_target",
+      "source_refs": [
+        "bw109049L162Ref0",
+        "bw109049L228Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后两段所差三十八光年需要同一目标。",
+      "assumptions": [
+        "另给钓猎点与潜藏区域同指假设。"
+      ]
+    },
+    {
+      "id": "conditional_time_conversion",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.conditional_time_conversion",
+      "source_refs": [
+        "bw109049L162Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二系统时二十分钟可以有条件换算为一百四十分钟。",
+      "assumptions": [
+        "另给每系统时六十分钟的换算约定，仅涉及预计用时。"
+      ]
+    },
+    {
+      "id": "sunday_under_the_local_constraint",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.sunday_under_the_local_constraint",
+      "source_refs": [
+        "bw109049L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在场且无需额外效劳即能带来变数者只能是星期日。",
+      "assumptions": [
+        "展示这段回忆，按爻光的说法限定地点和人员范围。"
+      ]
+    },
+    {
+      "id": "appearance_reports_conflict_only_with_a_public_appearance_bridge",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.appearance_reports_conflict_only_with_a_public_appearance_bridge",
+      "source_refs": [
+        "bw109049L207Ref0",
+        "bw109043L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真珠未现身人前的说法与前节通讯可能冲突。",
+      "assumptions": [
+        "采纳双方，须把通讯所称危急时现身解释成真珠所指截止时刻前的公开现身。"
+      ]
+    },
+    {
+      "id": "unity_would_suffice_under_the_claim",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.unity_would_suffice_under_the_claim",
+      "source_refs": [
+        "bw109049L215Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "派系团结足以镇伏古兽的判断独立于阿哈协助。",
+      "assumptions": [
+        "采纳虚照分身说法并另给团结，不推已有成果。"
+      ]
+    },
+    {
+      "id": "the_detective_cannot_admit_a_familiar_alternative",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.the_detective_cannot_admit_a_familiar_alternative",
+      "source_refs": [
+        "bw109049L253Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不死途认为不可能相识只排除其可达情景中相识。",
+      "assumptions": [
+        "采用不死途判断并给出可达性，不外推世界事实。"
+      ]
+    },
+    {
+      "id": "competing_explanations_are_one_disjunction",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.competing_explanations_are_one_disjunction",
+      "source_refs": [
+        "bw109049L258Ref0",
+        "bw109049L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前后两句是同一完整析取。",
+      "assumptions": [
+        "按跨行猜测合读。"
+      ]
+    },
+    {
+      "id": "if_the_ship_is_genuine_the_second_account_remains",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.if_the_ship_is_genuine_the_second_account_remains",
+      "source_refs": [
+        "bw109049L258Ref0",
+        "bw109049L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "排除精仿后留下亲自挑选的猜测。",
+      "assumptions": [
+        "采用析取并另给非精仿前提。"
+      ]
+    },
+    {
+      "id": "discarding_personal_selection_under_the_predicted_risk",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.discarding_personal_selection_under_the_predicted_risk",
+      "source_refs": [
+        "bw109049L258Ref0",
+        "bw109049L259Ref0",
+        "bw109049L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "排除亲选，按第一假说及风险预言导出致命风险。",
+      "assumptions": [
+        "另把精仿映射为赝品并对齐无支持的范围。"
+      ]
+    },
+    {
+      "id": "no_identified_purpose",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.no_identified_purpose",
+      "source_refs": [
+        "bw109049L262Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "猜不透目的排除知道某个具体目的。",
+      "assumptions": [
+        "在不死途的认知范围内，不排除存在真实目的。"
+      ]
+    },
+    {
+      "id": "the_warning_only_covers_figures_seen_in_the_phenomenon",
+      "lean_definition": "StarRail.PlanarcadiaCircus2Checks.the_warning_only_covers_figures_seen_in_the_phenomenon",
+      "source_refs": [
+        "bw109049L289Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非本人的警告只覆盖当前现象里所见。",
+      "assumptions": [
+        "采纳警告并给定对象属于本次现象。"
+      ]
+    }
+  ]
+}
