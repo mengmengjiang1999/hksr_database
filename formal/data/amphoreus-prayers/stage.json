@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "amphoreus-prayers",
+  "scope": "落木逐火英雄纪·远客啊，请聆听此世祈祷",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:4687",
+      "raw_sha256": "ccf1e22f2fd35a17b4684dc7da88b0450a645211b7d76cca2eb49a87214b6f46",
+      "readings": "amphoreus-prayers/4687.txt",
+      "namespace": "StarRail.AmphoreusPrayers4687",
+      "extra_namespace": "StarRail.AmphoreusPrayers4687Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json",
+    "penacony-stage/stage.json",
+    "penacony-watchmaker/stage.json",
+    "penacony-ascent/stage.json",
+    "penacony-eighth/stage.json",
+    "penacony-settlement/stage.json",
+    "penacony-bells/stage.json",
+    "penacony-stranger/stage.json",
+    "penacony-awakening/stage.json",
+    "penacony-echo/stage.json",
+    "penacony-departure/stage.json",
+    "amphoreus-descent/stage.json"
+  ],
+  "graph_data": "amphoreus-prayers/graphs.json",
+  "graph_namespace": "StarRail.AmphoreusPrayersGraph",
+  "bridge_data": "amphoreus-prayers/bridges.json"
+}
