@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "return_of_different_flames",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.return_of_different_flames",
+      "source_refs": [
+        "q6029L4Ref0",
+        "q6029L81Ref0",
+        "q6029L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "负世火种已归还与长夜月否认有人归还岁月火种可分列",
+      "assumptions": [
+        "采用回叙场景与长夜月的否定答复，不等同两种火种"
+      ]
+    },
+    {
+      "id": "recollected",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.recollected",
+      "source_refs": [
+        "q6029L8Ref0",
+        "q6029L9Ref0",
+        "q5774L188Ref0",
+        "q5779L222Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两处回放精确对应上一章的发言内容",
+      "assumptions": [
+        "只比较保留说话者和语气的内层内容"
+      ]
+    },
+    {
+      "id": "neither_alliance",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.neither_alliance",
+      "source_refs": [
+        "q6029L19Ref0",
+        "q6029L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不是智识盟友和不是毁灭盟友分别来自双方",
+      "assumptions": [
+        "只在谈判范围内采纳判断，不强设二选一"
+      ]
+    },
+    {
+      "id": "paths",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.paths",
+      "source_refs": [
+        "q6029L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赞达尔称四条命途推向终结且毁灭在其中",
+      "assumptions": [
+        "不据此填充其余三项"
+      ]
+    },
+    {
+      "id": "missed",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.missed",
+      "source_refs": [
+        "q6029L48Ref0",
+        "q6029L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "判断至少一疏漏与预告第三方介入分开",
+      "assumptions": [
+        "未从可能有更多疏漏推出确切数量"
+      ]
+    },
+    {
+      "id": "only_observer",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.only_observer",
+      "source_refs": [
+        "q6029L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前能看见长夜月者必为开拓者",
+      "assumptions": [
+        "仅限本次认知显现"
+      ]
+    },
+    {
+      "id": "absent_now",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.absent_now",
+      "source_refs": [
+        "q6029L62Ref0",
+        "q6029L69Ref0",
+        "q6029L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "人格自我区分、当前不存在与没有现存位置",
+      "assumptions": [
+        "只采纳长夜月说法，不能推永久死亡"
+      ]
+    },
+    {
+      "id": "earlier_arrival",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.earlier_arrival",
+      "source_refs": [
+        "q6029L77Ref0",
+        "q6029L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三月七更早抵达且为保护同伴耗尽自身",
+      "assumptions": [
+        "取长夜月的回顾，不补具体死亡机制"
+      ]
+    },
+    {
+      "id": "open_channel",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.open_channel",
+      "source_refs": [
+        "q6029L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "再创世不顺时可以经回忆初遇开启信道",
+      "assumptions": [
+        "按长夜月给的两段条件推演，需先给定进程受阻"
+      ]
+    },
+    {
+      "id": "care_scope",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.care_scope",
+      "source_refs": [
+        "q6029L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三月七以外受长夜月关心者属于珍视的伙伴",
+      "assumptions": [
+        "限其自述范围内的对象"
+      ]
+    },
+    {
+      "id": "filter_decision",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.filter_decision",
+      "source_refs": [
+        "q6029L110Ref0",
+        "q6029L112Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "以记忆为蓝本的机制与筛选意图分离",
+      "assumptions": [
+        "按是否合适分类，意图不等于操作完成"
+      ]
+    },
+    {
+      "id": "proposed_solution",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.proposed_solution",
+      "source_refs": [
+        "q6029L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若属于本战万全方案，则为当前筛选方案",
+      "assumptions": [
+        "采用长夜月的唯一性判断"
+      ]
+    },
+    {
+      "id": "end_and_means",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.end_and_means",
+      "source_refs": [
+        "q6029L133Ref0",
+        "q6029L134Ref0",
+        "q6029L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一愿望、代为实现和赞同做法分别有来源",
+      "assumptions": [
+        "第三项须独立采纳转述，不能由前两项推出"
+      ]
+    },
+    {
+      "id": "ninety_seven",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.ninety_seven",
+      "source_refs": [
+        "q6029L171Ref0",
+        "q6029L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "进入至记忆时点与遍历的时长均97天",
+      "assumptions": [
+        "只限展示的过去记忆，不作为当前计时"
+      ]
+    },
+    {
+      "id": "not_seen",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.not_seen",
+      "source_refs": [
+        "q6029L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "该记忆阶段他人看不见三月七且她无法干预",
+      "assumptions": [
+        "限定当时的世界人物"
+      ]
+    },
+    {
+      "id": "exchange",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.exchange",
+      "source_refs": [
+        "q6029L197Ref0",
+        "q6029L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同貌者答应互助，三月七的承诺有条件",
+      "assumptions": [
+        "给定已获对方帮助才推出相应回报"
+      ]
+    },
+    {
+      "id": "price",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.price",
+      "source_refs": [
+        "q6029L199Ref0",
+        "q6029L201Ref0",
+        "q6029L211Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "需要所有记忆、人格延续没有保证以及交付意愿分列",
+      "assumptions": [
+        "未把两个可能结局合取为已发生"
+      ]
+    },
+    {
+      "id": "last_word",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.last_word",
+      "source_refs": [
+        "q6029L215Ref0",
+        "q6029L216Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "长夜接受请求并承诺履约",
+      "assumptions": [
+        "只采纳该说话标签的两种言语行为"
+      ]
+    },
+    {
+      "id": "source_of_memory",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.source_of_memory",
+      "source_refs": [
+        "q6029L162Ref0",
+        "q6029L218Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前忆潮所指与先前吸收记忆的呈现分层",
+      "assumptions": [
+        "不能确定展示过去与当前经过的时长"
+      ]
+    },
+    {
+      "id": "repeated_answers",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.repeated_answers",
+      "source_refs": [
+        "q6029L69Ref0",
+        "q6029L75Ref0",
+        "q6029L76Ref0",
+        "q6029L77Ref0",
+        "q6029L78Ref0",
+        "q6029L81Ref0",
+        "q6029L83Ref0",
+        "q6029L85Ref0",
+        "q6029L86Ref0",
+        "q6029L89Ref0",
+        "q6029L91Ref0",
+        "q6029L93Ref0",
+        "q6029L94Ref0",
+        "q6029L97Ref0",
+        "q6029L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个答复分支对应五项内容一致",
+      "assumptions": [
+        "只比较公式，不合取玩家选择"
+      ]
+    },
+    {
+      "id": "no_consent_inference",
+      "lean_definition": "StarRail.AmphoreusLongNightChecks.no_consent_inference",
+      "source_refs": [
+        "q6029L133Ref0",
+        "q6029L134Ref0",
+        "q6029L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "局部反模型证明继续旅程的愿望与代为实现并不蕴含同意当前做法",
+      "assumptions": [
+        "只检验四项采纳内容之间的推论，不判定人物说谎"
+      ]
+    }
+  ]
+}

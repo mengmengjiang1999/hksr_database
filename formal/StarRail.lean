@@ -464,3 +464,7 @@ import StarRail.AmphoreusShadow5819
 import StarRail.AmphoreusShadow5819Extra
 import StarRail.AmphoreusShadowGraph
 import StarRail.AmphoreusShadowChecks
+import StarRail.AmphoreusLongNight6029
+import StarRail.AmphoreusLongNight6029Extra
+import StarRail.AmphoreusLongNightGraph
+import StarRail.AmphoreusLongNightChecks
