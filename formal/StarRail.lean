@@ -873,3 +873,7 @@ import StarRail.Crown22532
 import StarRail.Crown22532Extra
 import StarRail.Crown2Graph
 import StarRail.Crown2Checks
+import StarRail.WardanceA13705
+import StarRail.WardanceA13705Extra
+import StarRail.WardanceA1Graph
+import StarRail.WardanceA1Checks
