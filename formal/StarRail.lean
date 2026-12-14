@@ -460,3 +460,7 @@ import StarRail.AmphoreusSea5778
 import StarRail.AmphoreusSea5778Extra
 import StarRail.AmphoreusSeaGraph
 import StarRail.AmphoreusSeaChecks
+import StarRail.AmphoreusShadow5819
+import StarRail.AmphoreusShadow5819Extra
+import StarRail.AmphoreusShadowGraph
+import StarRail.AmphoreusShadowChecks
