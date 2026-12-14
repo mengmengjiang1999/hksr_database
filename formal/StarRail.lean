@@ -126,3 +126,9 @@ import StarRail.PenaconyArrival2676
 import StarRail.PenaconyArrival2676Extra
 import StarRail.PenaconyArrivalGraph
 import StarRail.PenaconyArrivalChecks
+import StarRail.PenaconyReverie2681
+import StarRail.PenaconyReverie2681Extra
+import StarRail.PenaconyReverie2682
+import StarRail.PenaconyReverie2682Extra
+import StarRail.PenaconyReverieGraph
+import StarRail.PenaconyReverieChecks

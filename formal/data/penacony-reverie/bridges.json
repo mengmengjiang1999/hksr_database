@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "reservation_excludes_a_fifth_name",
+      "lean_definition": "StarRail.PenaconyReverieChecks.reservation_excludes_a_fifth_name",
+      "source_refs": [
+        "q2681L34Ref0",
+        "q2681L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四间预订含丹恒，开拓者不在原名单中。",
+      "assumptions": [
+        "采纳艾丽两段查询结果。开拓者属于人且有别于名单上四人。"
+      ]
+    },
+    {
+      "id": "two_corrections_agree",
+      "lean_definition": "StarRail.PenaconyReverieChecks.two_corrections_agree",
+      "source_refs": [
+        "q2681L266Ref0",
+        "q2681L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个随机回答对当前客房的归属一致。",
+      "assumptions": [
+        "比较两条更正的相同分句，不合取两条路线。"
+      ]
+    },
+    {
+      "id": "taking_the_joke_literally_conflicts",
+      "lean_definition": "StarRail.PenaconyReverieChecks.taking_the_joke_literally_conflicts",
+      "source_refs": [
+        "q2681L263Ref0",
+        "q2681L266Ref0",
+        "q2681L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把黄泉的玩笑也当成真实房间归属会产生冲突。",
+      "assumptions": [
+        "同一时刻同一客房只有一位登记使用者，黄泉与开拓者不同，采纳一个更正分支。"
+      ]
+    },
+    {
+      "id": "repeating_the_tour_preserves_time_rules",
+      "lean_definition": "StarRail.PenaconyReverieChecks.repeating_the_tour_preserves_time_rules",
+      "source_refs": [
+        "q2681L388Ref0",
+        "q2681L389Ref0",
+        "q2681L398Ref0",
+        "q2681L399Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重复询问米沙得到相同的时相与时间尺度规则。",
+      "assumptions": [
+        "只核对这两段内容的结构，保留不同来源位置。"
+      ]
+    },
+    {
+      "id": "frozen_display_does_not_freeze_elapsed_time",
+      "lean_definition": "StarRail.PenaconyReverieChecks.frozen_display_does_not_freeze_elapsed_time",
+      "source_refs": [
+        "q2681L388Ref0",
+        "q2681L389Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把显示时相固定理解为时间不流逝会与下一句冲突。",
+      "assumptions": [
+        "同时接受两句，另加固定时相蕴含停滞的错误推论。"
+      ]
+    },
+    {
+      "id": "midnight_with_a_running_clock",
+      "lean_definition": "StarRail.PenaconyReverieChecks.midnight_with_a_running_clock",
+      "source_refs": [
+        "q2681L388Ref0",
+        "q2681L389Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "永远停在午夜前和梦中时长与现实同步可以同时成立。",
+      "assumptions": [
+        "示例中经过时长按任意相同单位同步增加，时相固定。"
+      ]
+    },
+    {
+      "id": "control_is_necessary",
+      "lean_definition": "StarRail.PenaconyReverieChecks.control_is_necessary",
+      "source_refs": [
+        "q2682L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦境中自由行动要求掌握忆质性质。",
+      "assumptions": [
+        "采纳星期日的必要条件且此人确实能自由行动。"
+      ]
+    },
+    {
+      "id": "blurred_parts_are_completed",
+      "lean_definition": "StarRail.PenaconyReverieChecks.blurred_parts_are_completed",
+      "source_refs": [
+        "q2682L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦泡模糊部分由开拓者潜意识补全。",
+      "assumptions": [
+        "采纳爱德华医生的规则，所给部分确实模糊。"
+      ]
+    },
+    {
+      "id": "accurate_voice_requires_familiarity",
+      "lean_definition": "StarRail.PenaconyReverieChecks.accurate_voice_requires_familiarity",
+      "source_refs": [
+        "q2682L81Ref0",
+        "q2682L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选择配音并要求还原度时，所选声音需为开拓者所熟悉。",
+      "assumptions": [
+        "采纳医生的限制，不由此推定原声音的归属。"
+      ]
+    },
+    {
+      "id": "licensed_brand_is_soulglad",
+      "lean_definition": "StarRail.PenaconyReverieChecks.licensed_brand_is_soulglad",
+      "source_refs": [
+        "q2682L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预制梦境获准出现的饮料品牌必须是苏乐达。",
+      "assumptions": [
+        "对象为该类梦境中获准出现的饮料品牌。"
+      ]
+    },
+    {
+      "id": "dubbing_changes_no_vessel",
+      "lean_definition": "StarRail.PenaconyReverieChecks.dubbing_changes_no_vessel",
+      "source_refs": [
+        "q2682LO34Ref0",
+        "q2682LO35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一个开拓者能在两个可选分支中请求不同配音，当前载体形象不变。",
+      "assumptions": [
+        "比较两种满足配音选择的播放模型，各自固定同一个玩家设置。"
+      ]
+    },
+    {
+      "id": "playback_leaves_brand_history_and_owner_open",
+      "lean_definition": "StarRail.PenaconyReverieChecks.playback_leaves_brand_history_and_owner_open",
+      "source_refs": [
+        "q2682L66Ref0",
+        "q2682L78Ref0",
+        "q2682L100Ref0",
+        "q2682LO38Ref0",
+        "q2682L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仅凭梦泡中的苏乐达、品牌准入和归属传闻无法判定当年已有该品牌或原记忆属于阿基维利。",
+      "assumptions": [
+        "区分回放内容和原始历史。医生陈述的传闻只按转述记录。"
+      ]
+    }
+  ]
+}
