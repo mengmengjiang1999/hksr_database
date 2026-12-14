@@ -22,15 +22,15 @@ def q5180LO1Record : SourceReading :=
 theorem q5180LO1_contents_closed : q5180LO1Record.ContentsClosed := by decide
 
 def q5180LO2 : StarRail.Rich.Formula :=
-  .conj (.ascription .question (.const "开拓者") (none) (.pred "当前何处/0" [])) (.ascription .question (.const "开拓者") (none) (.pred "仍在翁法罗斯/1" [(.const "自己")]))
+  .conj (.ascription .question (.const "开拓者") (none) (.pred "当前何处/0" [])) (.ascription .question (.const "开拓者") (none) (.pred "仍在翁法罗斯/1" [(.const "开拓者")]))
 
 def q5180LO2Record : SourceReading :=
   { id := "q5180LO2",
     sourceRefs := ["q5180LO2Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5180L:node:wek9213herfT1744446660580", "interpretation:player-option", "selected:wek9213herfT1744446660580"⟩,
-    reading := "Q开拓者:当前何处&Q开拓者:仍在翁法罗斯 自己", status := .formalized,
+    reading := "Q开拓者:当前何处&Q开拓者:仍在翁法罗斯 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q开拓者:当前何处&Q开拓者:仍在翁法罗斯 自己", content := q5180LO2 }] }
+    alternatives := [{ id := "selected", reason := "Q开拓者:当前何处&Q开拓者:仍在翁法罗斯 开拓者", content := q5180LO2 }] }
 
 theorem q5180LO2_contents_closed : q5180LO2Record.ContentsClosed := by decide
 
@@ -165,15 +165,15 @@ def q5180LO12Record : SourceReading :=
 theorem q5180LO12_contents_closed : q5180LO12Record.ContentsClosed := by decide
 
 def q5180LO13 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "转问前进方向/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "转问前进方向/1" [(.const "开拓者")])
 
 def q5180LO13Record : SourceReading :=
   { id := "q5180LO13",
     sourceRefs := ["q5180LO13Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5180L:node:w5narxudvhT1744447171238", "interpretation:player-option", "selected:w5narxudvhT1744447171238"⟩,
-    reading := "I开拓者:转问前进方向 自己", status := .formalized,
+    reading := "I开拓者:转问前进方向 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:转问前进方向 自己", content := q5180LO13 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:转问前进方向 开拓者", content := q5180LO13 }] }
 
 theorem q5180LO13_contents_closed : q5180LO13Record.ContentsClosed := by decide
 
@@ -529,15 +529,15 @@ def q5180LO40Record : SourceReading :=
 theorem q5180LO40_contents_closed : q5180LO40Record.ContentsClosed := by decide
 
 def q5180LO41 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "跳过去/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "跳过去/1" [(.const "开拓者")])
 
 def q5180LO41Record : SourceReading :=
   { id := "q5180LO41",
     sourceRefs := ["q5180LO41Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5180L:node:98sujpbjj84T1744448760461", "interpretation:player-option", "selected:98sujpbjj84T1744448760461"⟩,
-    reading := "I开拓者:跳过去 自己", status := .formalized,
+    reading := "I开拓者:跳过去 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:跳过去 自己", content := q5180LO41 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:跳过去 开拓者", content := q5180LO41 }] }
 
 theorem q5180LO41_contents_closed : q5180LO41Record.ContentsClosed := by decide
 

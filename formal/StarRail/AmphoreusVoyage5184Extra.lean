@@ -87,54 +87,54 @@ def q5184LO6Record : SourceReading :=
 theorem q5184LO6_contents_closed : q5184LO6Record.ContentsClosed := by decide
 
 def q5184LO7 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "先睡觉/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "先睡觉/1" [(.const "开拓者")])
 
 def q5184LO7Record : SourceReading :=
   { id := "q5184LO7",
     sourceRefs := ["q5184LO7Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5184L:node:qtzhfssh0kT1744450850789", "interpretation:player-option", "selected:qtzhfssh0kT1744450850789"⟩,
-    reading := "I开拓者:先睡觉 自己", status := .formalized,
+    reading := "I开拓者:先睡觉 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:先睡觉 自己", content := q5184LO7 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:先睡觉 开拓者", content := q5184LO7 }] }
 
 theorem q5184LO7_contents_closed : q5184LO7Record.ContentsClosed := by decide
 
 def q5184LO8 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "再出门逛/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "再出门逛/1" [(.const "开拓者")])
 
 def q5184LO8Record : SourceReading :=
   { id := "q5184LO8",
     sourceRefs := ["q5184LO8Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5184L:node:d96e6nviscvT1744450852200", "interpretation:player-option", "selected:d96e6nviscvT1744450852200"⟩,
-    reading := "I开拓者:再出门逛 自己", status := .formalized,
+    reading := "I开拓者:再出门逛 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:再出门逛 自己", content := q5184LO8 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:再出门逛 开拓者", content := q5184LO8 }] }
 
 theorem q5184LO8_contents_closed : q5184LO8Record.ContentsClosed := by decide
 
 def q5184LO9 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "先睡觉/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "先睡觉/1" [(.const "开拓者")])
 
 def q5184LO9Record : SourceReading :=
   { id := "q5184LO9",
     sourceRefs := ["q5184LO9Ref0", "q5184LO7Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5184L:node:w7z6mo9yi9T1744450989636", "interpretation:player-option", "selected:w7z6mo9yi9T1744450989636"⟩,
-    reading := "I开拓者:先睡觉 自己", status := .formalized,
+    reading := "I开拓者:先睡觉 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:先睡觉 自己", content := q5184LO9 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:先睡觉 开拓者", content := q5184LO9 }] }
 
 theorem q5184LO9_contents_closed : q5184LO9Record.ContentsClosed := by decide
 
 def q5184LO10 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "再出门逛/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "再出门逛/1" [(.const "开拓者")])
 
 def q5184LO10Record : SourceReading :=
   { id := "q5184LO10",
     sourceRefs := ["q5184LO10Ref0", "q5184LO8Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5184L:node:jfh2yr2cetT1744450989870", "interpretation:player-option", "selected:jfh2yr2cetT1744450989870"⟩,
-    reading := "I开拓者:再出门逛 自己", status := .formalized,
+    reading := "I开拓者:再出门逛 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:再出门逛 自己", content := q5184LO10 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:再出门逛 开拓者", content := q5184LO10 }] }
 
 theorem q5184LO10_contents_closed : q5184LO10Record.ContentsClosed := by decide
 

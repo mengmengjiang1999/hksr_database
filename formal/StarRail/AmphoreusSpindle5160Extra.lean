@@ -139,15 +139,15 @@ def q5160LO10Record : SourceReading :=
 theorem q5160LO10_contents_closed : q5160LO10Record.ContentsClosed := by decide
 
 def q5160LO11 : StarRail.Rich.Formula :=
-  .believes (.const "开拓者") (.pred "没有其他选择/1" [(.const "自己")])
+  .believes (.const "开拓者") (.pred "没有其他选择/1" [(.const "开拓者")])
 
 def q5160LO11Record : SourceReading :=
   { id := "q5160LO11",
     sourceRefs := ["q5160LO11Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:eaznowm6efT1744203061903", "interpretation:player-option", "selected:eaznowm6efT1744203061903"⟩,
-    reading := "B开拓者:没有其他选择 自己", status := .formalized,
+    reading := "B开拓者:没有其他选择 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "B开拓者:没有其他选择 自己", content := q5160LO11 }] }
+    alternatives := [{ id := "selected", reason := "B开拓者:没有其他选择 开拓者", content := q5160LO11 }] }
 
 theorem q5160LO11_contents_closed : q5160LO11Record.ContentsClosed := by decide
 

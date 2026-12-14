@@ -3038,15 +3038,15 @@ def q5430L253Record : SourceReading :=
 theorem q5430L253_contents_closed : q5430L253Record.ContentsClosed := by decide
 
 def q5430L254Part0 : StarRail.Rich.Formula :=
-  .conj (.ascription .request (.const "自己") (none) (.pred "冷静/1" [(.const "白厄")])) (.ascription .conjecture (.const "白厄") (none) (.possible (.const "白厄") (.pred "阿格莱雅计策/1" [(.const "当前死讯")])))
+  .conj (.ascription .request (.const "白厄") (none) (.pred "冷静/1" [(.const "白厄")])) (.ascription .conjecture (.const "白厄") (none) (.possible (.const "白厄") (.pred "阿格莱雅计策/1" [(.const "当前死讯")])))
 
 def q5430L254Part0Record : SourceReading :=
   { id := "q5430L254Part0",
     sourceRefs := ["q5430L254Ref0"],
     scope := ⟨"hsr-mainline-3.3", "q5430L:node:5zthu7zrppdT1748098466663", "reported:白厄", "node:5zthu7zrppdT1748098466663"⟩,
-    reading := "R自己:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", status := .formalized,
+    reading := "R白厄:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "R自己:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", content := q5430L254Part0 }] }
+    alternatives := [{ id := "selected", reason := "R白厄:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", content := q5430L254Part0 }] }
 
 theorem q5430L254Part0_contents_closed : q5430L254Part0Record.ContentsClosed := by decide
 
@@ -3129,15 +3129,15 @@ def q5430L259Record : SourceReading :=
 theorem q5430L259_contents_closed : q5430L259Record.ContentsClosed := by decide
 
 def q5430L260Part0 : StarRail.Rich.Formula :=
-  .conj (.ascription .request (.const "自己") (none) (.pred "冷静/1" [(.const "白厄")])) (.ascription .conjecture (.const "白厄") (none) (.possible (.const "白厄") (.pred "阿格莱雅计策/1" [(.const "当前死讯")])))
+  .conj (.ascription .request (.const "白厄") (none) (.pred "冷静/1" [(.const "白厄")])) (.ascription .conjecture (.const "白厄") (none) (.possible (.const "白厄") (.pred "阿格莱雅计策/1" [(.const "当前死讯")])))
 
 def q5430L260Part0Record : SourceReading :=
   { id := "q5430L260Part0",
     sourceRefs := ["q5430L260Ref0", "q5430L254Ref0"],
     scope := ⟨"hsr-mainline-3.3", "q5430L:node:t4comhsqz6nT1748098478597", "reported:白厄", "node:t4comhsqz6nT1748098478597"⟩,
-    reading := "R自己:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", status := .formalized,
+    reading := "R白厄:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "R自己:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", content := q5430L260Part0 }] }
+    alternatives := [{ id := "selected", reason := "R白厄:冷静 白厄&G:Y:阿格莱雅计策 当前死讯", content := q5430L260Part0 }] }
 
 theorem q5430L260Part0_contents_closed : q5430L260Part0Record.ContentsClosed := by decide
 

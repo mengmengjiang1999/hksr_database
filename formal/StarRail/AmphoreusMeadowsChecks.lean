@@ -110,13 +110,13 @@ theorem flowering (a : q5182L2.Holds m env s) (b : seed.Holds m env s) (c : life
 
 theorem plans (a : carry.Holds m env s) (b : rights.Holds m env s) (c : stay.Holds m env s) (d : rain.Holds m env s) :
     m.relation s "让开拓者带火种回人间/0" [] ∧ m.relation s "让凡人取回生死流转权利/0" [] ∧
-    m.relation s "会完成试炼并永居冥界/1" [m.denote "自己"] ∧ m.relation s "使冥河归此化雨播魂冥土/1" [m.denote "自己"] := ⟨a,b,c,d⟩
+    m.relation s "会完成试炼并永居冥界/1" [m.denote "遐蝶"] ∧ m.relation s "使冥河归此化雨播魂冥土/1" [m.denote "遐蝶"] := ⟨a,b,c,d⟩
 
 theorem next_life (a : remember.Holds m env s) (b : again.Holds m env s) (c : unknown.Holds m env s) (d : later.Holds m env s)
     (cycle : m.relation s "再跨轮回且来世相见/1" [m.denote "双子"]) (meet : m.relation s "来世再见/1" [m.denote "双子"])
     (noNames : m.relation s "尚不知彼此名字/1" [m.denote "双子"]) :
-    m.relation s "不忘记玻吕茜亚/1" [m.denote "自己"] ∧ m.relation s "仍像初生般拥抱对方/1" [m.denote "遐蝶"] ∧
-    m.relation s "仍紧拥对方/1" [m.denote "遐蝶"] ∧ m.relation s "会紧紧拥抱对方/1" [m.denote "自己"] := ⟨a,b cycle,c ⟨meet,noNames⟩,d meet⟩
+    m.relation s "不忘记玻吕茜亚/1" [m.denote "遐蝶"] ∧ m.relation s "仍像初生般拥抱对方/1" [m.denote "遐蝶"] ∧
+    m.relation s "仍紧拥对方/1" [m.denote "遐蝶"] ∧ m.relation s "会紧紧拥抱对方/1" [m.denote "遐蝶"] := ⟨a,b cycle,c ⟨meet,noNames⟩,d meet⟩
 
 theorem failed_expectation (a : expectation.Holds m env (m.atState s "当时"))
     (b : q5182L118.Holds m env s)

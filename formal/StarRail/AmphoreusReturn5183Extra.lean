@@ -35,15 +35,15 @@ def q5183LO2Record : SourceReading :=
 theorem q5183LO2_contents_closed : q5183LO2Record.ContentsClosed := by decide
 
 def q5183LO3 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "开拓者") (none) (.pred "带回火种完成逐火/1" [(.const "自己")])
+  .ascription .promise (.const "开拓者") (none) (.pred "带回火种完成逐火/1" [(.const "开拓者")])
 
 def q5183LO3Record : SourceReading :=
   { id := "q5183LO3",
     sourceRefs := ["q5183LO3Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:fyey947vki7T1744455742110", "interpretation:player-option", "selected:fyey947vki7T1744455742110"⟩,
-    reading := "M开拓者:带回火种完成逐火 自己", status := .formalized,
+    reading := "M开拓者:带回火种完成逐火 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M开拓者:带回火种完成逐火 自己", content := q5183LO3 }] }
+    alternatives := [{ id := "selected", reason := "M开拓者:带回火种完成逐火 开拓者", content := q5183LO3 }] }
 
 theorem q5183LO3_contents_closed : q5183LO3Record.ContentsClosed := by decide
 
@@ -87,80 +87,80 @@ def q5183LO6Record : SourceReading :=
 theorem q5183LO6_contents_closed : q5183LO6Record.ContentsClosed := by decide
 
 def q5183LO7 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "开拓者") (none) (.pred "尽力抗诱惑返人间/1" [(.const "自己")])
+  .ascription .promise (.const "开拓者") (none) (.pred "尽力抗诱惑返人间/1" [(.const "开拓者")])
 
 def q5183LO7Record : SourceReading :=
   { id := "q5183LO7",
     sourceRefs := ["q5183LO7Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:y5whbighlblT1744455824108", "interpretation:player-option", "selected:y5whbighlblT1744455824108"⟩,
-    reading := "M开拓者:尽力抗诱惑返人间 自己", status := .formalized,
+    reading := "M开拓者:尽力抗诱惑返人间 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M开拓者:尽力抗诱惑返人间 自己", content := q5183LO7 }] }
+    alternatives := [{ id := "selected", reason := "M开拓者:尽力抗诱惑返人间 开拓者", content := q5183LO7 }] }
 
 theorem q5183LO7_contents_closed : q5183LO7Record.ContentsClosed := by decide
 
 def q5183LO8 : StarRail.Rich.Formula :=
-  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "自己")])
+  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "开拓者")])
 
 def q5183LO8Record : SourceReading :=
   { id := "q5183LO8",
     sourceRefs := ["q5183LO8Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:67z3n5lg2c5T1744456509420", "interpretation:player-option", "selected:67z3n5lg2c5T1744456509420"⟩,
-    reading := "C开拓者:勿回头向前 自己", status := .formalized,
+    reading := "C开拓者:勿回头向前 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 自己", content := q5183LO8 }] }
+    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 开拓者", content := q5183LO8 }] }
 
 theorem q5183LO8_contents_closed : q5183LO8Record.ContentsClosed := by decide
 
 def q5183LO9 : StarRail.Rich.Formula :=
-  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "自己")])
+  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "开拓者")])
 
 def q5183LO9Record : SourceReading :=
   { id := "q5183LO9",
     sourceRefs := ["q5183LO9Ref0", "q5183LO8Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:fpgim6u7w2T1744456509729", "interpretation:player-option", "selected:fpgim6u7w2T1744456509729"⟩,
-    reading := "C开拓者:勿回头向前 自己", status := .formalized,
+    reading := "C开拓者:勿回头向前 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 自己", content := q5183LO9 }] }
+    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 开拓者", content := q5183LO9 }] }
 
 theorem q5183LO9_contents_closed : q5183LO9Record.ContentsClosed := by decide
 
 def q5183LO10 : StarRail.Rich.Formula :=
-  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "自己")])
+  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "开拓者")])
 
 def q5183LO10Record : SourceReading :=
   { id := "q5183LO10",
     sourceRefs := ["q5183LO10Ref0", "q5183LO8Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:ykbnellsf7T1744456511719", "interpretation:player-option", "selected:ykbnellsf7T1744456511719"⟩,
-    reading := "C开拓者:勿回头向前 自己", status := .formalized,
+    reading := "C开拓者:勿回头向前 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 自己", content := q5183LO10 }] }
+    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 开拓者", content := q5183LO10 }] }
 
 theorem q5183LO10_contents_closed : q5183LO10Record.ContentsClosed := by decide
 
 def q5183LO11 : StarRail.Rich.Formula :=
-  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "自己")])
+  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "开拓者")])
 
 def q5183LO11Record : SourceReading :=
   { id := "q5183LO11",
     sourceRefs := ["q5183LO11Ref0", "q5183LO8Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:9tk8dws3fvcT1744456512548", "interpretation:player-option", "selected:9tk8dws3fvcT1744456512548"⟩,
-    reading := "C开拓者:勿回头向前 自己", status := .formalized,
+    reading := "C开拓者:勿回头向前 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 自己", content := q5183LO11 }] }
+    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 开拓者", content := q5183LO11 }] }
 
 theorem q5183LO11_contents_closed : q5183LO11Record.ContentsClosed := by decide
 
 def q5183LO12 : StarRail.Rich.Formula :=
-  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "自己")])
+  .ascription .command (.const "开拓者") (none) (.pred "勿回头向前/1" [(.const "开拓者")])
 
 def q5183LO12Record : SourceReading :=
   { id := "q5183LO12",
     sourceRefs := ["q5183LO12Ref0", "q5183LO8Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:jvhr3rg2zaT1744456513541", "interpretation:player-option", "selected:jvhr3rg2zaT1744456513541"⟩,
-    reading := "C开拓者:勿回头向前 自己", status := .formalized,
+    reading := "C开拓者:勿回头向前 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 自己", content := q5183LO12 }] }
+    alternatives := [{ id := "selected", reason := "C开拓者:勿回头向前 开拓者", content := q5183LO12 }] }
 
 theorem q5183LO12_contents_closed : q5183LO12Record.ContentsClosed := by decide
 

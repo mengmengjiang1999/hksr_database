@@ -106,11 +106,11 @@ theorem repeated_bet :
 
 theorem agreement (a : q5179L387.Holds m env s) (b : intent.Holds m env s)
     (c : wager.Holds m env (negotiation m s))
-    (lost : m.relation (negotiation m s) "赌输/1" [m.denote "自己"]) :
+    (lost : m.relation (negotiation m s) "赌输/1" [m.denote "赛飞儿"]) :
     m.relation (negotiation m s) "同意签订该赌约/1" [m.denote "阿格莱雅"] ∧ m.relation s "从未打算兑现赌注/1" [m.denote "赛飞儿"] ∧
-    m.relation (negotiation m s) "帮阿格莱雅办事/1" [m.denote "自己"] ∧
-    m.relation (negotiation m s) "全数返还原财宝/1" [m.denote "自己"] ∧
-    m.relation (negotiation m s) "另赠满屋财宝/2" [m.denote "自己",m.denote "阿格莱雅"] :=
+    m.relation (negotiation m s) "帮阿格莱雅办事/1" [m.denote "赛飞儿"] ∧
+    m.relation (negotiation m s) "全数返还原财宝/1" [m.denote "赛飞儿"] ∧
+    m.relation (negotiation m s) "另赠满屋财宝/2" [m.denote "赛飞儿",m.denote "阿格莱雅"] :=
   ⟨a.1,b,(c lost).1.1,(c lost).1.2,(c lost).2⟩
 
 theorem choice_prediction (a : prediction.Holds m env (negotiation m s))
@@ -133,7 +133,7 @@ theorem updated_meeting (a : meeting.Holds m env s) (b : q5179LT1Part1.Holds m e
   ⟨a,b.1.2⟩
 
 theorem blanket (a : guess.Holds m env s) (b : letter.Holds m env s) :
-    m.relation s "送回且盖好被子/2" [m.denote "赛飞儿",m.denote "自己"] ∧ m.relation s "盖好被子/2" [m.denote "赛飞儿",m.denote "开拓者"] := ⟨a,b.1⟩
+    m.relation s "送回且盖好被子/2" [m.denote "赛飞儿",m.denote "开拓者"] ∧ m.relation s "盖好被子/2" [m.denote "赛飞儿",m.denote "开拓者"] := ⟨a,b.1⟩
 
 theorem crossing (a : coin.Holds m env s) (x : E) (p : m.inSort s "死者" x)
     (crossed : m.relation s "顺利过冥河去冥界/1" [x]) :
@@ -141,7 +141,7 @@ theorem crossing (a : coin.Holds m env s) (x : E) (p : m.inSort s "死者" x)
       (m.relation s "置于嘴里/2" [y,x] ∨ m.relation s "置于眼上/2" [y,x]) := a x p crossed
 
 theorem ritual (a : q5179L578.Holds m env s) (b : payment.Holds m env s) (c : q5179L587.Holds m env s) :
-    m.relation s "本次不真正收费/1" [m.denote "赛飞儿"] ∧ m.relation s "代垫银币费/1" [m.denote "自己"] ∧ m.relation s "只是增加仪式感/1" [m.denote "当前银币安排"] :=
+    m.relation s "本次不真正收费/1" [m.denote "赛飞儿"] ∧ m.relation s "代垫银币费/1" [m.denote "赛飞儿"] ∧ m.relation s "只是增加仪式感/1" [m.denote "当前银币安排"] :=
   ⟨a.1.1.2,b,c.1⟩
 
 end StarRail.AmphoreusDewdropChecks

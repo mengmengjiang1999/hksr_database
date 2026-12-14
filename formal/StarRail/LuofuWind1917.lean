@@ -1699,15 +1699,15 @@ def q1917L145Record : SourceReading :=
 theorem q1917L145_contents_closed : q1917L145Record.ContentsClosed := by decide
 
 def q1917L146 : StarRail.Rich.Formula :=
-  .conj (.conj (.ascription .evaluation (.const "青雀") (none) (.pred "充满意外/1" [(.const "生活")])) (.ascription .obligation (.const "青雀") (none) (.pred "可偷懒时舒坦/1" [(.const "自己")]))) (.ascription .conjecture (.const "青雀") (none) (.pred "未知/1" [(.const "麻烦工作降临时间")]))
+  .conj (.conj (.ascription .evaluation (.const "青雀") (none) (.pred "充满意外/1" [(.const "生活")])) (.ascription .obligation (.const "青雀") (none) (.pred "可偷懒时舒坦/1" [(.const "青雀")]))) (.ascription .conjecture (.const "青雀") (none) (.pred "未知/1" [(.const "麻烦工作降临时间")]))
 
 def q1917L146Record : SourceReading :=
   { id := "q1917L146",
     sourceRefs := ["q1917L146Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1917L:node:u6jx3awhz2bT1703137389341", "reported:青雀", "node:u6jx3awhz2bT1703137389341"⟩,
-    reading := "V:充满意外 生活&D:可偷懒时舒坦 自己&G:未知 麻烦工作降临时间", status := .formalized,
+    reading := "V:充满意外 生活&D:可偷懒时舒坦 青雀&G:未知 麻烦工作降临时间", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "V:充满意外 生活&D:可偷懒时舒坦 自己&G:未知 麻烦工作降临时间", content := q1917L146 }] }
+    alternatives := [{ id := "selected", reason := "V:充满意外 生活&D:可偷懒时舒坦 青雀&G:未知 麻烦工作降临时间", content := q1917L146 }] }
 
 theorem q1917L146_contents_closed : q1917L146Record.ContentsClosed := by decide
 
@@ -2687,15 +2687,15 @@ def q1917L226Record : SourceReading :=
 theorem q1917L226_contents_closed : q1917L226Record.ContentsClosed := by decide
 
 def q1917L227 : StarRail.Rich.Formula :=
-  .conj (.conj (.ascription .question (.const "符玄") (none) (.pred "不信/2" [(.const "列车小队"), (.const "吉卦")])) (.ascription .assertion (.const "符玄") (none) (.pred "变化无常/1" [(.const "命数")]))) (.ascription .evaluation (.const "符玄") (none) (.pred "更应相信/2" [(.const "自己"), (.const "天意")]))
+  .conj (.conj (.ascription .question (.const "符玄") (none) (.pred "不信/2" [(.const "列车小队"), (.const "吉卦")])) (.ascription .assertion (.const "符玄") (none) (.pred "变化无常/1" [(.const "命数")]))) (.ascription .evaluation (.const "符玄") (none) (.pred "更应相信/2" [(.const "列车小队"), (.const "天意")]))
 
 def q1917L227Record : SourceReading :=
   { id := "q1917L227",
     sourceRefs := ["q1917L227Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1917L:node:15tbsezv38T1703138090388", "reported:符玄", "node:15tbsezv38T1703138090388"⟩,
-    reading := "Q:不信 列车小队 吉卦&S:变化无常 命数&V:更应相信 自己 天意", status := .formalized,
+    reading := "Q:不信 列车小队 吉卦&S:变化无常 命数&V:更应相信 列车小队 天意", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q:不信 列车小队 吉卦&S:变化无常 命数&V:更应相信 自己 天意", content := q1917L227 }] }
+    alternatives := [{ id := "selected", reason := "Q:不信 列车小队 吉卦&S:变化无常 命数&V:更应相信 列车小队 天意", content := q1917L227 }] }
 
 theorem q1917L227_contents_closed : q1917L227Record.ContentsClosed := by decide
 

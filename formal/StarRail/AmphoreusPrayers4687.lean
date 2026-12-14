@@ -1231,15 +1231,15 @@ def q4687L94Record : SourceReading :=
 theorem q4687L94_contents_closed : q4687L94Record.ContentsClosed := by decide
 
 def q4687L95 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "阿格莱雅") (none) (.conj (.conj (.conj (.conj (.conj (.pred "名为/2" [(.const "自己"), (.const "阿格莱雅")]) (.pred "称号/2" [(.const "阿格莱雅"), (.const "金织")])) (.pred "改衣师/2" [(.const "阿格莱雅"), (.const "奥赫玛")])) (.pred "黄金裔/1" [(.const "阿格莱雅")])) (.pred "受同袍信任/1" [(.const "阿格莱雅")])) (.pred "暂主持黄金裔行动/1" [(.const "阿格莱雅")]))
+  .ascription .assertion (.const "阿格莱雅") (none) (.conj (.conj (.conj (.conj (.conj (.pred "名为/2" [(.const "阿格莱雅"), (.const "阿格莱雅")]) (.pred "称号/2" [(.const "阿格莱雅"), (.const "金织")])) (.pred "改衣师/2" [(.const "阿格莱雅"), (.const "奥赫玛")])) (.pred "黄金裔/1" [(.const "阿格莱雅")])) (.pred "受同袍信任/1" [(.const "阿格莱雅")])) (.pred "暂主持黄金裔行动/1" [(.const "阿格莱雅")]))
 
 def q4687L95Record : SourceReading :=
   { id := "q4687L95",
     sourceRefs := ["q4687L95Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q4687L:node:9btm2b1ozpT1736949131618", "reported:阿格莱雅", "node:9btm2b1ozpT1736949131618"⟩,
-    reading := "S:(名为 自己 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", status := .formalized,
+    reading := "S:(名为 阿格莱雅 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:(名为 自己 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", content := q4687L95 }] }
+    alternatives := [{ id := "selected", reason := "S:(名为 阿格莱雅 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", content := q4687L95 }] }
 
 theorem q4687L95_contents_closed : q4687L95Record.ContentsClosed := by decide
 
@@ -1322,15 +1322,15 @@ def q4687L101Record : SourceReading :=
 theorem q4687L101_contents_closed : q4687L101Record.ContentsClosed := by decide
 
 def q4687L102 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "阿格莱雅") (none) (.conj (.conj (.conj (.conj (.conj (.pred "名为/2" [(.const "自己"), (.const "阿格莱雅")]) (.pred "称号/2" [(.const "阿格莱雅"), (.const "金织")])) (.pred "改衣师/2" [(.const "阿格莱雅"), (.const "奥赫玛")])) (.pred "黄金裔/1" [(.const "阿格莱雅")])) (.pred "受同袍信任/1" [(.const "阿格莱雅")])) (.pred "暂主持黄金裔行动/1" [(.const "阿格莱雅")]))
+  .ascription .assertion (.const "阿格莱雅") (none) (.conj (.conj (.conj (.conj (.conj (.pred "名为/2" [(.const "阿格莱雅"), (.const "阿格莱雅")]) (.pred "称号/2" [(.const "阿格莱雅"), (.const "金织")])) (.pred "改衣师/2" [(.const "阿格莱雅"), (.const "奥赫玛")])) (.pred "黄金裔/1" [(.const "阿格莱雅")])) (.pred "受同袍信任/1" [(.const "阿格莱雅")])) (.pred "暂主持黄金裔行动/1" [(.const "阿格莱雅")]))
 
 def q4687L102Record : SourceReading :=
   { id := "q4687L102",
     sourceRefs := ["q4687L102Ref0", "q4687L95Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q4687L:node:asrcufj5789T1736949132097", "reported:阿格莱雅", "node:asrcufj5789T1736949132097"⟩,
-    reading := "S:(名为 自己 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", status := .formalized,
+    reading := "S:(名为 阿格莱雅 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:(名为 自己 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", content := q4687L102 }] }
+    alternatives := [{ id := "selected", reason := "S:(名为 阿格莱雅 阿格莱雅&称号 阿格莱雅 金织&改衣师 阿格莱雅 奥赫玛&黄金裔 阿格莱雅&受同袍信任 阿格莱雅&暂主持黄金裔行动 阿格莱雅)", content := q4687L102 }] }
 
 theorem q4687L102_contents_closed : q4687L102Record.ContentsClosed := by decide
 
@@ -6769,15 +6769,15 @@ def q4687L554Record : SourceReading :=
 theorem q4687L554_contents_closed : q4687L554Record.ContentsClosed := by decide
 
 def q4687L555 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "达米亚诺斯") (none) (.pred "名为/2" [(.const "自己"), (.const "达米亚诺斯")])) (.ascription .promise (.const "达米亚诺斯") (none) (.pred "向所有人证明天外存在/1" [(.const "达米亚诺斯")]))
+  .conj (.ascription .assertion (.const "达米亚诺斯") (none) (.pred "名为/2" [(.const "达米亚诺斯"), (.const "达米亚诺斯")])) (.ascription .promise (.const "达米亚诺斯") (none) (.pred "向所有人证明天外存在/1" [(.const "达米亚诺斯")]))
 
 def q4687L555Record : SourceReading :=
   { id := "q4687L555",
     sourceRefs := ["q4687L555Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q4687L:node:qnvbev40gwT1736954797687", "reported:达米亚诺斯", "node:qnvbev40gwT1736954797687"⟩,
-    reading := "S:名为 自己 达米亚诺斯&M:向所有人证明天外存在 达米亚诺斯", status := .formalized,
+    reading := "S:名为 达米亚诺斯 达米亚诺斯&M:向所有人证明天外存在 达米亚诺斯", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:名为 自己 达米亚诺斯&M:向所有人证明天外存在 达米亚诺斯", content := q4687L555 }] }
+    alternatives := [{ id := "selected", reason := "S:名为 达米亚诺斯 达米亚诺斯&M:向所有人证明天外存在 达米亚诺斯", content := q4687L555 }] }
 
 theorem q4687L555_contents_closed : q4687L555Record.ContentsClosed := by decide
 

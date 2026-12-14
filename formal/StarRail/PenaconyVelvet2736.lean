@@ -1478,15 +1478,15 @@ def q2736L130Record : SourceReading :=
 theorem q2736L130_contents_closed : q2736L130Record.ContentsClosed := by decide
 
 def q2736L131 : StarRail.Rich.Formula :=
-  .conj (.ascription .evaluation (.const "砂金") (none) (.pred "大/1" [(.const "沙盘")])) (.ascription .intention (.const "砂金") (none) (.implies (.pred "存够钱/1" [(.const "砂金")]) (.pred "建高楼/2" [(.const "砂金"), (.const "自己")])))
+  .conj (.ascription .evaluation (.const "砂金") (none) (.pred "大/1" [(.const "沙盘")])) (.ascription .intention (.const "砂金") (none) (.implies (.pred "存够钱/1" [(.const "砂金")]) (.pred "建高楼/2" [(.const "砂金"), (.const "砂金")])))
 
 def q2736L131Record : SourceReading :=
   { id := "q2736L131",
     sourceRefs := ["q2736L131Ref0"],
     scope := ⟨"hsr-mainline-2.1", "q2736L:node:oksj6isq1c9T1715148903265", "reported:砂金", "node:oksj6isq1c9T1715148903265"⟩,
-    reading := "V:大 沙盘&I:(存够钱 砂金>建高楼 砂金 自己)", status := .formalized,
+    reading := "V:大 沙盘&I:(存够钱 砂金>建高楼 砂金 砂金)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "V:大 沙盘&I:(存够钱 砂金>建高楼 砂金 自己)", content := q2736L131 }] }
+    alternatives := [{ id := "selected", reason := "V:大 沙盘&I:(存够钱 砂金>建高楼 砂金 砂金)", content := q2736L131 }] }
 
 theorem q2736L131_contents_closed : q2736L131Record.ContentsClosed := by decide
 
@@ -3324,28 +3324,28 @@ def q2736L303Record : SourceReading :=
 theorem q2736L303_contents_closed : q2736L303Record.ContentsClosed := by decide
 
 def q2736L304 : StarRail.Rich.Formula :=
-  .ascription .question (.const "星期日") (none) (.pred "爱胜于/3" [(.const "砂金"), (.const "家人"), (.const "自己")])
+  .ascription .question (.const "星期日") (none) (.pred "爱胜于/3" [(.const "砂金"), (.const "家人"), (.const "砂金")])
 
 def q2736L304Record : SourceReading :=
   { id := "q2736L304",
     sourceRefs := ["q2736L304Ref0"],
     scope := ⟨"hsr-mainline-2.1", "q2736L:node:7ubg412v0ggT1715149813490", "reported:星期日", "node:7ubg412v0ggT1715149813490"⟩,
-    reading := "Q:爱胜于 砂金 家人 自己", status := .formalized,
+    reading := "Q:爱胜于 砂金 家人 砂金", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q:爱胜于 砂金 家人 自己", content := q2736L304 }] }
+    alternatives := [{ id := "selected", reason := "Q:爱胜于 砂金 家人 砂金", content := q2736L304 }] }
 
 theorem q2736L304_contents_closed : q2736L304Record.ContentsClosed := by decide
 
 def q2736L305 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "砂金") (none) (.pred "爱胜于/3" [(.const "砂金"), (.const "家人"), (.const "自己")])
+  .ascription .assertion (.const "砂金") (none) (.pred "爱胜于/3" [(.const "砂金"), (.const "家人"), (.const "砂金")])
 
 def q2736L305Record : SourceReading :=
   { id := "q2736L305",
     sourceRefs := ["q2736L305Ref0"],
     scope := ⟨"hsr-mainline-2.1", "q2736L:node:7ubg412v0ggT1715149813490", "reported:砂金", "node:7ubg412v0ggT1715149813490"⟩,
-    reading := "S:爱胜于 砂金 家人 自己", status := .formalized,
+    reading := "S:爱胜于 砂金 家人 砂金", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:爱胜于 砂金 家人 自己", content := q2736L305 }] }
+    alternatives := [{ id := "selected", reason := "S:爱胜于 砂金 家人 砂金", content := q2736L305 }] }
 
 theorem q2736L305_contents_closed : q2736L305Record.ContentsClosed := by decide
 

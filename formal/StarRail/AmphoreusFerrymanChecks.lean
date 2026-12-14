@@ -103,7 +103,7 @@ theorem rescue_limit (a : survivor.Holds m env s) (x : E) (p : m.inSort s "幸�
   ⟨a.1.1.1.2 x p saved,a.1.1.2,a.1.2⟩
 
 theorem guardian (a : care.Holds m env s) (b : name.Holds m env s) :
-    m.relation s "如母亲照料女孩且护其不为死亡所害/1" [m.denote "自己"] ∧ m.relation s "命名/2" [m.denote "女婴",m.denote "遐蝶"] := ⟨a,b⟩
+    m.relation s "如母亲照料女孩且护其不为死亡所害/1" [m.denote "阿蒙内特"] ∧ m.relation s "命名/2" [m.denote "女婴",m.denote "遐蝶"] := ⟨a,b⟩
 
 theorem resistance (a : resist.Holds m env s) (b : release.Holds m env s) (won : m.relation s "齐心战胜塞纳托斯/1" [m.denote "众人"]) :
     ¬ m.relation s "死亡主动抗拒万敌/0" [] ∧ m.relation s "自己在抗拒死亡/1" [m.denote "万敌"] ∧
@@ -181,7 +181,7 @@ theorem assisted_crossing (v : Assignment String) :
   exact ⟨⟨⟨.tail _ (.head _),rfl,rfl⟩,notAlone⟩,.tail _ (.tail _ (.head _)),
     ordinary,viaDragon,fun h => h.2 _ person viaDragon⟩
 
-theorem urgency (a : deadline.Holds m env s) (b : q5180LT1Part1.Holds m env s) (late : ¬ m.relation s "立即动身/1" [m.denote "自己"]) :
+theorem urgency (a : deadline.Holds m env s) (b : q5180LT1Part1.Holds m env s) (late : ¬ m.relation s "立即动身/1" [m.denote "遐蝶"]) :
     m.relation s "未来将尽/1" [m.denote "开拓者"] ∧ m.relation s "开拓者灵魂会先自己回死亡泰坦怀抱/0" [] ∧
     m.relation s "取得半神权能/1" [m.denote "遐蝶"] := ⟨b.1.1.2,a late,b.2⟩
 

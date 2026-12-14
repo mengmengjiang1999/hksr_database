@@ -48,15 +48,15 @@ def q5181LO3Record : SourceReading :=
 theorem q5181LO3_contents_closed : q5181LO3Record.ContentsClosed := by decide
 
 def q5181LO4 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "献死亡火种/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "献死亡火种/1" [(.const "开拓者")])
 
 def q5181LO4Record : SourceReading :=
   { id := "q5181LO4",
     sourceRefs := ["q5181LO4Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:fkqkh9lempkT1744457572754", "interpretation:player-option", "selected:fkqkh9lempkT1744457572754"⟩,
-    reading := "I开拓者:献死亡火种 自己", status := .formalized,
+    reading := "I开拓者:献死亡火种 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:献死亡火种 自己", content := q5181LO4 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:献死亡火种 开拓者", content := q5181LO4 }] }
 
 theorem q5181LO4_contents_closed : q5181LO4Record.ContentsClosed := by decide
 

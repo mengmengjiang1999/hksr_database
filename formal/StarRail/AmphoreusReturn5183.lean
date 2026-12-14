@@ -113,15 +113,15 @@ def q5183L8Record : SourceReading :=
 theorem q5183L8_contents_closed : q5183L8Record.ContentsClosed := by decide
 
 def q5183L9 : StarRail.Rich.Formula :=
-  .conj (.pred "死亡主人/1" [(.const "遐蝶")]) (.ascription .obligation (.const "遐蝶") (none) (.pred "悉心照花使发芽绽放/1" [(.const "自己")]))
+  .conj (.pred "死亡主人/1" [(.const "遐蝶")]) (.ascription .obligation (.const "遐蝶") (none) (.pred "悉心照花使发芽绽放/1" [(.const "遐蝶")]))
 
 def q5183L9Record : SourceReading :=
   { id := "q5183L9",
     sourceRefs := ["q5183L9Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:2zqlihtka4wT1744455701586", "reported:遐蝶", "node:2zqlihtka4wT1744455701586"⟩,
-    reading := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 自己", status := .formalized,
+    reading := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 自己", content := q5183L9 }] }
+    alternatives := [{ id := "selected", reason := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 遐蝶", content := q5183L9 }] }
 
 theorem q5183L9_contents_closed : q5183L9Record.ContentsClosed := by decide
 
@@ -165,15 +165,15 @@ def q5183L12Record : SourceReading :=
 theorem q5183L12_contents_closed : q5183L12Record.ContentsClosed := by decide
 
 def q5183L13 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "遐蝶") (none) (.conj (.pred "已掌握死亡神权/1" [(.const "遐蝶")]) (.pred "曾引世间亡魂来此/1" [(.const "死亡")]))) (.ascription .intention (.const "遐蝶") (none) (.pred "开冥府门引主角返生者世界/1" [(.const "自己")]))
+  .conj (.ascription .assertion (.const "遐蝶") (none) (.conj (.pred "已掌握死亡神权/1" [(.const "遐蝶")]) (.pred "曾引世间亡魂来此/1" [(.const "死亡")]))) (.ascription .intention (.const "遐蝶") (none) (.pred "开冥府门引主角返生者世界/1" [(.const "遐蝶")]))
 
 def q5183L13Record : SourceReading :=
   { id := "q5183L13",
     sourceRefs := ["q5183L13Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:2zqlihtka4wT1744455701586", "reported:遐蝶", "node:2zqlihtka4wT1744455701586"⟩,
-    reading := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 自己", status := .formalized,
+    reading := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 自己", content := q5183L13 }] }
+    alternatives := [{ id := "selected", reason := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 遐蝶", content := q5183L13 }] }
 
 theorem q5183L13_contents_closed : q5183L13Record.ContentsClosed := by decide
 
@@ -230,15 +230,15 @@ def q5183L17Record : SourceReading :=
 theorem q5183L17_contents_closed : q5183L17Record.ContentsClosed := by decide
 
 def q5183L18 : StarRail.Rich.Formula :=
-  .conj (.pred "死亡主人/1" [(.const "遐蝶")]) (.ascription .obligation (.const "遐蝶") (none) (.pred "悉心照花使发芽绽放/1" [(.const "自己")]))
+  .conj (.pred "死亡主人/1" [(.const "遐蝶")]) (.ascription .obligation (.const "遐蝶") (none) (.pred "悉心照花使发芽绽放/1" [(.const "遐蝶")]))
 
 def q5183L18Record : SourceReading :=
   { id := "q5183L18",
     sourceRefs := ["q5183L18Ref0", "q5183L9Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:gmlc2ndsiviT1744455701815", "reported:遐蝶", "node:gmlc2ndsiviT1744455701815"⟩,
-    reading := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 自己", status := .formalized,
+    reading := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 自己", content := q5183L18 }] }
+    alternatives := [{ id := "selected", reason := "死亡主人 遐蝶&D遐蝶:悉心照花使发芽绽放 遐蝶", content := q5183L18 }] }
 
 theorem q5183L18_contents_closed : q5183L18Record.ContentsClosed := by decide
 
@@ -282,15 +282,15 @@ def q5183L21Record : SourceReading :=
 theorem q5183L21_contents_closed : q5183L21Record.ContentsClosed := by decide
 
 def q5183L22 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "遐蝶") (none) (.conj (.pred "已掌握死亡神权/1" [(.const "遐蝶")]) (.pred "曾引世间亡魂来此/1" [(.const "死亡")]))) (.ascription .intention (.const "遐蝶") (none) (.pred "开冥府门引主角返生者世界/1" [(.const "自己")]))
+  .conj (.ascription .assertion (.const "遐蝶") (none) (.conj (.pred "已掌握死亡神权/1" [(.const "遐蝶")]) (.pred "曾引世间亡魂来此/1" [(.const "死亡")]))) (.ascription .intention (.const "遐蝶") (none) (.pred "开冥府门引主角返生者世界/1" [(.const "遐蝶")]))
 
 def q5183L22Record : SourceReading :=
   { id := "q5183L22",
     sourceRefs := ["q5183L22Ref0", "q5183L13Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:gmlc2ndsiviT1744455701815", "reported:遐蝶", "node:gmlc2ndsiviT1744455701815"⟩,
-    reading := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 自己", status := .formalized,
+    reading := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 自己", content := q5183L22 }] }
+    alternatives := [{ id := "selected", reason := "S遐蝶:(已掌握死亡神权 遐蝶&曾引世间亡魂来此 死亡)&I遐蝶:开冥府门引主角返生者世界 遐蝶", content := q5183L22 }] }
 
 theorem q5183L22_contents_closed : q5183L22Record.ContentsClosed := by decide
 
@@ -360,15 +360,15 @@ def q5183L27Record : SourceReading :=
 theorem q5183L27_contents_closed : q5183L27Record.ContentsClosed := by decide
 
 def q5183L28 : StarRail.Rich.Formula :=
-  .conj (.ascription .request (.const "遐蝶") (none) (.pred "视本次为极特殊个案/1" [(.const "开拓者")])) (.ascription .promise (.const "遐蝶") (none) (.pred "为逐火尽力引返/1" [(.const "自己")]))
+  .conj (.ascription .request (.const "遐蝶") (none) (.pred "视本次为极特殊个案/1" [(.const "开拓者")])) (.ascription .promise (.const "遐蝶") (none) (.pred "为逐火尽力引返/1" [(.const "遐蝶")]))
 
 def q5183L28Record : SourceReading :=
   { id := "q5183L28",
     sourceRefs := ["q5183L28Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:e47kjjkwe2aT1744455742654", "reported:遐蝶", "node:e47kjjkwe2aT1744455742654"⟩,
-    reading := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 自己", status := .formalized,
+    reading := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 自己", content := q5183L28 }] }
+    alternatives := [{ id := "selected", reason := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 遐蝶", content := q5183L28 }] }
 
 theorem q5183L28_contents_closed : q5183L28Record.ContentsClosed := by decide
 
@@ -425,15 +425,15 @@ def q5183L32Record : SourceReading :=
 theorem q5183L32_contents_closed : q5183L32Record.ContentsClosed := by decide
 
 def q5183L33 : StarRail.Rich.Formula :=
-  .conj (.ascription .request (.const "遐蝶") (none) (.pred "视本次为极特殊个案/1" [(.const "开拓者")])) (.ascription .promise (.const "遐蝶") (none) (.pred "为逐火尽力引返/1" [(.const "自己")]))
+  .conj (.ascription .request (.const "遐蝶") (none) (.pred "视本次为极特殊个案/1" [(.const "开拓者")])) (.ascription .promise (.const "遐蝶") (none) (.pred "为逐火尽力引返/1" [(.const "遐蝶")]))
 
 def q5183L33Record : SourceReading :=
   { id := "q5183L33",
     sourceRefs := ["q5183L33Ref0", "q5183L28Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:00lmx8w0l3naiT1744455795327", "reported:遐蝶", "node:00lmx8w0l3naiT1744455795327"⟩,
-    reading := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 自己", status := .formalized,
+    reading := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 自己", content := q5183L33 }] }
+    alternatives := [{ id := "selected", reason := "R遐蝶:视本次为极特殊个案 开拓者&M遐蝶:为逐火尽力引返 遐蝶", content := q5183L33 }] }
 
 theorem q5183L33_contents_closed : q5183L33Record.ContentsClosed := by decide
 
@@ -802,15 +802,15 @@ def q5183L69Record : SourceReading :=
 theorem q5183L69_contents_closed : q5183L69Record.ContentsClosed := by decide
 
 def q5183L70 : StarRail.Rich.Formula :=
-  .ascription .conjecture (.const "开拓者") (none) (.pred "快到终点/1" [(.const "自己")])
+  .ascription .conjecture (.const "开拓者") (none) (.pred "快到终点/1" [(.const "开拓者")])
 
 def q5183L70Record : SourceReading :=
   { id := "q5183L70",
     sourceRefs := ["q5183L70Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5183L:node:3tb431lqsnwT1744456498481", "reported:开拓者", "node:3tb431lqsnwT1744456498481"⟩,
-    reading := "G开拓者:快到终点 自己", status := .formalized,
+    reading := "G开拓者:快到终点 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "G开拓者:快到终点 自己", content := q5183L70 }] }
+    alternatives := [{ id := "selected", reason := "G开拓者:快到终点 开拓者", content := q5183L70 }] }
 
 theorem q5183L70_contents_closed : q5183L70Record.ContentsClosed := by decide
 
@@ -841,7 +841,7 @@ def q5183L72Record : SourceReading :=
 theorem q5183L72_contents_closed : q5183L72Record.ContentsClosed := by decide
 
 def q5183L74 : StarRail.Rich.Formula :=
-  .conj (.pred "已到归途终点/1" [(.const "开拓者")]) (.possible (.const "开拓者") (.pred "还能最后回看花海/1" [(.const "自己")]))
+  .conj (.pred "已到归途终点/1" [(.const "开拓者")]) (.possible (.const "开拓者") (.pred "还能最后回看花海/1" [(.const "开拓者")]))
 
 def q5183L74Record : SourceReading :=
   { id := "q5183L74",

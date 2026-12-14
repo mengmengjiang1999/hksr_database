@@ -337,15 +337,15 @@ def q5181L28Record : SourceReading :=
 theorem q5181L28_contents_closed : q5181L28Record.ContentsClosed := by decide
 
 def q5181L29 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "遐蝶") (none) (.pred "让冥界成为温柔归处/1" [(.const "自己")])
+  .ascription .promise (.const "遐蝶") (none) (.pred "让冥界成为温柔归处/1" [(.const "遐蝶")])
 
 def q5181L29Record : SourceReading :=
   { id := "q5181L29",
     sourceRefs := ["q5181L29Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:p1aukmp2qs9T1744457381703", "reported:遐蝶", "node:p1aukmp2qs9T1744457381703"⟩,
-    reading := "M遐蝶:让冥界成为温柔归处 自己", status := .formalized,
+    reading := "M遐蝶:让冥界成为温柔归处 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M遐蝶:让冥界成为温柔归处 自己", content := q5181L29 }] }
+    alternatives := [{ id := "selected", reason := "M遐蝶:让冥界成为温柔归处 遐蝶", content := q5181L29 }] }
 
 theorem q5181L29_contents_closed : q5181L29Record.ContentsClosed := by decide
 
@@ -1273,7 +1273,7 @@ def q5181L104Record : SourceReading :=
 theorem q5181L104_contents_closed : q5181L104Record.ContentsClosed := by decide
 
 def q5181L105 : StarRail.Rich.Formula :=
-  .conj (.ascription .request (.const "那刻夏") (none) (.pred "尽快处决/1" [(.const "自己")])) (.pred "目的/2" [(.const "该请求"), (.const "免律法蒙羞且免耽误创造新世界")])
+  .conj (.ascription .request (.const "那刻夏") (none) (.pred "尽快处决/1" [(.const "那刻夏")])) (.pred "目的/2" [(.const "该请求"), (.const "免律法蒙羞且免耽误创造新世界")])
 
 def q5181L105Record : SourceReading :=
   { id := "q5181L105",
@@ -1312,15 +1312,15 @@ def q5181L107Record : SourceReading :=
 theorem q5181L107_contents_closed : q5181L107Record.ContentsClosed := by decide
 
 def q5181L108 : StarRail.Rich.Formula :=
-  .conj (.pred "有意义/2" [(.const "成神"), (.const "那刻夏")]) (.ascription .hearsay (.const "那刻夏") (none) (.implies (.pred "真忘自己身份/1" [(.const "自己")]) (.pred "仍聪明/1" [(.const "自己")])))
+  .conj (.pred "有意义/2" [(.const "成神"), (.const "那刻夏")]) (.ascription .hearsay (.const "那刻夏") (none) (.implies (.pred "真忘自己身份/1" [(.const "那刻夏")]) (.pred "仍聪明/1" [(.const "那刻夏")])))
 
 def q5181L108Record : SourceReading :=
   { id := "q5181L108",
     sourceRefs := ["q5181L108Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:fkqkh9lempkT1744457572754", "reported:那刻夏", "node:fkqkh9lempkT1744457572754"⟩,
-    reading := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 自己>仍聪明 自己)", status := .formalized,
+    reading := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 那刻夏>仍聪明 那刻夏)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 自己>仍聪明 自己)", content := q5181L108 }] }
+    alternatives := [{ id := "selected", reason := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 那刻夏>仍聪明 那刻夏)", content := q5181L108 }] }
 
 theorem q5181L108_contents_closed : q5181L108Record.ContentsClosed := by decide
 
@@ -1494,15 +1494,15 @@ def q5181L121Record : SourceReading :=
 theorem q5181L121_contents_closed : q5181L121Record.ContentsClosed := by decide
 
 def q5181L123 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "白厄") (none) (.pred "引领所有己方人新世界重逢/1" [(.const "自己")])
+  .ascription .promise (.const "白厄") (none) (.pred "引领所有己方人新世界重逢/1" [(.const "白厄")])
 
 def q5181L123Record : SourceReading :=
   { id := "q5181L123",
     sourceRefs := ["q5181L123Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:fkqkh9lempkT1744457572754", "reported:白厄", "node:fkqkh9lempkT1744457572754"⟩,
-    reading := "M白厄:引领所有己方人新世界重逢 自己", status := .formalized,
+    reading := "M白厄:引领所有己方人新世界重逢 白厄", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M白厄:引领所有己方人新世界重逢 自己", content := q5181L123 }] }
+    alternatives := [{ id := "selected", reason := "M白厄:引领所有己方人新世界重逢 白厄", content := q5181L123 }] }
 
 theorem q5181L123_contents_closed : q5181L123Record.ContentsClosed := by decide
 
@@ -1806,7 +1806,7 @@ def q5181L147Record : SourceReading :=
 theorem q5181L147_contents_closed : q5181L147Record.ContentsClosed := by decide
 
 def q5181L148 : StarRail.Rich.Formula :=
-  .conj (.ascription .request (.const "那刻夏") (none) (.pred "尽快处决/1" [(.const "自己")])) (.pred "目的/2" [(.const "该请求"), (.const "免律法蒙羞且免耽误创造新世界")])
+  .conj (.ascription .request (.const "那刻夏") (none) (.pred "尽快处决/1" [(.const "那刻夏")])) (.pred "目的/2" [(.const "该请求"), (.const "免律法蒙羞且免耽误创造新世界")])
 
 def q5181L148Record : SourceReading :=
   { id := "q5181L148",
@@ -1845,15 +1845,15 @@ def q5181L150Record : SourceReading :=
 theorem q5181L150_contents_closed : q5181L150Record.ContentsClosed := by decide
 
 def q5181L151 : StarRail.Rich.Formula :=
-  .conj (.pred "有意义/2" [(.const "成神"), (.const "那刻夏")]) (.ascription .hearsay (.const "那刻夏") (none) (.implies (.pred "真忘自己身份/1" [(.const "自己")]) (.pred "仍聪明/1" [(.const "自己")])))
+  .conj (.pred "有意义/2" [(.const "成神"), (.const "那刻夏")]) (.ascription .hearsay (.const "那刻夏") (none) (.implies (.pred "真忘自己身份/1" [(.const "那刻夏")]) (.pred "仍聪明/1" [(.const "那刻夏")])))
 
 def q5181L151Record : SourceReading :=
   { id := "q5181L151",
     sourceRefs := ["q5181L151Ref0", "q5181L108Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:5slz9mb0kz2T1744457573053", "reported:那刻夏", "node:5slz9mb0kz2T1744457573053"⟩,
-    reading := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 自己>仍聪明 自己)", status := .formalized,
+    reading := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 那刻夏>仍聪明 那刻夏)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 自己>仍聪明 自己)", content := q5181L151 }] }
+    alternatives := [{ id := "selected", reason := "有意义 成神 那刻夏&H那刻夏:(真忘自己身份 那刻夏>仍聪明 那刻夏)", content := q5181L151 }] }
 
 theorem q5181L151_contents_closed : q5181L151Record.ContentsClosed := by decide
 
@@ -2027,15 +2027,15 @@ def q5181L164Record : SourceReading :=
 theorem q5181L164_contents_closed : q5181L164Record.ContentsClosed := by decide
 
 def q5181L166 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "白厄") (none) (.pred "引领所有己方人新世界重逢/1" [(.const "自己")])
+  .ascription .promise (.const "白厄") (none) (.pred "引领所有己方人新世界重逢/1" [(.const "白厄")])
 
 def q5181L166Record : SourceReading :=
   { id := "q5181L166",
     sourceRefs := ["q5181L166Ref0", "q5181L123Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:5slz9mb0kz2T1744457573053", "reported:白厄", "node:5slz9mb0kz2T1744457573053"⟩,
-    reading := "M白厄:引领所有己方人新世界重逢 自己", status := .formalized,
+    reading := "M白厄:引领所有己方人新世界重逢 白厄", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M白厄:引领所有己方人新世界重逢 自己", content := q5181L166 }] }
+    alternatives := [{ id := "selected", reason := "M白厄:引领所有己方人新世界重逢 白厄", content := q5181L166 }] }
 
 theorem q5181L166_contents_closed : q5181L166Record.ContentsClosed := by decide
 
@@ -2339,7 +2339,7 @@ def q5181L190Record : SourceReading :=
 theorem q5181L190_contents_closed : q5181L190Record.ContentsClosed := by decide
 
 def q5181L191 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "那刻夏") (none) (.pred "用瑟希斯灵魂给新世界播怀疑种子/1" [(.const "自己")])
+  .ascription .intention (.const "那刻夏") (none) (.pred "用瑟希斯灵魂给新世界播怀疑种子/1" [(.const "那刻夏")])
 
 def q5181L191Record : SourceReading :=
   { id := "q5181L191",
@@ -2430,15 +2430,15 @@ def q5181L198Record : SourceReading :=
 theorem q5181L198_contents_closed : q5181L198Record.ContentsClosed := by decide
 
 def q5181L199 : StarRail.Rich.Formula :=
-  .conj (.at "初醒时" (.pred "记忆空白/1" [(.const "三月七")])) (.ascription .intention (.const "姬子") (none) (.pred "最坏打算也阻同样失忆再发生/1" [(.const "自己")]))
+  .conj (.at "初醒时" (.pred "记忆空白/1" [(.const "三月七")])) (.ascription .intention (.const "姬子") (none) (.pred "最坏打算也阻同样失忆再发生/1" [(.const "姬子")]))
 
 def q5181L199Record : SourceReading :=
   { id := "q5181L199",
     sourceRefs := ["q5181L199Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:aihke54ga5iT1744457781647", "reported:姬子", "node:aihke54ga5iT1744457781647"⟩,
-    reading := "@初醒时:记忆空白 三月七&I姬子:最坏打算也阻同样失忆再发生 自己", status := .formalized,
+    reading := "@初醒时:记忆空白 三月七&I姬子:最坏打算也阻同样失忆再发生 姬子", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@初醒时:记忆空白 三月七&I姬子:最坏打算也阻同样失忆再发生 自己", content := q5181L199 }] }
+    alternatives := [{ id := "selected", reason := "@初醒时:记忆空白 三月七&I姬子:最坏打算也阻同样失忆再发生 姬子", content := q5181L199 }] }
 
 theorem q5181L199_contents_closed : q5181L199Record.ContentsClosed := by decide
 

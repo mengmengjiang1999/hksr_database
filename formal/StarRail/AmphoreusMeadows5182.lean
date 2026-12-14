@@ -347,15 +347,15 @@ def q5182L29Record : SourceReading :=
 theorem q5182L29_contents_closed : q5182L29Record.ContentsClosed := by decide
 
 def q5182L30 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "塞纳托斯") (none) (.pred "从最初讲起/1" [(.const "自己")])
+  .ascription .intention (.const "塞纳托斯") (none) (.pred "从最初讲起/1" [(.const "塞纳托斯")])
 
 def q5182L30Record : SourceReading :=
   { id := "q5182L30",
     sourceRefs := ["q5182L30Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5182L:node:2fy912unhtmT1744455163613", "reported:塞纳托斯", "node:2fy912unhtmT1744455163613"⟩,
-    reading := "I塞纳托斯:从最初讲起 自己", status := .formalized,
+    reading := "I塞纳托斯:从最初讲起 塞纳托斯", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I塞纳托斯:从最初讲起 自己", content := q5182L30 }] }
+    alternatives := [{ id := "selected", reason := "I塞纳托斯:从最初讲起 塞纳托斯", content := q5182L30 }] }
 
 theorem q5182L30_contents_closed : q5182L30Record.ContentsClosed := by decide
 
@@ -763,28 +763,28 @@ def q5182L63Record : SourceReading :=
 theorem q5182L63_contents_closed : q5182L63Record.ContentsClosed := by decide
 
 def q5182L64 : StarRail.Rich.Formula :=
-  .conj (.at "不久前" (.pred "意识到/2" [(.const "遐蝶"), (.const "诅咒经历使其理解人生")])) (.ascription .hearsay (.const "遐蝶") (none) (.counterfactual (.neg (.pred "曾获该赐福/1" [(.const "自己")])) (.pred "无法理解感情来由与自身使命/1" [(.const "自己")])))
+  .conj (.at "不久前" (.pred "意识到/2" [(.const "遐蝶"), (.const "诅咒经历使其理解人生")])) (.ascription .hearsay (.const "遐蝶") (none) (.counterfactual (.neg (.pred "曾获该赐福/1" [(.const "遐蝶")])) (.pred "无法理解感情来由与自身使命/1" [(.const "遐蝶")])))
 
 def q5182L64Record : SourceReading :=
   { id := "q5182L64",
     sourceRefs := ["q5182L64Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5182L:node:az0p4f1la0fT1744455232535", "reported:遐蝶", "node:az0p4f1la0fT1744455232535"⟩,
-    reading := "@不久前:意识到 遐蝶 诅咒经历使其理解人生&H遐蝶:(!曾获该赐福 自己~无法理解感情来由与自身使命 自己)", status := .formalized,
+    reading := "@不久前:意识到 遐蝶 诅咒经历使其理解人生&H遐蝶:(!曾获该赐福 遐蝶~无法理解感情来由与自身使命 遐蝶)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@不久前:意识到 遐蝶 诅咒经历使其理解人生&H遐蝶:(!曾获该赐福 自己~无法理解感情来由与自身使命 自己)", content := q5182L64 }] }
+    alternatives := [{ id := "selected", reason := "@不久前:意识到 遐蝶 诅咒经历使其理解人生&H遐蝶:(!曾获该赐福 遐蝶~无法理解感情来由与自身使命 遐蝶)", content := q5182L64 }] }
 
 theorem q5182L64_contents_closed : q5182L64Record.ContentsClosed := by decide
 
 def q5182L65 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "遐蝶") (none) (.counterfactual (.neg (.pred "曾获该赐福/1" [(.const "自己")])) (.pred "不能至此与宿命半身重逢分享过去及风景/0" []))
+  .ascription .hearsay (.const "遐蝶") (none) (.counterfactual (.neg (.pred "曾获该赐福/1" [(.const "遐蝶")])) (.pred "不能至此与宿命半身重逢分享过去及风景/0" []))
 
 def q5182L65Record : SourceReading :=
   { id := "q5182L65",
     sourceRefs := ["q5182L65Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5182L:node:az0p4f1la0fT1744455232535", "reported:遐蝶", "node:az0p4f1la0fT1744455232535"⟩,
-    reading := "H遐蝶:(!曾获该赐福 自己~不能至此与宿命半身重逢分享过去及风景)", status := .formalized,
+    reading := "H遐蝶:(!曾获该赐福 遐蝶~不能至此与宿命半身重逢分享过去及风景)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H遐蝶:(!曾获该赐福 自己~不能至此与宿命半身重逢分享过去及风景)", content := q5182L65 }] }
+    alternatives := [{ id := "selected", reason := "H遐蝶:(!曾获该赐福 遐蝶~不能至此与宿命半身重逢分享过去及风景)", content := q5182L65 }] }
 
 theorem q5182L65_contents_closed : q5182L65Record.ContentsClosed := by decide
 
@@ -1234,28 +1234,28 @@ def q5182L101Record : SourceReading :=
 theorem q5182L101_contents_closed : q5182L101Record.ContentsClosed := by decide
 
 def q5182L103 : StarRail.Rich.Formula :=
-  .conj (.ascription .promise (.const "遐蝶") (none) (.pred "会完成试炼并永居冥界/1" [(.const "自己")])) (.ascription .promise (.const "遐蝶") (none) (.pred "使冥河归此化雨播魂冥土/1" [(.const "自己")]))
+  .conj (.ascription .promise (.const "遐蝶") (none) (.pred "会完成试炼并永居冥界/1" [(.const "遐蝶")])) (.ascription .promise (.const "遐蝶") (none) (.pred "使冥河归此化雨播魂冥土/1" [(.const "遐蝶")]))
 
 def q5182L103Record : SourceReading :=
   { id := "q5182L103",
     sourceRefs := ["q5182L103Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5182L:node:az0p4f1la0fT1744455232535", "reported:遐蝶", "node:az0p4f1la0fT1744455232535"⟩,
-    reading := "M遐蝶:会完成试炼并永居冥界 自己&M遐蝶:使冥河归此化雨播魂冥土 自己", status := .formalized,
+    reading := "M遐蝶:会完成试炼并永居冥界 遐蝶&M遐蝶:使冥河归此化雨播魂冥土 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M遐蝶:会完成试炼并永居冥界 自己&M遐蝶:使冥河归此化雨播魂冥土 自己", content := q5182L103 }] }
+    alternatives := [{ id := "selected", reason := "M遐蝶:会完成试炼并永居冥界 遐蝶&M遐蝶:使冥河归此化雨播魂冥土 遐蝶", content := q5182L103 }] }
 
 theorem q5182L103_contents_closed : q5182L103Record.ContentsClosed := by decide
 
 def q5182L104 : StarRail.Rich.Formula :=
-  .conj (.ascription .prediction (.const "遐蝶") (none) (.pred "生死重流转/0" [])) (.ascription .promise (.const "遐蝶") (none) (.pred "让其花海承载悲喜众魂永有生机/1" [(.const "自己")]))
+  .conj (.ascription .prediction (.const "遐蝶") (none) (.pred "生死重流转/0" [])) (.ascription .promise (.const "遐蝶") (none) (.pred "让其花海承载悲喜众魂永有生机/1" [(.const "遐蝶")]))
 
 def q5182L104Record : SourceReading :=
   { id := "q5182L104",
     sourceRefs := ["q5182L104Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5182L:node:az0p4f1la0fT1744455232535", "reported:遐蝶", "node:az0p4f1la0fT1744455232535"⟩,
-    reading := "P遐蝶:生死重流转&M遐蝶:让其花海承载悲喜众魂永有生机 自己", status := .formalized,
+    reading := "P遐蝶:生死重流转&M遐蝶:让其花海承载悲喜众魂永有生机 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "P遐蝶:生死重流转&M遐蝶:让其花海承载悲喜众魂永有生机 自己", content := q5182L104 }] }
+    alternatives := [{ id := "selected", reason := "P遐蝶:生死重流转&M遐蝶:让其花海承载悲喜众魂永有生机 遐蝶", content := q5182L104 }] }
 
 theorem q5182L104_contents_closed : q5182L104Record.ContentsClosed := by decide
 
@@ -1312,15 +1312,15 @@ def q5182L109Record : SourceReading :=
 theorem q5182L109_contents_closed : q5182L109Record.ContentsClosed := by decide
 
 def q5182L110 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "遐蝶") (none) (.pred "不忘记玻吕茜亚/1" [(.const "自己")])
+  .ascription .promise (.const "遐蝶") (none) (.pred "不忘记玻吕茜亚/1" [(.const "遐蝶")])
 
 def q5182L110Record : SourceReading :=
   { id := "q5182L110",
     sourceRefs := ["q5182L110Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5182L:node:az0p4f1la0fT1744455232535", "reported:遐蝶", "node:az0p4f1la0fT1744455232535"⟩,
-    reading := "M遐蝶:不忘记玻吕茜亚 自己", status := .formalized,
+    reading := "M遐蝶:不忘记玻吕茜亚 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M遐蝶:不忘记玻吕茜亚 自己", content := q5182L110 }] }
+    alternatives := [{ id := "selected", reason := "M遐蝶:不忘记玻吕茜亚 遐蝶", content := q5182L110 }] }
 
 theorem q5182L110_contents_closed : q5182L110Record.ContentsClosed := by decide
 
@@ -1351,7 +1351,7 @@ def q5182L112Record : SourceReading :=
 theorem q5182L112_contents_closed : q5182L112Record.ContentsClosed := by decide
 
 def q5182L113 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "遐蝶") (none) (.implies (.pred "来世再见/1" [(.const "双子")]) (.pred "会紧紧拥抱对方/1" [(.const "自己")]))
+  .ascription .promise (.const "遐蝶") (none) (.implies (.pred "来世再见/1" [(.const "双子")]) (.pred "会紧紧拥抱对方/1" [(.const "遐蝶")]))
 
 def q5182L113Record : SourceReading :=
   { id := "q5182L113",
@@ -1416,15 +1416,15 @@ def q5182L118Record : SourceReading :=
 theorem q5182L118_contents_closed : q5182L118Record.ContentsClosed := by decide
 
 def q5182L119 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "遐蝶") (none) (.pred "为死亡带安息/1" [(.const "自己")])
+  .ascription .promise (.const "遐蝶") (none) (.pred "为死亡带安息/1" [(.const "遐蝶")])
 
 def q5182L119Record : SourceReading :=
   { id := "q5182L119",
     sourceRefs := ["q5182L119Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5182L:node:az0p4f1la0fT1744455232535", "reported:遐蝶", "node:az0p4f1la0fT1744455232535"⟩,
-    reading := "M遐蝶:为死亡带安息 自己", status := .formalized,
+    reading := "M遐蝶:为死亡带安息 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M遐蝶:为死亡带安息 自己", content := q5182L119 }] }
+    alternatives := [{ id := "selected", reason := "M遐蝶:为死亡带安息 遐蝶", content := q5182L119 }] }
 
 theorem q5182L119_contents_closed : q5182L119Record.ContentsClosed := by decide
 

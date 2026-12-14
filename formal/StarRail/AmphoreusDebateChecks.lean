@@ -105,8 +105,8 @@ theorem mortality (a : mortals.Holds m env (imageState m s)) (b : loved.Holds m 
   ⟨a x p,b⟩
 
 theorem hypothetical_reply (a : whatIf.Holds m env (imageState m s)) (b : willing.Holds m env (imageState m s))
-    (taught : m.relation (imageState m s) "传授/3" [m.denote "卡吕普索",m.denote "玻吕茜亚",m.denote "炼金术"]) (able : m.relation (imageState m s) "拥有起死回生力量/1" [m.denote "自己"]) :
-    m.relation (imageState m s) "会用于复活珍视之人/2" [m.denote "玻吕茜亚",m.denote "炼金术"] ∧ m.relation (imageState m s) "会毫不犹豫使用/2" [m.denote "自己",m.denote "该力量"] := ⟨a taught,b able⟩
+    (taught : m.relation (imageState m s) "传授/3" [m.denote "卡吕普索",m.denote "玻吕茜亚",m.denote "炼金术"]) (able : m.relation (imageState m s) "拥有起死回生力量/1" [m.denote "玻吕茜亚"]) :
+    m.relation (imageState m s) "会用于复活珍视之人/2" [m.denote "玻吕茜亚",m.denote "炼金术"] ∧ m.relation (imageState m s) "会毫不犹豫使用/2" [m.denote "玻吕茜亚",m.denote "该力量"] := ⟨a taught,b able⟩
 
 theorem only_dark_flame (a : scene.Holds m env (imageState m s)) (x : E) (p : m.inSort (imageState m s) "火种" x) :
     m.intMeasure (imageState m s) "总枚数/1" [m.denote "火种"] = 12 ∧ (¬ m.relation (imageState m s) "已点亮/1" [x] ↔ x = m.denote "死亡火种") := by

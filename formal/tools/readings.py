@@ -17,6 +17,10 @@ PRECEDENCE = {">": 1, "~": 1, "|": 2, "&": 3}
 
 
 def term(word):
+    # A reflexive may refer to the addressee, an embedded speaker or
+    # a bound variable. A rigid name would merge unrelated referents.
+    if word == "自己":
+        raise ValueError("resolve 自己 to its referent or bind a variable")
     if word.startswith("$"):
         return {"var": word[1:]}
     if word.startswith("%"):

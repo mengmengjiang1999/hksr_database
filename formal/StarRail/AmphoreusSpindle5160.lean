@@ -3246,15 +3246,15 @@ def q5160L250Record : SourceReading :=
 theorem q5160L250_contents_closed : q5160L250Record.ContentsClosed := by decide
 
 def q5160L251 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "痛苦/1" [(.const "欧洛尼斯")]) (.ascription .question (.const "欧洛尼斯") (none) (.pred "已经到尽头/1" [(.const "自己")]))) (.ascription .question (.const "欧洛尼斯") (none) (.pred "即将结束/1" [(.const "自己孤独岁月")]))
+  .conj (.conj (.pred "痛苦/1" [(.const "欧洛尼斯")]) (.ascription .question (.const "欧洛尼斯") (none) (.pred "已经到尽头/1" [(.const "欧洛尼斯")]))) (.ascription .question (.const "欧洛尼斯") (none) (.pred "即将结束/1" [(.const "自己孤独岁月")]))
 
 def q5160L251Record : SourceReading :=
   { id := "q5160L251",
     sourceRefs := ["q5160L251Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:rjh7ke3ohkfT1744206254495", "reported:欧洛尼斯之声", "node:rjh7ke3ohkfT1744206254495"⟩,
-    reading := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 自己&Q欧洛尼斯:即将结束 自己孤独岁月", status := .formalized,
+    reading := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 欧洛尼斯&Q欧洛尼斯:即将结束 自己孤独岁月", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 自己&Q欧洛尼斯:即将结束 自己孤独岁月", content := q5160L251 }] }
+    alternatives := [{ id := "selected", reason := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 欧洛尼斯&Q欧洛尼斯:即将结束 自己孤独岁月", content := q5160L251 }] }
 
 theorem q5160L251_contents_closed : q5160L251Record.ContentsClosed := by decide
 
@@ -3376,15 +3376,15 @@ def q5160L260Record : SourceReading :=
 theorem q5160L260_contents_closed : q5160L260Record.ContentsClosed := by decide
 
 def q5160L261 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "痛苦/1" [(.const "欧洛尼斯")]) (.ascription .question (.const "欧洛尼斯") (none) (.pred "已经到尽头/1" [(.const "自己")]))) (.ascription .question (.const "欧洛尼斯") (none) (.pred "即将结束/1" [(.const "自己孤独岁月")]))
+  .conj (.conj (.pred "痛苦/1" [(.const "欧洛尼斯")]) (.ascription .question (.const "欧洛尼斯") (none) (.pred "已经到尽头/1" [(.const "欧洛尼斯")]))) (.ascription .question (.const "欧洛尼斯") (none) (.pred "即将结束/1" [(.const "自己孤独岁月")]))
 
 def q5160L261Record : SourceReading :=
   { id := "q5160L261",
     sourceRefs := ["q5160L261Ref0", "q5160L251Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:vgas5ng7unrT1744206254657", "reported:欧洛尼斯之声", "node:vgas5ng7unrT1744206254657"⟩,
-    reading := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 自己&Q欧洛尼斯:即将结束 自己孤独岁月", status := .formalized,
+    reading := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 欧洛尼斯&Q欧洛尼斯:即将结束 自己孤独岁月", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 自己&Q欧洛尼斯:即将结束 自己孤独岁月", content := q5160L261 }] }
+    alternatives := [{ id := "selected", reason := "痛苦 欧洛尼斯&Q欧洛尼斯:已经到尽头 欧洛尼斯&Q欧洛尼斯:即将结束 自己孤独岁月", content := q5160L261 }] }
 
 theorem q5160L261_contents_closed : q5160L261Record.ContentsClosed := by decide
 
@@ -5807,15 +5807,15 @@ def q5160L449Record : SourceReading :=
 theorem q5160L449_contents_closed : q5160L449Record.ContentsClosed := by decide
 
 def q5160L450 : StarRail.Rich.Formula :=
-  .conj (.pred "道歉/2" [(.const "遐蝶"), (.const "未早察觉")]) (.ascription .evaluation (.const "遐蝶") (none) (.pred "应更早察觉/2" [(.const "自己"), (.const "开拓者状态")]))
+  .conj (.pred "道歉/2" [(.const "遐蝶"), (.const "未早察觉")]) (.ascription .evaluation (.const "遐蝶") (none) (.pred "应更早察觉/2" [(.const "遐蝶"), (.const "开拓者状态")]))
 
 def q5160L450Record : SourceReading :=
   { id := "q5160L450",
     sourceRefs := ["q5160L450Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:ilqoraqpgtT1744207669994", "reported:遐蝶", "node:ilqoraqpgtT1744207669994"⟩,
-    reading := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 自己 开拓者状态", status := .formalized,
+    reading := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 遐蝶 开拓者状态", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 自己 开拓者状态", content := q5160L450 }] }
+    alternatives := [{ id := "selected", reason := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 遐蝶 开拓者状态", content := q5160L450 }] }
 
 theorem q5160L450_contents_closed : q5160L450Record.ContentsClosed := by decide
 
@@ -5859,15 +5859,15 @@ def q5160L453Record : SourceReading :=
 theorem q5160L453_contents_closed : q5160L453Record.ContentsClosed := by decide
 
 def q5160L454 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "遐蝶") (none) (.neg (.existsE "灵魂线索" "c" (.pred "已获得/2" [(.const "遐蝶"), (.var "c")])))) (.possible (.const "遐蝶") (.pred "高估能力/2" [(.const "遐蝶"), (.const "自己")]))
+  .conj (.ascription .assertion (.const "遐蝶") (none) (.neg (.existsE "灵魂线索" "c" (.pred "已获得/2" [(.const "遐蝶"), (.var "c")])))) (.possible (.const "遐蝶") (.pred "高估能力/2" [(.const "遐蝶"), (.const "遐蝶")]))
 
 def q5160L454Record : SourceReading :=
   { id := "q5160L454",
     sourceRefs := ["q5160L454Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:ilqoraqpgtT1744207669994", "reported:遐蝶", "node:ilqoraqpgtT1744207669994"⟩,
-    reading := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 自己", status := .formalized,
+    reading := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 自己", content := q5160L454 }] }
+    alternatives := [{ id := "selected", reason := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 遐蝶", content := q5160L454 }] }
 
 theorem q5160L454_contents_closed : q5160L454Record.ContentsClosed := by decide
 
@@ -5898,15 +5898,15 @@ def q5160L456Record : SourceReading :=
 theorem q5160L456_contents_closed : q5160L456Record.ContentsClosed := by decide
 
 def q5160L457 : StarRail.Rich.Formula :=
-  .conj (.pred "道歉/2" [(.const "遐蝶"), (.const "未早察觉")]) (.ascription .evaluation (.const "遐蝶") (none) (.pred "应更早察觉/2" [(.const "自己"), (.const "开拓者状态")]))
+  .conj (.pred "道歉/2" [(.const "遐蝶"), (.const "未早察觉")]) (.ascription .evaluation (.const "遐蝶") (none) (.pred "应更早察觉/2" [(.const "遐蝶"), (.const "开拓者状态")]))
 
 def q5160L457Record : SourceReading :=
   { id := "q5160L457",
     sourceRefs := ["q5160L457Ref0", "q5160L450Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:om5k2y2dd0nT1744207670660", "reported:遐蝶", "node:om5k2y2dd0nT1744207670660"⟩,
-    reading := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 自己 开拓者状态", status := .formalized,
+    reading := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 遐蝶 开拓者状态", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 自己 开拓者状态", content := q5160L457 }] }
+    alternatives := [{ id := "selected", reason := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 遐蝶 开拓者状态", content := q5160L457 }] }
 
 theorem q5160L457_contents_closed : q5160L457Record.ContentsClosed := by decide
 
@@ -5950,15 +5950,15 @@ def q5160L460Record : SourceReading :=
 theorem q5160L460_contents_closed : q5160L460Record.ContentsClosed := by decide
 
 def q5160L461 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "遐蝶") (none) (.neg (.existsE "灵魂线索" "c" (.pred "已获得/2" [(.const "遐蝶"), (.var "c")])))) (.possible (.const "遐蝶") (.pred "高估能力/2" [(.const "遐蝶"), (.const "自己")]))
+  .conj (.ascription .assertion (.const "遐蝶") (none) (.neg (.existsE "灵魂线索" "c" (.pred "已获得/2" [(.const "遐蝶"), (.var "c")])))) (.possible (.const "遐蝶") (.pred "高估能力/2" [(.const "遐蝶"), (.const "遐蝶")]))
 
 def q5160L461Record : SourceReading :=
   { id := "q5160L461",
     sourceRefs := ["q5160L461Ref0", "q5160L454Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:om5k2y2dd0nT1744207670660", "reported:遐蝶", "node:om5k2y2dd0nT1744207670660"⟩,
-    reading := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 自己", status := .formalized,
+    reading := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 自己", content := q5160L461 }] }
+    alternatives := [{ id := "selected", reason := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 遐蝶", content := q5160L461 }] }
 
 theorem q5160L461_contents_closed : q5160L461Record.ContentsClosed := by decide
 
@@ -6002,15 +6002,15 @@ def q5160L464Record : SourceReading :=
 theorem q5160L464_contents_closed : q5160L464Record.ContentsClosed := by decide
 
 def q5160L465 : StarRail.Rich.Formula :=
-  .conj (.pred "道歉/2" [(.const "遐蝶"), (.const "未早察觉")]) (.ascription .evaluation (.const "遐蝶") (none) (.pred "应更早察觉/2" [(.const "自己"), (.const "开拓者状态")]))
+  .conj (.pred "道歉/2" [(.const "遐蝶"), (.const "未早察觉")]) (.ascription .evaluation (.const "遐蝶") (none) (.pred "应更早察觉/2" [(.const "遐蝶"), (.const "开拓者状态")]))
 
 def q5160L465Record : SourceReading :=
   { id := "q5160L465",
     sourceRefs := ["q5160L465Ref0", "q5160L450Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:an1erwc9ehmT1744207673550", "reported:遐蝶", "node:an1erwc9ehmT1744207673550"⟩,
-    reading := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 自己 开拓者状态", status := .formalized,
+    reading := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 遐蝶 开拓者状态", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 自己 开拓者状态", content := q5160L465 }] }
+    alternatives := [{ id := "selected", reason := "道歉 遐蝶 未早察觉&V遐蝶:应更早察觉 遐蝶 开拓者状态", content := q5160L465 }] }
 
 theorem q5160L465_contents_closed : q5160L465Record.ContentsClosed := by decide
 
@@ -6054,15 +6054,15 @@ def q5160L468Record : SourceReading :=
 theorem q5160L468_contents_closed : q5160L468Record.ContentsClosed := by decide
 
 def q5160L469 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "遐蝶") (none) (.neg (.existsE "灵魂线索" "c" (.pred "已获得/2" [(.const "遐蝶"), (.var "c")])))) (.possible (.const "遐蝶") (.pred "高估能力/2" [(.const "遐蝶"), (.const "自己")]))
+  .conj (.ascription .assertion (.const "遐蝶") (none) (.neg (.existsE "灵魂线索" "c" (.pred "已获得/2" [(.const "遐蝶"), (.var "c")])))) (.possible (.const "遐蝶") (.pred "高估能力/2" [(.const "遐蝶"), (.const "遐蝶")]))
 
 def q5160L469Record : SourceReading :=
   { id := "q5160L469",
     sourceRefs := ["q5160L469Ref0", "q5160L454Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5160L:node:an1erwc9ehmT1744207673550", "reported:遐蝶", "node:an1erwc9ehmT1744207673550"⟩,
-    reading := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 自己", status := .formalized,
+    reading := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 自己", content := q5160L469 }] }
+    alternatives := [{ id := "selected", reason := "S遐蝶:!E灵魂线索,c:已获得 遐蝶 $c&Y遐蝶:高估能力 遐蝶 遐蝶", content := q5160L469 }] }
 
 theorem q5160L469_contents_closed : q5160L469Record.ContentsClosed := by decide
 
