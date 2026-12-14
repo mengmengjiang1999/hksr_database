@@ -396,3 +396,7 @@ import StarRail.AmphoreusOracle5460
 import StarRail.AmphoreusOracle5460Extra
 import StarRail.AmphoreusOracleGraph
 import StarRail.AmphoreusOracleChecks
+import StarRail.AmphoreusAcademy5436
+import StarRail.AmphoreusAcademy5436Extra
+import StarRail.AmphoreusAcademyGraph
+import StarRail.AmphoreusAcademyChecks

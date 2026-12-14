@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-academy",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5436",
+      "title": "识院啊，悠扬间评定今昔",
+      "raw_sha256": "221847f0764dee5e2b3a1f1018d719c35513a6f591b5eebedc9a0d0769880d16",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "bc97c587dce4c34ac25bae0d6fe1213fc2f4d6e115698e01dfcd52ad66de4078",
+      "roots": [
+        "9ayxm8l5w0aT1748155256470"
+      ],
+      "nodes": [
+        {
+          "id": "9ayxm8l5w0aT1748155256470",
+          "successors": [
+            "sjjyv9zwlwjT1748171713418",
+            "jcp3f83ckjT1748171713704"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "sjjyv9zwlwjT1748171713418",
+          "successors": [
+            "k0t5scohnzkT1748171741057"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "jcp3f83ckjT1748171713704",
+          "successors": [
+            "k0t5scohnzkT1748171741057"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "k0t5scohnzkT1748171741057",
+          "successors": [
+            "xy3wqj4naiT1748171749978",
+            "7k0lybind1pT1748171750306"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "xy3wqj4naiT1748171749978",
+          "successors": [
+            "i7ydlzfecemT1748171787826"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "7k0lybind1pT1748171750306",
+          "successors": [
+            "i7ydlzfecemT1748171787826"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "i7ydlzfecemT1748171787826",
+          "successors": [
+            "lbpt0iedyeT1748171875123",
+            "zb1xbukybkfT1748171875521"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "lbpt0iedyeT1748171875123",
+          "successors": [
+            "bg1v5ajncaT1748171906377"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "zb1xbukybkfT1748171875521",
+          "successors": [
+            "bg1v5ajncaT1748171906377"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "bg1v5ajncaT1748171906377",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 10,
+        "edge_count": 12,
+        "roots": [
+          "9ayxm8l5w0aT1748155256470"
+        ],
+        "terminals": [
+          "bg1v5ajncaT1748171906377"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "9ayxm8l5w0aT1748155256470": [
+            "9ayxm8l5w0aT1748155256470"
+          ],
+          "sjjyv9zwlwjT1748171713418": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418"
+          ],
+          "jcp3f83ckjT1748171713704": [
+            "9ayxm8l5w0aT1748155256470",
+            "jcp3f83ckjT1748171713704"
+          ],
+          "k0t5scohnzkT1748171741057": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418",
+            "k0t5scohnzkT1748171741057"
+          ],
+          "xy3wqj4naiT1748171749978": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418",
+            "k0t5scohnzkT1748171741057",
+            "xy3wqj4naiT1748171749978"
+          ],
+          "7k0lybind1pT1748171750306": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418",
+            "k0t5scohnzkT1748171741057",
+            "7k0lybind1pT1748171750306"
+          ],
+          "i7ydlzfecemT1748171787826": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418",
+            "k0t5scohnzkT1748171741057",
+            "xy3wqj4naiT1748171749978",
+            "i7ydlzfecemT1748171787826"
+          ],
+          "lbpt0iedyeT1748171875123": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418",
+            "k0t5scohnzkT1748171741057",
+            "xy3wqj4naiT1748171749978",
+            "i7ydlzfecemT1748171787826",
+            "lbpt0iedyeT1748171875123"
+          ],
+          "zb1xbukybkfT1748171875521": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418",
+            "k0t5scohnzkT1748171741057",
+            "xy3wqj4naiT1748171749978",
+            "i7ydlzfecemT1748171787826",
+            "zb1xbukybkfT1748171875521"
+          ],
+          "bg1v5ajncaT1748171906377": [
+            "9ayxm8l5w0aT1748155256470",
+            "sjjyv9zwlwjT1748171713418",
+            "k0t5scohnzkT1748171741057",
+            "xy3wqj4naiT1748171749978",
+            "i7ydlzfecemT1748171787826",
+            "lbpt0iedyeT1748171875123",
+            "bg1v5ajncaT1748171906377"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 10,
+    "edges": 12
+  }
+}
