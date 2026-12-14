@@ -6,6 +6,8 @@
 
 组合语义与跨句推理的阶段进展见 [阶段提交记录](docs/stages.md)、[A：唯一性/评分](docs/semantic-stage-a.md)、[B：操作/授权](docs/semantic-stage-b.md)、[C：共享解释](docs/semantic-stage-c.md)。新增RichCore/RichRecords保留量词、模态、话语内容、来源和候选分组；新算子或局部案例通过不表示全章补齐。
 
+六任务对白已逐项回填：**1422段、1615覆盖单元、1026条新增组合记录**。旧177条未决保留历史，并关联新账本的明确处置；原文未知与歧义保留结构化表达，不编造答案。[对白回填验证](docs/clause-validation.md)记录66测试与1719声明公理审计结果。玩家选项、模板简介及分支联合解释仍由下一章节验收阶段处理。
+
 ## 本轮范围
 
 用户确认先处理开篇空间站的六个任务：
@@ -19,7 +21,7 @@
 | 2240 | 旅途正在继续 | [C](data/space-station-c.json) |
 | 2241 | 模拟宇宙·始发测试 | [D](data/space-station-d.json) |
 
-六任务文本已由助手通读并交叉复核，保存审核记录；尚未经用户或领域专家逐条复核，不能当作人工标注金标准。当前仍有明确标出的未决和未编码段落。**通读、归档和引用覆盖不等于完成全部自然语言语义的形式化。** 当前相容见证只针对上述 529 条所选约束，不证明六篇原文全部相容，更不证明整个崩铁世界观没有冲突。
+六任务文本已由助手通读并交叉复核，保存审核记录；尚未经用户或领域专家逐条复核，不能当作人工标注金标准。对白账本的open_work已为0，旧coverage/deferred文件保留前阶段状态，不应再用作当前工作缺口计数。**覆盖检查和AST编译不等于自然语言忠实性的证明。** 当前基础相容见证只针对上述529条所选约束，不证明新增解释可同时采用，更不证明整个崩铁世界观没有冲突。
 
 来源层另外索引、导出了既有下载中的 **263 篇主线：214 篇开拓任务、49 篇开拓续闻**。除本轮六任务外，其余 **257 篇仅完成来源整理**，未计入语义建模。快照中的游戏版本标签范围为 1.0～4.4；它不是对当前最新版本完整性的承诺。数量、地区、缺口和原始指纹见[来源审计](docs/corpus-audit.md)与[脱敏清单](data/corpus-inventory.json)。
 
@@ -87,6 +89,7 @@ python3 formal/tools/assemble.py --check
 python3 formal/tools/coverage.py
 python3 formal/tools/rich_model.py --check
 python3 formal/tools/semantic_bridges.py --check
+python3 formal/tools/clauses.py --check --require-complete
 python3 -m unittest discover -s formal/tests -v
 ```
 

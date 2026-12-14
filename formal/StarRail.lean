@@ -11,3 +11,7 @@ import StarRail.StationA
 import StarRail.StationB
 import StarRail.StationC
 import StarRail.RichInstances
+import StarRail.ClausesA
+import StarRail.ClausesB
+import StarRail.ClausesC
+import StarRail.ClausesD
