@@ -116,7 +116,8 @@
 | 记忆是梦的开场白·命运交叉的盛会 | 1 篇，208 条组合记录，12 条剧情定理 | `56f770d` | [#110](https://github.com/mengmengjiang1999/hksr_database/pull/110)，基于 #109 | [107 项测试、56527 条声明审计通过](penacony-finale-crossroads-acceptance.md) |
 | 记忆是梦的开场白·分成两半的迷梦 | 1 篇，311 条组合记录，14 条剧情定理 | `598050a` | [#111](https://github.com/mengmengjiang1999/hksr_database/pull/111)，基于 #110 | [107 项测试、56873 条声明审计通过](penacony-finale-halves-acceptance.md) |
 | 记忆是梦的开场白·我弥留之际 | 1 篇，364 条组合记录，14 条剧情定理 | `30b9f20` | [#112](https://github.com/mengmengjiang1999/hksr_database/pull/112)，基于 #111 | [107 项测试、57272 条声明审计通过](penacony-finale-dying-acceptance.md) |
-| 记忆是梦的开场白·树上的灾兆 | 1 篇，263 条组合记录，13 条剧情定理 | `lean/03-06-06-omen` | 基于 #112 单独交付 | [107 项测试、57567 条声明审计通过](penacony-finale-omen-acceptance.md) |
+| 记忆是梦的开场白·树上的灾兆 | 1 篇，263 条组合记录，13 条剧情定理 | `e7c6b3f` | [#113](https://github.com/mengmengjiang1999/hksr_database/pull/113)，基于 #112 | [107 项测试、57567 条声明审计通过](penacony-finale-omen-acceptance.md) |
+| 记忆是梦的开场白·世间的每一个清晨 | 1 篇，455 条组合记录，16 条剧情定理 | `lean/03-06-07-mornings` | 基于 #113 单独交付 | [107 项测试、58061 条声明审计通过](penacony-finale-mornings-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
