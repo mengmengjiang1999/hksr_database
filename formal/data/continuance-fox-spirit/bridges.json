@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "disturbed_mind_is_the_danger_condition",
+      "lean_definition": "StarRail.Fox7Checks.disturbed_mind_is_the_danger_condition",
+      "source_refs": [
+        "q2189L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "扰乱彦卿心智导致事态危险",
+      "assumptions": [
+        "条件不是从所有剑术练习推危险 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ordinary_swords_are_claimed_not_to_cut_spirit",
+      "lean_definition": "StarRail.Fox7Checks.ordinary_swords_are_claimed_not_to_cut_spirit",
+      "source_refs": [
+        "q2189L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "素裳声称实体剑不能斩开岁阳",
+      "assumptions": [
+        "斩开≠击败；不预先将后一章节精神挫败等同物理切开 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_known_harmful_creature_does_not_mean_none_exists",
+      "lean_definition": "StarRail.Fox7Checks.no_known_harmful_creature_does_not_mean_none_exists",
+      "source_refs": [
+        "q2189L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "素裳不知道何妖可伤彦卿",
+      "assumptions": [
+        "未知存在不能改无此妖 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "promise_to_sustain_until_general_arrives",
+      "lean_definition": "StarRail.Fox7Checks.promise_to_sustain_until_general_arrives",
+      "source_refs": [
+        "q2189L118Ref0",
+        "q2189L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "素裳承诺支撑到将军到来",
+      "assumptions": [
+        "不轻易倒下不变无限时间不败 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "most_combative_conflict_needs_shared_unique_maximum",
+      "lean_definition": "StarRail.Fox7Checks.most_combative_conflict_needs_shared_unique_maximum",
+      "source_refs": [
+        "q2186L364Ref0",
+        "q2189L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个最好斗说法仅在同域唯一最值下冲突",
+      "assumptions": [
+        "显式词义桥、共享比较域、唯一最大者与尾巴熔炬不同；否则允许并列或夸口 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "controlled_person_claim_is_not_all_persons",
+      "lean_definition": "StarRail.Fox7Checks.controlled_person_claim_is_not_all_persons",
+      "source_refs": [
+        "q2189L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受熔炬役使才被称六亲不认",
+      "assumptions": [
+        "浮烟引述内容，未泛化全人类 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "future_self_understanding_stays_inside_belief",
+      "lean_definition": "StarRail.Fox7Checks.future_self_understanding_stays_inside_belief",
+      "source_refs": [
+        "q2189L157Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "景元相信将来找到挥剑理由",
+      "assumptions": [
+        "只在信念可达状态存在未来时点，不推出当前已找到或必胜 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "personal_reason_has_no_substitute_teacher",
+      "lean_definition": "StarRail.Fox7Checks.personal_reason_has_no_substitute_teacher",
+      "source_refs": [
+        "q2189L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没人能代授彦卿自己的挥剑理由",
+      "assumptions": [
+        "不否定可以指导技巧 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "challenge_targets_spirit_and_sword_formation",
+      "lean_definition": "StarRail.Fox7Checks.challenge_targets_spirit_and_sword_formation",
+      "source_refs": [
+        "q2189L163Ref0",
+        "q2189L164Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "请求师父展示后挑战对象是熔炬剑阵",
+      "assumptions": [
+        "不误作正式向景元决斗 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "memorizing_all_known_moves_does_not_remove_defeat_report",
+      "lean_definition": "StarRail.Fox7Checks.memorizing_all_known_moves_does_not_remove_defeat_report",
+      "source_refs": [
+        "q2189L169Ref0",
+        "q2189L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记住所有彦卿招式仍被击败",
+      "assumptions": [
+        "记忆不自带必胜公理；命中具体招式须sort及成员前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "victory_is_acknowledged_by_the_spirit",
+      "lean_definition": "StarRail.Fox7Checks.victory_is_acknowledged_by_the_spirit",
+      "source_refs": [
+        "q2189L177Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "熔炬认可彦卿赢",
+      "assumptions": [
+        "不把胜出等同杀灭岁阳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "counterfactual_resistance_needs_feasible_alternative",
+      "lean_definition": "StarRail.Fox7Checks.counterfactual_resistance_needs_feasible_alternative",
+      "source_refs": [
+        "q2189L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有彦卿抵抗的反事实可能撑不住",
+      "assumptions": [
+        "可行前件+选中状态+认知可能三层，不推当前素裳已死或不存在救兵 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
