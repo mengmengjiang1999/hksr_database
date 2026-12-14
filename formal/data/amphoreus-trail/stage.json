@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "amphoreus-trail",
+  "scope": "门扉之启，王座之终·来路啊，请再度显映往履",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:5058",
+      "raw_sha256": "8468845d6fc48ba11be7ef77cb66e101718c5bbdbf2cd4b76a6f0e6fc23928ba",
+      "readings": "amphoreus-trail/5058.txt",
+      "namespace": "StarRail.AmphoreusTrail5058",
+      "extra_namespace": "StarRail.AmphoreusTrail5058Extra",
+      "inline_choices": [
+        [
+          127,
+          130
+        ],
+        [
+          131,
+          134
+        ],
+        [
+          138,
+          141
+        ],
+        [
+          142,
+          145
+        ]
+      ]
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json",
+    "penacony-stage/stage.json",
+    "penacony-watchmaker/stage.json",
+    "penacony-ascent/stage.json",
+    "penacony-eighth/stage.json",
+    "penacony-settlement/stage.json",
+    "penacony-bells/stage.json",
+    "penacony-stranger/stage.json",
+    "penacony-awakening/stage.json",
+    "penacony-echo/stage.json",
+    "penacony-departure/stage.json",
+    "amphoreus-descent/stage.json",
+    "amphoreus-prayers/stage.json",
+    "amphoreus-evening/stage.json",
+    "amphoreus-ruins/stage.json",
+    "amphoreus-night/stage.json",
+    "amphoreus-rust/stage.json",
+    "amphoreus-threads/stage.json",
+    "amphoreus-reunion/stage.json",
+    "amphoreus-audience/stage.json",
+    "amphoreus-coreflame/stage.json",
+    "amphoreus-strife/stage.json",
+    "amphoreus-honor/stage.json",
+    "amphoreus-grove/stage.json",
+    "amphoreus-lament/stage.json",
+    "amphoreus-steam/stage.json",
+    "amphoreus-gates/stage.json",
+    "amphoreus-rivals/stage.json",
+    "amphoreus-throne/stage.json"
+  ],
+  "graph_data": "amphoreus-trail/graphs.json",
+  "graph_namespace": "StarRail.AmphoreusTrailGraph",
+  "bridge_data": "amphoreus-trail/bridges.json"
+}

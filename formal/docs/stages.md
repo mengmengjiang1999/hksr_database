@@ -56,7 +56,8 @@
 | 门扉之启，王座之终·旧忆啊，热雾中显隐扑朔 | 1 篇，311 条组合记录，21 条剧情定理 | `fa1a8da` | [#50](https://github.com/mengmengjiang1999/hksr_database/pull/50)，基于 #49 | [100 项测试、30818 条声明审计通过](amphoreus-steam-acceptance.md) |
 | 门扉之启，王座之终·门扉啊，叩声仍激荡梦中 | 1 篇，284 条组合记录，19 条剧情定理 | `8ef90ba` | [#51](https://github.com/mengmengjiang1999/hksr_database/pull/51)，基于 #50 | [100 项测试、31162 条声明审计通过](amphoreus-gates-acceptance.md) |
 | 门扉之启，王座之终·仇寇啊，且领受金血烧灼 | 1 篇，241 条组合记录，16 条剧情定理 | `7fcb498` | [#52](https://github.com/mengmengjiang1999/hksr_database/pull/52)，基于 #51 | [100 项测试、31461 条声明审计通过](amphoreus-rivals-acceptance.md) |
-| 门扉之启，王座之终·王座啊，终了那数载索寞 | 1 篇，250 条组合记录，17 条剧情定理 | `lean/04-02-08-throne` | 基于 #52 单独交付 | [100 项测试、31767 条声明审计通过](amphoreus-throne-acceptance.md) |
+| 门扉之启，王座之终·王座啊，终了那数载索寞 | 1 篇，250 条组合记录，17 条剧情定理 | `03ebd67` | [#53](https://github.com/mengmengjiang1999/hksr_database/pull/53)，基于 #52 | [100 项测试、31767 条声明审计通过](amphoreus-throne-acceptance.md) |
+| 门扉之启，王座之终·来路啊，请再度显映往履 | 1 篇，483 条组合记录，22 条剧情定理 | `lean/04-02-09-trail` | 基于 #53 单独交付 | [100 项测试、32313 条声明审计通过](amphoreus-trail-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

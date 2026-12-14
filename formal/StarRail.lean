@@ -324,3 +324,7 @@ import StarRail.AmphoreusThrone5055
 import StarRail.AmphoreusThrone5055Extra
 import StarRail.AmphoreusThroneGraph
 import StarRail.AmphoreusThroneChecks
+import StarRail.AmphoreusTrail5058
+import StarRail.AmphoreusTrail5058Extra
+import StarRail.AmphoreusTrailGraph
+import StarRail.AmphoreusTrailChecks
