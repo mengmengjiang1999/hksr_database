@@ -1,12 +1,26 @@
 # 崩铁主线世界观的 Lean 模型
 
-本目录把选定主线文本中的主张、语境和规则写成可追溯的约束，再用 Lean 检查这些**明确选择的形式化表达**。每条约束关联原文、来源指纹、说话者和解读说明。原文主张是待检查的数据，不是全局逻辑公理。
+**[按章节查找任务与一致性检查](docs/story-index.md)**　截至 2026 年 12 月 14 日归档的 4.7 目录，覆盖开拓任务 29 章和开拓续闻 9 章，共 292 个目录标题。298 份来源包含合收、嵌套和独立对照页。各小节提交、PR 和验收记录见[阶段表](docs/stages.md)。
 
-基础约束层现为 **529 条约束、563 个来源引用、177 个正式未决记录**（PR #1提交时为562引用；本阶段补入未知原因问句的上下文引用），另有 **4 条参数化世界规则的候选解读**。统计对应 `data/space-station-{a,b,c,d}.json` 与 `data/world-rules.json`；最终构建、证明审计和测试结果以[验证记录](docs/validation.md)为准。本页不以文件存在、生成器成功或候选模型搜索成功代替 Lean 验证结果。
+模型把角色的说法、说话时间、玩家选择和采纳前提分开。读一条检查时，可以从[具体案例](docs/story-index.md#值得对照的案例)进入小节验收说明，沿来源编号找到解读、桥接条件和 Lean 声明。例如[连续读数和报价](docs/measure-times.md)需要区分时点，[任务提示](docs/task-hints.md)中的事实和行动要求也分别处理。证明只在写明的解释下成立。
 
-组合语义与跨句推理的阶段进展见 [阶段提交记录](docs/stages.md)、[A：唯一性/评分](docs/semantic-stage-a.md)、[B：操作/授权](docs/semantic-stage-b.md)、[C：共享解释](docs/semantic-stage-c.md)。新增RichCore/RichRecords保留量词、模态、话语内容、来源和候选分组；新算子或局部案例通过不表示全章补齐。
+**玩家形象**　在空间站启用载体时，玩家为同一位开拓者选择少女载体（星）或少年载体（穹）。选定后，同一次游玩的各章共享这一设置。见[形象规则与跨章验证](docs/penacony-arrival-acceptance.md#同一开拓者的固定形象)。
 
-六任务已完成当前归档的语义处置：**1422段对白、109个非空玩家选项、12个模板区块，共1851覆盖单元**。1026条对白组合记录、111条附加记录与原有10个案例进入Lean。旧177条未决保留历史并关联新处置；原文未知与歧义保留结构化表达，不编造答案。[六任务验收](docs/chapter-acceptance.md)记录76测试、1995声明公理审计、共享规则模型与两处源图缺口。该阶段已以 commit `7f9a30d` 和 [PR #4](https://github.com/mengmengjiang1999/hksr_database/pull/4) 交付。
+## 公开文件能复核什么
+
+从仓库根目录运行以下命令。第一条离线比对来源清单、目录、图和模块入口。第二条用 Lean 4.36.0 构建并审计证明，工具链已在 PATH 时可省略 `--lean-bin` 参数。
+
+```bash
+python3 formal/tools/story_index.py
+python3 formal/tools/verify_lean.py --lean-bin /absolute/path/to/lean-4.36.0/bin
+```
+
+复核原始段落和重新生成模型另需[本地快照](#从本地快照复核)。Wiki 转录与游戏原始脚本未逐字独立校对。原文没有给出的答案和多种可行解读均保留在模型里。
+
+<details>
+<summary>按交付顺序查阅各小节的历史统计</summary>
+
+[空间站六任务初次验收](docs/chapter-acceptance.md)覆盖 1,422 段对白、109 个非空选项和 12 个模板块。原来的 177 条未决历史记录可追溯到新处置，后续补充见[任务提示复核](docs/task-hints.md)。基础约束与组合语义的早期记录见[验证记录](docs/validation.md)、[唯一性与评分](docs/semantic-stage-a.md)、[操作与授权](docs/semantic-stage-b.md)和[共享解释](docs/semantic-stage-c.md)。
 
 [列车过渡与雅利洛开章](docs/jarilo-opening-acceptance.md)覆盖 2587《星间流浪》和 238《激「冻」人心的大冒险》，见 [PR #5](https://github.com/mengmengjiang1999/hksr_database/pull/5)。[《于枯索的冬夜里》](docs/jarilo-winter-acceptance.md)接续完成从 251《如果在冬夜，一群旅人》到 1929《我们不擅长告别》的另 12 篇。全节 13 篇已覆盖 2784 段对白、372 个选项和 26 个模板块。十条新增定理检查地火首领、继承人选拔、门禁与供能预测等问题。
 
@@ -19,8 +33,6 @@
 [《劫波渡尽战云收》](docs/luofu-farewell-acceptance.md)覆盖 1 篇、548 段对白、59 个选项和 2 个模板块。新增 12 条剧情定理。
 
 [《喧哗与骚动·跃迁与初梦》](docs/penacony-arrival-acceptance.md)覆盖 2 篇、234 段对白、55 个选项和 4 个模板块。含 14 条剧情定理。
-
-**玩家形象**　在空间站启用载体时，玩家为同一位开拓者选择少女载体（星）或少年载体（穹）。选定后，同一次游玩的各章共享这一设置。见[形象规则与跨章验证](docs/penacony-arrival-acceptance.md#同一开拓者的固定形象)。
 
 [《喧哗与骚动·酒店与入梦》](docs/penacony-reverie-acceptance.md)覆盖 2 篇、593 段对白、159 个选项和 4 个模板块。新增 12 条剧情定理。
 
@@ -272,8 +284,6 @@
 
 [《如是，众生欢笑不已·液态现代性的生成语法》](docs/planarcadia-laugh-liquid-acceptance.md)覆盖 1 篇、373 段对白、36 个选项和 2 个模板块。新增 16 条剧情定理。
 
-新增米游社来源使用独立的本地 `outputs/formal/current/quests`、同级 `sources.sqlite3` 与 `raw`。固定来源键、页修订、版本标签和 SHA256 见上表链接。缺失或不符时停止验收。目录归章不覆盖来源页的版本标签。
-
 [《如是，众生欢笑不已·幸福，或致死的疾病》](docs/planarcadia-laugh-happiness-acceptance.md)覆盖 1 篇、329 段对白、23 个选项和 2 个模板块。新增 17 条剧情定理。
 
 [《如是，众生欢笑不已·乐园风雨后》](docs/planarcadia-laugh-storm-acceptance.md)覆盖 1 篇、208 段对白、29 个选项和 2 个模板块。新增 16 条剧情定理。
@@ -287,8 +297,6 @@
 [《沉于生者的忘川·告别世界的最佳方法》](docs/planarcadia-river-farewell-acceptance.md)覆盖 1 篇、488 段对白、83 个选项和 2 个模板块。新增 14 条剧情定理。
 
 [《沉于生者的忘川·太古和其他的时间》](docs/planarcadia-river-ancient-acceptance.md)覆盖 1 篇、349 段对白、11 个显示选项和 16 个模板块。新增 17 条剧情定理。
-
-BWIKI 补充文本按[修订与指纹](data/bwiki-sources.json)读取本地 `outputs/formal/gap-review/` 下的对应文件。页内选项按嵌套路径作为采纳条件，显示结构只检查选择范围和文本块归属。媒体只登记位置，不计入对白。来源数量不等于独立剧情数。
 
 [《沉于生者的忘川·昨日的世界》](docs/planarcadia-river-yesterday-acceptance.md)覆盖 1 篇、413 段对白、0 个选项和 2 个模板块。新增 14 条剧情定理。
 
@@ -476,9 +484,11 @@ BWIKI 补充文本按[修订与指纹](data/bwiki-sources.json)读取本地 `out
 
 [《因为太阳将要毁伤·英雄啊，将创世的凯歌奏响》](docs/amphoreus-compare-anthem-acceptance.md)覆盖 1 篇、37 段对白、2 个显示选项和 3 个模板块。新增 16 条剧情定理。
 
+</details>
+
 ## 空间站基础范围
 
-用户确认先处理开篇空间站的六个任务：
+空间站基础模型覆盖以下六个任务。
 
 | 任务 ID | 任务名 | 审核映射 |
 | --- | --- | --- |
@@ -490,10 +500,6 @@ BWIKI 补充文本按[修订与指纹](data/bwiki-sources.json)读取本地 `out
 | 2241 | 模拟宇宙·始发测试 | [D](data/space-station-d.json) |
 
 六任务文本已由助手通读并交叉复核，保存审核记录；尚未经用户或领域专家逐条复核，不能当作人工标注金标准。对白账本的open_work已为0，旧coverage/deferred文件保留前阶段状态，不应再用作当前工作缺口计数。**覆盖检查和AST编译不等于自然语言忠实性的证明。** 当前基础相容见证只针对上述529条所选约束，不证明新增解释可同时采用，更不证明整个崩铁世界观没有冲突。
-
-来源层另外索引、导出了既有下载中的 **263 篇主线：214 篇开拓任务、49 篇开拓续闻**。原归档已验收 263/263 篇，[新增米游社来源](data/additional-wiki.json)已验收 9/9 篇，另验收 26 份 BWIKI 固定修订。共验收 298 份来源。未验收的材料仍属来源整理或边界盘点，未计入语义完成度。原归档中的游戏版本标签范围为 1.0～4.4；它不是对当前最新版本完整性的承诺。数量、地区、缺口和原始指纹见[来源审计](docs/corpus-audit.md)与[脱敏清单](data/corpus-inventory.json)。
-
-这些来源是**米游社 Wiki 转录快照**，未经本项目独立逐字核对游戏原始脚本。采集数据库中的 `wiki/verified` 是来源处理状态，`verified` 不表示说话者说的都是真的，也不表示翻译成 Lean 的解释已经得到官方确认。
 
 ## 模型怎样保留语境
 
@@ -529,7 +535,13 @@ BWIKI 补充文本按[修订与指纹](data/bwiki-sources.json)读取本地 `out
 
 ## 从本地快照复核
 
-以下命令均从仓库根目录 `/Users/mmj/Projects/mihoyo/hksr_database` 执行。Python 来源与映射工具只用标准库；Lean 固定为 [lean-toolchain](lean-toolchain) 中的 **4.36.0**。
+以下命令均从仓库根目录执行。Lean 版本固定在 [lean-toolchain](lean-toolchain)。
+
+初始米游社归档有 263 篇，包含 214 篇开拓任务和 49 篇开拓续闻。详见[来源审计](docs/corpus-audit.md)和[脱敏清单](data/corpus-inventory.json)。采集数据库中的 `wiki/verified` 只表示来源处理状态。
+
+新增米游社来源使用独立的本地 `outputs/formal/current/quests`、同级 `sources.sqlite3` 与 `raw`。固定来源键、页修订、版本标签和 SHA256 见[新增米游社清单](data/additional-wiki.json)。缺失或不符时停止验收。目录归章不覆盖来源页的版本标签。
+
+BWIKI 补充文本按[修订与指纹](data/bwiki-sources.json)读取本地 `outputs/formal/gap-review/` 下的对应文件。页内选项按嵌套路径作为采纳条件，显示结构只检查选择范围和文本块归属。媒体只登记位置，不计入对白。来源数量不等于独立剧情数。
 
 先确认本地有：
 
@@ -594,7 +606,7 @@ python3 formal/tools/verify_lean.py
 python3 formal/tools/verify_lean.py --lean-bin /absolute/path/to/lean-4.36.0/bin
 ```
 
-检查器核对编译器版本，运行 Lake 构建，核对桥接目标声明，再执行动态公理审计；拒绝未证明占位符、未允许的公理依赖，以及缺失或不完整的审计输出。允许的依赖仅为 Lean 标准逻辑公理 `propext`、`Classical.choice`、`Quot.sound`，不是剧情事实公理。实际运行结果和局限统一记录在[验证记录](docs/validation.md)。
+检查器核对编译器版本，运行 Lake 构建，核对桥接目标声明，再执行动态公理审计；拒绝未证明占位符、未允许的公理依赖，以及缺失或不完整的审计输出。允许的依赖仅为 Lean 标准逻辑公理 `propext`、`Classical.choice`、`Quot.sound`，不是剧情事实公理。本次验收范围与结果见[总表](docs/story-index.md#如何复核)。
 
 ## 审核与扩展下一章
 
@@ -606,6 +618,6 @@ python3 formal/tools/verify_lean.py --lean-bin /absolute/path/to/lean-4.36.0/bin
 2. 新建带独立 ID 前缀的审核映射，复用已有实体与谓词时明确同一性依据；新增阶段、视角或分支必须说明文本理由。
 3. 明确哪些说法被采纳到共同世界解释中。需要跨人物、跨任务推导时增加有依据的桥接关系，不只依赖相似名称，也不把互相独立的报道自动合并。
 4. 更新章节装配范围和规则来源映射；新增真实文本推理及相应人工误报/漏报反例，检查未知是否仍保持开放。
-5. 重新校验来源、生成编码与见证、执行 Lean 审计，更新覆盖和验证报告。只有实际被审核与证明的部分才增加语义完成度。
+5. 更新 [目录索引](data/story-index.json)和对应的测试基准。重新校验来源、生成编码与见证、执行 Lean 审计，更新覆盖和验证报告。只有实际被审核与证明的部分才增加语义完成度。
 
 `assemble.py` 保留 A～D 六任务基础范围。新增阶段通过 `extension.py` 和 [stage.json](data/jarilo-opening/stage.json) 显式列出来源、语义账本、模块和桥接；不会自动扫描目录把尚未审核的篇目加入模型。跨任务六相冰比较消费实际生成公式并保留额外采纳前提，见[候选矛盾分析](docs/cross-chapter-ice.md)。把更多原文放入目录或完成局部覆盖，都不能证明原作世界观全无矛盾。

@@ -8,7 +8,7 @@
 | 组合语义与跨句案例 | 变量量词、模态、言语行为、反事实、实际规则和实例桥接 | `234d71c` | [#2](https://github.com/mengmengjiang1999/hksr_database/pull/2) | [677声明公理审计、57测试与来源验证通过](semantic-core-validation.md)；远端无CI检查 |
 | 六任务语义回填 | 1422段对白、1615覆盖单元、1026组合记录 | `2b8ff62` | [#3](https://github.com/mengmengjiang1999/hksr_database/pull/3) | [来源、1719声明审计与66测试通过](clause-validation.md)；远端无CI检查 |
 | 空间站六任务验收 | 全部源文本块、图审核、共享规则与解释检查 | `7f9a30d` | [#4](https://github.com/mengmengjiang1999/hksr_database/pull/4) | [76测试、1995声明审计通过](chapter-acceptance.md) |
-| 列车过渡与雅利洛开章 | 完整2587与238：196段对白、41个附加块、282覆盖单元、212组合记录；其余12雅利洛任务仅盘点 | `0311afc` | [#5](https://github.com/mengmengjiang1999/hksr_database/pull/5)，草稿，base 为 PR #4 分支 | [来源、覆盖、84测试及2259声明审计通过](jarilo-opening-acceptance.md) |
+| 列车过渡与雅利洛开章 | 完整2587与238：196段对白、41个附加块、282覆盖单元、212组合记录；其余12雅利洛任务仅盘点 | `0311afc` | [#5](https://github.com/mengmengjiang1999/hksr_database/pull/5)，基于 #4 | [来源、覆盖、84测试及2259声明审计通过](jarilo-opening-acceptance.md) |
 | 于枯索的冬夜里 | 251 至 1929 共 12 篇，2786 条组合记录，10 条剧情定理 | `b089b9c` | [#6](https://github.com/mengmengjiang1999/hksr_database/pull/6)，基于 #5 | [89 测试、5116 声明审计通过](jarilo-winter-acceptance.md) |
 | 冬夜问话角色校正 | 两篇共四处发言人，附回归测试 | `679bebb` | [#7](https://github.com/mengmengjiang1999/hksr_database/pull/7)，基于 #6 | 90 项测试、5116 条声明审计通过 |
 | 于曈昽的骄阳下 | 11 篇，1859 条组合记录，13 条剧情定理 | `06cae2c` | [#8](https://github.com/mengmengjiang1999/hksr_database/pull/8)，基于 #7 | [90 项测试、7043 条声明审计通过](jarilo-sun-acceptance.md) |
@@ -250,7 +250,8 @@
 | 亏成首富，从不要钱开始·猜赛车挑战•当日 | 1 篇，248 条组合记录，20 条剧情定理 | `a553865` | [#244](https://github.com/mengmengjiang1999/hksr_database/pull/244)，基于 #243 | [132 项测试、101964 条声明审计通过](continuance-challenge-racing-acceptance.md) |
 | 亏成首富，从不要钱开始·挑战结束，然后… | 1 篇，97 条组合记录，19 条剧情定理 | `3c6035b` | [#245](https://github.com/mengmengjiang1999/hksr_database/pull/245)，基于 #244 | [132 项测试、102114 条声明审计通过](continuance-challenge-ending-acceptance.md) |
 | 因为太阳将要毁伤·英雄啊，粉碎那悲哀的造像 | 1 篇，213 条组合记录，18 条剧情定理 | `dd23990` | [#246](https://github.com/mengmengjiang1999/hksr_database/pull/246)，基于 #245 | [132 项测试、102384 条声明审计通过](amphoreus-compare-statue-acceptance.md) |
-| 因为太阳将要毁伤·英雄啊，将创世的凯歌奏响 | 1 篇，38 条组合记录，16 条剧情定理 | `lean/04-05-07-anthem` | 基于 #246 单独交付 | [132 项测试、102487 条声明审计通过](amphoreus-compare-anthem-acceptance.md) |
+| 因为太阳将要毁伤·英雄啊，将创世的凯歌奏响 | 1 篇，38 条组合记录，16 条剧情定理 | `3ff0f66` | [#247](https://github.com/mengmengjiang1999/hksr_database/pull/247)，基于 #246 | [132 项测试、102487 条声明审计通过](amphoreus-compare-anthem-acceptance.md) |
+| 已发布主线与续闻核对表 | 38 章、292 个目录标题、298 份来源 | `lean/00-03-01-story-index` | [#248](https://github.com/mengmengjiang1999/hksr_database/pull/248)，基于 #247 | [144 项测试、102487 条声明审计通过](story-index.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
