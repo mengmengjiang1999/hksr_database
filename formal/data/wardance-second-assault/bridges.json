@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "moving_wolves_and_feixiao_arrival_are_narrated_events",
+      "lean_definition": "StarRail.WardanceB7Checks.moving_wolves_and_feixiao_arrival_are_narrated_events",
+      "source_refs": [
+        "q4245L3Ref0",
+        "q4245L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "狼形活动和乘槎抵达为叙述",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "thirty_year_reunion_refers_to_fighting_together",
+      "lean_definition": "StarRail.WardanceB7Checks.thirty_year_reunion_refers_to_fighting_together",
+      "source_refs": [
+        "q4245L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三十年未并肩非没有远程联系",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cleared_battlefield_report_is_scoped_to_starskiff_haven",
+      "lean_definition": "StarRail.WardanceB7Checks.cleared_battlefield_report_is_scoped_to_starskiff_haven",
+      "source_refs": [
+        "q4245L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "清场限星槎海",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "urgent_response_is_obligation_not_claim_every_battle_finished",
+      "lean_definition": "StarRail.WardanceB7Checks.urgent_response_is_obligation_not_claim_every_battle_finished",
+      "source_refs": [
+        "q4245L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尽速义务不证明全部战斗已结束",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "jiaoqius_restraint_advice_retains_original_speaker",
+      "lean_definition": "StarRail.WardanceB7Checks.jiaoqius_restraint_advice_retains_original_speaker",
+      "source_refs": [
+        "q4245L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "椒丘既往劝告保留转述来源",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_all_out_intention_does_not_rewrite_prior_advice",
+      "lean_definition": "StarRail.WardanceB7Checks.current_all_out_intention_does_not_rewrite_prior_advice",
+      "source_refs": [
+        "q4245L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前强攻意图不改变先前医嘱",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seeing_airborne_light_triggers_disperse_order",
+      "lean_definition": "StarRail.WardanceB7Checks.seeing_airborne_light_triggers_disperse_order",
+      "source_refs": [
+        "q4245L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见光才触发疏散条件",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "arrow_event_names_shooter_and_target_district",
+      "lean_definition": "StarRail.WardanceB7Checks.arrow_event_names_shooter_and_target_district",
+      "source_refs": [
+        "q4245L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "射手和长乐天方向明确",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "chest_pain_is_recorded_after_arrow",
+      "lean_definition": "StarRail.WardanceB7Checks.chest_pain_is_recorded_after_arrow",
+      "source_refs": [
+        "q4245L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "胸痛明确在射箭之后",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "warning_and_mozes_request_do_not_prove_everyone_obeyed",
+      "lean_definition": "StarRail.WardanceB7Checks.warning_and_mozes_request_do_not_prove_everyone_obeyed",
+      "source_refs": [
+        "q4245L15Ref0",
+        "q4245L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命令和请求不推出全员已听从",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "temporal_sequence_does_not_establish_unique_medical_cause",
+      "lean_definition": "StarRail.WardanceB7Checks.temporal_sequence_does_not_establish_unique_medical_cause",
+      "source_refs": [
+        "q4245L21Ref0",
+        "q4245L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先后时序不单独证明唯一医疗因果",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cleared_haven_does_not_imply_other_districts_cleared",
+      "lean_definition": "StarRail.WardanceB7Checks.cleared_haven_does_not_imply_other_districts_cleared",
+      "source_refs": [
+        "q4245L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一个区清场不保证长乐天清场",
+      "assumptions": [
+        "短节实际叙述、角色发言、命令及空间/时间范围分离；不补CG未载内容。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
