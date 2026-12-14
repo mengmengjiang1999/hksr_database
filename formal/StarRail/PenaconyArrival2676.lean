@@ -775,19 +775,16 @@ def q2676L71Record : SourceReading :=
 
 theorem q2676L71_contents_closed : q2676L71Record.ContentsClosed := by decide
 
-def q2676L72_reading1 : StarRail.Rich.Formula :=
-  .at "星选角分支" (.conj (.ascription .assertion (.const "黄泉") (none) (.pred "令人想起故人/2" [(.const "开拓者"), (.const "黄泉")])) (.at "朦胧记忆" (.ascription .conjecture (.const "黄泉") (none) (.pred "并肩而立/2" [(.const "黄泉"), (.const "故人")]))))
-
-def q2676L72_reading2 : StarRail.Rich.Formula :=
-  .at "穹选角分支" (.conj (.ascription .assertion (.const "黄泉") (none) (.pred "令人想起故人/2" [(.const "开拓者"), (.const "黄泉")])) (.at "朦胧记忆" (.ascription .conjecture (.const "黄泉") (none) (.pred "刀剑相向/2" [(.const "黄泉"), (.const "故人")]))))
+def q2676L72 : StarRail.Rich.Formula :=
+  .conj (.ascription .assertion (.const "黄泉") (none) (.pred "令人想起故人/2" [(.const "开拓者"), (.const "黄泉")])) (.disj (.conj (.avatarIs .xing) (.at "朦胧记忆" (.ascription .conjecture (.const "黄泉") (none) (.pred "并肩而立/2" [(.const "黄泉"), (.const "故人")])))) (.conj (.avatarIs .qiong) (.at "朦胧记忆" (.ascription .conjecture (.const "黄泉") (none) (.pred "刀剑相向/2" [(.const "黄泉"), (.const "故人")])))))
 
 def q2676L72Record : SourceReading :=
   { id := "q2676L72",
     sourceRefs := ["q2676L72Ref0"],
     scope := ⟨"hsr-mainline-2.0", "q2676L:node:dnkyfxz3mblT1713942692889", "reported:黄泉", "node:dnkyfxz3mblT1713942692889"⟩,
-    reading := "源斜杠是玩家角色分支，不同时断言故人与开拓者身份相等", status := .candidateReadings,
+    reading := "开拓者是同一角色，玩家形象仅决定显示哪段回忆。故人身份未定。", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "reading1", reason := "@星选角分支:(S:令人想起故人 开拓者 黄泉&@朦胧记忆:G黄泉:并肩而立 黄泉 故人)", content := q2676L72_reading1 }, { id := "reading2", reason := "@穹选角分支:(S:令人想起故人 开拓者 黄泉&@朦胧记忆:G黄泉:刀剑相向 黄泉 故人)", content := q2676L72_reading2 }] }
+    alternatives := [{ id := "selected", reason := "开拓者是同一角色，玩家形象仅决定显示哪段回忆。故人身份未定。", content := q2676L72 }] }
 
 theorem q2676L72_contents_closed : q2676L72Record.ContentsClosed := by decide
 

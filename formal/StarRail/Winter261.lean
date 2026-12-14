@@ -2739,15 +2739,15 @@ def q261L232Record : SourceReading :=
 theorem q261L232_contents_closed : q261L232Record.ContentsClosed := by decide
 
 def q261L233 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "三月七") (none) (.at "今晚" (.pred "进行/2" [(.const "开拓小队"), (.const "枕头大战")]))
+  .conj (.avatarIs .xing) (.ascription .intention (.const "三月七") (none) (.at "今晚" (.pred "进行/2" [(.const "开拓小队"), (.const "枕头大战")])))
 
 def q261L233Record : SourceReading :=
   { id := "q261L233",
-    sourceRefs := ["q261L233Ref0"],
+    sourceRefs := ["q261L233Ref0", "q261LO44Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q261L:node:689qw94pwlT1704871477255", "reported:三月七", "node:689qw94pwlT1704871477255"⟩,
-    reading := "I:@今晚:进行 开拓小队 枕头大战", status := .formalized,
+    reading := "此回复随同一个选项出现", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I:@今晚:进行 开拓小队 枕头大战", content := q261L233 }] }
+    alternatives := [{ id := "selected", reason := "此回复随同一个选项出现", content := q261L233 }] }
 
 theorem q261L233_contents_closed : q261L233Record.ContentsClosed := by decide
 

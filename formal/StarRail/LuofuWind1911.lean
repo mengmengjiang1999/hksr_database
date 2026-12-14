@@ -1792,19 +1792,16 @@ def q1911L149Record : SourceReading :=
 
 theorem q1911L149_contents_closed : q1911L149Record.ContentsClosed := by decide
 
-def q1911L150_reading1 : StarRail.Rich.Formula :=
-  .conj (.ascription .conjecture (.const "三月七") (none) (.pred "普遍怀疑/2" [(.const "开拓者"), (.const "他人")])) (.ascription .conjecture (.const "三月七") (none) (.pred "源于/2" [(.const "开拓者怀疑"), (.const "第六感")]))
-
-def q1911L150_reading2 : StarRail.Rich.Formula :=
-  .conj (.ascription .conjecture (.const "三月七") (none) (.pred "普遍怀疑/2" [(.const "开拓者"), (.const "他人")])) (.ascription .conjecture (.const "三月七") (none) (.pred "想太多/1" [(.const "开拓者")]))
+def q1911L150 : StarRail.Rich.Formula :=
+  .conj (.ascription .conjecture (.const "三月七") (none) (.pred "普遍怀疑/2" [(.const "开拓者"), (.const "他人")])) (.disj (.conj (.avatarIs .xing) (.ascription .question (.const "三月七") (none) (.pred "源于/2" [(.const "开拓者怀疑"), (.const "第六感")]))) (.conj (.avatarIs .qiong) (.ascription .conjecture (.const "三月七") (none) (.pred "想太多/1" [(.const "开拓者")]))))
 
 def q1911L150Record : SourceReading :=
   { id := "q1911L150",
     sourceRefs := ["q1911L150Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1911L:node:u3sefqcomvlT1703044297024", "reported:三月七", "inline:u3sefqcomvlT1703044297024:149"⟩,
-    reading := "源性别变体二选一，不合取", status := .candidateReadings,
+    reading := "按「女生的第六感」的问话语境推定该句对应少女载体，原文未标形象名。", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "reading1", reason := "G:普遍怀疑 开拓者 他人&G:源于 开拓者怀疑 第六感", content := q1911L150_reading1 }, { id := "reading2", reason := "G:普遍怀疑 开拓者 他人&G:想太多 开拓者", content := q1911L150_reading2 }] }
+    alternatives := [{ id := "selected", reason := "按「女生的第六感」的问话语境推定该句对应少女载体，原文未标形象名。", content := q1911L150 }] }
 
 theorem q1911L150_contents_closed : q1911L150Record.ContentsClosed := by decide
 

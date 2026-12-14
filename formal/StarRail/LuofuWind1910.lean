@@ -581,15 +581,15 @@ def q1910L48Record : SourceReading :=
 theorem q1910L48_contents_closed : q1910L48Record.ContentsClosed := by decide
 
 def q1910L49 : StarRail.Rich.Formula :=
-  .pred "称呼/3" [(.const "停云"), (.const "开拓者"), (.const "秘密小姐或先生")]
+  .disj (.conj (.avatarIs .xing) (.pred "称呼/3" [(.const "停云"), (.const "开拓者"), (.const "秘密小姐")])) (.conj (.avatarIs .qiong) (.pred "称呼/3" [(.const "停云"), (.const "开拓者"), (.const "秘密先生")]))
 
 def q1910L49Record : SourceReading :=
   { id := "q1910L49",
     sourceRefs := ["q1910L49Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1910L:node:emhojnppwrfT1702949922483", "reported:停云", "node:emhojnppwrfT1702949922483"⟩,
-    reading := "称呼 停云 开拓者 秘密小姐或先生", status := .formalized,
+    reading := "同一个开拓者的称呼随玩家形象改变", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "称呼 停云 开拓者 秘密小姐或先生", content := q1910L49 }] }
+    alternatives := [{ id := "selected", reason := "同一个开拓者的称呼随玩家形象改变", content := q1910L49 }] }
 
 theorem q1910L49_contents_closed : q1910L49Record.ContentsClosed := by decide
 

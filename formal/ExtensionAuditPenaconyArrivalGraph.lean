@@ -9,4 +9,9 @@ import StarRail
 #check StarRail.PenaconyArrivalChecks.immediate_recall_and_later_forgetting
 #check StarRail.PenaconyArrivalChecks.dream_sensation_does_not_require_a_waking_wound
 #check StarRail.PenaconyArrivalChecks.arrival_persists_until_waking
+#check StarRail.PenaconyArrivalChecks.one_trailblazer_after_selection
+#check StarRail.PenaconyArrivalChecks.station_variants_exclusive
+#check StarRail.PenaconyArrivalChecks.exclusive_question_and_reply
 #check StarRail.PenaconyArrivalChecks.common_reminder_distinct_memories
+#check StarRail.PenaconyArrivalChecks.same_avatar_in_luofu_and_dream
+#check StarRail.PenaconyArrivalChecks.no_implicit_avatar

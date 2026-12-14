@@ -18,7 +18,9 @@
 
 [《劫波渡尽战云收》](docs/luofu-farewell-acceptance.md)覆盖 1 篇、548 段对白、59 个选项和 2 个模板块。新增 12 条剧情定理。
 
-[《喧哗与骚动·跃迁与初梦》](docs/penacony-arrival-acceptance.md)覆盖 2 篇、234 段对白、55 个选项和 4 个模板块。新增 9 条剧情定理。
+[《喧哗与骚动·跃迁与初梦》](docs/penacony-arrival-acceptance.md)覆盖 2 篇、234 段对白、55 个选项和 4 个模板块。含 14 条剧情定理。
+
+**玩家形象**　在空间站启用载体时，玩家为同一位开拓者选择少女载体（星）或少年载体（穹）。选定后，同一次游玩的各章共享这一设置。见[形象规则与跨章验证](docs/penacony-arrival-acceptance.md#同一开拓者的固定形象)。
 
 ## 空间站基础范围
 

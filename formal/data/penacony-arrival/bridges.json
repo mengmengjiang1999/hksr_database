@@ -108,15 +108,83 @@
       ]
     },
     {
+      "id": "one_trailblazer_after_selection",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.one_trailblazer_after_selection",
+      "source_refs": [
+        "q2200Ref53",
+        "ca2200n04n050Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "少女载体与少年载体是同一开拓者的两种玩家形象。首次启用后任意多次选择都保持最初形象和同一指称。",
+      "assumptions": [
+        "玩家在空间站启用时初次选择。依项目约定，同一次游玩中选定后固定。"
+      ]
+    },
+    {
+      "id": "station_variants_exclusive",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.station_variants_exclusive",
+      "source_refs": [
+        "q2197ref027",
+        "q2197ref036",
+        "cbExtra2197Option04Ref",
+        "cbExtra2197Option08Ref"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战后苏醒的两套对白与对应选项受同一个形象设置约束。",
+      "assumptions": [
+        "比较同一次游玩的两个节点，不能用场景或对话选项重选形象。"
+      ]
+    },
+    {
+      "id": "exclusive_question_and_reply",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.exclusive_question_and_reply",
+      "source_refs": [
+        "q261LO44Ref0",
+        "q261L233Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "雅利洛枕头大战的专属问句和直接回复均要求少女载体形象。",
+      "assumptions": [
+        "按原选项的显示条件判定，不把形象条件放进发言人的提问内容。"
+      ]
+    },
+    {
       "id": "common_reminder_distinct_memories",
       "lean_definition": "StarRail.PenaconyArrivalChecks.common_reminder_distinct_memories",
       "source_refs": [
         "q2676L72Ref0"
       ],
       "status": "candidate_interpretation",
-      "reading": "两条选角分支都有眼前人令黄泉想起故人的内容，回忆中的关系描述分别保留。",
+      "reading": "黄泉面对的始终是开拓者。少女载体对应并肩而立，少年载体对应刀剑相向。",
       "assumptions": [
-        "仅对照两种读法的结构，未合并路线，也未将眼前人与故人认作同一人。"
+        "按玩家已选形象取对应回忆。两种文案都没有把故人与开拓者认作同一个人。"
+      ]
+    },
+    {
+      "id": "same_avatar_in_luofu_and_dream",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.same_avatar_in_luofu_and_dream",
+      "source_refs": [
+        "q2200Ref53",
+        "q1910L49Ref0",
+        "q2676L72Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一次游玩中，罗浮称呼和初梦回忆的文案由同一个固定形象决定。",
+      "assumptions": [
+        "罗浮的小姐和先生分别对应少女和少年载体。形象与说话者、叙事状态分开。"
+      ]
+    },
+    {
+      "id": "no_implicit_avatar",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.no_implicit_avatar",
+      "source_refs": [
+        "q2200Ref53",
+        "q2676L72Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未指定形象时无法采用某个分支作为本次游玩的对白。",
+      "assumptions": [
+        "模型参数为空代表尚未选择。可对两种明确设置分别验证。"
       ]
     }
   ]

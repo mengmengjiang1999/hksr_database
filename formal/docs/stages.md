@@ -15,7 +15,7 @@
 | 乘槎驭风仙窟游 | 11 篇，2176 条组合记录，12 条剧情定理 | `76449c3` | [#9](https://github.com/mengmengjiang1999/hksr_database/pull/9)，基于 #8 | [90 项测试、9300 条声明审计通过](luofu-windswept-acceptance.md) |
 | 云树百丈蔽重楼 | 5 篇，840 条组合记录，12 条剧情定理 | `0038927` | [#10](https://github.com/mengmengjiang1999/hksr_database/pull/10)，基于 #9 | [90 项测试、10192 条声明审计通过](luofu-tower-acceptance.md) |
 | 劫波渡尽战云收 | 1 篇，542 条组合记录，12 条剧情定理 | `7967d37` | [#11](https://github.com/mengmengjiang1999/hksr_database/pull/11)，基于 #10 | [90 项测试、10759 条声明审计通过](luofu-farewell-acceptance.md) |
-| 喧哗与骚动·跃迁与初梦 | 2 篇，250 条组合记录，9 条剧情定理 | `lean/03-01-01-penacony-arrival` | 基于 #11 单独交付 | [90 项测试、11051 条声明审计通过](penacony-arrival-acceptance.md) |
+| 喧哗与骚动·跃迁与初梦 | 2 篇，250 条组合记录，14 条剧情定理 | `lean/03-01-01-penacony-arrival` | 基于 #11 单独交付 | [94 项测试、11074 条声明审计通过](penacony-arrival-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

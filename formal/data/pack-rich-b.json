@@ -16350,40 +16350,47 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "pred",
-          "name": "okay",
-          "args": [
-            {
-              "const": "开拓者"
-            }
-          ]
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
           "op": "and",
           "left": {
             "op": "pred",
-            "name": "threatEnded",
+            "name": "okay",
             "args": [
               {
-                "const": "本次军团入侵"
+                "const": "开拓者"
               }
             ]
           },
           "right": {
-            "op": "ascription",
-            "force": "permission",
-            "speaker": {
-              "const": "丹恒"
-            },
-            "addressee": null,
-            "body": {
+            "op": "and",
+            "left": {
               "op": "pred",
-              "name": "relaxes",
+              "name": "threatEnded",
               "args": [
                 {
-                  "const": "开拓者"
+                  "const": "本次军团入侵"
                 }
               ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "permission",
+              "speaker": {
+                "const": "丹恒"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "relaxes",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  }
+                ]
+              }
             }
           }
         }
@@ -16405,33 +16412,40 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "conjecture",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "smallHarassment",
-            "args": [
-              {
-                "const": "本次入侵"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
-          "op": "at",
-          "label": "末日兽倒下后",
-          "body": {
-            "op": "pred",
-            "name": "withdrew",
-            "args": [
-              {
-                "const": "反物质军团"
-              }
-            ]
+          "op": "and",
+          "left": {
+            "op": "ascription",
+            "force": "conjecture",
+            "speaker": {
+              "const": "丹恒"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "smallHarassment",
+              "args": [
+                {
+                  "const": "本次入侵"
+                }
+              ]
+            }
+          },
+          "right": {
+            "op": "at",
+            "label": "末日兽倒下后",
+            "body": {
+              "op": "pred",
+              "name": "withdrew",
+              "args": [
+                {
+                  "const": "反物质军团"
+                }
+              ]
+            }
           }
         }
       }
@@ -16452,70 +16466,31 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "request",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "rests",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
           "op": "and",
           "left": {
             "op": "ascription",
-            "force": "intention",
+            "force": "request",
             "speaker": {
               "const": "丹恒"
             },
             "addressee": null,
             "body": {
-              "op": "not",
-              "arg": {
-                "op": "pred",
-                "name": "disturbs",
-                "args": [
-                  {
-                    "const": "丹恒"
-                  },
-                  {
-                    "const": "开拓者"
-                  }
-                ]
-              }
+              "op": "pred",
+              "name": "rests",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
             }
           },
           "right": {
             "op": "and",
             "left": {
-              "op": "ascription",
-              "force": "request",
-              "speaker": {
-                "const": "丹恒"
-              },
-              "addressee": null,
-              "body": {
-                "op": "pred",
-                "name": "givesBeacon",
-                "args": [
-                  {
-                    "const": "开拓者"
-                  },
-                  {
-                    "const": "丹恒"
-                  }
-                ]
-              }
-            },
-            "right": {
               "op": "ascription",
               "force": "intention",
               "speaker": {
@@ -16523,10 +16498,10 @@
               },
               "addressee": null,
               "body": {
-                "op": "implies",
-                "left": {
+                "op": "not",
+                "arg": {
                   "op": "pred",
-                  "name": "needContact",
+                  "name": "disturbs",
                   "args": [
                     {
                       "const": "丹恒"
@@ -16535,18 +16510,64 @@
                       "const": "开拓者"
                     }
                   ]
+                }
+              }
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "ascription",
+                "force": "request",
+                "speaker": {
+                  "const": "丹恒"
                 },
-                "right": {
+                "addressee": null,
+                "body": {
                   "op": "pred",
-                  "name": "contacts",
+                  "name": "givesBeacon",
                   "args": [
                     {
-                      "const": "丹恒"
+                      "const": "开拓者"
                     },
                     {
-                      "const": "开拓者"
+                      "const": "丹恒"
                     }
                   ]
+                }
+              },
+              "right": {
+                "op": "ascription",
+                "force": "intention",
+                "speaker": {
+                  "const": "丹恒"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "implies",
+                  "left": {
+                    "op": "pred",
+                    "name": "needContact",
+                    "args": [
+                      {
+                        "const": "丹恒"
+                      },
+                      {
+                        "const": "开拓者"
+                      }
+                    ]
+                  },
+                  "right": {
+                    "op": "pred",
+                    "name": "contacts",
+                    "args": [
+                      {
+                        "const": "丹恒"
+                      },
+                      {
+                        "const": "开拓者"
+                      }
+                    ]
+                  }
                 }
               }
             }
@@ -16570,55 +16591,62 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "implies",
+          "op": "avatar_is",
+          "avatar": "星"
+        },
+        "right": {
+          "op": "and",
           "left": {
-            "op": "pred",
-            "name": "convenient",
-            "args": [
-              {
-                "const": "开拓者"
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "convenient",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "request",
+              "speaker": {
+                "const": "丹恒"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "visits",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "姬子"
+                  }
+                ]
               }
-            ]
+            }
           },
           "right": {
             "op": "ascription",
-            "force": "request",
+            "force": "hearsay",
             "speaker": {
               "const": "丹恒"
             },
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "visits",
+              "name": "hasMatterFor",
               "args": [
                 {
-                  "const": "开拓者"
+                  "const": "姬子"
                 },
                 {
-                  "const": "姬子"
+                  "const": "开拓者"
                 }
               ]
             }
-          }
-        },
-        "right": {
-          "op": "ascription",
-          "force": "hearsay",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "hasMatterFor",
-            "args": [
-              {
-                "const": "姬子"
-              },
-              {
-                "const": "开拓者"
-              }
-            ]
           }
         }
       }
@@ -16640,62 +16668,69 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "assertion",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "defeated",
-            "args": [
-              {
-                "const": "末日兽"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
           "op": "and",
           "left": {
             "op": "ascription",
-            "force": "command",
-            "speaker": {
-              "const": "丹恒"
-            },
-            "addressee": null,
-            "body": {
-              "op": "not",
-              "arg": {
-                "op": "pred",
-                "name": "publicizes",
-                "args": [
-                  {
-                    "const": "开拓者"
-                  },
-                  {
-                    "const": "击败末日兽功绩"
-                  }
-                ]
-              }
-            }
-          },
-          "right": {
-            "op": "ascription",
-            "force": "evaluation",
+            "force": "assertion",
             "speaker": {
               "const": "丹恒"
             },
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "undesirable",
+              "name": "defeated",
               "args": [
                 {
-                  "const": "引来不必要关注"
+                  "const": "末日兽"
                 }
               ]
+            }
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "ascription",
+              "force": "command",
+              "speaker": {
+                "const": "丹恒"
+              },
+              "addressee": null,
+              "body": {
+                "op": "not",
+                "arg": {
+                  "op": "pred",
+                  "name": "publicizes",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    },
+                    {
+                      "const": "击败末日兽功绩"
+                    }
+                  ]
+                }
+              }
+            },
+            "right": {
+              "op": "ascription",
+              "force": "evaluation",
+              "speaker": {
+                "const": "丹恒"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "undesirable",
+                "args": [
+                  {
+                    "const": "引来不必要关注"
+                  }
+                ]
+              }
             }
           }
         }
@@ -16717,70 +16752,31 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "request",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "rests",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
           "op": "and",
           "left": {
             "op": "ascription",
-            "force": "intention",
+            "force": "request",
             "speaker": {
               "const": "丹恒"
             },
             "addressee": null,
             "body": {
-              "op": "not",
-              "arg": {
-                "op": "pred",
-                "name": "disturbs",
-                "args": [
-                  {
-                    "const": "丹恒"
-                  },
-                  {
-                    "const": "开拓者"
-                  }
-                ]
-              }
+              "op": "pred",
+              "name": "rests",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
             }
           },
           "right": {
             "op": "and",
             "left": {
-              "op": "ascription",
-              "force": "request",
-              "speaker": {
-                "const": "丹恒"
-              },
-              "addressee": null,
-              "body": {
-                "op": "pred",
-                "name": "givesBeacon",
-                "args": [
-                  {
-                    "const": "开拓者"
-                  },
-                  {
-                    "const": "丹恒"
-                  }
-                ]
-              }
-            },
-            "right": {
               "op": "ascription",
               "force": "intention",
               "speaker": {
@@ -16788,10 +16784,10 @@
               },
               "addressee": null,
               "body": {
-                "op": "implies",
-                "left": {
+                "op": "not",
+                "arg": {
                   "op": "pred",
-                  "name": "needContact",
+                  "name": "disturbs",
                   "args": [
                     {
                       "const": "丹恒"
@@ -16800,18 +16796,64 @@
                       "const": "开拓者"
                     }
                   ]
+                }
+              }
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "ascription",
+                "force": "request",
+                "speaker": {
+                  "const": "丹恒"
                 },
-                "right": {
+                "addressee": null,
+                "body": {
                   "op": "pred",
-                  "name": "contacts",
+                  "name": "givesBeacon",
                   "args": [
                     {
-                      "const": "丹恒"
+                      "const": "开拓者"
                     },
                     {
-                      "const": "开拓者"
+                      "const": "丹恒"
                     }
                   ]
+                }
+              },
+              "right": {
+                "op": "ascription",
+                "force": "intention",
+                "speaker": {
+                  "const": "丹恒"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "implies",
+                  "left": {
+                    "op": "pred",
+                    "name": "needContact",
+                    "args": [
+                      {
+                        "const": "丹恒"
+                      },
+                      {
+                        "const": "开拓者"
+                      }
+                    ]
+                  },
+                  "right": {
+                    "op": "pred",
+                    "name": "contacts",
+                    "args": [
+                      {
+                        "const": "丹恒"
+                      },
+                      {
+                        "const": "开拓者"
+                      }
+                    ]
+                  }
                 }
               }
             }
@@ -16835,55 +16877,62 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "implies",
+          "op": "avatar_is",
+          "avatar": "星"
+        },
+        "right": {
+          "op": "and",
           "left": {
-            "op": "pred",
-            "name": "convenient",
-            "args": [
-              {
-                "const": "开拓者"
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "convenient",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "request",
+              "speaker": {
+                "const": "丹恒"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "visits",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "姬子"
+                  }
+                ]
               }
-            ]
+            }
           },
           "right": {
             "op": "ascription",
-            "force": "request",
+            "force": "hearsay",
             "speaker": {
               "const": "丹恒"
             },
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "visits",
+              "name": "hasMatterFor",
               "args": [
                 {
-                  "const": "开拓者"
+                  "const": "姬子"
                 },
                 {
-                  "const": "姬子"
+                  "const": "开拓者"
                 }
               ]
             }
-          }
-        },
-        "right": {
-          "op": "ascription",
-          "force": "hearsay",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "hasMatterFor",
-            "args": [
-              {
-                "const": "姬子"
-              },
-              {
-                "const": "开拓者"
-              }
-            ]
           }
         }
       }
@@ -16904,25 +16953,32 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "eq",
-          "left": {
-            "description": "当前听者"
-          },
-          "right": {
-            "const": "开拓者"
-          }
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
-          "op": "pred",
-          "name": "locatedAt",
-          "args": [
-            {
-              "const": "开拓者"
+          "op": "and",
+          "left": {
+            "op": "eq",
+            "left": {
+              "description": "当前听者"
             },
-            {
-              "const": "空间站「黑塔」"
+            "right": {
+              "const": "开拓者"
             }
-          ]
+          },
+          "right": {
+            "op": "pred",
+            "name": "locatedAt",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "空间站「黑塔」"
+              }
+            ]
+          }
         }
       }
     },
@@ -16942,70 +16998,31 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "request",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "rests",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "星"
         },
         "right": {
           "op": "and",
           "left": {
             "op": "ascription",
-            "force": "intention",
+            "force": "request",
             "speaker": {
               "const": "丹恒"
             },
             "addressee": null,
             "body": {
-              "op": "not",
-              "arg": {
-                "op": "pred",
-                "name": "disturbs",
-                "args": [
-                  {
-                    "const": "丹恒"
-                  },
-                  {
-                    "const": "开拓者"
-                  }
-                ]
-              }
+              "op": "pred",
+              "name": "rests",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
             }
           },
           "right": {
             "op": "and",
             "left": {
-              "op": "ascription",
-              "force": "request",
-              "speaker": {
-                "const": "丹恒"
-              },
-              "addressee": null,
-              "body": {
-                "op": "pred",
-                "name": "givesBeacon",
-                "args": [
-                  {
-                    "const": "开拓者"
-                  },
-                  {
-                    "const": "丹恒"
-                  }
-                ]
-              }
-            },
-            "right": {
               "op": "ascription",
               "force": "intention",
               "speaker": {
@@ -17013,10 +17030,10 @@
               },
               "addressee": null,
               "body": {
-                "op": "implies",
-                "left": {
+                "op": "not",
+                "arg": {
                   "op": "pred",
-                  "name": "needContact",
+                  "name": "disturbs",
                   "args": [
                     {
                       "const": "丹恒"
@@ -17025,18 +17042,64 @@
                       "const": "开拓者"
                     }
                   ]
+                }
+              }
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "ascription",
+                "force": "request",
+                "speaker": {
+                  "const": "丹恒"
                 },
-                "right": {
+                "addressee": null,
+                "body": {
                   "op": "pred",
-                  "name": "contacts",
+                  "name": "givesBeacon",
                   "args": [
                     {
-                      "const": "丹恒"
+                      "const": "开拓者"
                     },
                     {
-                      "const": "开拓者"
+                      "const": "丹恒"
                     }
                   ]
+                }
+              },
+              "right": {
+                "op": "ascription",
+                "force": "intention",
+                "speaker": {
+                  "const": "丹恒"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "implies",
+                  "left": {
+                    "op": "pred",
+                    "name": "needContact",
+                    "args": [
+                      {
+                        "const": "丹恒"
+                      },
+                      {
+                        "const": "开拓者"
+                      }
+                    ]
+                  },
+                  "right": {
+                    "op": "pred",
+                    "name": "contacts",
+                    "args": [
+                      {
+                        "const": "丹恒"
+                      },
+                      {
+                        "const": "开拓者"
+                      }
+                    ]
+                  }
                 }
               }
             }
@@ -17060,55 +17123,62 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "implies",
+          "op": "avatar_is",
+          "avatar": "星"
+        },
+        "right": {
+          "op": "and",
           "left": {
-            "op": "pred",
-            "name": "convenient",
-            "args": [
-              {
-                "const": "开拓者"
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "convenient",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "request",
+              "speaker": {
+                "const": "丹恒"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "visits",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "姬子"
+                  }
+                ]
               }
-            ]
+            }
           },
           "right": {
             "op": "ascription",
-            "force": "request",
+            "force": "hearsay",
             "speaker": {
               "const": "丹恒"
             },
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "visits",
+              "name": "hasMatterFor",
               "args": [
                 {
-                  "const": "开拓者"
+                  "const": "姬子"
                 },
                 {
-                  "const": "姬子"
+                  "const": "开拓者"
                 }
               ]
             }
-          }
-        },
-        "right": {
-          "op": "ascription",
-          "force": "hearsay",
-          "speaker": {
-            "const": "丹恒"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "hasMatterFor",
-            "args": [
-              {
-                "const": "姬子"
-              },
-              {
-                "const": "开拓者"
-              }
-            ]
           }
         }
       }
@@ -17127,16 +17197,23 @@
       "status": "formalized",
       "reading": "短信自我介绍，账号与角色关系非同一实体。",
       "formula": {
-        "op": "pred",
-        "name": "senderIdentity",
-        "args": [
-          {
-            "const": "丹恒消息账号"
-          },
-          {
-            "const": "丹恒"
-          }
-        ]
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "星"
+        },
+        "right": {
+          "op": "pred",
+          "name": "senderIdentity",
+          "args": [
+            {
+              "const": "丹恒消息账号"
+            },
+            {
+              "const": "丹恒"
+            }
+          ]
+        }
       }
     },
     {
@@ -17153,23 +17230,30 @@
       "status": "formalized",
       "reading": "短信提醒去找姬子。",
       "formula": {
-        "op": "ascription",
-        "force": "command",
-        "speaker": {
-          "const": "丹恒"
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "星"
         },
-        "addressee": null,
-        "body": {
-          "op": "pred",
-          "name": "visits",
-          "args": [
-            {
-              "const": "开拓者"
-            },
-            {
-              "const": "姬子"
-            }
-          ]
+        "right": {
+          "op": "ascription",
+          "force": "command",
+          "speaker": {
+            "const": "丹恒"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "visits",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "姬子"
+              }
+            ]
+          }
         }
       }
     },
@@ -17189,78 +17273,85 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "evaluation",
-          "speaker": {
-            "const": "三月七"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "foughtWell",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "穹"
         },
         "right": {
           "op": "and",
           "left": {
-            "op": "counterfactual",
-            "left": {
-              "op": "not",
-              "arg": {
-                "op": "pred",
-                "name": "fainted",
-                "args": [
-                  {
-                    "const": "开拓者"
-                  }
-                ]
-              }
+            "op": "ascription",
+            "force": "evaluation",
+            "speaker": {
+              "const": "三月七"
             },
-            "right": {
-              "op": "ascription",
-              "force": "evaluation",
-              "speaker": {
-                "const": "三月七"
-              },
-              "addressee": null,
-              "body": {
-                "op": "pred",
-                "name": "moreImpressive",
-                "args": [
-                  {
-                    "const": "开拓者"
-                  }
-                ]
-              }
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "foughtWell",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
             }
           },
           "right": {
             "op": "and",
             "left": {
-              "op": "pred",
-              "name": "helpedDefeat",
-              "args": [
-                {
-                  "const": "开拓者"
-                },
-                {
-                  "const": "末日兽"
+              "op": "counterfactual",
+              "left": {
+                "op": "not",
+                "arg": {
+                  "op": "pred",
+                  "name": "fainted",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
                 }
-              ]
+              },
+              "right": {
+                "op": "ascription",
+                "force": "evaluation",
+                "speaker": {
+                  "const": "三月七"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "pred",
+                  "name": "moreImpressive",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
+                }
+              }
             },
             "right": {
-              "op": "pred",
-              "name": "defeated",
-              "args": [
-                {
-                  "const": "末日兽"
-                }
-              ]
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "helpedDefeat",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "末日兽"
+                  }
+                ]
+              },
+              "right": {
+                "op": "pred",
+                "name": "defeated",
+                "args": [
+                  {
+                    "const": "末日兽"
+                  }
+                ]
+              }
             }
           }
         }
@@ -17280,261 +17371,10 @@
       "status": "formalized",
       "reading": "功劳最高是三月七评价，评价域为本次战斗。",
       "formula": {
-        "op": "ascription",
-        "force": "evaluation",
-        "speaker": {
-          "const": "三月七"
-        },
-        "addressee": null,
-        "body": {
-          "op": "pred",
-          "name": "greatestContributor",
-          "args": [
-            {
-              "const": "开拓者"
-            },
-            {
-              "const": "击败末日兽"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "cbQ2197P086",
-      "source_refs": [
-        "cbQ2197P086Ref"
-      ],
-      "scope": {
-        "timeline": "hsr-mainline-1.0",
-        "phase": "q2197:node:igu0agdc6ceT1704293451645",
-        "perspective": "reported:三月七",
-        "branch": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645"
-      },
-      "status": "modeled_unknown",
-      "reading": "起床指令、转述姬子醒后找她、另有未披露事情及不陪同意图。",
-      "formula": {
         "op": "and",
         "left": {
-          "op": "implies",
-          "left": {
-            "op": "pred",
-            "name": "okay",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          },
-          "right": {
-            "op": "ascription",
-            "force": "command",
-            "speaker": {
-              "const": "三月七"
-            },
-            "addressee": null,
-            "body": {
-              "op": "pred",
-              "name": "getsUp",
-              "args": [
-                {
-                  "const": "开拓者"
-                }
-              ]
-            }
-          }
-        },
-        "right": {
-          "op": "and",
-          "left": {
-            "op": "ascription",
-            "force": "hearsay",
-            "speaker": {
-              "const": "三月七"
-            },
-            "addressee": null,
-            "body": {
-              "op": "implies",
-              "left": {
-                "op": "pred",
-                "name": "awake",
-                "args": [
-                  {
-                    "const": "开拓者"
-                  }
-                ]
-              },
-              "right": {
-                "op": "ascription",
-                "force": "command",
-                "speaker": {
-                  "const": "姬子"
-                },
-                "addressee": null,
-                "body": {
-                  "op": "pred",
-                  "name": "visits",
-                  "args": [
-                    {
-                      "const": "开拓者"
-                    },
-                    {
-                      "const": "姬子"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "right": {
-            "op": "and",
-            "left": {
-              "op": "exists",
-              "sort": "Task",
-              "var": "task",
-              "body": {
-                "op": "pred",
-                "name": "hasToDo",
-                "args": [
-                  {
-                    "const": "三月七"
-                  },
-                  {
-                    "var": "task"
-                  }
-                ]
-              }
-            },
-            "right": {
-              "op": "ascription",
-              "force": "intention",
-              "speaker": {
-                "const": "三月七"
-              },
-              "addressee": null,
-              "body": {
-                "op": "not",
-                "arg": {
-                  "op": "pred",
-                  "name": "accompaniesTogetherWith",
-                  "args": [
-                    {
-                      "const": "三月七"
-                    },
-                    {
-                      "const": "开拓者"
-                    },
-                    {
-                      "const": "姬子"
-                    }
-                  ]
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "cbQ2197P087",
-      "source_refs": [
-        "cbQ2197P087Ref"
-      ],
-      "scope": {
-        "timeline": "hsr-mainline-1.0",
-        "phase": "q2197:node:igu0agdc6ceT1704293451645",
-        "perspective": "reported:三月七",
-        "branch": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645"
-      },
-      "status": "formalized",
-      "reading": "交换信标请求和有需要可短信，不推出迷路事实。",
-      "formula": {
-        "op": "and",
-        "left": {
-          "op": "ascription",
-          "force": "request",
-          "speaker": {
-            "const": "三月七"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "exchangesBeacon",
-            "args": [
-              {
-                "const": "开拓者"
-              },
-              {
-                "const": "三月七"
-              }
-            ]
-          }
-        },
-        "right": {
-          "op": "implies",
-          "left": {
-            "op": "pred",
-            "name": "lostOrNeedsHelp",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          },
-          "right": {
-            "op": "ascription",
-            "force": "permission",
-            "speaker": {
-              "const": "三月七"
-            },
-            "addressee": null,
-            "body": {
-              "op": "pred",
-              "name": "messages",
-              "args": [
-                {
-                  "const": "开拓者"
-                },
-                {
-                  "const": "三月七"
-                }
-              ]
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "cbQ2197P090",
-      "source_refs": [
-        "cbQ2197P090Ref"
-      ],
-      "scope": {
-        "timeline": "hsr-mainline-1.0",
-        "phase": "q2197:node:mw6w1e89uoT1704293474892",
-        "perspective": "reported:三月七",
-        "branch": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892"
-      },
-      "status": "formalized",
-      "reading": "夸奖反应与贡献者评价，不当客观排序。",
-      "formula": {
-        "op": "and",
-        "left": {
-          "op": "ascription",
-          "force": "evaluation",
-          "speaker": {
-            "const": "三月七"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "overreactedToPraise",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "穹"
         },
         "right": {
           "op": "ascription",
@@ -17559,6 +17399,285 @@
       }
     },
     {
+      "id": "cbQ2197P086",
+      "source_refs": [
+        "cbQ2197P086Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:node:igu0agdc6ceT1704293451645",
+        "perspective": "reported:三月七",
+        "branch": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645"
+      },
+      "status": "modeled_unknown",
+      "reading": "起床指令、转述姬子醒后找她、另有未披露事情及不陪同意图。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "穹"
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "okay",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "command",
+              "speaker": {
+                "const": "三月七"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "getsUp",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  }
+                ]
+              }
+            }
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "ascription",
+              "force": "hearsay",
+              "speaker": {
+                "const": "三月七"
+              },
+              "addressee": null,
+              "body": {
+                "op": "implies",
+                "left": {
+                  "op": "pred",
+                  "name": "awake",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
+                },
+                "right": {
+                  "op": "ascription",
+                  "force": "command",
+                  "speaker": {
+                    "const": "姬子"
+                  },
+                  "addressee": null,
+                  "body": {
+                    "op": "pred",
+                    "name": "visits",
+                    "args": [
+                      {
+                        "const": "开拓者"
+                      },
+                      {
+                        "const": "姬子"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "exists",
+                "sort": "Task",
+                "var": "task",
+                "body": {
+                  "op": "pred",
+                  "name": "hasToDo",
+                  "args": [
+                    {
+                      "const": "三月七"
+                    },
+                    {
+                      "var": "task"
+                    }
+                  ]
+                }
+              },
+              "right": {
+                "op": "ascription",
+                "force": "intention",
+                "speaker": {
+                  "const": "三月七"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "not",
+                  "arg": {
+                    "op": "pred",
+                    "name": "accompaniesTogetherWith",
+                    "args": [
+                      {
+                        "const": "三月七"
+                      },
+                      {
+                        "const": "开拓者"
+                      },
+                      {
+                        "const": "姬子"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "cbQ2197P087",
+      "source_refs": [
+        "cbQ2197P087Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:node:igu0agdc6ceT1704293451645",
+        "perspective": "reported:三月七",
+        "branch": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645"
+      },
+      "status": "formalized",
+      "reading": "交换信标请求和有需要可短信，不推出迷路事实。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "穹"
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "ascription",
+            "force": "request",
+            "speaker": {
+              "const": "三月七"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "exchangesBeacon",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "const": "三月七"
+                }
+              ]
+            }
+          },
+          "right": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "lostOrNeedsHelp",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "permission",
+              "speaker": {
+                "const": "三月七"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "messages",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "三月七"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "cbQ2197P090",
+      "source_refs": [
+        "cbQ2197P090Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:node:mw6w1e89uoT1704293474892",
+        "perspective": "reported:三月七",
+        "branch": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892"
+      },
+      "status": "formalized",
+      "reading": "夸奖反应与贡献者评价，不当客观排序。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "穹"
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "ascription",
+            "force": "evaluation",
+            "speaker": {
+              "const": "三月七"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "overreactedToPraise",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            }
+          },
+          "right": {
+            "op": "ascription",
+            "force": "evaluation",
+            "speaker": {
+              "const": "三月七"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "greatestContributor",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "const": "击败末日兽"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
       "id": "cbQ2197P091",
       "source_refs": [
         "cbQ2197P091Ref"
@@ -17574,118 +17693,125 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "implies",
+          "op": "avatar_is",
+          "avatar": "穹"
+        },
+        "right": {
+          "op": "and",
           "left": {
-            "op": "pred",
-            "name": "okay",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          },
-          "right": {
-            "op": "ascription",
-            "force": "command",
-            "speaker": {
-              "const": "三月七"
-            },
-            "addressee": null,
-            "body": {
+            "op": "implies",
+            "left": {
               "op": "pred",
-              "name": "getsUp",
+              "name": "okay",
               "args": [
                 {
                   "const": "开拓者"
                 }
               ]
-            }
-          }
-        },
-        "right": {
-          "op": "and",
-          "left": {
-            "op": "ascription",
-            "force": "hearsay",
-            "speaker": {
-              "const": "三月七"
             },
-            "addressee": null,
-            "body": {
-              "op": "implies",
-              "left": {
+            "right": {
+              "op": "ascription",
+              "force": "command",
+              "speaker": {
+                "const": "三月七"
+              },
+              "addressee": null,
+              "body": {
                 "op": "pred",
-                "name": "awake",
+                "name": "getsUp",
                 "args": [
                   {
                     "const": "开拓者"
                   }
                 ]
-              },
-              "right": {
-                "op": "ascription",
-                "force": "command",
-                "speaker": {
-                  "const": "姬子"
-                },
-                "addressee": null,
-                "body": {
-                  "op": "pred",
-                  "name": "visits",
-                  "args": [
-                    {
-                      "const": "开拓者"
-                    },
-                    {
-                      "const": "姬子"
-                    }
-                  ]
-                }
               }
             }
           },
           "right": {
             "op": "and",
             "left": {
-              "op": "exists",
-              "sort": "Task",
-              "var": "task",
-              "body": {
-                "op": "pred",
-                "name": "hasToDo",
-                "args": [
-                  {
-                    "const": "三月七"
-                  },
-                  {
-                    "var": "task"
-                  }
-                ]
-              }
-            },
-            "right": {
               "op": "ascription",
-              "force": "intention",
+              "force": "hearsay",
               "speaker": {
                 "const": "三月七"
               },
               "addressee": null,
               "body": {
-                "op": "not",
-                "arg": {
+                "op": "implies",
+                "left": {
                   "op": "pred",
-                  "name": "accompaniesTogetherWith",
+                  "name": "awake",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
+                },
+                "right": {
+                  "op": "ascription",
+                  "force": "command",
+                  "speaker": {
+                    "const": "姬子"
+                  },
+                  "addressee": null,
+                  "body": {
+                    "op": "pred",
+                    "name": "visits",
+                    "args": [
+                      {
+                        "const": "开拓者"
+                      },
+                      {
+                        "const": "姬子"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "exists",
+                "sort": "Task",
+                "var": "task",
+                "body": {
+                  "op": "pred",
+                  "name": "hasToDo",
                   "args": [
                     {
                       "const": "三月七"
                     },
                     {
-                      "const": "开拓者"
-                    },
-                    {
-                      "const": "姬子"
+                      "var": "task"
                     }
                   ]
+                }
+              },
+              "right": {
+                "op": "ascription",
+                "force": "intention",
+                "speaker": {
+                  "const": "三月七"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "not",
+                  "arg": {
+                    "op": "pred",
+                    "name": "accompaniesTogetherWith",
+                    "args": [
+                      {
+                        "const": "三月七"
+                      },
+                      {
+                        "const": "开拓者"
+                      },
+                      {
+                        "const": "姬子"
+                      }
+                    ]
+                  }
                 }
               }
             }
@@ -17709,46 +17835,21 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "request",
-          "speaker": {
-            "const": "三月七"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "exchangesBeacon",
-            "args": [
-              {
-                "const": "开拓者"
-              },
-              {
-                "const": "三月七"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "穹"
         },
         "right": {
-          "op": "implies",
+          "op": "and",
           "left": {
-            "op": "pred",
-            "name": "lostOrNeedsHelp",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          },
-          "right": {
             "op": "ascription",
-            "force": "permission",
+            "force": "request",
             "speaker": {
               "const": "三月七"
             },
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "messages",
+              "name": "exchangesBeacon",
               "args": [
                 {
                   "const": "开拓者"
@@ -17757,6 +17858,38 @@
                   "const": "三月七"
                 }
               ]
+            }
+          },
+          "right": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "lostOrNeedsHelp",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "permission",
+              "speaker": {
+                "const": "三月七"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "messages",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "三月七"
+                  }
+                ]
+              }
             }
           }
         }
@@ -17776,31 +17909,38 @@
       "status": "formalized",
       "reading": "问玩笑还是真心，并不强制二者穷尽所有心理状态。",
       "formula": {
-        "op": "ascription",
-        "force": "question",
-        "speaker": {
-          "const": "三月七"
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "穹"
         },
-        "addressee": null,
-        "body": {
-          "op": "or",
-          "left": {
-            "op": "pred",
-            "name": "joking",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
+        "right": {
+          "op": "ascription",
+          "force": "question",
+          "speaker": {
+            "const": "三月七"
           },
-          "right": {
-            "op": "pred",
-            "name": "serious",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
+          "addressee": null,
+          "body": {
+            "op": "or",
+            "left": {
+              "op": "pred",
+              "name": "joking",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "serious",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            }
           }
         }
       }
@@ -17821,118 +17961,125 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "implies",
+          "op": "avatar_is",
+          "avatar": "穹"
+        },
+        "right": {
+          "op": "and",
           "left": {
-            "op": "pred",
-            "name": "okay",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          },
-          "right": {
-            "op": "ascription",
-            "force": "command",
-            "speaker": {
-              "const": "三月七"
-            },
-            "addressee": null,
-            "body": {
+            "op": "implies",
+            "left": {
               "op": "pred",
-              "name": "getsUp",
+              "name": "okay",
               "args": [
                 {
                   "const": "开拓者"
                 }
               ]
-            }
-          }
-        },
-        "right": {
-          "op": "and",
-          "left": {
-            "op": "ascription",
-            "force": "hearsay",
-            "speaker": {
-              "const": "三月七"
             },
-            "addressee": null,
-            "body": {
-              "op": "implies",
-              "left": {
+            "right": {
+              "op": "ascription",
+              "force": "command",
+              "speaker": {
+                "const": "三月七"
+              },
+              "addressee": null,
+              "body": {
                 "op": "pred",
-                "name": "awake",
+                "name": "getsUp",
                 "args": [
                   {
                     "const": "开拓者"
                   }
                 ]
-              },
-              "right": {
-                "op": "ascription",
-                "force": "command",
-                "speaker": {
-                  "const": "姬子"
-                },
-                "addressee": null,
-                "body": {
-                  "op": "pred",
-                  "name": "visits",
-                  "args": [
-                    {
-                      "const": "开拓者"
-                    },
-                    {
-                      "const": "姬子"
-                    }
-                  ]
-                }
               }
             }
           },
           "right": {
             "op": "and",
             "left": {
-              "op": "exists",
-              "sort": "Task",
-              "var": "task",
-              "body": {
-                "op": "pred",
-                "name": "hasToDo",
-                "args": [
-                  {
-                    "const": "三月七"
-                  },
-                  {
-                    "var": "task"
-                  }
-                ]
-              }
-            },
-            "right": {
               "op": "ascription",
-              "force": "intention",
+              "force": "hearsay",
               "speaker": {
                 "const": "三月七"
               },
               "addressee": null,
               "body": {
-                "op": "not",
-                "arg": {
+                "op": "implies",
+                "left": {
                   "op": "pred",
-                  "name": "accompaniesTogetherWith",
+                  "name": "awake",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
+                },
+                "right": {
+                  "op": "ascription",
+                  "force": "command",
+                  "speaker": {
+                    "const": "姬子"
+                  },
+                  "addressee": null,
+                  "body": {
+                    "op": "pred",
+                    "name": "visits",
+                    "args": [
+                      {
+                        "const": "开拓者"
+                      },
+                      {
+                        "const": "姬子"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "exists",
+                "sort": "Task",
+                "var": "task",
+                "body": {
+                  "op": "pred",
+                  "name": "hasToDo",
                   "args": [
                     {
                       "const": "三月七"
                     },
                     {
-                      "const": "开拓者"
-                    },
-                    {
-                      "const": "姬子"
+                      "var": "task"
                     }
                   ]
+                }
+              },
+              "right": {
+                "op": "ascription",
+                "force": "intention",
+                "speaker": {
+                  "const": "三月七"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "not",
+                  "arg": {
+                    "op": "pred",
+                    "name": "accompaniesTogetherWith",
+                    "args": [
+                      {
+                        "const": "三月七"
+                      },
+                      {
+                        "const": "开拓者"
+                      },
+                      {
+                        "const": "姬子"
+                      }
+                    ]
+                  }
                 }
               }
             }
@@ -17956,46 +18103,21 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "ascription",
-          "force": "request",
-          "speaker": {
-            "const": "三月七"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "exchangesBeacon",
-            "args": [
-              {
-                "const": "开拓者"
-              },
-              {
-                "const": "三月七"
-              }
-            ]
-          }
+          "op": "avatar_is",
+          "avatar": "穹"
         },
         "right": {
-          "op": "implies",
+          "op": "and",
           "left": {
-            "op": "pred",
-            "name": "lostOrNeedsHelp",
-            "args": [
-              {
-                "const": "开拓者"
-              }
-            ]
-          },
-          "right": {
             "op": "ascription",
-            "force": "permission",
+            "force": "request",
             "speaker": {
               "const": "三月七"
             },
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "messages",
+              "name": "exchangesBeacon",
               "args": [
                 {
                   "const": "开拓者"
@@ -18004,6 +18126,38 @@
                   "const": "三月七"
                 }
               ]
+            }
+          },
+          "right": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "lostOrNeedsHelp",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "permission",
+              "speaker": {
+                "const": "三月七"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "messages",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "三月七"
+                  }
+                ]
+              }
             }
           }
         }
@@ -18023,16 +18177,23 @@
       "status": "formalized",
       "reading": "短信账号自我介绍。",
       "formula": {
-        "op": "pred",
-        "name": "senderIdentity",
-        "args": [
-          {
-            "const": "三月七消息账号"
-          },
-          {
-            "const": "三月七"
-          }
-        ]
+        "op": "and",
+        "left": {
+          "op": "avatar_is",
+          "avatar": "穹"
+        },
+        "right": {
+          "op": "pred",
+          "name": "senderIdentity",
+          "args": [
+            {
+              "const": "三月七消息账号"
+            },
+            {
+              "const": "三月七"
+            }
+          ]
+        }
       }
     },
     {
@@ -18051,35 +18212,42 @@
       "formula": {
         "op": "and",
         "left": {
-          "op": "pred",
-          "name": "hasMatterFor",
-          "args": [
-            {
-              "const": "姬子"
-            },
-            {
-              "const": "开拓者"
-            }
-          ]
+          "op": "avatar_is",
+          "avatar": "穹"
         },
         "right": {
-          "op": "ascription",
-          "force": "command",
-          "speaker": {
-            "const": "三月七"
-          },
-          "addressee": null,
-          "body": {
+          "op": "and",
+          "left": {
             "op": "pred",
-            "name": "remembersVisit",
+            "name": "hasMatterFor",
             "args": [
               {
-                "const": "开拓者"
+                "const": "姬子"
               },
               {
-                "const": "姬子"
+                "const": "开拓者"
               }
             ]
+          },
+          "right": {
+            "op": "ascription",
+            "force": "command",
+            "speaker": {
+              "const": "三月七"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "remembersVisit",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "const": "姬子"
+                }
+              ]
+            }
           }
         }
       }

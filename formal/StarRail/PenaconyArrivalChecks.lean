@@ -1,3 +1,9 @@
+import StarRail.ClausesA
+import StarRail.ClausesB
+import StarRail.ExtraB
+import StarRail.Winter261
+import StarRail.Winter261Extra
+import StarRail.LuofuWind1910
 import StarRail.LuofuFarewell1903
 import StarRail.PenaconyArrival2677
 import StarRail.PenaconyArrival2676
@@ -142,19 +148,61 @@ theorem arrival_persists_until_waking (during : inSleep.Holds m env s)
       m.relation s "已抵达/2" [m.denote "星穹列车", m.denote "匹诺康尼"]) :
     awake.Holds m env s := ⟨sameWaking woke, persists during⟩
 
-def stelle := (reported q2676L72_reading1 "黄泉" .assertion
-  [.atLabel "星选角分支", .left]).get (by decide)
-def caelus := (reported q2676L72_reading2 "黄泉" .assertion
-  [.atLabel "穹选角分支", .left]).get (by decide)
+/-- The UI selection and the story character have different types. The
+same character appears for either initial setting, for any later inputs. -/
+theorem one_trailblazer_after_selection (initial : m.playerAvatar = none)
+    (choice : PlayerAvatar) (later : List PlayerAvatar) :
+    let run := later.foldl Model.chooseVessel (m.chooseVessel choice)
+    run.playerAvatar = some choice ∧ run.denote "开拓者" = m.denote "开拓者" ∧
+    (ClausesA.ca2200n04n050.Holds run env s ↔
+      m.describe s "本次启用载体" = m.denote "开拓者" ∧
+      m.relation s "appears" [m.denote "开拓者"]) := by
+  have active : (m.chooseVessel choice).playerAvatar = some choice := by
+    simp [Model.chooseVessel, initial]
+  dsimp only
+  rw [Model.avatar_locked _ choice active later]
+  cases choice <;>
+    simp [Model.chooseVessel, initial, ClausesA.ca2200n04n050, Rich.Formula.Holds, Term.eval]
 
-theorem common_reminder_distinct_memories :
-    stelle = caelus ∧ stelle = .pred "令人想起故人/2" [.const "开拓者", .const "黄泉"] ∧
-    reported q2676L72_reading1 "黄泉" .conjecture
-      [.atLabel "星选角分支", .right, .atLabel "朦胧记忆"] =
-        some (.pred "并肩而立/2" [.const "黄泉", .const "故人"]) ∧
-    reported q2676L72_reading2 "黄泉" .conjecture
-      [.atLabel "穹选角分支", .right, .atLabel "朦胧记忆"] =
-        some (.pred "刀剑相向/2" [.const "黄泉", .const "故人"]) :=
-  ⟨rfl, rfl, rfl, rfl⟩
+theorem station_variants_exclusive (t : S) :
+    ¬ ((ClausesB.cbQ2197P067.Holds m env s ∨ ExtraB.cbExtra2197Option04.Holds m env s) ∧
+       (ClausesB.cbQ2197P084.Holds m env t ∨ ExtraB.cbExtra2197Option08.Holds m env t)) := by
+  rintro ⟨left, right⟩
+  have x : m.playerAvatar = some .xing := left.elim (fun h => h.1) (fun h => h.1)
+  have y : m.playerAvatar = some .qiong := right.elim (fun h => h.1) (fun h => h.1)
+  exact PlayerAvatar.noConfusion (Option.some.inj (x.symm.trans y))
+
+theorem exclusive_question_and_reply
+    (branch : Winter261Extra.q261LO44.Holds m env s ∨ Winter261.q261L233.Holds m env s) :
+    m.playerAvatar = some .xing := branch.elim (fun h => h.1) (fun h => h.1)
+
+def memoryLine (choice : PlayerAvatar) : Rich.Formula :=
+  .at "朦胧记忆" (.ascription .conjecture (.const "黄泉") none
+    (.pred (match choice with | .xing => "并肩而立/2" | .qiong => "刀剑相向/2")
+      [.const "黄泉", .const "故人"]))
+
+def reminded : Rich.Formula :=
+  .ascription .assertion (.const "黄泉") none
+    (.pred "令人想起故人/2" [.const "开拓者", .const "黄泉"])
+
+theorem common_reminder_distinct_memories (choice : PlayerAvatar)
+    (selected : m.playerAvatar = some choice) :
+    q2676L72.Holds m env s ↔ reminded.Holds m env s ∧ (memoryLine choice).Holds m env s := by
+  cases choice <;>
+    simp [q2676L72, reminded, memoryLine, Rich.Formula.Holds, selected]
+
+theorem same_avatar_in_luofu_and_dream (choice : PlayerAvatar)
+    (selected : m.playerAvatar = some choice) (dream : S) :
+    (LuofuWind1910.q1910L49.Holds m env s ∧ q2676L72.Holds m env dream) ↔
+    m.relation s "称呼/3" [m.denote "停云", m.denote "开拓者",
+      m.denote (match choice with | .xing => "秘密小姐" | .qiong => "秘密先生")] ∧
+    (reminded.Holds m env dream ∧ (memoryLine choice).Holds m env dream) := by
+  rw [common_reminder_distinct_memories m env dream choice selected]
+  cases choice <;>
+    simp [LuofuWind1910.q1910L49, Rich.Formula.Holds, Term.eval, selected]
+
+theorem no_implicit_avatar (unset : m.playerAvatar = none) :
+    ¬ q2676L72.Holds m env s := by
+  simp [q2676L72, Rich.Formula.Holds, unset]
 
 end StarRail.PenaconyArrivalChecks
