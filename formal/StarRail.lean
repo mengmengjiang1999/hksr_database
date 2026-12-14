@@ -456,3 +456,7 @@ import StarRail.AmphoreusNectar5773
 import StarRail.AmphoreusNectar5773Extra
 import StarRail.AmphoreusNectarGraph
 import StarRail.AmphoreusNectarChecks
+import StarRail.AmphoreusSea5778
+import StarRail.AmphoreusSea5778Extra
+import StarRail.AmphoreusSeaGraph
+import StarRail.AmphoreusSeaChecks

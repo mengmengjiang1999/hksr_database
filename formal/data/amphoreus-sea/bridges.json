@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "sole_candidate",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.sole_candidate",
+      "source_refs": [
+        "q5778L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "承担法吉娜神权的候选只有海瑟音",
+      "assumptions": [
+        "限定凯撒说话时的候选范围"
+      ]
+    },
+    {
+      "id": "free_will",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.free_will",
+      "source_refs": [
+        "q5773L9Ref0",
+        "q5778L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "意志自由和身体不能离开分别成立",
+      "assumptions": [
+        "意志完整是前提，两个判断不使用同一自由谓词"
+      ]
+    },
+    {
+      "id": "completed_and_current",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.completed_and_current",
+      "source_refs": [
+        "q5779L229Ref0",
+        "q5778L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已完轮数加一为当前轮次，另历年数和光历数值相同",
+      "assumptions": [
+        "将叙述分为整轮与本轮，年数仅对照数字"
+      ]
+    },
+    {
+      "id": "first_memorial",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.first_memorial",
+      "source_refs": [
+        "q5778L182Ref0",
+        "q5778L183Ref0",
+        "q5778L184Ref0",
+        "q5778L185Ref0",
+        "q5778L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四爵与凯撒死亡年份相同",
+      "assumptions": [
+        "逐项按碑文，仅核对年份不明定死因"
+      ]
+    },
+    {
+      "id": "chronology",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.chronology",
+      "source_refs": [
+        "q5778L196Ref0",
+        "q5778L197Ref0",
+        "q5778L198Ref0",
+        "q5778L199Ref0",
+        "q5778L200Ref0",
+        "q5778L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "六项碑文的死亡年份严格递增",
+      "assumptions": [
+        "三姐妹用最后一位的年份，不填充另外两位"
+      ]
+    },
+    {
+      "id": "seal_pair",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.seal_pair",
+      "source_refs": [
+        "q5778L201Ref0",
+        "q5778L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "诡计与理性半神同年逝世",
+      "assumptions": [
+        "只核对两条碑文，不据此确定同日"
+      ]
+    },
+    {
+      "id": "unfilled",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.unfilled",
+      "source_refs": [
+        "q5778L197Ref0",
+        "q5778L198Ref0",
+        "q5778L206Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "海列屈拉与阿格莱雅同年生，另有两处缺年",
+      "assumptions": [
+        "空白和未详保留，不将其当零或当年"
+      ]
+    },
+    {
+      "id": "siege_intervals",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.siege_intervals",
+      "source_refs": [
+        "q5774L52Ref0",
+        "q5774L73Ref0",
+        "q5778L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若从凯撒遇刺起算，围城比碑文死亡早19年",
+      "assumptions": [
+        "仅用第一读法及碑文"
+      ]
+    },
+    {
+      "id": "alternative_interval",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.alternative_interval",
+      "source_refs": [
+        "q5757L378Ref0",
+        "q5774L32Ref0",
+        "q5774L73Ref0",
+        "q5778L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若从隔离后谈话起算，围城比碑文死亡晚181年",
+      "assumptions": [
+        "隔离始年与首次抵达3960年相同且年距精确"
+      ]
+    },
+    {
+      "id": "same_death_impossible",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.same_death_impossible",
+      "source_refs": [
+        "q5774L75Ref0",
+        "q5778L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个推算年份均不可能等于本条碑文死亡年",
+      "assumptions": [
+        "同轮同人且围城名单与碑文精确记载同一次死亡才导致矛盾"
+      ]
+    },
+    {
+      "id": "conversation_gap",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.conversation_gap",
+      "source_refs": [
+        "q5757L378Ref0",
+        "q5774L32Ref0",
+        "q5778L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "隔离后两百年的谈话比死亡年晚131年",
+      "assumptions": [
+        "按隔离与抵达同年及精确历年比较"
+      ]
+    },
+    {
+      "id": "only_two",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.only_two",
+      "source_refs": [
+        "q5778L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若接受唯二说法则除来古士外具有自由意志者必为开拓者",
+      "assumptions": [
+        "仅限此世，须给定存在类别和自由意志"
+      ]
+    },
+    {
+      "id": "different_flashbacks",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.different_flashbacks",
+      "source_refs": [
+        "q5778L251Ref0",
+        "q5778L314Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遇刺后和宴会后的回叙同年",
+      "assumptions": [
+        "不根据文本顺序重排事情先后"
+      ]
+    },
+    {
+      "id": "unique_expertise",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.unique_expertise",
+      "source_refs": [
+        "q5778L255Ref0",
+        "q5778L257Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "权杖原型说与改造知识掌握者唯一",
+      "assumptions": [
+        "采纳黑塔与螺丝咕姆的判断，不补身份"
+      ]
+    },
+    {
+      "id": "creator",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.creator",
+      "source_refs": [
+        "q5778L266Ref0",
+        "q5778L288Ref0",
+        "q5778L295Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来古士与赞达尔化身的创造者说法相照",
+      "assumptions": [
+        "不自动认定分布意识与所有躯体为同一实体"
+      ]
+    },
+    {
+      "id": "older_logic",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.older_logic",
+      "source_refs": [
+        "q5772L713Ref0",
+        "q5778L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十四行代数式在三种解读下都可与九具躯体的自述对照",
+      "assumptions": [
+        "不将意识改写时间和防火墙编写时间合并"
+      ]
+    },
+    {
+      "id": "internal_avatar",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.internal_avatar",
+      "source_refs": [
+        "q5778L320Ref0",
+        "q5778L322Ref0",
+        "q5778L354Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "内部化身被破坏与早期跨时钟身份分开",
+      "assumptions": [
+        "不推出外部思想已不存在"
+      ]
+    },
+    {
+      "id": "dependence",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.dependence",
+      "source_refs": [
+        "q5778L341Ref0",
+        "q5778L342Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔涟的模因存在需要依附开拓者记忆",
+      "assumptions": [
+        "只采纳黑塔给出的必要方向"
+      ]
+    },
+    {
+      "id": "warning",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.warning",
+      "source_refs": [
+        "q5778L343Ref0",
+        "q5778L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳风险预测且昔涟未消失，则两个风险前件都不成立",
+      "assumptions": [
+        "不把反问当作确认已经消失"
+      ]
+    },
+    {
+      "id": "different_loops",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.different_loops",
+      "source_refs": [
+        "q5778L334Ref0",
+        "q5778L381Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记忆循环预测与超出翁法罗斯轮回是两个范围",
+      "assumptions": [
+        "给定计划已实施才用预测，不把两种循环等同"
+      ]
+    },
+    {
+      "id": "no_shared_siege_date",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.no_shared_siege_date",
+      "source_refs": [
+        "q5757L378Ref0",
+        "q5774L32Ref0",
+        "q5774L52Ref0",
+        "q5774L73Ref0",
+        "q5774L75Ref0",
+        "q5778L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "由两种承接方式和同次死亡假设直接推出矛盾",
+      "assumptions": [
+        "同轮同人同次死亡、碑文准确、历年精确、时间锚只取两候选中的一个"
+      ]
+    },
+    {
+      "id": "no_live_speech_after_death",
+      "lean_definition": "StarRail.AmphoreusSeaChecks.no_live_speech_after_death",
+      "source_refs": [
+        "q5757L378Ref0",
+        "q5774L32Ref0",
+        "q5778L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若谈话必须在生前且隔离起于3960年，精确年差与碑文冲突",
+      "assumptions": [
+        "要求当时活人亲口说话且死亡后无复活，不能直接用于回放"
+      ]
+    }
+  ]
+}
