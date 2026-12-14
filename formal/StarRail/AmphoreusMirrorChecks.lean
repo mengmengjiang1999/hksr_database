@@ -68,7 +68,7 @@ theorem instruments (a : first.Holds m env s) (b : second.Holds m env s) (c : th
     m.relation s "生成数据精神体/1" [m.denote "第三面镜"] ∧ m.relation s "数据精神体已备/0" [] ∧ m.relation s "已输入坐标/1" [m.denote "第一面镜"] := ⟨a,b,c,d,e.1.1⟩
 
 theorem likeness (a : q5185L1.Holds m env s) (b : appearance.Holds m env s) (c : q5185L42.Holds m env s) :
-    m.relation s "叙事视角/1" [m.denote "黑塔"] ∧ m.relation s "使用自身外貌精神体/1" [m.denote "自己"] ∧ m.relation s "遵从形象选择/1" [m.denote "第三面镜"] := ⟨a,b,c⟩
+    m.relation s "叙事视角/1" [m.denote "黑塔"] ∧ m.relation s "使用自身外貌精神体/1" [m.denote "黑塔"] ∧ m.relation s "遵从形象选择/1" [m.denote "第三面镜"] := ⟨a,b,c⟩
 
 theorem fourth (a : search.Holds m env s) (b : standBy.Holds m env (m.atState s "与第四面镜额外交谈时")) :
     m.relation s "借第四镜彻底搜意识/2" [m.denote "黑塔",m.denote "被称窃忆者"] ∧ m.relation (m.atState s "与第四面镜额外交谈时") "原地待命/1" [m.denote "第四面镜"] :=
@@ -80,13 +80,13 @@ theorem actual_power (a : maximum.Holds m env s) (b : q5185L50.Holds m env s) (c
     m.relation t "会要求第二面镜降低功率/1" [m.denote "黑塔"] := ⟨a,b,c t selected⟩
 
 theorem fan_account (a : fan.Holds m env s) (b : source.Holds m env s) (c : q5185L72.Holds m env s) (d : shadows.Holds m env s) :
-    m.relation s "声称轻松便能探明陌生世界奥秘/1" [m.denote "黑塔"] ∧ m.relation s "因早为黑塔粉丝而如此肯定/1" [m.denote "自己"] ∧
+    m.relation s "声称轻松便能探明陌生世界奥秘/1" [m.denote "黑塔"] ∧ m.relation s "因早为黑塔粉丝而如此肯定/1" [m.denote "任务旁白"] ∧
     m.relation s "找到开拓者丹恒影子/1" [m.denote "黑塔"] ∧ (m.relation s "眼前展示为投影/0" [] ∨ m.relation s "眼前展示为假人/0" []) :=
   ⟨a.1.2,b,c,d⟩
 
 theorem disclosure_limits (a : aliasName.Holds m env s) (b : permission.Holds m env s) (c : limits.Holds m env s) :
     m.denote "吕枯耳戈斯" = m.denote "来古士" ∧ m.relation s "无权限说明更多身份/1" [m.denote "来古士"] ∧
-    (m.relation s "可以透露入口信息/1" [m.denote "自己"] → m.relation s "不违反终极协议/1" [m.denote "自己"]) ∧ m.relation s "确认当前为翁法罗斯入口/1" [m.denote "来古士"] :=
+    (m.relation s "可以透露入口信息/1" [m.denote "来古士"] → m.relation s "不违反终极协议/1" [m.denote "来古士"]) ∧ m.relation s "确认当前为翁法罗斯入口/1" [m.denote "来古士"] :=
   ⟨a.2,b,c.1.2,c.2⟩
 
 theorem selection (a : available.Holds m env s) (b : q5185L98.Holds m env s) (t : S)

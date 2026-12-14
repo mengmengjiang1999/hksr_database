@@ -4546,15 +4546,15 @@ def q1903L393Record : SourceReading :=
 theorem q1903L393_contents_closed : q1903L393Record.ContentsClosed := by decide
 
 def q1903L394 : StarRail.Rich.Formula :=
-  .conj (.pred "感谢/3" [(.const "小鱼"), (.const "开拓者"), (.const "告知")]) (.ascription .hearsay (.const "小鱼") (none) (.ascription .assertion (.const "丹枢") (none) (.pred "不能永远指望他人照顾/1" [(.const "自己")])))
+  .conj (.pred "感谢/3" [(.const "小鱼"), (.const "开拓者"), (.const "告知")]) (.ascription .hearsay (.const "小鱼") (none) (.ascription .assertion (.const "丹枢") (none) (.forallE "受教者" "x" (.pred "不能永远指望他人照顾/1" [(.var "x")]))))
 
 def q1903L394Record : SourceReading :=
   { id := "q1903L394",
     sourceRefs := ["q1903L394Ref0"],
     scope := ⟨"hsr-mainline-1.3", "q1903L:node:yxyw6u7bh88T1703217034747", "reported:小鱼", "inline:yxyw6u7bh88T1703217034747:391"⟩,
-    reading := "感谢 小鱼 开拓者 告知&H:S丹枢:不能永远指望他人照顾 自己", status := .formalized,
+    reading := "我们为受教者逐人泛指；自己绑定受教者变量，不归为转述者小鱼或原发言者丹枢的全局常量。", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "感谢 小鱼 开拓者 告知&H:S丹枢:不能永远指望他人照顾 自己", content := q1903L394 }] }
+    alternatives := [{ id := "selected", reason := "我们为受教者逐人泛指；自己绑定受教者变量，不归为转述者小鱼或原发言者丹枢的全局常量。", content := q1903L394 }] }
 
 theorem q1903L394_contents_closed : q1903L394Record.ContentsClosed := by decide
 

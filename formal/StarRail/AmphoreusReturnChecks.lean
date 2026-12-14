@@ -52,12 +52,12 @@ theorem final_cycle (a : souls.Holds m env s) (b : endSoon.Holds m env s) (x : E
     m.relation s "翁法罗斯等不到下一轮鲜花绽放/0" [] := ⟨a.1,a.2 x p,b⟩
 
 theorem cultivation (a : plant.Holds m env s) (b : remain.Holds m env s) (c : returning.Holds m env s) :
-    m.relation s "悉心照花使发芽绽放/1" [m.denote "自己"] ∧ m.relation s "将留冥界承担命运/1" [m.denote "遐蝶"] ∧
-    m.relation s "开冥府门引主角返生者世界/1" [m.denote "自己"] := ⟨a,b.1,c⟩
+    m.relation s "悉心照花使发芽绽放/1" [m.denote "遐蝶"] ∧ m.relation s "将留冥界承担命运/1" [m.denote "遐蝶"] ∧
+    m.relation s "开冥府门引主角返生者世界/1" [m.denote "遐蝶"] := ⟨a,b.1,c⟩
 
 theorem exchange (a : ask.Holds m env s) (b : q5183L15.Holds m env s) (c : agree.Holds m env s) (d : q5181L84.Holds m env s) :
     m.relation s "作为引返交换带回死亡火种完成逐火且勿负努力/1" [m.denote "开拓者"] ∧ m.relation s "获得/2" [m.denote "开拓者",m.denote "死亡火种"] ∧
-    m.relation s "带回火种完成逐火/1" [m.denote "自己"] ∧ m.relation s "提交死亡火种并完成此职责/1" [m.denote "开拓者"] := ⟨a,b,c,d⟩
+    m.relation s "带回火种完成逐火/1" [m.denote "开拓者"] ∧ m.relation s "提交死亡火种并完成此职责/1" [m.denote "开拓者"] := ⟨a,b,c,d⟩
 
 theorem capacity (a : saving.Holds m env s) (b : AmphoreusTruthChecks.sole.Holds m env s)
     (x y : E) (able : m.inSort s "此生自己可拯救生命" x)
@@ -98,7 +98,7 @@ theorem prior_voices (a : dan.Holds m env s) (b : q5183L79.Holds m env s) (c : e
 
 theorem temptation (a : q5183L74.Holds m env s) (b : forward.Holds m env s) :
     m.relation s "已到归途终点/1" [m.denote "开拓者"] ∧ (∃ t, m.epistemicReach (m.denote "开拓者") s t ∧
-    m.relation t "还能最后回看花海/1" [m.denote "自己"]) ∧ m.relation s "勿回头向前/1" [m.denote "自己"] := ⟨a.1,a.2,b⟩
+    m.relation t "还能最后回看花海/1" [m.denote "开拓者"]) ∧ m.relation s "勿回头向前/1" [m.denote "开拓者"] := ⟨a.1,a.2,b⟩
 
 theorem same_instruction :
     q5183LO8 = q5183LO9 ∧ q5183LO9 = q5183LO10 ∧

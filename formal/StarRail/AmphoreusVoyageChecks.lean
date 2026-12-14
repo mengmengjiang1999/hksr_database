@@ -75,7 +75,7 @@ theorem confidante (a : past.Holds m env s) (x : E) (p : m.inSort s "相关同�
 theorem unfinished_gift (a : gift.Holds m env s) (b : send.Holds m env s) (c : wish.Holds m env s) :
     m.relation s "曾悄悄准备礼物/2" [m.denote "缇安",m.denote "遐蝶"] ∧ m.relation s "未能完成/2" [m.denote "缇安",m.denote "该礼物"] ∧
     m.relation s "正在加工/2" [m.denote "缇宝与缇宁",m.denote "该礼物"] ∧ m.relation s "一定送到/2" [m.denote "遐蝶手中",m.denote "该礼物"] ∧
-    m.relation s "出发前再与缇安说话/1" [m.denote "自己"] := ⟨a.1.1,a.1.2,a.2,b,c⟩
+    m.relation s "出发前再与缇安说话/1" [m.denote "遐蝶"] := ⟨a.1.1,a.1.2,a.2,b,c⟩
 
 theorem later_promise (a : returning.Holds m env s) (b : farewell.Holds m env s) (back : m.relation s "从斯缇科西亚回来/1" [m.denote "遐蝶"]) :
     m.relation s "在此再见面/1" [m.denote "遐蝶与缇宝"] ∧ m.relation s "明天见/1" [m.denote "遐蝶"] := ⟨a back,b⟩

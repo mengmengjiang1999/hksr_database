@@ -3002,15 +3002,15 @@ def q4544L253Record : SourceReading :=
 theorem q4544L253_contents_closed : q4544L253Record.ContentsClosed := by decide
 
 def q4544L254 : StarRail.Rich.Formula :=
-  .ascription .permission (.const "未署名合流主体") (none) (.pred "启程/1" [(.const "自己")])
+  .ascription .permission (.const "未署名合流主体") (none) (.pred "启程/1" [(.const "未署名合流主体")])
 
 def q4544L254Record : SourceReading :=
   { id := "q4544L254",
     sourceRefs := ["q4544L254Ref0"],
     scope := ⟨"hsr-mainline-2.7", "q4544L:node:azfr4ve2dstT1733398517006", "reported:？？？", "node:azfr4ve2dstT1733398517006"⟩,
-    reading := "A未署名合流主体:启程 自己", status := .formalized,
+    reading := "A未署名合流主体:启程 未署名合流主体", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "A未署名合流主体:启程 自己", content := q4544L254 }] }
+    alternatives := [{ id := "selected", reason := "A未署名合流主体:启程 未署名合流主体", content := q4544L254 }] }
 
 theorem q4544L254_contents_closed : q4544L254Record.ContentsClosed := by decide
 

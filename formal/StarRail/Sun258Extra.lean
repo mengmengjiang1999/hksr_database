@@ -87,15 +87,15 @@ def q258LO6Record : SourceReading :=
 theorem q258LO6_contents_closed : q258LO6Record.ContentsClosed := by decide
 
 def q258LO7 : StarRail.Rich.Formula :=
-  .ascription .request (.const "开拓者") (none) (.pred "介绍/2" [(.const "桑博"), (.const "自己")])
+  .ascription .request (.const "开拓者") (none) (.pred "介绍/2" [(.const "桑博"), (.const "桑博")])
 
 def q258LO7Record : SourceReading :=
   { id := "q258LO7",
     sourceRefs := ["q258LO7Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q258L:node:j7twnqbigcT1705031803497", "interpretation:player-option", "selected:j7twnqbigcT1705031803497"⟩,
-    reading := "R:介绍 桑博 自己", status := .formalized,
+    reading := "R:介绍 桑博 桑博", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "R:介绍 桑博 自己", content := q258LO7 }] }
+    alternatives := [{ id := "selected", reason := "R:介绍 桑博 桑博", content := q258LO7 }] }
 
 theorem q258LO7_contents_closed : q258LO7Record.ContentsClosed := by decide
 

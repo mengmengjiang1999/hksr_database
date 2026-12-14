@@ -74,7 +74,7 @@ theorem rescue (a : saved.Holds m env s) (b : lost.Holds m env s) (child : m.inS
 
 theorem pledge (a : vow.Holds m env s) (b : avoid.Holds m env s) (x : E) (p : m.inSort s "当前公民" x) :
     m.relation s "誓死捍卫其选择/2" [m.denote "白厄与阿格莱雅与缇里西庇俄丝",x] ∧
-    m.relation s "不另作承诺以免干扰判断/2" [m.denote "自己",m.denote "那刻夏"] := ⟨a x p,b⟩
+    m.relation s "不另作承诺以免干扰判断/2" [m.denote "阿格莱雅",m.denote "那刻夏"] := ⟨a x p,b⟩
 
 theorem mentor (a : split.Holds m env s) (b : q5204L149.Holds m env s) (c : role.Holds m env s) (d : teacher.Holds m env s) (e : meet.Holds m env s) :
     m.relation s "身体灵魂分离/1" [m.denote "那刻夏"] ∧ m.relation s "认出老师/2" [m.denote "那刻夏",m.denote "恩贝多克利斯"] ∧

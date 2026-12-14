@@ -87,15 +87,15 @@ def q5179LO6Record : SourceReading :=
 theorem q5179LO6_contents_closed : q5179LO6Record.ContentsClosed := by decide
 
 def q5179LO7 : StarRail.Rich.Formula :=
-  .ascription .question (.const "开拓者") (none) (.pred "需要假装没听到/2" [(.const "自己"), (.const "遐蝶坦陈")])
+  .ascription .question (.const "开拓者") (none) (.pred "需要假装没听到/2" [(.const "开拓者"), (.const "遐蝶坦陈")])
 
 def q5179LO7Record : SourceReading :=
   { id := "q5179LO7",
     sourceRefs := ["q5179LO7Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:e39arsnaq5jT1744452775906", "interpretation:player-option", "selected:e39arsnaq5jT1744452775906"⟩,
-    reading := "Q开拓者:需要假装没听到 自己 遐蝶坦陈", status := .formalized,
+    reading := "Q开拓者:需要假装没听到 开拓者 遐蝶坦陈", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q开拓者:需要假装没听到 自己 遐蝶坦陈", content := q5179LO7 }] }
+    alternatives := [{ id := "selected", reason := "Q开拓者:需要假装没听到 开拓者 遐蝶坦陈", content := q5179LO7 }] }
 
 theorem q5179LO7_contents_closed : q5179LO7Record.ContentsClosed := by decide
 
@@ -204,41 +204,41 @@ def q5179LO15Record : SourceReading :=
 theorem q5179LO15_contents_closed : q5179LO15Record.ContentsClosed := by decide
 
 def q5179LO16 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "看卷轴提示/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "看卷轴提示/1" [(.const "开拓者")])
 
 def q5179LO16Record : SourceReading :=
   { id := "q5179LO16",
     sourceRefs := ["q5179LO16Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:jtyazobj85qT1744453153456", "interpretation:player-option", "selected:jtyazobj85qT1744453153456"⟩,
-    reading := "I开拓者:看卷轴提示 自己", status := .formalized,
+    reading := "I开拓者:看卷轴提示 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:看卷轴提示 自己", content := q5179LO16 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:看卷轴提示 开拓者", content := q5179LO16 }] }
 
 theorem q5179LO16_contents_closed : q5179LO16Record.ContentsClosed := by decide
 
 def q5179LO17 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "查看左件/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "查看左件/1" [(.const "开拓者")])
 
 def q5179LO17Record : SourceReading :=
   { id := "q5179LO17",
     sourceRefs := ["q5179LO17Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:hu77qbw3bcqT1744453155210", "interpretation:player-option", "selected:hu77qbw3bcqT1744453155210"⟩,
-    reading := "I开拓者:查看左件 自己", status := .formalized,
+    reading := "I开拓者:查看左件 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:查看左件 自己", content := q5179LO17 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:查看左件 开拓者", content := q5179LO17 }] }
 
 theorem q5179LO17_contents_closed : q5179LO17Record.ContentsClosed := by decide
 
 def q5179LO18 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "查看右件/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "查看右件/1" [(.const "开拓者")])
 
 def q5179LO18Record : SourceReading :=
   { id := "q5179LO18",
     sourceRefs := ["q5179LO18Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:9eaemi2mpaeT1744453159128", "interpretation:player-option", "selected:9eaemi2mpaeT1744453159128"⟩,
-    reading := "I开拓者:查看右件 自己", status := .formalized,
+    reading := "I开拓者:查看右件 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:查看右件 自己", content := q5179LO18 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:查看右件 开拓者", content := q5179LO18 }] }
 
 theorem q5179LO18_contents_closed : q5179LO18Record.ContentsClosed := by decide
 
@@ -477,7 +477,7 @@ def q5179LO36Record : SourceReading :=
 theorem q5179LO36_contents_closed : q5179LO36Record.ContentsClosed := by decide
 
 def q5179LO37 : StarRail.Rich.Formula :=
-  .possible (.const "开拓者") (.pred "可接受财宝而取消行程/1" [(.const "自己")])
+  .possible (.const "开拓者") (.pred "可接受财宝而取消行程/1" [(.const "开拓者")])
 
 def q5179LO37Record : SourceReading :=
   { id := "q5179LO37",
@@ -490,7 +490,7 @@ def q5179LO37Record : SourceReading :=
 theorem q5179LO37_contents_closed : q5179LO37Record.ContentsClosed := by decide
 
 def q5179LO38 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "开拓者") (none) (.forallE "要求价码" "p" (.pred "愿给/2" [(.const "自己"), (.var "p")]))
+  .ascription .promise (.const "开拓者") (none) (.forallE "要求价码" "p" (.pred "愿给/2" [(.const "开拓者"), (.var "p")]))
 
 def q5179LO38Record : SourceReading :=
   { id := "q5179LO38",
@@ -542,7 +542,7 @@ def q5179LO41Record : SourceReading :=
 theorem q5179LO41_contents_closed : q5179LO41Record.ContentsClosed := by decide
 
 def q5179LO42 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "开拓者") (none) (.implies (.pred "完全恢复/1" [(.const "自己")]) (.pred "会让赛飞儿知错/1" [(.const "自己")]))
+  .ascription .promise (.const "开拓者") (none) (.implies (.pred "完全恢复/1" [(.const "开拓者")]) (.pred "会让赛飞儿知错/1" [(.const "开拓者")]))
 
 def q5179LO42Record : SourceReading :=
   { id := "q5179LO42",
@@ -568,15 +568,15 @@ def q5179LO43Record : SourceReading :=
 theorem q5179LO43_contents_closed : q5179LO43Record.ContentsClosed := by decide
 
 def q5179LO44 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "开拓者") (none) (.pred "先向阿格莱雅告知/1" [(.const "自己")])
+  .ascription .intention (.const "开拓者") (none) (.pred "先向阿格莱雅告知/1" [(.const "开拓者")])
 
 def q5179LO44Record : SourceReading :=
   { id := "q5179LO44",
     sourceRefs := ["q5179LO44Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:ltch29uro0aT1744454109761", "interpretation:player-option", "selected:ltch29uro0aT1744454109761"⟩,
-    reading := "I开拓者:先向阿格莱雅告知 自己", status := .formalized,
+    reading := "I开拓者:先向阿格莱雅告知 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I开拓者:先向阿格莱雅告知 自己", content := q5179LO44 }] }
+    alternatives := [{ id := "selected", reason := "I开拓者:先向阿格莱雅告知 开拓者", content := q5179LO44 }] }
 
 theorem q5179LO44_contents_closed : q5179LO44Record.ContentsClosed := by decide
 

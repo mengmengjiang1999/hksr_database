@@ -4156,7 +4156,7 @@ def q2781L323Record : SourceReading :=
 theorem q2781L323_contents_closed : q2781L323Record.ContentsClosed := by decide
 
 def q2781L324 : StarRail.Rich.Formula :=
-  .conj (.pred "致谢/2" [(.const "折纸小鸟"), (.const "二人")]) (.ascription .evaluation (.const "折纸小鸟") (none) (.pred "如七分熟/1" [(.const "自己")]))
+  .conj (.pred "致谢/2" [(.const "折纸小鸟"), (.const "二人")]) (.ascription .evaluation (.const "折纸小鸟") (none) (.pred "如七分熟/1" [(.const "折纸小鸟")]))
 
 def q2781L324Record : SourceReading :=
   { id := "q2781L324",

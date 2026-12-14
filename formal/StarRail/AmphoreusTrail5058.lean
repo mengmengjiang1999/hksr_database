@@ -2544,15 +2544,15 @@ def q5058L218Record : SourceReading :=
 theorem q5058L218_contents_closed : q5058L218Record.ContentsClosed := by decide
 
 def q5058L219 : StarRail.Rich.Formula :=
-  .at "记忆复现的雅努萨波利斯" (.ascription .request (.const "缇里西庇俄丝") (none) (.pred "别紧张/1" [(.const "自己")]))
+  .at "记忆复现的雅努萨波利斯" (.ascription .request (.const "缇里西庇俄丝") (none) (.pred "别紧张/1" [(.const "缇里西庇俄丝")]))
 
 def q5058L219Record : SourceReading :=
   { id := "q5058L219",
     sourceRefs := ["q5058L219Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5058L:node:u9gmeuwvr9lT1741352451311", "reported:缇里西庇俄丝", "node:u9gmeuwvr9lT1741352451311"⟩,
-    reading := "@记忆复现的雅努萨波利斯:(R缇里西庇俄丝:别紧张 自己)", status := .formalized,
+    reading := "@记忆复现的雅努萨波利斯:(R缇里西庇俄丝:别紧张 缇里西庇俄丝)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(R缇里西庇俄丝:别紧张 自己)", content := q5058L219 }] }
+    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(R缇里西庇俄丝:别紧张 缇里西庇俄丝)", content := q5058L219 }] }
 
 theorem q5058L219_contents_closed : q5058L219Record.ContentsClosed := by decide
 
@@ -2765,7 +2765,7 @@ def q5058L238Record : SourceReading :=
 theorem q5058L238_contents_closed : q5058L238Record.ContentsClosed := by decide
 
 def q5058L239 : StarRail.Rich.Formula :=
-  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .request (.const "缇里西庇俄丝") (none) (.pred "无需取毯/1" [(.const "慈祥的妇人")])) (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "仅出散步很快回去/1" [(.const "自己")])))
+  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .request (.const "缇里西庇俄丝") (none) (.pred "无需取毯/1" [(.const "慈祥的妇人")])) (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "仅出散步很快回去/1" [(.const "缇里西庇俄丝")])))
 
 def q5058L239Record : SourceReading :=
   { id := "q5058L239",
@@ -3220,15 +3220,15 @@ def q5058L280Record : SourceReading :=
 theorem q5058L280_contents_closed : q5058L280Record.ContentsClosed := by decide
 
 def q5058L281 : StarRail.Rich.Formula :=
-  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "已准备好/0" [])) (.ascription .wish (.const "缇里西庇俄丝") (none) (.pred "接受预言代价/1" [(.const "自己")])))
+  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "已准备好/0" [])) (.ascription .wish (.const "缇里西庇俄丝") (none) (.pred "接受预言代价/1" [(.const "缇里西庇俄丝")])))
 
 def q5058L281Record : SourceReading :=
   { id := "q5058L281",
     sourceRefs := ["q5058L281Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5058L:node:h5mpif5tkidT1741352515911", "reported:缇里西庇俄丝", "node:h5mpif5tkidT1741352515911"⟩,
-    reading := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:已准备好&W缇里西庇俄丝:接受预言代价 自己)", status := .formalized,
+    reading := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:已准备好&W缇里西庇俄丝:接受预言代价 缇里西庇俄丝)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:已准备好&W缇里西庇俄丝:接受预言代价 自己)", content := q5058L281 }] }
+    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:已准备好&W缇里西庇俄丝:接受预言代价 缇里西庇俄丝)", content := q5058L281 }] }
 
 theorem q5058L281_contents_closed : q5058L281Record.ContentsClosed := by decide
 
@@ -3885,28 +3885,28 @@ def q5058L338Record : SourceReading :=
 theorem q5058L338_contents_closed : q5058L338Record.ContentsClosed := by decide
 
 def q5058L339 : StarRail.Rich.Formula :=
-  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "门已开启/0" [])) (.ascription .command (.const "缇里西庇俄丝") (none) (.pred "快进门/1" [(.const "自己")])))
+  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "门已开启/0" [])) (.ascription .command (.const "缇里西庇俄丝") (none) (.pred "快进门/1" [(.const "缇里西庇俄丝")])))
 
 def q5058L339Record : SourceReading :=
   { id := "q5058L339",
     sourceRefs := ["q5058L339Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5058L:node:h5mpif5tkidT1741352515911", "reported:缇里西庇俄丝", "node:h5mpif5tkidT1741352515911"⟩,
-    reading := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:门已开启&C缇里西庇俄丝:快进门 自己)", status := .formalized,
+    reading := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:门已开启&C缇里西庇俄丝:快进门 缇里西庇俄丝)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:门已开启&C缇里西庇俄丝:快进门 自己)", content := q5058L339 }] }
+    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:门已开启&C缇里西庇俄丝:快进门 缇里西庇俄丝)", content := q5058L339 }] }
 
 theorem q5058L339_contents_closed : q5058L339Record.ContentsClosed := by decide
 
 def q5058L341 : StarRail.Rich.Formula :=
-  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "此处也有人/0" [])) (.ascription .request (.const "缇里西庇俄丝") (none) (.pred "避免惊动他人/1" [(.const "自己")])))
+  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .assertion (.const "缇里西庇俄丝") (none) (.pred "此处也有人/0" [])) (.ascription .request (.const "缇里西庇俄丝") (none) (.pred "避免惊动他人/1" [(.const "缇里西庇俄丝")])))
 
 def q5058L341Record : SourceReading :=
   { id := "q5058L341",
     sourceRefs := ["q5058L341Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5058L:node:h5mpif5tkidT1741352515911", "reported:缇里西庇俄丝", "node:h5mpif5tkidT1741352515911"⟩,
-    reading := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:此处也有人&R缇里西庇俄丝:避免惊动他人 自己)", status := .formalized,
+    reading := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:此处也有人&R缇里西庇俄丝:避免惊动他人 缇里西庇俄丝)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:此处也有人&R缇里西庇俄丝:避免惊动他人 自己)", content := q5058L341 }] }
+    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(S缇里西庇俄丝:此处也有人&R缇里西庇俄丝:避免惊动他人 缇里西庇俄丝)", content := q5058L341 }] }
 
 theorem q5058L341_contents_closed : q5058L341Record.ContentsClosed := by decide
 
@@ -4067,15 +4067,15 @@ def q5058L355Record : SourceReading :=
 theorem q5058L355_contents_closed : q5058L355Record.ContentsClosed := by decide
 
 def q5058L356 : StarRail.Rich.Formula :=
-  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .question (.const "缇里西庇俄丝") (none) (.pred "正看着自己/1" [(.const "雅努斯")])) (.ascription .promise (.const "缇里西庇俄丝") (none) (.pred "完成雅努斯未竟道路/1" [(.const "自己")])))
+  .at "记忆复现的雅努萨波利斯" (.conj (.ascription .question (.const "缇里西庇俄丝") (none) (.pred "正看着自己/1" [(.const "雅努斯")])) (.ascription .promise (.const "缇里西庇俄丝") (none) (.pred "完成雅努斯未竟道路/1" [(.const "缇里西庇俄丝")])))
 
 def q5058L356Record : SourceReading :=
   { id := "q5058L356",
     sourceRefs := ["q5058L356Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5058L:node:xa4t1u9ihzbT1741352692856", "reported:缇里西庇俄丝", "node:xa4t1u9ihzbT1741352692856"⟩,
-    reading := "@记忆复现的雅努萨波利斯:(Q缇里西庇俄丝:正看着自己 雅努斯&M缇里西庇俄丝:完成雅努斯未竟道路 自己)", status := .formalized,
+    reading := "@记忆复现的雅努萨波利斯:(Q缇里西庇俄丝:正看着自己 雅努斯&M缇里西庇俄丝:完成雅努斯未竟道路 缇里西庇俄丝)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(Q缇里西庇俄丝:正看着自己 雅努斯&M缇里西庇俄丝:完成雅努斯未竟道路 自己)", content := q5058L356 }] }
+    alternatives := [{ id := "selected", reason := "@记忆复现的雅努萨波利斯:(Q缇里西庇俄丝:正看着自己 雅努斯&M缇里西庇俄丝:完成雅努斯未竟道路 缇里西庇俄丝)", content := q5058L356 }] }
 
 theorem q5058L356_contents_closed : q5058L356Record.ContentsClosed := by decide
 

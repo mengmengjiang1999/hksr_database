@@ -792,15 +792,15 @@ def q2804L62Record : SourceReading :=
 theorem q2804L62_contents_closed : q2804L62Record.ContentsClosed := by decide
 
 def q2804L63 : StarRail.Rich.Formula :=
-  .at "表面胜利后情景" (.conj (.conj (.pred "使用调律/1" [(.const "星期日")]) (.pred "连缀意识/3" [(.const "星期日"), (.const "瓦尔特与知更鸟"), (.const "自己")])) (.pred "囚禁于意识/2" [(.const "星期日"), (.const "瓦尔特与知更鸟")]))
+  .at "表面胜利后情景" (.conj (.conj (.pred "使用调律/1" [(.const "星期日")]) (.pred "连缀意识/3" [(.const "星期日"), (.const "瓦尔特与知更鸟"), (.const "星期日")])) (.pred "囚禁于意识/2" [(.const "星期日"), (.const "瓦尔特与知更鸟")]))
 
 def q2804L63Record : SourceReading :=
   { id := "q2804L63",
     sourceRefs := ["q2804L63Ref0"],
     scope := ⟨"hsr-mainline-2.2", "q2804L:node:nv8fdnb3oiT1715596230977", "reported:瓦尔特", "node:nv8fdnb3oiT1715596230977"⟩,
-    reading := "@表面胜利后情景:(使用调律 星期日&连缀意识 星期日 瓦尔特与知更鸟 自己&囚禁于意识 星期日 瓦尔特与知更鸟)", status := .formalized,
+    reading := "@表面胜利后情景:(使用调律 星期日&连缀意识 星期日 瓦尔特与知更鸟 星期日&囚禁于意识 星期日 瓦尔特与知更鸟)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@表面胜利后情景:(使用调律 星期日&连缀意识 星期日 瓦尔特与知更鸟 自己&囚禁于意识 星期日 瓦尔特与知更鸟)", content := q2804L63 }] }
+    alternatives := [{ id := "selected", reason := "@表面胜利后情景:(使用调律 星期日&连缀意识 星期日 瓦尔特与知更鸟 星期日&囚禁于意识 星期日 瓦尔特与知更鸟)", content := q2804L63 }] }
 
 theorem q2804L63_contents_closed : q2804L63Record.ContentsClosed := by decide
 

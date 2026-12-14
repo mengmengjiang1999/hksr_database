@@ -17,6 +17,43 @@ def fixture():
 
 
 class ReadingTests(unittest.TestCase):
+    def test_reject_unresolved_reflexive_constants(self):
+        # Source speakers, reported agents and object positions all pass
+        # through term(). None can be resolved just from the outer speaker.
+        for formula in ("投票 自己", "R自己:冷静 白厄", "K自己:真相", "= 自己 甲", "#票数 自己 2"):
+            with self.subTest(formula=formula), self.assertRaisesRegex(ValueError, "自己"):
+                readings.parse(formula, "甲", readings.empty_pack())
+        with self.assertRaisesRegex(ValueError, "自己"):
+            readings.parse("S:真相", "自己", readings.empty_pack())
+        scoped = readings.parse("F人,x:照顾 $x $x", "甲", readings.empty_pack())
+        self.assertEqual(scoped["body"]["args"], [{"var": "x"}, {"var": "x"}])
+        compound = readings.parse("认识 未来自己", "甲", readings.empty_pack())
+        self.assertEqual(compound["args"], [{"const": "未来自己"}])
+
+    def test_reflexive_referents_in_dialogue(self):
+        data = Path(__file__).resolve().parents[1] / "data"
+
+        def formula(task, line):
+            rows = (data / (task + ".txt")).read_text().splitlines()
+            text = next(row.split(" ", 1)[1] for row in rows if row.startswith(line + " "))
+            return text.split("//")[0].split(";;")[0].strip()
+
+        def parse(task, line, speaker):
+            return readings.parse(formula(task, line), speaker, readings.empty_pack())
+
+        question = parse("penacony-velvet/2736", "304", "星期日")
+        answer = parse("penacony-velvet/2736", "305", "砂金")
+        self.assertEqual(question["body"], answer["body"])
+        self.assertEqual(question["body"]["args"][-1], {"const": "砂金"})
+        request = parse("jarilo-sun/258", "O7", "开拓者")
+        self.assertEqual(request["body"]["args"], [{"const": "桑博"}] * 2)
+        self.assertEqual(parse("amphoreus-chest/5430", "254", "白厄")["left"]["speaker"],
+                         {"const": "白厄"})
+        quoted = parse("luofu-farewell/1903", "394", "小鱼")["right"]["body"]
+        self.assertEqual(quoted["speaker"], {"const": "丹枢"})
+        self.assertEqual(quoted["body"]["op"], "forall")
+        self.assertEqual(quoted["body"]["body"]["args"], [{"var": quoted["body"]["var"]}])
+
     def test_integer_bounds_keep_measure_and_orientation(self):
         expected = dict(op="measure", name="人数/1", args=[{"const": "队伍"}])
         for prefix, op, lower in [("#", "int_eq", False), ("#>", "int_lt", True),

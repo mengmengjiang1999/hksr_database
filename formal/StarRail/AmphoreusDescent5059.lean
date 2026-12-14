@@ -4702,15 +4702,15 @@ def q5059L403Record : SourceReading :=
 theorem q5059L403_contents_closed : q5059L403Record.ContentsClosed := by decide
 
 def q5059L404 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "白厄") (none) (.conj (.pred "名为/2" [(.const "自己"), (.const "白厄")]) (.pred "来自/2" [(.const "白厄"), (.const "哀丽秘榭")]))) (.pred "致歉/2" [(.const "白厄"), (.const "二人")])
+  .conj (.ascription .assertion (.const "白厄") (none) (.conj (.pred "名为/2" [(.const "白厄"), (.const "白厄")]) (.pred "来自/2" [(.const "白厄"), (.const "哀丽秘榭")]))) (.pred "致歉/2" [(.const "白厄"), (.const "二人")])
 
 def q5059L404Record : SourceReading :=
   { id := "q5059L404",
     sourceRefs := ["q5059L404Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:ofe545by359T1741415116204", "reported:白厄", "node:ofe545by359T1741415116204"⟩,
-    reading := "S白厄:(名为 自己 白厄&来自 白厄 哀丽秘榭)&致歉 白厄 二人", status := .formalized,
+    reading := "S白厄:(名为 白厄 白厄&来自 白厄 哀丽秘榭)&致歉 白厄 二人", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S白厄:(名为 自己 白厄&来自 白厄 哀丽秘榭)&致歉 白厄 二人", content := q5059L404 }] }
+    alternatives := [{ id := "selected", reason := "S白厄:(名为 白厄 白厄&来自 白厄 哀丽秘榭)&致歉 白厄 二人", content := q5059L404 }] }
 
 theorem q5059L404_contents_closed : q5059L404Record.ContentsClosed := by decide
 
@@ -4728,15 +4728,15 @@ def q5059L405Record : SourceReading :=
 theorem q5059L405_contents_closed : q5059L405Record.ContentsClosed := by decide
 
 def q5059L406 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "丹恒") (none) (.pred "名为/2" [(.const "自己"), (.const "丹恒")])) (.pred "引介/2" [(.const "丹恒"), (.const "开拓者")])
+  .conj (.ascription .assertion (.const "丹恒") (none) (.pred "名为/2" [(.const "丹恒"), (.const "丹恒")])) (.pred "引介/2" [(.const "丹恒"), (.const "开拓者")])
 
 def q5059L406Record : SourceReading :=
   { id := "q5059L406",
     sourceRefs := ["q5059L406Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:uf2cjqt5uwpT1741415156156", "reported:丹恒", "node:uf2cjqt5uwpT1741415156156"⟩,
-    reading := "S丹恒:名为 自己 丹恒&引介 丹恒 开拓者", status := .formalized,
+    reading := "S丹恒:名为 丹恒 丹恒&引介 丹恒 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S丹恒:名为 自己 丹恒&引介 丹恒 开拓者", content := q5059L406 }] }
+    alternatives := [{ id := "selected", reason := "S丹恒:名为 丹恒 丹恒&引介 丹恒 开拓者", content := q5059L406 }] }
 
 theorem q5059L406_contents_closed : q5059L406Record.ContentsClosed := by decide
 
@@ -5781,15 +5781,15 @@ def q5059L493Record : SourceReading :=
 theorem q5059L493_contents_closed : q5059L493Record.ContentsClosed := by decide
 
 def q5059L494 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "缇宝") (none) (.pred "名字/2" [(.const "自己"), (.const "缇里西庇俄丝")])
+  .ascription .assertion (.const "缇宝") (none) (.pred "名字/2" [(.const "缇宝"), (.const "缇里西庇俄丝")])
 
 def q5059L494Record : SourceReading :=
   { id := "q5059L494",
     sourceRefs := ["q5059L494Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:kfqulpo0m9nT1741415779048", "reported:缇宝", "node:kfqulpo0m9nT1741415779048"⟩,
-    reading := "S缇宝:名字 自己 缇里西庇俄丝", status := .formalized,
+    reading := "S缇宝:名字 缇宝 缇里西庇俄丝", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S缇宝:名字 自己 缇里西庇俄丝", content := q5059L494 }] }
+    alternatives := [{ id := "selected", reason := "S缇宝:名字 缇宝 缇里西庇俄丝", content := q5059L494 }] }
 
 theorem q5059L494_contents_closed : q5059L494Record.ContentsClosed := by decide
 
@@ -7003,41 +7003,41 @@ def q5059L593Record : SourceReading :=
 theorem q5059L593_contents_closed : q5059L593Record.ContentsClosed := by decide
 
 def q5059L594 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "缇安") (none) (.pred "名字/2" [(.const "自己"), (.const "缇安")])
+  .ascription .assertion (.const "缇安") (none) (.pred "名字/2" [(.const "缇安"), (.const "缇安")])
 
 def q5059L594Record : SourceReading :=
   { id := "q5059L594",
     sourceRefs := ["q5059L594Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:wxbl1ris9qeT1741416426832", "reported:缇安", "node:wxbl1ris9qeT1741416426832"⟩,
-    reading := "S缇安:名字 自己 缇安", status := .formalized,
+    reading := "S缇安:名字 缇安 缇安", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S缇安:名字 自己 缇安", content := q5059L594 }] }
+    alternatives := [{ id := "selected", reason := "S缇安:名字 缇安 缇安", content := q5059L594 }] }
 
 theorem q5059L594_contents_closed : q5059L594Record.ContentsClosed := by decide
 
 def q5059L595 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "缇宁") (none) (.pred "名字/2" [(.const "自己"), (.const "缇宁")])
+  .ascription .assertion (.const "缇宁") (none) (.pred "名字/2" [(.const "缇宁"), (.const "缇宁")])
 
 def q5059L595Record : SourceReading :=
   { id := "q5059L595",
     sourceRefs := ["q5059L595Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:wxbl1ris9qeT1741416426832", "reported:缇宁", "node:wxbl1ris9qeT1741416426832"⟩,
-    reading := "S缇宁:名字 自己 缇宁", status := .formalized,
+    reading := "S缇宁:名字 缇宁 缇宁", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S缇宁:名字 自己 缇宁", content := q5059L595 }] }
+    alternatives := [{ id := "selected", reason := "S缇宁:名字 缇宁 缇宁", content := q5059L595 }] }
 
 theorem q5059L595_contents_closed : q5059L595Record.ContentsClosed := by decide
 
 def q5059L596 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "缇宝") (none) (.pred "名字/2" [(.const "自己"), (.const "缇宝")])) (.ascription .evaluation (.const "缇宝") (none) (.pred "不宜自我介绍/1" [(.const "此刻")]))
+  .conj (.ascription .assertion (.const "缇宝") (none) (.pred "名字/2" [(.const "缇宝"), (.const "缇宝")])) (.ascription .evaluation (.const "缇宝") (none) (.pred "不宜自我介绍/1" [(.const "此刻")]))
 
 def q5059L596Record : SourceReading :=
   { id := "q5059L596",
     sourceRefs := ["q5059L596Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:wxbl1ris9qeT1741416426832", "reported:缇宝", "node:wxbl1ris9qeT1741416426832"⟩,
-    reading := "S缇宝:名字 自己 缇宝&V:不宜自我介绍 此刻", status := .formalized,
+    reading := "S缇宝:名字 缇宝 缇宝&V:不宜自我介绍 此刻", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S缇宝:名字 自己 缇宝&V:不宜自我介绍 此刻", content := q5059L596 }] }
+    alternatives := [{ id := "selected", reason := "S缇宝:名字 缇宝 缇宝&V:不宜自我介绍 此刻", content := q5059L596 }] }
 
 theorem q5059L596_contents_closed : q5059L596Record.ContentsClosed := by decide
 

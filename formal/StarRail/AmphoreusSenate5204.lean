@@ -477,15 +477,15 @@ def q5204L38Record : SourceReading :=
 theorem q5204L38_contents_closed : q5204L38Record.ContentsClosed := by decide
 
 def q5204L39 : StarRail.Rich.Formula :=
-  .conj (.ascription .intention (.const "那刻夏") (none) (.pred "投票/1" [(.const "自己")])) (.ascription .hearsay (.const "那刻夏") (none) (.implies (.neg (.pred "投票/1" [(.const "自己")])) (.pred "此大会对自己无意义/0" [])))
+  .conj (.ascription .intention (.const "那刻夏") (none) (.pred "投票/1" [(.const "那刻夏")])) (.ascription .hearsay (.const "那刻夏") (none) (.implies (.neg (.pred "投票/1" [(.const "那刻夏")])) (.pred "此大会对自己无意义/0" [])))
 
 def q5204L39Record : SourceReading :=
   { id := "q5204L39",
     sourceRefs := ["q5204L39Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:8srhmo3fykxT1744226265198", "reported:那刻夏", "node:8srhmo3fykxT1744226265198"⟩,
-    reading := "I那刻夏:投票 自己&H那刻夏:(!投票 自己>此大会对自己无意义)", status := .formalized,
+    reading := "I那刻夏:投票 那刻夏&H那刻夏:(!投票 那刻夏>此大会对自己无意义)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I那刻夏:投票 自己&H那刻夏:(!投票 自己>此大会对自己无意义)", content := q5204L39 }] }
+    alternatives := [{ id := "selected", reason := "I那刻夏:投票 那刻夏&H那刻夏:(!投票 那刻夏>此大会对自己无意义)", content := q5204L39 }] }
 
 theorem q5204L39_contents_closed : q5204L39Record.ContentsClosed := by decide
 
@@ -776,15 +776,15 @@ def q5204L64Record : SourceReading :=
 theorem q5204L64_contents_closed : q5204L64Record.ContentsClosed := by decide
 
 def q5204L65 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "传令士兵") (none) (.pred "带路/2" [(.const "自己"), (.const "那刻夏")])
+  .ascription .intention (.const "传令士兵") (none) (.pred "带路/2" [(.const "传令士兵"), (.const "那刻夏")])
 
 def q5204L65Record : SourceReading :=
   { id := "q5204L65",
     sourceRefs := ["q5204L65Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:r1faznwc3wcT1744693482988", "reported:传令士兵", "node:r1faznwc3wcT1744693482988"⟩,
-    reading := "I传令士兵:带路 自己 那刻夏", status := .formalized,
+    reading := "I传令士兵:带路 传令士兵 那刻夏", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I传令士兵:带路 自己 那刻夏", content := q5204L65 }] }
+    alternatives := [{ id := "selected", reason := "I传令士兵:带路 传令士兵 那刻夏", content := q5204L65 }] }
 
 theorem q5204L65_contents_closed : q5204L65Record.ContentsClosed := by decide
 
@@ -1166,7 +1166,7 @@ def q5204L96Record : SourceReading :=
 theorem q5204L96_contents_closed : q5204L96Record.ContentsClosed := by decide
 
 def q5204L97 : StarRail.Rich.Formula :=
-  .conj (.ascription .intention (.const "白厄") (none) (.pred "揭被贪婪恐惧虚荣埋没的真相/1" [(.const "自己")])) (.pred "无人愿说出口/1" [(.const "当前真相")])
+  .conj (.ascription .intention (.const "白厄") (none) (.pred "揭被贪婪恐惧虚荣埋没的真相/1" [(.const "白厄")])) (.pred "无人愿说出口/1" [(.const "当前真相")])
 
 def q5204L97Record : SourceReading :=
   { id := "q5204L97",
@@ -1517,7 +1517,7 @@ def q5204L126Record : SourceReading :=
 theorem q5204L126_contents_closed : q5204L126Record.ContentsClosed := by decide
 
 def q5204L127 : StarRail.Rich.Formula :=
-  .conj (.pred "感谢等候/2" [(.const "那刻夏"), (.const "众人")]) (.ascription .intention (.const "那刻夏") (none) (.pred "代表七贤全学者投票/1" [(.const "自己")]))
+  .conj (.pred "感谢等候/2" [(.const "那刻夏"), (.const "众人")]) (.ascription .intention (.const "那刻夏") (none) (.pred "代表七贤全学者投票/1" [(.const "那刻夏")]))
 
 def q5204L127Record : SourceReading :=
   { id := "q5204L127",
@@ -1556,7 +1556,7 @@ def q5204L129Record : SourceReading :=
 theorem q5204L129_contents_closed : q5204L129Record.ContentsClosed := by decide
 
 def q5204L130 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "阿格莱雅") (none) (.pred "不另作承诺以免干扰判断/2" [(.const "自己"), (.const "那刻夏")])
+  .ascription .intention (.const "阿格莱雅") (none) (.pred "不另作承诺以免干扰判断/2" [(.const "阿格莱雅"), (.const "那刻夏")])
 
 def q5204L130Record : SourceReading :=
   { id := "q5204L130",
@@ -1738,7 +1738,7 @@ def q5204L144Record : SourceReading :=
 theorem q5204L144_contents_closed : q5204L144Record.ContentsClosed := by decide
 
 def q5204L145 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "那刻夏") (none) (.pred "循潮声前进/1" [(.const "自己")])
+  .ascription .intention (.const "那刻夏") (none) (.pred "循潮声前进/1" [(.const "那刻夏")])
 
 def q5204L145Record : SourceReading :=
   { id := "q5204L145",
@@ -1868,15 +1868,15 @@ def q5204L155Record : SourceReading :=
 theorem q5204L155_contents_closed : q5204L155Record.ContentsClosed := by decide
 
 def q5204L156 : StarRail.Rich.Formula :=
-  .ascription .promise (.const "那刻夏") (none) (.pred "铭记教诲/1" [(.const "自己")])
+  .ascription .promise (.const "那刻夏") (none) (.pred "铭记教诲/1" [(.const "那刻夏")])
 
 def q5204L156Record : SourceReading :=
   { id := "q5204L156",
     sourceRefs := ["q5204L156Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:那刻夏", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "M那刻夏:铭记教诲 自己", status := .formalized,
+    reading := "M那刻夏:铭记教诲 那刻夏", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M那刻夏:铭记教诲 自己", content := q5204L156 }] }
+    alternatives := [{ id := "selected", reason := "M那刻夏:铭记教诲 那刻夏", content := q5204L156 }] }
 
 theorem q5204L156_contents_closed : q5204L156Record.ContentsClosed := by decide
 
@@ -1907,7 +1907,7 @@ def q5204L158Record : SourceReading :=
 theorem q5204L158_contents_closed : q5204L158Record.ContentsClosed := by decide
 
 def q5204L159 : StarRail.Rich.Formula :=
-  .conj (.ascription .promise (.const "那刻夏") (none) (.pred "会践行此约/1" [(.const "自己")])) (.ascription .wish (.const "那刻夏") (none) (.pred "瑟希斯捍卫老师思想/0" []))
+  .conj (.ascription .promise (.const "那刻夏") (none) (.pred "会践行此约/1" [(.const "那刻夏")])) (.ascription .wish (.const "那刻夏") (none) (.pred "瑟希斯捍卫老师思想/0" []))
 
 def q5204L159Record : SourceReading :=
   { id := "q5204L159",
@@ -1933,28 +1933,28 @@ def q5204L160Record : SourceReading :=
 theorem q5204L160_contents_closed : q5204L160Record.ContentsClosed := by decide
 
 def q5204L162 : StarRail.Rich.Formula :=
-  .conj (.pred "同意求索有新起点/1" [(.const "那刻夏")]) (.ascription .intention (.const "那刻夏") (none) (.pred "出发/1" [(.const "自己")]))
+  .conj (.pred "同意求索有新起点/1" [(.const "那刻夏")]) (.ascription .intention (.const "那刻夏") (none) (.pred "出发/1" [(.const "那刻夏")]))
 
 def q5204L162Record : SourceReading :=
   { id := "q5204L162",
     sourceRefs := ["q5204L162Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:那刻夏", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "同意求索有新起点 那刻夏&I那刻夏:出发 自己", status := .formalized,
+    reading := "同意求索有新起点 那刻夏&I那刻夏:出发 那刻夏", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "同意求索有新起点 那刻夏&I那刻夏:出发 自己", content := q5204L162 }] }
+    alternatives := [{ id := "selected", reason := "同意求索有新起点 那刻夏&I那刻夏:出发 那刻夏", content := q5204L162 }] }
 
 theorem q5204L162_contents_closed : q5204L162Record.ContentsClosed := by decide
 
 def q5204L163 : StarRail.Rich.Formula :=
-  .ascription .wish (.const "那刻夏") (none) (.pred "在真理前与老师重逢/1" [(.const "自己")])
+  .ascription .wish (.const "那刻夏") (none) (.pred "在真理前与老师重逢/1" [(.const "那刻夏")])
 
 def q5204L163Record : SourceReading :=
   { id := "q5204L163",
     sourceRefs := ["q5204L163Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:那刻夏", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "W那刻夏:在真理前与老师重逢 自己", status := .formalized,
+    reading := "W那刻夏:在真理前与老师重逢 那刻夏", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "W那刻夏:在真理前与老师重逢 自己", content := q5204L163 }] }
+    alternatives := [{ id := "selected", reason := "W那刻夏:在真理前与老师重逢 那刻夏", content := q5204L163 }] }
 
 theorem q5204L163_contents_closed : q5204L163Record.ContentsClosed := by decide
 
@@ -1985,15 +1985,15 @@ def q5204L165Record : SourceReading :=
 theorem q5204L165_contents_closed : q5204L165Record.ContentsClosed := by decide
 
 def q5204L166 : StarRail.Rich.Formula :=
-  .conj (.ascription .intention (.const "那刻夏") (none) (.pred "此刻在世界中心写最后证明/1" [(.const "自己")])) (.ascription .request (.const "那刻夏") (none) (.pred "见证/1" [(.const "瑟希斯")]))
+  .conj (.ascription .intention (.const "那刻夏") (none) (.pred "此刻在世界中心写最后证明/1" [(.const "那刻夏")])) (.ascription .request (.const "那刻夏") (none) (.pred "见证/1" [(.const "瑟希斯")]))
 
 def q5204L166Record : SourceReading :=
   { id := "q5204L166",
     sourceRefs := ["q5204L166Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:那刻夏", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "I那刻夏:此刻在世界中心写最后证明 自己&R那刻夏:见证 瑟希斯", status := .formalized,
+    reading := "I那刻夏:此刻在世界中心写最后证明 那刻夏&R那刻夏:见证 瑟希斯", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I那刻夏:此刻在世界中心写最后证明 自己&R那刻夏:见证 瑟希斯", content := q5204L166 }] }
+    alternatives := [{ id := "selected", reason := "I那刻夏:此刻在世界中心写最后证明 那刻夏&R那刻夏:见证 瑟希斯", content := q5204L166 }] }
 
 theorem q5204L166_contents_closed : q5204L166Record.ContentsClosed := by decide
 
@@ -2193,7 +2193,7 @@ def q5204L182Record : SourceReading :=
 theorem q5204L182_contents_closed : q5204L182Record.ContentsClosed := by decide
 
 def q5204L183 : StarRail.Rich.Formula :=
-  .ascription .evaluation (.const "那刻夏") (none) (.pred "唯一确凿真理/1" [(.const "自己")])
+  .ascription .evaluation (.const "那刻夏") (none) (.pred "唯一确凿真理/1" [(.const "那刻夏")])
 
 def q5204L183Record : SourceReading :=
   { id := "q5204L183",
@@ -2245,28 +2245,28 @@ def q5204L186Record : SourceReading :=
 theorem q5204L186_contents_closed : q5204L186Record.ContentsClosed := by decide
 
 def q5204L187 : StarRail.Rich.Formula :=
-  .conj (.ascription .conjecture (.const "那刻夏") (none) (.pred "有人仍不尽兴/0" [])) (.ascription .intention (.const "那刻夏") (none) (.pred "为大会再添内容/1" [(.const "自己")]))
+  .conj (.ascription .conjecture (.const "那刻夏") (none) (.pred "有人仍不尽兴/0" [])) (.ascription .intention (.const "那刻夏") (none) (.pred "为大会再添内容/1" [(.const "那刻夏")]))
 
 def q5204L187Record : SourceReading :=
   { id := "q5204L187",
     sourceRefs := ["q5204L187Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:那刻夏", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "G那刻夏:有人仍不尽兴&I那刻夏:为大会再添内容 自己", status := .formalized,
+    reading := "G那刻夏:有人仍不尽兴&I那刻夏:为大会再添内容 那刻夏", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "G那刻夏:有人仍不尽兴&I那刻夏:为大会再添内容 自己", content := q5204L187 }] }
+    alternatives := [{ id := "selected", reason := "G那刻夏:有人仍不尽兴&I那刻夏:为大会再添内容 那刻夏", content := q5204L187 }] }
 
 theorem q5204L187_contents_closed : q5204L187Record.ContentsClosed := by decide
 
 def q5204L188 : StarRail.Rich.Formula :=
-  .ascription .question (.const "那刻夏") (none) (.pred "可继续宣告/2" [(.const "自己"), (.const "来古士")])
+  .ascription .question (.const "那刻夏") (none) (.pred "可继续宣告/2" [(.const "那刻夏"), (.const "来古士")])
 
 def q5204L188Record : SourceReading :=
   { id := "q5204L188",
     sourceRefs := ["q5204L188Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:那刻夏", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "Q那刻夏:可继续宣告 自己 来古士", status := .formalized,
+    reading := "Q那刻夏:可继续宣告 那刻夏 来古士", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q那刻夏:可继续宣告 自己 来古士", content := q5204L188 }] }
+    alternatives := [{ id := "selected", reason := "Q那刻夏:可继续宣告 那刻夏 来古士", content := q5204L188 }] }
 
 theorem q5204L188_contents_closed : q5204L188Record.ContentsClosed := by decide
 
@@ -2518,15 +2518,15 @@ def q5204L208Record : SourceReading :=
 theorem q5204L208_contents_closed : q5204L208Record.ContentsClosed := by decide
 
 def q5204L209 : StarRail.Rich.Formula :=
-  .conj (.conj (.ascription .request (.const "那刻夏") (none) (.pred "不必担心/1" [(.const "众人")])) (.pred "早知众人无能/1" [(.const "那刻夏")])) (.ascription .intention (.const "那刻夏") (none) (.pred "给最后一课/1" [(.const "自己")]))
+  .conj (.conj (.ascription .request (.const "那刻夏") (none) (.pred "不必担心/1" [(.const "众人")])) (.pred "早知众人无能/1" [(.const "那刻夏")])) (.ascription .intention (.const "那刻夏") (none) (.pred "给最后一课/1" [(.const "那刻夏")]))
 
 def q5204L209Record : SourceReading :=
   { id := "q5204L209",
     sourceRefs := ["q5204L209Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:那刻夏", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "R那刻夏:不必担心 众人&早知众人无能 那刻夏&I那刻夏:给最后一课 自己", status := .formalized,
+    reading := "R那刻夏:不必担心 众人&早知众人无能 那刻夏&I那刻夏:给最后一课 那刻夏", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "R那刻夏:不必担心 众人&早知众人无能 那刻夏&I那刻夏:给最后一课 自己", content := q5204L209 }] }
+    alternatives := [{ id := "selected", reason := "R那刻夏:不必担心 众人&早知众人无能 那刻夏&I那刻夏:给最后一课 那刻夏", content := q5204L209 }] }
 
 theorem q5204L209_contents_closed : q5204L209Record.ContentsClosed := by decide
 
@@ -2765,15 +2765,15 @@ def q5204L227Record : SourceReading :=
 theorem q5204L227_contents_closed : q5204L227Record.ContentsClosed := by decide
 
 def q5204L228 : StarRail.Rich.Formula :=
-  .conj (.ascription .promise (.const "来古士") (none) (.conj (.implies (.pred "自己渎职属实/0" []) (.pred "承认/1" [(.const "自己")])) (.implies (.neg (.pred "自己渎职属实/0" [])) (.pred "不担忧/1" [(.const "自己")])))) (.pred "信誉非朝夕建成且不朝夕崩塌/1" [(.const "元老院")])
+  .conj (.ascription .promise (.const "来古士") (none) (.conj (.implies (.pred "自己渎职属实/0" []) (.pred "承认/1" [(.const "来古士")])) (.implies (.neg (.pred "自己渎职属实/0" [])) (.pred "不担忧/1" [(.const "来古士")])))) (.pred "信誉非朝夕建成且不朝夕崩塌/1" [(.const "元老院")])
 
 def q5204L228Record : SourceReading :=
   { id := "q5204L228",
     sourceRefs := ["q5204L228Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5204L:node:unx6a7mlimT1744693510846", "reported:来古士", "node:unx6a7mlimT1744693510846"⟩,
-    reading := "M来古士:((自己渎职属实>承认 自己)&(!自己渎职属实>不担忧 自己))&信誉非朝夕建成且不朝夕崩塌 元老院", status := .formalized,
+    reading := "M来古士:((自己渎职属实>承认 来古士)&(!自己渎职属实>不担忧 来古士))&信誉非朝夕建成且不朝夕崩塌 元老院", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M来古士:((自己渎职属实>承认 自己)&(!自己渎职属实>不担忧 自己))&信誉非朝夕建成且不朝夕崩塌 元老院", content := q5204L228 }] }
+    alternatives := [{ id := "selected", reason := "M来古士:((自己渎职属实>承认 来古士)&(!自己渎职属实>不担忧 来古士))&信誉非朝夕建成且不朝夕崩塌 元老院", content := q5204L228 }] }
 
 theorem q5204L228_contents_closed : q5204L228Record.ContentsClosed := by decide
 

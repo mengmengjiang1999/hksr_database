@@ -1868,15 +1868,15 @@ def q5186L149Record : SourceReading :=
 theorem q5186L149_contents_closed : q5186L149Record.ContentsClosed := by decide
 
 def q5186L150 : StarRail.Rich.Formula :=
-  .conj (.ascription .question (.const "凯妮斯") (none) (.pred "遗漏人物介绍/2" [(.const "自己"), (.const "那刻夏")])) (.ascription .request (.const "凯妮斯") (none) (.implies (.pred "有遗漏/1" [(.const "当前介绍")]) (.pred "补充/1" [(.const "那刻夏")])))
+  .conj (.ascription .question (.const "凯妮斯") (none) (.pred "遗漏人物介绍/2" [(.const "凯妮斯"), (.const "那刻夏")])) (.ascription .request (.const "凯妮斯") (none) (.implies (.pred "有遗漏/1" [(.const "当前介绍")]) (.pred "补充/1" [(.const "那刻夏")])))
 
 def q5186L150Record : SourceReading :=
   { id := "q5186L150",
     sourceRefs := ["q5186L150Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5186L:node:9xxxok1h5cuT1722431822236", "reported:凯妮斯", "node:9xxxok1h5cuT1722431822236"⟩,
-    reading := "Q凯妮斯:遗漏人物介绍 自己 那刻夏&R凯妮斯:(有遗漏 当前介绍>补充 那刻夏)", status := .formalized,
+    reading := "Q凯妮斯:遗漏人物介绍 凯妮斯 那刻夏&R凯妮斯:(有遗漏 当前介绍>补充 那刻夏)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q凯妮斯:遗漏人物介绍 自己 那刻夏&R凯妮斯:(有遗漏 当前介绍>补充 那刻夏)", content := q5186L150 }] }
+    alternatives := [{ id := "selected", reason := "Q凯妮斯:遗漏人物介绍 凯妮斯 那刻夏&R凯妮斯:(有遗漏 当前介绍>补充 那刻夏)", content := q5186L150 }] }
 
 theorem q5186L150_contents_closed : q5186L150Record.ContentsClosed := by decide
 
@@ -4497,15 +4497,15 @@ def q5186L356Record : SourceReading :=
 theorem q5186L356_contents_closed : q5186L356Record.ContentsClosed := by decide
 
 def q5186L357 : StarRail.Rich.Formula :=
-  .pred "未料成为本地神眼中钉/2" [(.const "丹恒"), (.const "自己")]
+  .pred "未料成为本地神眼中钉/2" [(.const "丹恒"), (.const "丹恒")]
 
 def q5186L357Record : SourceReading :=
   { id := "q5186L357",
     sourceRefs := ["q5186L357Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5186L:node:45ek76lgwscT1744467578667", "reported:丹恒", "node:45ek76lgwscT1744467578667"⟩,
-    reading := "未料成为本地神眼中钉 丹恒 自己", status := .formalized,
+    reading := "未料成为本地神眼中钉 丹恒 丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "未料成为本地神眼中钉 丹恒 自己", content := q5186L357 }] }
+    alternatives := [{ id := "selected", reason := "未料成为本地神眼中钉 丹恒 丹恒", content := q5186L357 }] }
 
 theorem q5186L357_contents_closed : q5186L357Record.ContentsClosed := by decide
 
@@ -4523,15 +4523,15 @@ def q5186L358Record : SourceReading :=
 theorem q5186L358_contents_closed : q5186L358Record.ContentsClosed := by decide
 
 def q5186L359 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "临行前遭变故/1" [(.const "开拓者")]) (.ascription .obligation (.const "风堇") (none) (.pred "本应陪伴/2" [(.const "自己"), (.const "开拓者")]))) (.pred "医师/1" [(.const "风堇")])
+  .conj (.conj (.pred "临行前遭变故/1" [(.const "开拓者")]) (.ascription .obligation (.const "风堇") (none) (.pred "本应陪伴/2" [(.const "风堇"), (.const "开拓者")]))) (.pred "医师/1" [(.const "风堇")])
 
 def q5186L359Record : SourceReading :=
   { id := "q5186L359",
     sourceRefs := ["q5186L359Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5186L:node:45ek76lgwscT1744467578667", "reported:风堇", "node:45ek76lgwscT1744467578667"⟩,
-    reading := "临行前遭变故 开拓者&D风堇:本应陪伴 自己 开拓者&医师 风堇", status := .formalized,
+    reading := "临行前遭变故 开拓者&D风堇:本应陪伴 风堇 开拓者&医师 风堇", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "临行前遭变故 开拓者&D风堇:本应陪伴 自己 开拓者&医师 风堇", content := q5186L359 }] }
+    alternatives := [{ id := "selected", reason := "临行前遭变故 开拓者&D风堇:本应陪伴 风堇 开拓者&医师 风堇", content := q5186L359 }] }
 
 theorem q5186L359_contents_closed : q5186L359Record.ContentsClosed := by decide
 
@@ -4614,15 +4614,15 @@ def q5186L365Record : SourceReading :=
 theorem q5186L365_contents_closed : q5186L365Record.ContentsClosed := by decide
 
 def q5186L366 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "知识浩繁/1" [(.const "神悟树庭学府")]) (.ascription .evaluation (.const "丹恒") (none) (.pred "连聪明学者也会迷失/1" [(.const "知识之广")]))) (.ascription .question (.const "丹恒") (none) (.pred "出发前再整理思路/1" [(.const "自己")]))
+  .conj (.conj (.pred "知识浩繁/1" [(.const "神悟树庭学府")]) (.ascription .evaluation (.const "丹恒") (none) (.pred "连聪明学者也会迷失/1" [(.const "知识之广")]))) (.ascription .question (.const "丹恒") (none) (.pred "出发前再整理思路/1" [(.const "丹恒")]))
 
 def q5186L366Record : SourceReading :=
   { id := "q5186L366",
     sourceRefs := ["q5186L366Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5186L:node:45ek76lgwscT1744467578667", "reported:丹恒", "node:45ek76lgwscT1744467578667"⟩,
-    reading := "知识浩繁 神悟树庭学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再整理思路 自己", status := .formalized,
+    reading := "知识浩繁 神悟树庭学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再整理思路 丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "知识浩繁 神悟树庭学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再整理思路 自己", content := q5186L366 }] }
+    alternatives := [{ id := "selected", reason := "知识浩繁 神悟树庭学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再整理思路 丹恒", content := q5186L366 }] }
 
 theorem q5186L366_contents_closed : q5186L366Record.ContentsClosed := by decide
 

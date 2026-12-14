@@ -191,15 +191,15 @@ def q5185L14Record : SourceReading :=
 theorem q5185L14_contents_closed : q5185L14Record.ContentsClosed := by decide
 
 def q5185L15 : StarRail.Rich.Formula :=
-  .conj (.pred "外部找不到有用线索/1" [(.const "黑塔")]) (.ascription .intention (.const "黑塔") (none) (.pred "直接拜访翁法罗斯/1" [(.const "自己")]))
+  .conj (.pred "外部找不到有用线索/1" [(.const "黑塔")]) (.ascription .intention (.const "黑塔") (none) (.pred "直接拜访翁法罗斯/1" [(.const "黑塔")]))
 
 def q5185L15Record : SourceReading :=
   { id := "q5185L15",
     sourceRefs := ["q5185L15Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5185L:node:qz95n3bh4u8T1744458073229", "reported:黑塔", "node:qz95n3bh4u8T1744458073229"⟩,
-    reading := "外部找不到有用线索 黑塔&I黑塔:直接拜访翁法罗斯 自己", status := .formalized,
+    reading := "外部找不到有用线索 黑塔&I黑塔:直接拜访翁法罗斯 黑塔", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "外部找不到有用线索 黑塔&I黑塔:直接拜访翁法罗斯 自己", content := q5185L15 }] }
+    alternatives := [{ id := "selected", reason := "外部找不到有用线索 黑塔&I黑塔:直接拜访翁法罗斯 黑塔", content := q5185L15 }] }
 
 theorem q5185L15_contents_closed : q5185L15Record.ContentsClosed := by decide
 
@@ -490,7 +490,7 @@ def q5185L40Record : SourceReading :=
 theorem q5185L40_contents_closed : q5185L40Record.ContentsClosed := by decide
 
 def q5185L41 : StarRail.Rich.Formula :=
-  .conj (.ascription .intention (.const "黑塔") (none) (.pred "使用自身外貌精神体/1" [(.const "自己")])) (.pred "当地无熟人/1" [(.const "黑塔")])
+  .conj (.ascription .intention (.const "黑塔") (none) (.pred "使用自身外貌精神体/1" [(.const "黑塔")])) (.pred "当地无熟人/1" [(.const "黑塔")])
 
 def q5185L41Record : SourceReading :=
   { id := "q5185L41",
@@ -776,15 +776,15 @@ def q5185L64Record : SourceReading :=
 theorem q5185L64_contents_closed : q5185L64Record.ContentsClosed := by decide
 
 def q5185L65 : StarRail.Rich.Formula :=
-  .ascription .intention (.const "黑塔") (none) (.pred "调查有无门路/1" [(.const "自己")])
+  .ascription .intention (.const "黑塔") (none) (.pred "调查有无门路/1" [(.const "黑塔")])
 
 def q5185L65Record : SourceReading :=
   { id := "q5185L65",
     sourceRefs := ["q5185L65Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5185L:node:2exfiq152q5T1744458171033", "reported:黑塔", "node:2exfiq152q5T1744458171033"⟩,
-    reading := "I黑塔:调查有无门路 自己", status := .formalized,
+    reading := "I黑塔:调查有无门路 黑塔", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "I黑塔:调查有无门路 自己", content := q5185L65 }] }
+    alternatives := [{ id := "selected", reason := "I黑塔:调查有无门路 黑塔", content := q5185L65 }] }
 
 theorem q5185L65_contents_closed : q5185L65Record.ContentsClosed := by decide
 
@@ -802,15 +802,15 @@ def q5185L67Record : SourceReading :=
 theorem q5185L67_contents_closed : q5185L67Record.ContentsClosed := by decide
 
 def q5185L68 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "任务旁白") (none) (.pred "因早为黑塔粉丝而如此肯定/1" [(.const "自己")])
+  .ascription .hearsay (.const "任务旁白") (none) (.pred "因早为黑塔粉丝而如此肯定/1" [(.const "任务旁白")])
 
 def q5185L68Record : SourceReading :=
   { id := "q5185L68",
     sourceRefs := ["q5185L68Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5185L:node:2exfiq152q5T1744458171033", "narrator", "node:2exfiq152q5T1744458171033"⟩,
-    reading := "H任务旁白:因早为黑塔粉丝而如此肯定 自己", status := .formalized,
+    reading := "H任务旁白:因早为黑塔粉丝而如此肯定 任务旁白", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H任务旁白:因早为黑塔粉丝而如此肯定 自己", content := q5185L68 }] }
+    alternatives := [{ id := "selected", reason := "H任务旁白:因早为黑塔粉丝而如此肯定 任务旁白", content := q5185L68 }] }
 
 theorem q5185L68_contents_closed : q5185L68Record.ContentsClosed := by decide
 
@@ -1010,7 +1010,7 @@ def q5185L88Record : SourceReading :=
 theorem q5185L88_contents_closed : q5185L88Record.ContentsClosed := by decide
 
 def q5185L89 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "来古士") (none) (.conj (.conj (.pred "标准可灵活/0" []) (.implies (.pred "可以透露入口信息/1" [(.const "自己")]) (.pred "不违反终极协议/1" [(.const "自己")]))) (.pred "确认当前为翁法罗斯入口/1" [(.const "来古士")]))
+  .ascription .assertion (.const "来古士") (none) (.conj (.conj (.pred "标准可灵活/0" []) (.implies (.pred "可以透露入口信息/1" [(.const "来古士")]) (.pred "不违反终极协议/1" [(.const "来古士")]))) (.pred "确认当前为翁法罗斯入口/1" [(.const "来古士")]))
 
 def q5185L89Record : SourceReading :=
   { id := "q5185L89",
@@ -1036,15 +1036,15 @@ def q5185L90Record : SourceReading :=
 theorem q5185L90_contents_closed : q5185L90Record.ContentsClosed := by decide
 
 def q5185L91 : StarRail.Rich.Formula :=
-  .conj (.ascription .conjecture (.const "黑塔") (none) (.pred "对方了解自己/0" [])) (.ascription .question (.const "黑塔") (none) (.pred "为何须听其要求/1" [(.const "自己")]))
+  .conj (.ascription .conjecture (.const "黑塔") (none) (.pred "对方了解自己/0" [])) (.ascription .question (.const "黑塔") (none) (.pred "为何须听其要求/1" [(.const "黑塔")]))
 
 def q5185L91Record : SourceReading :=
   { id := "q5185L91",
     sourceRefs := ["q5185L91Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5185L:node:2exfiq152q5T1744458171033", "reported:黑塔", "node:2exfiq152q5T1744458171033"⟩,
-    reading := "G黑塔:对方了解自己&Q黑塔:为何须听其要求 自己", status := .formalized,
+    reading := "G黑塔:对方了解自己&Q黑塔:为何须听其要求 黑塔", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "G黑塔:对方了解自己&Q黑塔:为何须听其要求 自己", content := q5185L91 }] }
+    alternatives := [{ id := "selected", reason := "G黑塔:对方了解自己&Q黑塔:为何须听其要求 黑塔", content := q5185L91 }] }
 
 theorem q5185L91_contents_closed : q5185L91Record.ContentsClosed := by decide
 

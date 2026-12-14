@@ -1387,15 +1387,15 @@ def q5059LO116Record : SourceReading :=
 theorem q5059LO116_contents_closed : q5059LO116Record.ContentsClosed := by decide
 
 def q5059LO117 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "自己"), (.const "开拓者")])
+  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "开拓者"), (.const "开拓者")])
 
 def q5059LO117Record : SourceReading :=
   { id := "q5059LO117",
     sourceRefs := ["q5059LO117Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:gvb9zb6yc57T1741415171813", "interpretation:player-option", "selected:gvb9zb6yc57T1741415171813"⟩,
-    reading := "S:名为 自己 开拓者", status := .formalized,
+    reading := "S:名为 开拓者 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:名为 自己 开拓者", content := q5059LO117 }] }
+    alternatives := [{ id := "selected", reason := "S:名为 开拓者 开拓者", content := q5059LO117 }] }
 
 theorem q5059LO117_contents_closed : q5059LO117Record.ContentsClosed := by decide
 
@@ -1439,28 +1439,28 @@ def q5059LO120Record : SourceReading :=
 theorem q5059LO120_contents_closed : q5059LO120Record.ContentsClosed := by decide
 
 def q5059LO121 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "自己"), (.const "开拓者")])
+  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "开拓者"), (.const "开拓者")])
 
 def q5059LO121Record : SourceReading :=
   { id := "q5059LO121",
     sourceRefs := ["q5059LO121Ref0", "q5059LO117Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:vw5d9h0v27eT1741415208673", "interpretation:player-option", "selected:vw5d9h0v27eT1741415208673"⟩,
-    reading := "S:名为 自己 开拓者", status := .formalized,
+    reading := "S:名为 开拓者 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:名为 自己 开拓者", content := q5059LO121 }] }
+    alternatives := [{ id := "selected", reason := "S:名为 开拓者 开拓者", content := q5059LO121 }] }
 
 theorem q5059LO121_contents_closed : q5059LO121Record.ContentsClosed := by decide
 
 def q5059LO122 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "自己"), (.const "开拓者")])
+  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "开拓者"), (.const "开拓者")])
 
 def q5059LO122Record : SourceReading :=
   { id := "q5059LO122",
     sourceRefs := ["q5059LO122Ref0", "q5059LO117Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:jm3p23po1jdT1741415222873", "interpretation:player-option", "selected:jm3p23po1jdT1741415222873"⟩,
-    reading := "S:名为 自己 开拓者", status := .formalized,
+    reading := "S:名为 开拓者 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:名为 自己 开拓者", content := q5059LO122 }] }
+    alternatives := [{ id := "selected", reason := "S:名为 开拓者 开拓者", content := q5059LO122 }] }
 
 theorem q5059LO122_contents_closed : q5059LO122Record.ContentsClosed := by decide
 
@@ -2011,15 +2011,15 @@ def q5059LO164Record : SourceReading :=
 theorem q5059LO164_contents_closed : q5059LO164Record.ContentsClosed := by decide
 
 def q5059LO165 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "自己"), (.const "开拓者")])
+  .ascription .assertion (.const "开拓者") (none) (.pred "名为/2" [(.const "开拓者"), (.const "开拓者")])
 
 def q5059LO165Record : SourceReading :=
   { id := "q5059LO165",
     sourceRefs := ["q5059LO165Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:7o2vbpbsep4T1741416571193", "interpretation:player-option", "selected:7o2vbpbsep4T1741416571193"⟩,
-    reading := "S:名为 自己 开拓者", status := .formalized,
+    reading := "S:名为 开拓者 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "S:名为 自己 开拓者", content := q5059LO165 }] }
+    alternatives := [{ id := "selected", reason := "S:名为 开拓者 开拓者", content := q5059LO165 }] }
 
 theorem q5059LO165_contents_closed : q5059LO165Record.ContentsClosed := by decide
 

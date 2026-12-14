@@ -61,7 +61,7 @@ theorem promised_touch (a : touch.Holds m env s) (b : love.Holds m env s) (x : E
 
 theorem farewell (a : q5181L23.Holds m env s) (b : q5181L24.Holds m env s) (c : q5181L26.Holds m env s) (d : home.Holds m env s) :
     m.relation s "轻声同意/1" [m.denote "开拓者"] ∧ m.relation s "相拥/2" [m.denote "遐蝶",m.denote "开拓者"] ∧ m.relation s "乘死龙离开/1" [m.denote "遐蝶"] ∧
-    m.relation s "让冥界成为温柔归处/1" [m.denote "自己"] := ⟨a,b,c,d⟩
+    m.relation s "让冥界成为温柔归处/1" [m.denote "遐蝶"] := ⟨a,b,c,d⟩
 
 theorem duty (a : thin.Holds m env s) (b : guide.Holds m env s) (h : m.relation s "白厄尚未长成预言领袖/0" []) :
     m.relation s "极稀薄/1" [m.denote "阿格莱雅灵魂"] ∧ m.relation s "自己须维系逐火引领众人/0" [] := ⟨a,b h⟩
@@ -81,7 +81,7 @@ theorem memory_loss (a : doubt.Holds m env s) (b : recover.Holds m env s) (h : m
 theorem reconstitution (a : AmphoreusSenateChecks.future.Holds m env s)
     (b : perfect.Holds m env s) (c : meet.Holds m env s) (x : E) (p : m.inSort s "己方众人" x) :
     m.relation s "将以完整无缺记忆重塑于新世界/2" [m.denote "白厄",x] ∧ m.relation s "携完美记忆继续活/1" [m.denote "白厄"] ∧
-    m.relation s "引领所有己方人新世界重逢/1" [m.denote "自己"] := ⟨a.2 x p,b,c⟩
+    m.relation s "引领所有己方人新世界重逢/1" [m.denote "白厄"] := ⟨a.2 x p,b,c⟩
 
 theorem identity_dispute (a : q5181L110.Holds m env s) (b : object.Holds m env s) (t : S) (access : m.beliefReach (m.denote "白厄") s t)
     (theory : m.relation t "理论真/0" []) (x y : E) (old : m.inSort t "原物" x) (new : m.inSort t "重塑物" y)
@@ -182,7 +182,7 @@ theorem rite :
 
 theorem handover (a : AmphoreusMeadowsChecks.carry.Holds m env s)
     (b : AmphoreusMeadowsChecks.stay.Holds m env s) (c : q5181LT1Part1.Holds m env s) (d : q5181L84.Holds m env s) :
-    m.relation s "让开拓者带火种回人间/0" [] ∧ m.relation s "会完成试炼并永居冥界/1" [m.denote "自己"] ∧
+    m.relation s "让开拓者带火种回人间/0" [] ∧ m.relation s "会完成试炼并永居冥界/1" [m.denote "遐蝶"] ∧
     m.relation s "交死亡火种/2" [m.denote "遐蝶",m.denote "开拓者"] ∧ m.relation s "将回冥界维持生死流转/1" [m.denote "遐蝶"] ∧ m.relation s "提交死亡火种并完成此职责/1" [m.denote "开拓者"] :=
   ⟨a,b,c.1.1.1.1.2,c.1.1.1.2,d⟩
 

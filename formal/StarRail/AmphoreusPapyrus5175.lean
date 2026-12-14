@@ -152,15 +152,15 @@ def q5175L12Record : SourceReading :=
 theorem q5175L12_contents_closed : q5175L12Record.ContentsClosed := by decide
 
 def q5175L13 : StarRail.Rich.Formula :=
-  .pred "未料成为本地神眼中钉/2" [(.const "丹恒"), (.const "自己")]
+  .pred "未料成为本地神眼中钉/2" [(.const "丹恒"), (.const "丹恒")]
 
 def q5175L13Record : SourceReading :=
   { id := "q5175L13",
     sourceRefs := ["q5175L13Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:txuoo86kyoT1744354562922", "reported:丹恒", "node:txuoo86kyoT1744354562922"⟩,
-    reading := "未料成为本地神眼中钉 丹恒 自己", status := .formalized,
+    reading := "未料成为本地神眼中钉 丹恒 丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "未料成为本地神眼中钉 丹恒 自己", content := q5175L13 }] }
+    alternatives := [{ id := "selected", reason := "未料成为本地神眼中钉 丹恒 丹恒", content := q5175L13 }] }
 
 theorem q5175L13_contents_closed : q5175L13Record.ContentsClosed := by decide
 
@@ -178,7 +178,7 @@ def q5175L14Record : SourceReading :=
 theorem q5175L14_contents_closed : q5175L14Record.ContentsClosed := by decide
 
 def q5175L15 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "临行前遭变故/1" [(.const "开拓者")]) (.ascription .obligation (.const "风堇") (none) (.pred "本应陪伴/2" [(.const "自己"), (.const "开拓者")]))) (.pred "医师/1" [(.const "风堇")])
+  .conj (.conj (.pred "临行前遭变故/1" [(.const "开拓者")]) (.ascription .obligation (.const "风堇") (none) (.pred "本应陪伴/2" [(.const "风堇"), (.const "开拓者")]))) (.pred "医师/1" [(.const "风堇")])
 
 def q5175L15Record : SourceReading :=
   { id := "q5175L15",
@@ -269,15 +269,15 @@ def q5175L21Record : SourceReading :=
 theorem q5175L21_contents_closed : q5175L21Record.ContentsClosed := by decide
 
 def q5175L22 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "知识浩繁/1" [(.const "学府")]) (.ascription .evaluation (.const "丹恒") (none) (.pred "连聪明学者也会迷失/1" [(.const "知识之广")]))) (.ascription .question (.const "丹恒") (none) (.pred "出发前再理思路/1" [(.const "自己")]))
+  .conj (.conj (.pred "知识浩繁/1" [(.const "学府")]) (.ascription .evaluation (.const "丹恒") (none) (.pred "连聪明学者也会迷失/1" [(.const "知识之广")]))) (.ascription .question (.const "丹恒") (none) (.pred "出发前再理思路/1" [(.const "丹恒")]))
 
 def q5175L22Record : SourceReading :=
   { id := "q5175L22",
     sourceRefs := ["q5175L22Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:txuoo86kyoT1744354562922", "reported:丹恒", "node:txuoo86kyoT1744354562922"⟩,
-    reading := "知识浩繁 学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再理思路 自己", status := .formalized,
+    reading := "知识浩繁 学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再理思路 丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "知识浩繁 学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再理思路 自己", content := q5175L22 }] }
+    alternatives := [{ id := "selected", reason := "知识浩繁 学府&V丹恒:连聪明学者也会迷失 知识之广&Q丹恒:出发前再理思路 丹恒", content := q5175L22 }] }
 
 theorem q5175L22_contents_closed : q5175L22Record.ContentsClosed := by decide
 
@@ -399,15 +399,15 @@ def q5175L33Record : SourceReading :=
 theorem q5175L33_contents_closed : q5175L33Record.ContentsClosed := by decide
 
 def q5175L34 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "论辩记录一") (none) (.ascription .hearsay (.const "敬拜学者") (none) (.conj (.conj (.conj (.pred "共同记得/2" [(.const "众学者"), (.const "僭越天空城邦")]) (.pred "被自大政客鼓动/1" [(.const "民众")])) (.pred "盲听盲信/1" [(.const "民众")])) (.believes (.const "民众") (.pred "可挑战泰坦权威/1" [(.const "自己")]))))
+  .ascription .hearsay (.const "论辩记录一") (none) (.ascription .hearsay (.const "敬拜学者") (none) (.conj (.conj (.conj (.pred "共同记得/2" [(.const "众学者"), (.const "僭越天空城邦")]) (.pred "被自大政客鼓动/1" [(.const "民众")])) (.pred "盲听盲信/1" [(.const "民众")])) (.believes (.const "民众") (.pred "可挑战泰坦权威/1" [(.const "民众")]))))
 
 def q5175L34Record : SourceReading :=
   { id := "q5175L34",
     sourceRefs := ["q5175L34Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:emqe8xockbqT1744354666926", "reported:「敬拜学派」学者", "node:emqe8xockbqT1744354666926"⟩,
-    reading := "H论辩记录一:H敬拜学者:(共同记得 众学者 僭越天空城邦&被自大政客鼓动 民众&盲听盲信 民众&B民众:可挑战泰坦权威 自己)", status := .formalized,
+    reading := "H论辩记录一:H敬拜学者:(共同记得 众学者 僭越天空城邦&被自大政客鼓动 民众&盲听盲信 民众&B民众:可挑战泰坦权威 民众)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H论辩记录一:H敬拜学者:(共同记得 众学者 僭越天空城邦&被自大政客鼓动 民众&盲听盲信 民众&B民众:可挑战泰坦权威 自己)", content := q5175L34 }] }
+    alternatives := [{ id := "selected", reason := "H论辩记录一:H敬拜学者:(共同记得 众学者 僭越天空城邦&被自大政客鼓动 民众&盲听盲信 民众&B民众:可挑战泰坦权威 民众)", content := q5175L34 }] }
 
 theorem q5175L34_contents_closed : q5175L34Record.ContentsClosed := by decide
 
@@ -490,15 +490,15 @@ def q5175L40Record : SourceReading :=
 theorem q5175L40_contents_closed : q5175L40Record.ContentsClosed := by decide
 
 def q5175L41 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "论辩记录一") (none) (.ascription .hearsay (.const "智种学者") (none) (.conj (.neg (.pred "打算转投/1" [(.const "敬拜学派")])) (.pred "仅换视角思考/1" [(.const "自己")])))
+  .ascription .hearsay (.const "论辩记录一") (none) (.ascription .hearsay (.const "智种学者") (none) (.conj (.neg (.pred "打算转投/1" [(.const "敬拜学派")])) (.pred "仅换视角思考/1" [(.const "智种学者")])))
 
 def q5175L41Record : SourceReading :=
   { id := "q5175L41",
     sourceRefs := ["q5175L41Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:emqe8xockbqT1744354666926", "reported:「智种学派」学者", "node:emqe8xockbqT1744354666926"⟩,
-    reading := "H论辩记录一:H智种学者:(!打算转投 敬拜学派&仅换视角思考 自己)", status := .formalized,
+    reading := "H论辩记录一:H智种学者:(!打算转投 敬拜学派&仅换视角思考 智种学者)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H论辩记录一:H智种学者:(!打算转投 敬拜学派&仅换视角思考 自己)", content := q5175L41 }] }
+    alternatives := [{ id := "selected", reason := "H论辩记录一:H智种学者:(!打算转投 敬拜学派&仅换视角思考 智种学者)", content := q5175L41 }] }
 
 theorem q5175L41_contents_closed : q5175L41Record.ContentsClosed := by decide
 
@@ -763,15 +763,15 @@ def q5175L65Record : SourceReading :=
 theorem q5175L65_contents_closed : q5175L65Record.ContentsClosed := by decide
 
 def q5175L66 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "论辩记录二") (none) (.ascription .hearsay (.const "尤绪弗罗") (none) (.conj (.pred "有爱写讽刺喜剧学生/1" [(.const "自己")]) (.pred "创作/2" [(.const "学生"), (.const "苦思难题愚人故事")])))
+  .ascription .hearsay (.const "论辩记录二") (none) (.ascription .hearsay (.const "尤绪弗罗") (none) (.conj (.pred "有爱写讽刺喜剧学生/1" [(.const "尤绪弗罗")]) (.pred "创作/2" [(.const "学生"), (.const "苦思难题愚人故事")])))
 
 def q5175L66Record : SourceReading :=
   { id := "q5175L66",
     sourceRefs := ["q5175L66Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:emqe8xockbqT1744354666926", "reported:尤绪弗罗", "node:emqe8xockbqT1744354666926"⟩,
-    reading := "H论辩记录二:H尤绪弗罗:(有爱写讽刺喜剧学生 自己&创作 学生 苦思难题愚人故事)", status := .formalized,
+    reading := "H论辩记录二:H尤绪弗罗:(有爱写讽刺喜剧学生 尤绪弗罗&创作 学生 苦思难题愚人故事)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H论辩记录二:H尤绪弗罗:(有爱写讽刺喜剧学生 自己&创作 学生 苦思难题愚人故事)", content := q5175L66 }] }
+    alternatives := [{ id := "selected", reason := "H论辩记录二:H尤绪弗罗:(有爱写讽刺喜剧学生 尤绪弗罗&创作 学生 苦思难题愚人故事)", content := q5175L66 }] }
 
 theorem q5175L66_contents_closed : q5175L66Record.ContentsClosed := by decide
 
@@ -789,7 +789,7 @@ def q5175L67Record : SourceReading :=
 theorem q5175L67_contents_closed : q5175L67Record.ContentsClosed := by decide
 
 def q5175L68 : StarRail.Rich.Formula :=
-  .conj (.ascription .hearsay (.const "论辩记录二") (none) (.ascription .evaluation (.const "那刻夏") (none) (.pred "像庞大兽只看地面/1" [(.const "敬拜学派")]))) (.pred "比作叮咬马蜂/2" [(.const "那刻夏"), (.const "自己")])
+  .conj (.ascription .hearsay (.const "论辩记录二") (none) (.ascription .evaluation (.const "那刻夏") (none) (.pred "像庞大兽只看地面/1" [(.const "敬拜学派")]))) (.pred "比作叮咬马蜂/2" [(.const "那刻夏"), (.const "那刻夏")])
 
 def q5175L68Record : SourceReading :=
   { id := "q5175L68",
@@ -1933,15 +1933,15 @@ def q5175L161Record : SourceReading :=
 theorem q5175L161_contents_closed : q5175L161Record.ContentsClosed := by decide
 
 def q5175L162 : StarRail.Rich.Formula :=
-  .ascription .question (.const "丹恒") (none) (.pred "需代那刻夏立场回答/1" [(.const "自己")])
+  .ascription .question (.const "丹恒") (none) (.pred "需代那刻夏立场回答/1" [(.const "丹恒")])
 
 def q5175L162Record : SourceReading :=
   { id := "q5175L162",
     sourceRefs := ["q5175L162Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:72gbwl7filcT1744355358377", "reported:丹恒", "node:72gbwl7filcT1744355358377"⟩,
-    reading := "Q丹恒:需代那刻夏立场回答 自己", status := .formalized,
+    reading := "Q丹恒:需代那刻夏立场回答 丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q丹恒:需代那刻夏立场回答 自己", content := q5175L162 }] }
+    alternatives := [{ id := "selected", reason := "Q丹恒:需代那刻夏立场回答 丹恒", content := q5175L162 }] }
 
 theorem q5175L162_contents_closed : q5175L162Record.ContentsClosed := by decide
 
@@ -3168,15 +3168,15 @@ def q5175L270Record : SourceReading :=
 theorem q5175L270_contents_closed : q5175L270Record.ContentsClosed := by decide
 
 def q5175L271 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "师生旧事") (none) (.ascription .hearsay (.const "恩贝多克利斯") (none) (.conj (.conj (.pred "自学生引疑已过许久/0" []) (.pred "多次记录推论狂想/1" [(.const "自己")])) (.pred "醒来又焚毁/2" [(.const "自己"), (.const "推论文稿")])))
+  .ascription .hearsay (.const "师生旧事") (none) (.ascription .hearsay (.const "恩贝多克利斯") (none) (.conj (.conj (.pred "自学生引疑已过许久/0" []) (.pred "多次记录推论狂想/1" [(.const "恩贝多克利斯")])) (.pred "醒来又焚毁/2" [(.const "恩贝多克利斯"), (.const "推论文稿")])))
 
 def q5175L271Record : SourceReading :=
   { id := "q5175L271",
     sourceRefs := ["q5175L271Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:ifu79j2uguT1744355519713", "reported:恩贝多克利斯", "node:ifu79j2uguT1744355519713"⟩,
-    reading := "H师生旧事:H恩贝多克利斯:(自学生引疑已过许久&多次记录推论狂想 自己&醒来又焚毁 自己 推论文稿)", status := .formalized,
+    reading := "H师生旧事:H恩贝多克利斯:(自学生引疑已过许久&多次记录推论狂想 恩贝多克利斯&醒来又焚毁 恩贝多克利斯 推论文稿)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H师生旧事:H恩贝多克利斯:(自学生引疑已过许久&多次记录推论狂想 自己&醒来又焚毁 自己 推论文稿)", content := q5175L271 }] }
+    alternatives := [{ id := "selected", reason := "H师生旧事:H恩贝多克利斯:(自学生引疑已过许久&多次记录推论狂想 恩贝多克利斯&醒来又焚毁 恩贝多克利斯 推论文稿)", content := q5175L271 }] }
 
 theorem q5175L271_contents_closed : q5175L271Record.ContentsClosed := by decide
 
@@ -3194,7 +3194,7 @@ def q5175L272Record : SourceReading :=
 theorem q5175L272_contents_closed : q5175L272Record.ContentsClosed := by decide
 
 def q5175L273 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "师生旧事") (none) (.ascription .hearsay (.const "恩贝多克利斯") (none) (.conj (.pred "敬拜学派贤人/1" [(.const "自己")]) (.pred "行动牵动整个学派与树庭/1" [(.const "自己")])))
+  .ascription .hearsay (.const "师生旧事") (none) (.ascription .hearsay (.const "恩贝多克利斯") (none) (.conj (.pred "敬拜学派贤人/1" [(.const "恩贝多克利斯")]) (.pred "行动牵动整个学派与树庭/1" [(.const "恩贝多克利斯")])))
 
 def q5175L273Record : SourceReading :=
   { id := "q5175L273",
@@ -3207,41 +3207,41 @@ def q5175L273Record : SourceReading :=
 theorem q5175L273_contents_closed : q5175L273Record.ContentsClosed := by decide
 
 def q5175L274 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "师生旧事") (none) (.ascription .hearsay (.const "恩贝多克利斯") (none) (.conj (.conj (.conj (.pred "将死/1" [(.const "自己")]) (.pred "体内金血稀薄/1" [(.const "自己")])) (.pred "只能直觉疑猜不能实验/2" [(.const "自己"), (.const "金血灵魂问题")])) (.pred "不愿继续无力证猜/1" [(.const "自己")])))
+  .ascription .hearsay (.const "师生旧事") (none) (.ascription .hearsay (.const "恩贝多克利斯") (none) (.conj (.conj (.conj (.pred "将死/1" [(.const "恩贝多克利斯")]) (.pred "体内金血稀薄/1" [(.const "恩贝多克利斯")])) (.pred "只能直觉疑猜不能实验/2" [(.const "恩贝多克利斯"), (.const "金血灵魂问题")])) (.pred "不愿继续无力证猜/1" [(.const "恩贝多克利斯")])))
 
 def q5175L274Record : SourceReading :=
   { id := "q5175L274",
     sourceRefs := ["q5175L274Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:ifu79j2uguT1744355519713", "reported:恩贝多克利斯", "node:ifu79j2uguT1744355519713"⟩,
-    reading := "H师生旧事:H恩贝多克利斯:(将死 自己&体内金血稀薄 自己&只能直觉疑猜不能实验 自己 金血灵魂问题&不愿继续无力证猜 自己)", status := .formalized,
+    reading := "H师生旧事:H恩贝多克利斯:(将死 恩贝多克利斯&体内金血稀薄 恩贝多克利斯&只能直觉疑猜不能实验 恩贝多克利斯 金血灵魂问题&不愿继续无力证猜 恩贝多克利斯)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H师生旧事:H恩贝多克利斯:(将死 自己&体内金血稀薄 自己&只能直觉疑猜不能实验 自己 金血灵魂问题&不愿继续无力证猜 自己)", content := q5175L274 }] }
+    alternatives := [{ id := "selected", reason := "H师生旧事:H恩贝多克利斯:(将死 恩贝多克利斯&体内金血稀薄 恩贝多克利斯&只能直觉疑猜不能实验 恩贝多克利斯 金血灵魂问题&不愿继续无力证猜 恩贝多克利斯)", content := q5175L274 }] }
 
 theorem q5175L274_contents_closed : q5175L274Record.ContentsClosed := by decide
 
 def q5175L275 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "师生旧事") (none) (.conj (.conj (.believes (.const "当年那刻夏") (.pred "自己能实践且时机成熟/0" [])) (.ascription .request (.const "当年那刻夏") (none) (.pred "提供所需/2" [(.const "老师"), (.const "自己")]))) (.ascription .promise (.const "当年那刻夏") (none) (.pred "代老师完成研究/1" [(.const "自己")])))
+  .ascription .hearsay (.const "师生旧事") (none) (.conj (.conj (.believes (.const "当年那刻夏") (.pred "自己能实践且时机成熟/0" [])) (.ascription .request (.const "当年那刻夏") (none) (.pred "提供所需/2" [(.const "老师"), (.const "那刻夏")]))) (.ascription .promise (.const "当年那刻夏") (none) (.pred "代老师完成研究/1" [(.const "那刻夏")])))
 
 def q5175L275Record : SourceReading :=
   { id := "q5175L275",
     sourceRefs := ["q5175L275Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:ifu79j2uguT1744355519713", "reported:那刻夏", "node:ifu79j2uguT1744355519713"⟩,
-    reading := "H师生旧事:(B当年那刻夏:自己能实践且时机成熟&R当年那刻夏:提供所需 老师 自己&M当年那刻夏:代老师完成研究 自己)", status := .formalized,
+    reading := "H师生旧事:(B当年那刻夏:自己能实践且时机成熟&R当年那刻夏:提供所需 老师 那刻夏&M当年那刻夏:代老师完成研究 那刻夏)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H师生旧事:(B当年那刻夏:自己能实践且时机成熟&R当年那刻夏:提供所需 老师 自己&M当年那刻夏:代老师完成研究 自己)", content := q5175L275 }] }
+    alternatives := [{ id := "selected", reason := "H师生旧事:(B当年那刻夏:自己能实践且时机成熟&R当年那刻夏:提供所需 老师 那刻夏&M当年那刻夏:代老师完成研究 那刻夏)", content := q5175L275 }] }
 
 theorem q5175L275_contents_closed : q5175L275Record.ContentsClosed := by decide
 
 def q5175L277 : StarRail.Rich.Formula :=
-  .ascription .hearsay (.const "师生旧事") (none) (.ascription .promise (.const "恩贝多克利斯") (none) (.pred "下次贤会全力争取权利/2" [(.const "自己"), (.const "那刻夏")]))
+  .ascription .hearsay (.const "师生旧事") (none) (.ascription .promise (.const "恩贝多克利斯") (none) (.pred "下次贤会全力争取权利/2" [(.const "恩贝多克利斯"), (.const "那刻夏")]))
 
 def q5175L277Record : SourceReading :=
   { id := "q5175L277",
     sourceRefs := ["q5175L277Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5175L:node:ifu79j2uguT1744355519713", "reported:恩贝多克利斯", "node:ifu79j2uguT1744355519713"⟩,
-    reading := "H师生旧事:M恩贝多克利斯:下次贤会全力争取权利 自己 那刻夏", status := .formalized,
+    reading := "H师生旧事:M恩贝多克利斯:下次贤会全力争取权利 恩贝多克利斯 那刻夏", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "H师生旧事:M恩贝多克利斯:下次贤会全力争取权利 自己 那刻夏", content := q5175L277 }] }
+    alternatives := [{ id := "selected", reason := "H师生旧事:M恩贝多克利斯:下次贤会全力争取权利 恩贝多克利斯 那刻夏", content := q5175L277 }] }
 
 theorem q5175L277_contents_closed : q5175L277Record.ContentsClosed := by decide
 
@@ -3740,7 +3740,7 @@ def q5175L316Record : SourceReading :=
 theorem q5175L316_contents_closed : q5175L316Record.ContentsClosed := by decide
 
 def q5175L317 : StarRail.Rich.Formula :=
-  .conj (.ascription .question (.const "瑟希斯") (none) (.pred "在遐蝶面前随口杜撰假名/2" [(.const "自己"), (.const "卡吕普索")])) (.ascription .question (.const "瑟希斯") (none) (.pred "为何知此名/1" [(.const "那刻夏")]))
+  .conj (.ascription .question (.const "瑟希斯") (none) (.pred "在遐蝶面前随口杜撰假名/2" [(.const "瑟希斯"), (.const "卡吕普索")])) (.ascription .question (.const "瑟希斯") (none) (.pred "为何知此名/1" [(.const "那刻夏")]))
 
 def q5175L317Record : SourceReading :=
   { id := "q5175L317",

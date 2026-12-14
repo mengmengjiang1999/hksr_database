@@ -51,16 +51,16 @@ theorem divergent_feelings (a : goodbye.Holds m env (imageState m s)) (b : peace
     False := incompatible b.2.1 (a x p)
 
 theorem fulfillment (a : changing.Holds m env (imageState m s)) (b : contentment.Holds m env (imageState m s)) :
-    m.relation (imageState m s) "旅程改变/2" [m.denote "格奈乌斯",m.denote "世界"] ∧ m.relation (imageState m s) "旅程改变/2" [m.denote "格奈乌斯",m.denote "自己"] ∧
+    m.relation (imageState m s) "旅程改变/2" [m.denote "格奈乌斯",m.denote "世界"] ∧ m.relation (imageState m s) "旅程改变/2" [m.denote "格奈乌斯",m.denote "格奈乌斯"] ∧
     m.relation (imageState m s) "已抵终点/1" [m.denote "格奈乌斯旅程"] ∧ m.relation (imageState m s) "因回望成就而尽兴/1" [m.denote "格奈乌斯"] := ⟨a.1.2,a.2,b.1.1,b.2⟩
 
 theorem existence (a : twins.Holds m env (imageState m s)) (b : always.Holds m env (imageState m s)) (x : E) (p : m.inSort (imageState m s) "事物" x) :
     m.relation (imageState m s) "自诞生存在/1" [m.denote "双子"] ∧ ¬ m.relation (imageState m s) "能抹消/2" [x,m.denote "双子曾经存在事实"] ∧
-    m.relation (imageState m s) "一直与妹妹同在/1" [m.denote "自己"] := ⟨a.1,a.2 x p,b⟩
+    m.relation (imageState m s) "一直与妹妹同在/1" [m.denote "玻吕茜亚的姐姐"] := ⟨a.1,a.2 x p,b⟩
 
 theorem new_life (a : flower.Holds m env (imageState m s)) (b : promise.Holds m env (imageState m s)) (c : cost.Holds m env (imageState m s)) :
-    m.relation (imageState m s) "在预言新世界为姐姐播首枚花蕾/1" [m.denote "自己"] ∧ m.relation (imageState m s) "为姐姐开启冥界门/1" [m.denote "自己"] ∧
-    m.relation (imageState m s) "赐姐姐第二次生命/1" [m.denote "自己"] ∧ m.relation (imageState m s) "偿还等价交换代价/1" [m.denote "自己"] := ⟨a,b.1,b.2,c⟩
+    m.relation (imageState m s) "在预言新世界为姐姐播首枚花蕾/1" [m.denote "玻吕茜亚"] ∧ m.relation (imageState m s) "为姐姐开启冥界门/1" [m.denote "玻吕茜亚"] ∧
+    m.relation (imageState m s) "赐姐姐第二次生命/1" [m.denote "玻吕茜亚"] ∧ m.relation (imageState m s) "偿还等价交换代价/1" [m.denote "玻吕茜亚"] := ⟨a,b.1,b.2,c⟩
 
 theorem repeated_exchange :
     q5163L107 = .at "遐蝶观看的往昔影像" (.at "此前有关复生的问答"
@@ -106,7 +106,7 @@ theorem clue (a : city.Holds m env s) (b : stone.Holds m env s) :
 
 theorem proof_obligation (a : q5163L21.Holds m env s) (b : needed.Holds m env s) (c : review.Holds m env s) (t : S)
     (p : m.beliefReach (m.denote "那刻夏") s t) :
-    m.relation t "部分猜想已被证实/1" [m.denote "自己"] ∧
+    m.relation t "部分猜想已被证实/1" [m.denote "那刻夏"] ∧
     (m.relation s "证明该记忆解释/0" [] → m.relation s "必须完成最后证据步骤/1" [m.denote "遐蝶"]) ∧
     (m.relation s "找到证据/1" [m.denote "遐蝶"] → m.relation s "再讨论此事/1" [m.denote "那刻夏与瑟希斯"]) :=
   ⟨(a t p).1,b,c⟩
@@ -118,7 +118,7 @@ theorem previous_rescue (a : returnLife.Holds m env s) (b : soul.Holds m env s) 
   ⟨b.2.1,b.2.2,c.1,a⟩
 
 theorem outcomes (a : wrong.Holds m env s) (b : throne.Holds m env s) :
-    (m.relation s "猜错/1" [m.denote "自己"] → m.relation s "向全世界承认实验失败/1" [m.denote "自己"]) ∧
+    (m.relation s "猜错/1" [m.denote "那刻夏"] → m.relation s "向全世界承认实验失败/1" [m.denote "那刻夏"]) ∧
     (m.relation s "应验/1" [m.denote "自己猜想"] → m.relation s "能登神座并重塑世界/1" [m.denote "那刻夏"]) := ⟨a,b⟩
 
 end StarRail.AmphoreusSlumberChecks

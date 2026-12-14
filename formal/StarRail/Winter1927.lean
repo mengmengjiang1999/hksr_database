@@ -2414,15 +2414,15 @@ def q1927L205Record : SourceReading :=
 theorem q1927L205_contents_closed : q1927L205Record.ContentsClosed := by decide
 
 def q1927L206 : StarRail.Rich.Formula :=
-  .conj (.conj (.ascription .question (.const "希儿") (none) (.ascription .assertion (.const "布洛妮娅") (none) (.ascription .obligation (.const "布洛妮娅") (none) (.pred "努力照亮/2" [(.const "自己"), (.const "他人")])))) (.ascription .question (.const "希儿") (none) (.pred "想保护/2" [(.const "布洛妮娅"), (.const "所有人")]))) (.ascription .question (.const "希儿") (none) (.existsE "事务" "x" (.pred "比哭泣重要/1" [(.var "x")])))
+  .conj (.conj (.ascription .question (.const "希儿") (none) (.ascription .assertion (.const "布洛妮娅") (none) (.ascription .obligation (.const "布洛妮娅") (none) (.pred "努力照亮/2" [(.const "布洛妮娅"), (.const "他人")])))) (.ascription .question (.const "希儿") (none) (.pred "想保护/2" [(.const "布洛妮娅"), (.const "所有人")]))) (.ascription .question (.const "希儿") (none) (.existsE "事务" "x" (.pred "比哭泣重要/1" [(.var "x")])))
 
 def q1927L206Record : SourceReading :=
   { id := "q1927L206",
     sourceRefs := ["q1927L206Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1927L:node:sjmbyaf4mpT1704957590858", "reported:希儿", "node:sjmbyaf4mpT1704957590858"⟩,
-    reading := "Q:S布洛妮娅:D布洛妮娅:努力照亮 自己 他人&Q:想保护 布洛妮娅 所有人&Q:E事务,x:比哭泣重要 $x", status := .formalized,
+    reading := "Q:S布洛妮娅:D布洛妮娅:努力照亮 布洛妮娅 他人&Q:想保护 布洛妮娅 所有人&Q:E事务,x:比哭泣重要 $x", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "Q:S布洛妮娅:D布洛妮娅:努力照亮 自己 他人&Q:想保护 布洛妮娅 所有人&Q:E事务,x:比哭泣重要 $x", content := q1927L206 }] }
+    alternatives := [{ id := "selected", reason := "Q:S布洛妮娅:D布洛妮娅:努力照亮 布洛妮娅 他人&Q:想保护 布洛妮娅 所有人&Q:E事务,x:比哭泣重要 $x", content := q1927L206 }] }
 
 theorem q1927L206_contents_closed : q1927L206Record.ContentsClosed := by decide
 
