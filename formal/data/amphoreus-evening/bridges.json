@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "warning_and_experience",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.warning_and_experience",
+      "source_refs": [
+        "q4687L960Ref0",
+        "q4889L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "濒死体验与白厄的安全担保有条件地冲突",
+      "assumptions": [
+        "另加体验意味着实际遭遇生命威胁的前提"
+      ]
+    },
+    {
+      "id": "threat_and_intention",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.threat_and_intention",
+      "source_refs": [
+        "q4889L150Ref0",
+        "q4889L154Ref0",
+        "q4889L156Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原计划为流放威胁，后来改为处刑威胁，同时否认杀意",
+      "assumptions": [
+        "取阿格莱雅自述，保留不同时间标签"
+      ]
+    },
+    {
+      "id": "half_by_count",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.half_by_count",
+      "source_refs": [
+        "q4687L121Ref0",
+        "q4889L13Ref0",
+        "q4889L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "六枚火种按数量正好达到总目标及泰坦数的一半",
+      "assumptions": [
+        "只按数目比，不推出全部行程过半"
+      ]
+    },
+    {
+      "id": "lit_constellation",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.lit_constellation",
+      "source_refs": [
+        "q4889L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个亮起的星宿都有代表的归位火种",
+      "assumptions": [
+        "限定被点亮的星宿，不额外断言一一对应"
+      ]
+    },
+    {
+      "id": "only_two_divinities",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.only_two_divinities",
+      "source_refs": [
+        "q4889L16Ref0",
+        "q4889L17Ref0",
+        "q4889L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "圣城半神神格限于两个不同者",
+      "assumptions": [
+        "把无署名续句按白厄上下文及神格口径解读"
+      ]
+    },
+    {
+      "id": "headcount_not_divinity",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.headcount_not_divinity",
+      "source_refs": [
+        "q4889L17Ref0",
+        "q4889L18Ref0",
+        "q4889L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三人合一神格，加一与留守的两位半神数量吻合",
+      "assumptions": [
+        "神格与自然人分别计数"
+      ]
+    },
+    {
+      "id": "vacancy",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.vacancy",
+      "source_refs": [
+        "q4889L21Ref0",
+        "q4889L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若世界没在此前崩塌，按预测须有人暂填神职",
+      "assumptions": [
+        "采纳白厄条件预测，并假设未坍塌"
+      ]
+    },
+    {
+      "id": "conjecture_without_identification",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.conjecture_without_identification",
+      "source_refs": [
+        "q4889L57Ref0",
+        "q4889L58Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对极端境遇的偏好猜测并不提供已知规则",
+      "assumptions": [
+        "同时取遐蝶猜测和未知判断的内容"
+      ]
+    },
+    {
+      "id": "another_heir",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.another_heir",
+      "source_refs": [
+        "q4889L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若另有仍在世的受召者，将被引至一行人面前",
+      "assumptions": [
+        "条件实例化，不断言存在其他受召者"
+      ]
+    },
+    {
+      "id": "leave_or_reconsider",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.leave_or_reconsider",
+      "source_refs": [
+        "q4889LO19Ref0",
+        "q4889LO20Ref0",
+        "q4889LO21Ref0",
+        "q4889LO22Ref0",
+        "q4889L91Ref0",
+        "q4889L109Ref0",
+        "q4889L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初选离开后可以反悔，确认离开的节点没有后继",
+      "assumptions": [
+        "以原图校验结局边界"
+      ]
+    },
+    {
+      "id": "leave_and_worst_case",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.leave_and_worst_case",
+      "source_refs": [
+        "q4889L91Ref0",
+        "q4889L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离开结局没有天谴，丹恒仍可担心入口单向",
+      "assumptions": [
+        "分别限定于分支结果和认知可达的最坏情形"
+      ]
+    },
+    {
+      "id": "light_and_miracle",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.light_and_miracle",
+      "source_refs": [
+        "q4889L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十二星宿全部点亮后会发生创世奇迹",
+      "assumptions": [
+        "取转述神谕的预测内容，保留前提"
+      ]
+    },
+    {
+      "id": "daylight_interval",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.daylight_interval",
+      "source_refs": [
+        "q4889L189Ref0",
+        "q4889L190Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次说法都只覆盖抵达圣城至今的天光",
+      "assumptions": [
+        "沿用相同时间范围"
+      ]
+    },
+    {
+      "id": "victory_condition",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.victory_condition",
+      "source_refs": [
+        "q4889L232Ref0",
+        "q4889L237Ref0",
+        "q4889L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌的必要条件可能排除本次取胜",
+      "assumptions": [
+        "仅在认可该条件并认为两位留守意味着未全军出动时"
+      ]
+    },
+    {
+      "id": "expedition_size",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.expedition_size",
+      "source_refs": [
+        "q4889L252Ref0",
+        "q4889L271Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两位发言者的远征人数一致",
+      "assumptions": [
+        "只比数字不据此合并对象"
+      ]
+    },
+    {
+      "id": "gate_promise",
+      "lean_definition": "StarRail.AmphoreusEveningChecks.gate_promise",
+      "source_refs": [
+        "q4889L270Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缇安所造百界门受白厄保证约束",
+      "assumptions": [
+        "门的制作者须满足前提，未验证实际传送结果"
+      ]
+    }
+  ]
+}

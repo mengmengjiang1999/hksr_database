@@ -40,7 +40,8 @@
 | 未知答案的量词范围 | 雅利洛、罗浮 10 篇中 19 处解读的 21 个量词与双状态反例 | `28b389f` | [#34](https://github.com/mengmengjiang1999/hksr_database/pull/34)，基于 #33 | [98 项测试、22623 条声明审计通过](numbered-readings.md#不确定具体答案与不确定是否存在) |
 | 落木逐火英雄纪·银辇啊，迅赴那黑色大地 | 1 篇，890 条组合记录，17 条剧情定理 | `b00eebf` | [#35](https://github.com/mengmengjiang1999/hksr_database/pull/35)，基于 #34 | [98 项测试、23562 条声明审计通过](amphoreus-descent-acceptance.md) |
 | 整数上界与下界 | 保留含等比较的边界，拒绝错误比较符 | `a0b95d0` | [#36](https://github.com/mengmengjiang1999/hksr_database/pull/36)，基于 #35 | [100 项测试、23562 条声明审计通过](numbered-readings.md) |
-| 落木逐火英雄纪·远客啊，请聆听此世祈祷 | 1 篇，1149 条组合记录，17 条剧情定理 | `lean/04-01-02-prayers` | 基于 #36 单独交付 | [100 项测试、24773 条声明审计通过](amphoreus-prayers-acceptance.md) |
+| 落木逐火英雄纪·远客啊，请聆听此世祈祷 | 1 篇，1149 条组合记录，17 条剧情定理 | `7b7dfc5` | [#37](https://github.com/mengmengjiang1999/hksr_database/pull/37)，基于 #36 | [100 项测试、24773 条声明审计通过](amphoreus-prayers-acceptance.md) |
+| 落木逐火英雄纪·晚星啊，莫让我长夜独卧 | 1 篇，316 条组合记录，16 条剧情定理 | `lean/04-01-03-evening-star` | 基于 #37 单独交付 | [100 项测试、25133 条声明审计通过](amphoreus-evening-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
