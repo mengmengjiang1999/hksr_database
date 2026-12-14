@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "announced_opening_matches_catalog",
+      "lean_definition": "StarRail.CityChallenge4Checks.announced_opening_matches_catalog",
+      "source_refs": [
+        "bw102170L40Ref0",
+        "bw102170L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一号拍品起拍价与现场宣布一致。",
+      "assumptions": [
+        "按信用点比较。"
+      ]
+    },
+    {
+      "id": "first_sale_exceeds_the_estimate_by_at_least_this_much",
+      "lean_definition": "StarRail.CityChallenge4Checks.first_sale_exceeds_the_estimate_by_at_least_this_much",
+      "source_refs": [
+        "bw102170L40Ref0",
+        "bw102170L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一号成交超过估价至少二十六亿六千万。",
+      "assumptions": [
+        "采用目录区间和成交报告。"
+      ]
+    },
+    {
+      "id": "second_sale_falls_within_the_displayed_interval",
+      "lean_definition": "StarRail.CityChallenge4Checks.second_sale_falls_within_the_displayed_interval",
+      "source_refs": [
+        "bw102170L40Ref0",
+        "bw102170L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二号成交在目录区间内。",
+      "assumptions": [
+        "区间包含成交价，不判定估值必为成交价。"
+      ]
+    },
+    {
+      "id": "the_announced_waiver_needs_an_eligible_holder_for_this_inference",
+      "lean_definition": "StarRail.CityChallenge4Checks.the_announced_waiver_needs_an_eligible_holder_for_this_inference",
+      "source_refs": [
+        "bw102170L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "正式员工、在职满一年且持证，按拍卖师说法可获一次豁免。",
+      "assumptions": [
+        "只采用充分方向，购得不意味着具备全部资格。"
+      ]
+    },
+    {
+      "id": "the_fourth_listing_can_exist_even_when_the_third_is_final",
+      "lean_definition": "StarRail.CityChallenge4Checks.the_fourth_listing_can_exist_even_when_the_third_is_final",
+      "source_refs": [
+        "bw102170L40Ref0",
+        "bw102170L94Ref0",
+        "bw102170L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目录列出第四件不妨碍调整后的第三件成为最后一件。",
+      "assumptions": [
+        "分别采纳原目录定价与调整公告，不推第四件成交。"
+      ]
+    },
+    {
+      "id": "a_tuned_exchange_requires_an_in_venue_private_chat_bridge",
+      "lean_definition": "StarRail.CityChallenge4Checks.a_tuned_exchange_requires_an_in_venue_private_chat_bridge",
+      "source_refs": [
+        "bw102170L55Ref0",
+        "bw102170L99Ref0",
+        "bw102170L101Ref0",
+        "bw102170L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若同谐调律构成场内私聊，则属于所宣布的禁令范围。",
+      "assumptions": [
+        "另给交流身份、场内范围以及调律到私聊的解释。"
+      ]
+    },
+    {
+      "id": "removal_depends_on_discovery",
+      "lean_definition": "StarRail.CityChallenge4Checks.removal_depends_on_discovery",
+      "source_refs": [
+        "bw102170L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被请离的规则附有发现条件。",
+      "assumptions": [
+        "额外假设已被发现，不把被禁止等同被发现。"
+      ]
+    },
+    {
+      "id": "the_spoken_target_matches_both_written_values",
+      "lean_definition": "StarRail.CityChallenge4Checks.the_spoken_target_matches_both_written_values",
+      "source_refs": [
+        "bw102170L124Ref0",
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对话所说金额和天数与协议一致。",
+      "assumptions": [
+        "采用同一场挑战的口述和条款。"
+      ]
+    },
+    {
+      "id": "a_disclosure_finding_needs_timing_audience_and_classification",
+      "lean_definition": "StarRail.CityChallenge4Checks.a_disclosure_finding_needs_timing_audience_and_classification",
+      "source_refs": [
+        "bw102170L101Ref0",
+        "bw102170L124Ref0",
+        "bw102170L131Ref0",
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "披露与禁令可同时成立，但须证实接收者和保密时段。",
+      "assumptions": [
+        "采用协议、实际第三方接收、已签约及两种公开尚未发生；未断言实际被判违规。"
+      ]
+    },
+    {
+      "id": "second_day_balance_leaves_an_unexplained_gap",
+      "lean_definition": "StarRail.CityChallenge4Checks.second_day_balance_leaves_an_unexplained_gap",
+      "source_refs": [
+        "bw102170L69Ref0",
+        "bw102170L93Ref0",
+        "bw102170L143Ref0",
+        "bw102167L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前一日晚余额扣两笔成交价后，比开拓者报出的待花额多二十六亿。",
+      "assumptions": [
+        "按相同挑战余额和信用点直接相减，未擅补收支。"
+      ]
+    },
+    {
+      "id": "no_other_net_change_would_be_inconsistent",
+      "lean_definition": "StarRail.CityChallenge4Checks.no_other_net_change_would_be_inconsistent",
+      "source_refs": [
+        "bw102170L69Ref0",
+        "bw102170L93Ref0",
+        "bw102170L143Ref0",
+        "bw102167L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若期间除了这两笔没有其他净变动，账面出现冲突。",
+      "assumptions": [
+        "须额外采用封闭账本前提。"
+      ]
+    },
+    {
+      "id": "successive_bids_are_strictly_increasing",
+      "lean_definition": "StarRail.CityChallenge4Checks.successive_bids_are_strictly_increasing",
+      "source_refs": [
+        "bw102170L159Ref0",
+        "bw102170L160Ref0",
+        "bw102170L161Ref0",
+        "bw102170L162Ref0",
+        "bw102170L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一号竞买人的五个连续记录报价递增。",
+      "assumptions": [
+        "逐轮读数，每次使用独立状态。"
+      ]
+    },
+    {
+      "id": "final_bid_and_price_equal_the_reported_remainder",
+      "lean_definition": "StarRail.CityChallenge4Checks.final_bid_and_price_equal_the_reported_remainder",
+      "source_refs": [
+        "bw102170L143Ref0",
+        "bw102170L172Ref0",
+        "bw102170L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "余款、最后报价与成交价相同。",
+      "assumptions": [
+        "按开拓者和拍卖师说法分别核对。"
+      ]
+    },
+    {
+      "id": "last_bid_beats_the_previous_offer_by_four_hundred_million",
+      "lean_definition": "StarRail.CityChallenge4Checks.last_bid_beats_the_previous_offer_by_four_hundred_million",
+      "source_refs": [
+        "bw102170L170Ref0",
+        "bw102170L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后报价比对手报价高四亿。",
+      "assumptions": [
+        "按遗音的两个相邻竞价比较。"
+      ]
+    },
+    {
+      "id": "the_three_sales_total_ten_point_nine_billion",
+      "lean_definition": "StarRail.CityChallenge4Checks.the_three_sales_total_ten_point_nine_billion",
+      "source_refs": [
+        "bw102170L69Ref0",
+        "bw102170L93Ref0",
+        "bw102170L175Ref0",
+        "bw102170L177Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个成交价共一百零九亿。",
+      "assumptions": [
+        "只合计明确成交的拍品，不外推为所有资金变动。"
+      ]
+    },
+    {
+      "id": "third_sale_exceeds_the_estimate_by_at_least_this_much",
+      "lean_definition": "StarRail.CityChallenge4Checks.third_sale_exceeds_the_estimate_by_at_least_this_much",
+      "source_refs": [
+        "bw102170L40Ref0",
+        "bw102170L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遗音成交超过目录估价至少五十六亿。",
+      "assumptions": [
+        "按第三件遗音的估价上界和成交额。"
+      ]
+    },
+    {
+      "id": "promised_sharing_still_depends_on_success",
+      "lean_definition": "StarRail.CityChallenge4Checks.promised_sharing_still_depends_on_success",
+      "source_refs": [
+        "bw102170L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分奖金的承诺以成功为条件。",
+      "assumptions": [
+        "另设挑战成功，未推已经分配。"
+      ]
+    }
+  ]
+}

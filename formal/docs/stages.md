@@ -244,7 +244,8 @@
 | 幻造：圣杯战争·破晓以后 | 1 篇，42 条组合记录，13 条剧情定理 | `637f4fc` | [#238](https://github.com/mengmengjiang1999/hksr_database/pull/238)，基于 #237 | [132 项测试、99768 条声明审计通过](continuance-night-after-acceptance.md) |
 | 亏成首富，从不要钱开始·一名陌生网红的挑战 | 1 篇，287 条组合记录，20 条剧情定理 | `2827f2f` | [#239](https://github.com/mengmengjiang1999/hksr_database/pull/239)，基于 #238 | [132 项测试、100108 条声明审计通过](continuance-challenge-stranger-acceptance.md) |
 | 亏成首富，从不要钱开始·不要钱挑战·第一日 | 1 篇，319 条组合记录，14 条剧情定理 | `f06a197` | [#240](https://github.com/mengmengjiang1999/hksr_database/pull/240)，基于 #239 | [132 项测试、100474 条声明审计通过](continuance-challenge-first-acceptance.md) |
-| 亏成首富，从不要钱开始·不要钱挑战•第二日 | 1 篇，341 条组合记录，17 条剧情定理 | `lean/06-09-03-second` | 基于 #240 单独交付 | [132 项测试、100863 条声明审计通过](continuance-challenge-second-acceptance.md) |
+| 亏成首富，从不要钱开始·不要钱挑战•第二日 | 1 篇，341 条组合记录，17 条剧情定理 | `efda593` | [#241](https://github.com/mengmengjiang1999/hksr_database/pull/241)，基于 #240 | [132 项测试、100863 条声明审计通过](continuance-challenge-second-acceptance.md) |
+| 亏成首富，从不要钱开始·不要钱挑战•第三日 | 1 篇，235 条组合记录，17 条剧情定理 | `lean/06-09-04-third` | 基于 #241 单独交付 | [132 项测试、101153 条声明审计通过](continuance-challenge-third-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
