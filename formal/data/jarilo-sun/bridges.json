@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "stability_recovery",
+      "lean_definition": "StarRail.SunChecks.stability_recovery",
+      "source_refs": [
+        "j238N00P004Ref",
+        "q1922L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从 12% 到 56%、57% 分别回升 44 和 45 个百分点。",
+      "assumptions": [
+        "按同一列车同一稳定率指标比较开章和返程的三次读数，不将 57% 认作最低启动阈值。"
+      ]
+    },
+    {
+      "id": "consecutive_readings_need_distinct_states",
+      "lean_definition": "StarRail.SunChecks.consecutive_readings_need_distinct_states",
+      "source_refs": [
+        "q1922L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前后读数不能处于相同的测量状态。",
+      "assumptions": [
+        "相同参数在相同状态的数值唯一。"
+      ]
+    },
+    {
+      "id": "regrouping_requires_a_counting_bridge",
+      "lean_definition": "StarRail.SunChecks.regrouping_requires_a_counting_bridge",
+      "source_refs": [
+        "q396L45Ref0",
+        "q396L48Ref0",
+        "q396L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第三波与第一拨只有在相同口径下才产生数值冲突。",
+      "assumptions": [
+        "假设波和拨同单位、同一时段且计数相等。文本未确立这一桥接。"
+      ]
+    },
+    {
+      "id": "photo_success_requires_both",
+      "lean_definition": "StarRail.SunChecks.photo_success_requires_both",
+      "source_refs": [
+        "q1922L28Ref0",
+        "q1922LO5Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成功合照中希露瓦与克拉拉都入镜。",
+      "assumptions": [
+        "采纳任务对合照的必要条件，并选择成功结果。"
+      ]
+    },
+    {
+      "id": "photo_outcomes_exclusive_in_one_attempt",
+      "lean_definition": "StarRail.SunChecks.photo_outcomes_exclusive_in_one_attempt",
+      "source_refs": [
+        "q1922LO5Ref0",
+        "q1922LO6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一尝试的成功和失败标记互斥。",
+      "assumptions": [
+        "假设两条分支同时成立才有冲突，不跨尝试使用。"
+      ]
+    },
+    {
+      "id": "succession_repeated_without_change",
+      "lean_definition": "StarRail.SunChecks.succession_repeated_without_change",
+      "source_refs": [
+        "q1923L114Ref0",
+        "q1922L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "继任及上下层再次交融的两处解读公式相同。",
+      "assumptions": [
+        "比较的是内容，记录、来源与话轮仍独立。"
+      ]
+    },
+    {
+      "id": "accepting_the_announcement_attributes_the_seal",
+      "lean_definition": "StarRail.SunChecks.accepting_the_announcement_attributes_the_seal",
+      "source_refs": [
+        "q1924L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若额外采纳丹恒对外说法的内容，可推出可可利亚是封印者。",
+      "assumptions": [
+        "采纳内容的前提强于承认丹恒说过这句话。"
+      ]
+    },
+    {
+      "id": "forecast_after_seal",
+      "lean_definition": "StarRail.SunChecks.forecast_after_seal",
+      "source_refs": [
+        "q420L82Ref0",
+        "q1924L160Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在封印完成的读法下推出空间渐复、寒潮渐退、裂界不再凶猛扩张也不凭空消失。",
+      "assumptions": [
+        "采纳瓦尔特报告和丹恒预测内容，并确认所指为同一颗星核的封印。"
+      ]
+    },
+    {
+      "id": "request_compatible_with_work_in_progress",
+      "lean_definition": "StarRail.SunChecks.request_compatible_with_work_in_progress",
+      "source_refs": [
+        "q420L118Ref0",
+        "q420L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "要求转告封印消息时仍可处于处理中。",
+      "assumptions": [
+        "示例解释让请求和处理中成立，未采信转告内容为当时事实。"
+      ]
+    },
+    {
+      "id": "later_sealing_compatible_with_suppression",
+      "lean_definition": "StarRail.SunChecks.later_sealing_compatible_with_suppression",
+      "source_refs": [
+        "q1924L2Ref0",
+        "q1924L160Ref0",
+        "q1922L172Ref0",
+        "q1922L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "封印已完成与列车只能抑制星核可同时成立。",
+      "assumptions": [
+        "示例解释将战败、处理、后来报告分开，并不要求摧毁星核。"
+      ]
+    },
+    {
+      "id": "public_story_does_not_force_sealer_identity",
+      "lean_definition": "StarRail.SunChecks.public_story_does_not_force_sealer_identity",
+      "source_refs": [
+        "q420L101Ref0",
+        "q1924L13Ref0",
+        "q1923L99Ref0",
+        "q1923L125Ref0",
+        "q1924L160Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使采信封印完成，公开说法也不足以确定封印者。",
+      "assumptions": [
+        "只承认丹恒和布洛妮娅的言语行为，构造另一封印者的反例。"
+      ]
+    },
+    {
+      "id": "cold_wave_conflict_if_identified",
+      "lean_definition": "StarRail.SunChecks.cold_wave_conflict_if_identified",
+      "source_refs": [
+        "q1924L173Ref0",
+        "q1922LO28Ref0",
+        "q1922L194Ref0",
+        "q1922L195Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寒潮已止与分别否定两者消失的强读法可在额外假设下冲突。",
+      "assumptions": [
+        "采信报告和强预测，并假设寒潮已止必然意味着在可预见未来完全消失。"
+      ]
+    },
+    {
+      "id": "weaker_answer_allows_cold_wave_to_disappear",
+      "lean_definition": "StarRail.SunChecks.weaker_answer_allows_cold_wave_to_disappear",
+      "source_refs": [
+        "q1924L173Ref0",
+        "q1922LO28Ref0",
+        "q1922L194Ref0",
+        "q1922L195Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若只否定两者都消失，寒潮消失而既有裂界仍在是满足解释。",
+      "assumptions": [
+        "区分集体否定与分别否定，未断言未来的真实结局。"
+      ]
+    }
+  ]
+}
