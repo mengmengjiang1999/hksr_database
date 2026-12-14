@@ -196,7 +196,8 @@
 | 狐斋志异·犀照 | 1 篇，351 条组合记录，12 条剧情定理 | `d73e546` | [#190](https://github.com/mengmengjiang1999/hksr_database/pull/190)，基于 #189 | [132 项测试、84064 条声明审计通过](continuance-fox-flame-acceptance.md) |
 | 狐斋志异·绥园聚首·其三 | 1 篇，36 条组合记录，5 条剧情定理 | `426902c` | [#191](https://github.com/mengmengjiang1999/hksr_database/pull/191)，基于 #190 | [132 项测试、84111 条声明审计通过](continuance-fox-reunion-three-acceptance.md) |
 | 狐斋志异·剑精 | 1 篇，251 条组合记录，12 条剧情定理 | `8c930b1` | [#192](https://github.com/mengmengjiang1999/hksr_database/pull/192)，基于 #191 | [132 项测试、84387 条声明审计通过](continuance-fox-spirit-acceptance.md) |
-| 狐斋志异·绥园聚首·其四 | 1 篇，45 条组合记录，6 条剧情定理 | `lean/06-02-08-reunion-four` | 基于 #192 单独交付 | [132 项测试、84446 条声明审计通过](continuance-fox-reunion-four-acceptance.md) |
+| 狐斋志异·绥园聚首·其四 | 1 篇，45 条组合记录，6 条剧情定理 | `5f68638` | [#193](https://github.com/mengmengjiang1999/hksr_database/pull/193)，基于 #192 | [132 项测试、84446 条声明审计通过](continuance-fox-reunion-four-acceptance.md) |
+| 狐斋志异·狐梦 | 1 篇，326 条组合记录，18 条剧情定理 | `lean/06-02-09-dream` | 基于 #193 单独交付 | [132 项测试、84805 条声明审计通过](continuance-fox-dream-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

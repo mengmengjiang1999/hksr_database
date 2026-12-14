@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "bell_capability_does_not_cover_sensory_isolation",
+      "lean_definition": "StarRail.Fox9Checks.bell_capability_does_not_cover_sensory_isolation",
+      "source_refs": [
+        "q2193L181Ref0",
+        "q2193L183Ref0",
+        "q2194L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可融幻境与当前五感隔绝无效是两机制",
+      "assumptions": [
+        "不把后续私人心识影像自动等同此前共享迷境 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "acting_without_judge_is_the_risk_condition",
+      "lean_definition": "StarRail.Fox9Checks.acting_without_judge_is_the_risk_condition",
+      "source_refs": [
+        "q2194L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无判官助才担心小队涉险",
+      "assumptions": [
+        "判官陪同不是任意救援充分成功保证 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sole_knower_conflict_requires_time_and_storage_bridges",
+      "lean_definition": "StarRail.Fox9Checks.sole_knower_conflict_requires_time_and_storage_bridges",
+      "source_refs": [
+        "q2188L34Ref0",
+        "q2194L51Ref0",
+        "q2194L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寒鸦曾称唯浮烟能知尾巴却实际藏着尾巴",
+      "assumptions": [
+        "同时采纳来源+存放者可知+知情时间段连续+人物不同，才出现候选冲突；不偷加已知时点 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "roaming_spirits_are_subject_to_sealing_duty",
+      "lean_definition": "StarRail.Fox9Checks.roaming_spirits_are_subject_to_sealing_duty",
+      "source_refs": [
+        "q2194L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "外游岁阳依规应封",
+      "assumptions": [
+        "规范不是全部已执行事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "possessed_classmates_are_internal_illusions",
+      "lean_definition": "StarRail.Fox9Checks.possessed_classmates_are_internal_illusions",
+      "source_refs": [
+        "q2194L156Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "附身的是心识内部两同学幻影",
+      "assumptions": [
+        "不证明同时操纵两个真实肉身 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fragmentation_and_reunion_do_not_mean_death",
+      "lean_definition": "StarRail.Fox9Checks.fragmentation_and_reunion_do_not_mean_death",
+      "source_refs": [
+        "q2194L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尾巴否认死亡且经历碎裂重融",
+      "assumptions": [
+        "保否定与正事件，不将主观回光返照诊成真实死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revised_immunity_requires_tail_guarding_huohuo",
+      "lean_definition": "StarRail.Fox9Checks.revised_immunity_requires_tail_guarding_huohuo",
+      "source_refs": [
+        "q2186L679Ref0",
+        "q2194L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "修正为尾巴罩住藿藿时另一岁阳不能再附身",
+      "assumptions": [
+        "尾巴保护与不同岁阳为明确前件，不回填所有人所有附身互斥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "limited_rule_does_not_restore_original_generalization",
+      "lean_definition": "StarRail.Fox9Checks.limited_rule_does_not_restore_original_generalization",
+      "source_refs": [
+        "q2186L679Ref0",
+        "q2194L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "局部修正规则不蕴含原全称规则",
+      "assumptions": [
+        "String/Unit非空、全sort有成员、尾巴保护前件实际成立；另一宿主有旧岁阳依附，展示未覆盖的真正见证 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rescue_is_reported_as_actual_success",
+      "lean_definition": "StarRail.Fox9Checks.rescue_is_reported_as_actual_success",
+      "source_refs": [
+        "q2194L70Ref0",
+        "q2194L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后苏醒和救援成功是实际结果",
+      "assumptions": [
+        "70仅计划问句，不能代替实际过程 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "array_restriction_only_covers_affected_spirits",
+      "lean_definition": "StarRail.Fox9Checks.array_restriction_only_covers_affected_spirits",
+      "source_refs": [
+        "q2194L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受当前阵约束才不能离园",
+      "assumptions": [
+        "不扩大到所有岁阳所有地点 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "recovery_claim_is_for_actual_knockdowns_in_this_fight",
+      "lean_definition": "StarRail.Fox9Checks.recovery_claim_is_for_actual_knockdowns_in_this_fight",
+      "source_refs": [
+        "q2194L217Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本战被击倒事件随后复原",
+      "assumptions": [
+        "须事件sort和实际击倒前提，不建立无限次永恒不败 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mental_defeat_makes_regrouping_difficult",
+      "lean_definition": "StarRail.Fox9Checks.mental_defeat_makes_regrouping_difficult",
+      "source_refs": [
+        "q2194L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "精神认败后难再聚合",
+      "assumptions": [
+        "难以不是逻辑不可能或永远消灭 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "physical_defeat_and_no_cutting_are_distinct_claims",
+      "lean_definition": "StarRail.Fox9Checks.physical_defeat_and_no_cutting_are_distinct_claims",
+      "source_refs": [
+        "q2189L45Ref0",
+        "q2194L218Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "剑不能斩开与有形物能击败不直接冲突",
+      "assumptions": [
+        "斩开/击败谓词没有默认等价 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_decisive_opponent_is_scoped_by_capability",
+      "lean_definition": "StarRail.Fox9Checks.current_decisive_opponent_is_scoped_by_capability",
+      "source_refs": [
+        "q2194L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目前能使真溃败者唯景元",
+      "assumptions": [
+        "当前能力范围非所有历史未来永久唯一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fuyan_acknowledges_actual_defeat",
+      "lean_definition": "StarRail.Fox9Checks.fuyan_acknowledges_actual_defeat",
+      "source_refs": [
+        "q2194L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "浮烟实际认败",
+      "assumptions": [
+        "不增浮烟已被消灭 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "future_duels_remain_conditional_promised_content",
+      "lean_definition": "StarRail.Fox9Checks.future_duels_remain_conditional_promised_content",
+      "source_refs": [
+        "q2194L248Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "将军尚存且星未熄时继续交战为承诺",
+      "assumptions": [
+        "不预测每个瞬间均实际战斗，不声称当前已逃 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "eventual_escape_requires_adopting_the_conjecture",
+      "lean_definition": "StarRail.Fox9Checks.eventual_escape_requires_adopting_the_conjecture",
+      "source_refs": [
+        "q2194L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "久时与非零可能推终会逃是景元猜测",
+      "assumptions": [
+        "明确采用该猜测内容；不是由概率论免费推出几乎必然或必然 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seal_is_redrawn_despite_freedom_language",
+      "lean_definition": "StarRail.Fox9Checks.seal_is_redrawn_despite_freedom_language",
+      "source_refs": [
+        "q2194L261Ref0",
+        "q2194L263Ref0",
+        "q2194L264Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "封印实重绘而尾巴重解自由",
+      "assumptions": [
+        "自由的关系解释不等于事实解除封印 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
