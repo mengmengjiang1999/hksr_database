@@ -360,3 +360,7 @@ import StarRail.AmphoreusFerryman5180
 import StarRail.AmphoreusFerryman5180Extra
 import StarRail.AmphoreusFerrymanGraph
 import StarRail.AmphoreusFerrymanChecks
+import StarRail.AmphoreusMeadows5182
+import StarRail.AmphoreusMeadows5182Extra
+import StarRail.AmphoreusMeadowsGraph
+import StarRail.AmphoreusMeadowsChecks

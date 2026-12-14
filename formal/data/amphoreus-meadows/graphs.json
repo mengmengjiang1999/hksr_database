@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-meadows",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5182",
+      "title": "花海啊，只为死之神垂怜",
+      "raw_sha256": "f29fae25776c1851673e0db3bc291dd55d84de756f79af370903d9c33c89823e",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "94e773f4c75efa9adc82e283263e4f3055cff6a53ff974a66baf8346cc815a2f",
+      "roots": [
+        "2fy912unhtmT1744455163613"
+      ],
+      "nodes": [
+        {
+          "id": "2fy912unhtmT1744455163613",
+          "successors": [
+            "az0p4f1la0fT1744455232535"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "az0p4f1la0fT1744455232535",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 2,
+        "edge_count": 1,
+        "roots": [
+          "2fy912unhtmT1744455163613"
+        ],
+        "terminals": [
+          "az0p4f1la0fT1744455232535"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "2fy912unhtmT1744455163613": [
+            "2fy912unhtmT1744455163613"
+          ],
+          "az0p4f1la0fT1744455232535": [
+            "2fy912unhtmT1744455163613",
+            "az0p4f1la0fT1744455232535"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 2,
+    "edges": 1
+  }
+}
