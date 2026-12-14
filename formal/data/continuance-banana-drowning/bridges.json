@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "surviving_evil_ninja_suffices_for_rappas_danger_claim",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.surviving_evil_ninja_suffices_for_rappas_danger_claim",
+      "source_refs": [
+        "q4329L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "存在邪忍为乱破危险不断规则前提",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "serious_ranger_talk_depends_on_identity_truth",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.serious_ranger_talk_depends_on_identity_truth",
+      "source_refs": [
+        "q4329L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "身份属实条件未无条件升格言谈",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seven_ordered_drinks_do_not_mean_seven_finished_drinks",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.seven_ordered_drinks_do_not_mean_seven_finished_drinks",
+      "source_refs": [
+        "q4329L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "点七杯每杯一口不喝七满杯",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "plaza_forecast_requires_both_statue_and_construction",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.plaza_forecast_requires_both_statue_and_construction",
+      "source_refs": [
+        "q4329L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "造像与广场共同预测前提",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "townspeople_attitude_independent_of_named_two_cases",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.townspeople_attitude_independent_of_named_two_cases",
+      "source_refs": [
+        "q4329L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有人无人两个描述显式给择一不偷造互补",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "popularity_reason_claim_does_not_name_specific_cause",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.popularity_reason_claim_does_not_name_specific_cause",
+      "source_refs": [
+        "q4329L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受追捧存在原因不填传播机制",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "paying_bill_triggers_boothill_good_behavior_promise",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.paying_bill_triggers_boothill_good_behavior_promise",
+      "source_refs": [
+        "q4329L125Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "代付账单才安分承诺",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "malt_drink_hosts_receive_personal_nonbetrayal_promise",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.malt_drink_hosts_receive_personal_nonbetrayal_promise",
+      "source_refs": [
+        "q4329L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "请麦芽汁的个人承诺",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "superficial_knowledge_fails_exam_in_gatekeeper_claim",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.superficial_knowledge_fails_exam_in_gatekeeper_claim",
+      "source_refs": [
+        "q4329L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "浅了解不能通过不推深了解必通过",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "robin_tuning_triggers_reported_fatigue",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.robin_tuning_triggers_reported_fatigue",
+      "source_refs": [
+        "q4329L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同谐疲惫不证明噪声全部机制",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "club_entry_requires_process_not_converse",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.club_entry_requires_process_not_converse",
+      "source_refs": [
+        "q4329L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "入社流程为必要条件",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "recurring_dream_account_keeps_increasing_order_not_fixed_increment",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.recurring_dream_account_keeps_increasing_order_not_fixed_increment",
+      "source_refs": [
+        "q4329L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "朋友梦次量增加只序关系",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "apple_example_second_quantity_exceeds_first",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.apple_example_second_quantity_exceeds_first",
+      "source_refs": [
+        "q4329L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "1与3只是示例不推每次加2",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "later_story_fruit_count_has_thousand_lower_bound",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.later_story_fruit_count_has_thousand_lower_bound",
+      "source_refs": [
+        "q4329L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "数千仅故事梦内下界",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "robin_liability_claim_requires_low_profile_intent",
+      "lean_definition": "StarRail.PenaconyBanana3Checks.robin_liability_claim_requires_low_profile_intent",
+      "source_refs": [
+        "q4329L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "低调才构成拖累的角色判断",
+      "assumptions": [
+        "明确采纳角色/二创叙事，未把梦中或歌曲当现实历史。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
