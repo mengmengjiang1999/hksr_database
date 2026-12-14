@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-laugh-language",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7335",
+      "title": "如果我们的语言是笑声",
+      "raw_sha256": "24ce2df28c336a687a2313ab5d81454c2aaeefe868c5642e57d602a2268ba464",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "4b3e761f5e853cf143889a9b5b905f6c6e4a929f340d8da13d256b042c5cb66a",
+      "roots": [
+        "rofg8070kpjT1772180838141"
+      ],
+      "nodes": [
+        {
+          "id": "rofg8070kpjT1772180838141",
+          "successors": [
+            "7ep3evt7eeyT1776852472623"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "7ep3evt7eeyT1776852472623",
+          "successors": [
+            "pksbjifigpT1776852497246"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "pksbjifigpT1776852497246",
+          "successors": [
+            "vpavimyxywT1776852521119"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "vpavimyxywT1776852521119",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 4,
+        "edge_count": 3,
+        "roots": [
+          "rofg8070kpjT1772180838141"
+        ],
+        "terminals": [
+          "vpavimyxywT1776852521119"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "rofg8070kpjT1772180838141": [
+            "rofg8070kpjT1772180838141"
+          ],
+          "7ep3evt7eeyT1776852472623": [
+            "rofg8070kpjT1772180838141",
+            "7ep3evt7eeyT1776852472623"
+          ],
+          "pksbjifigpT1776852497246": [
+            "rofg8070kpjT1772180838141",
+            "7ep3evt7eeyT1776852472623",
+            "pksbjifigpT1776852497246"
+          ],
+          "vpavimyxywT1776852521119": [
+            "rofg8070kpjT1772180838141",
+            "7ep3evt7eeyT1776852472623",
+            "pksbjifigpT1776852497246",
+            "vpavimyxywT1776852521119"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 4,
+    "edges": 3
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "top_donation_only_predicts_possible_encounter",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.top_donation_only_predicts_possible_encounter",
+      "source_refs": [
+        "q7335L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最高打赏仅可能偶遇非保底奖励",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_registration_statement_matches_prior_scene",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.repeated_registration_statement_matches_prior_scene",
+      "source_refs": [
+        "q7335L18Ref0",
+        "q7478L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同场重复登记话语内容与前节逐结构相同",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_exchange_promise_matches_prior_scene",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.repeated_exchange_promise_matches_prior_scene",
+      "source_refs": [
+        "q7335L26Ref0",
+        "q7478L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同场情报换面具承诺内容相同非第二笔交易",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_camping_request_scoped_to_fans",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.no_camping_request_scoped_to_fans",
+      "source_refs": [
+        "q7335L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "暂停公告不得蹲点的请求非真实无人到场",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fool_status_would_predict_gossip_in_giovanni_view",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.fool_status_would_predict_gossip_in_giovanni_view",
+      "source_refs": [
+        "q7335L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愚者则会有流言只是推测",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "storage_guess_preserves_never_stored_or_alias_alternatives",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.storage_guess_preserves_never_stored_or_alias_alternatives",
+      "source_refs": [
+        "q7335L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未寄存或假名两个解释不擅择一",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_fool_visited_at_some_time_in_giovanni_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.every_fool_visited_at_some_time_in_giovanni_claim",
+      "source_refs": [
+        "q7335L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个愚者至少一次酒馆为乔瓦尼主张",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hospital_text_classifies_its_local_contents",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.hospital_text_classifies_its_local_contents",
+      "source_refs": [
+        "q7335L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "医院文字此处残渣不推广整个世界病人",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "patient_sickness_is_a_hospital_text_rule",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.patient_sickness_is_a_hospital_text_rule",
+      "source_refs": [
+        "q7335L66Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "病人须病为戏拟文句不诊断整颗星球",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_visit_ceiling_incident_identifies_manyuan_in_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.first_visit_ceiling_incident_identifies_manyuan_in_claim",
+      "source_refs": [
+        "q7335L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初访掀天花板唯一限该历史事件",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_hospital_visit_age_is_sixteen",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.first_hospital_visit_age_is_sixteen",
+      "source_refs": [
+        "q7335L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十六岁仅初访之时",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "total_mask_destruction_requires_owner_annihilation",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.total_mask_destruction_requires_owner_annihilation",
+      "source_refs": [
+        "q7335L91Ref0",
+        "q7335L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "彻底毁灭与只砸裂缝不同",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "nobody_knows_prior_entrants_sight_content",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.nobody_knows_prior_entrants_sight_content",
+      "source_refs": [
+        "q7335L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所有人都无已知所见内容，不否认所见存在",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "voluntary_entry_receives_warning_request",
+      "lean_definition": "StarRail.PlanarcadiaLaugh4Checks.voluntary_entry_receives_warning_request",
+      "source_refs": [
+        "q7335L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "进入是意愿条件非已经探洞",
+      "assumptions": [
+        "保持文本来源、回忆时刻与模态；内容相等不自动合并原始事件标识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
