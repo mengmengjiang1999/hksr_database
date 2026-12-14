@@ -644,3 +644,7 @@ import StarRail.PlanarcadiaLaugh37478
 import StarRail.PlanarcadiaLaugh37478Extra
 import StarRail.PlanarcadiaLaugh3Graph
 import StarRail.PlanarcadiaLaugh3Checks
+import StarRail.PlanarcadiaLaugh47335
+import StarRail.PlanarcadiaLaugh47335Extra
+import StarRail.PlanarcadiaLaugh4Graph
+import StarRail.PlanarcadiaLaugh4Checks
