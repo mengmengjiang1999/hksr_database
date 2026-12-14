@@ -13,6 +13,8 @@
 
 ## 一致性检查
 
+[决战跨页复核](amphoreus-raid.md)将 O11、O12 都定位到决战前的准备阶段，保留各自独立的分支。
+
 本节有 [14 条剧情定理](../StarRail/AmphoreusPagesChecks.lean)。每项的引用与前提见[桥接清单](../data/amphoreus-pages/bridges.json)。
 
 - 有些语句说的是遗忘或失去联系，另一些说的是痕迹消失，结论分别依赖其前提。

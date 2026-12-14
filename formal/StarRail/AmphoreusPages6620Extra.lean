@@ -152,15 +152,15 @@ def q6620LO11Record : SourceReading :=
 theorem q6620LO11_contents_closed : q6620LO11Record.ContentsClosed := by decide
 
 def q6620LO12 : StarRail.Rich.Formula :=
-  .at "当前创世与毁灭决战" (.ascription .request (.const "开拓者") (none) (.pred "稍等整理心情/2" [(.const "同伴们"), (.const "开拓者")]))
+  .at "当前与原始昔涟回忆相逢" (.ascription .request (.const "开拓者") (none) (.pred "稍等整理心情/2" [(.const "同伴们"), (.const "开拓者")]))
 
 def q6620LO12Record : SourceReading :=
   { id := "q6620LO12",
     sourceRefs := ["q6620LO12Ref0"],
     scope := ⟨"hsr-mainline-3.7", "q6620L:node:9meczghgx94T1763040509972", "interpretation:player-option", "selected:9meczghgx94T1763040509972"⟩,
-    reading := "@当前创世与毁灭决战:(R开拓者:稍等整理心情 同伴们 开拓者)", status := .formalized,
+    reading := "@当前与原始昔涟回忆相逢:(R开拓者:稍等整理心情 同伴们 开拓者)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@当前创世与毁灭决战:(R开拓者:稍等整理心情 同伴们 开拓者)", content := q6620LO12 }] }
+    alternatives := [{ id := "selected", reason := "@当前与原始昔涟回忆相逢:(R开拓者:稍等整理心情 同伴们 开拓者)", content := q6620LO12 }] }
 
 theorem q6620LO12_contents_closed : q6620LO12Record.ContentsClosed := by decide
 
