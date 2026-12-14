@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "news_is_predicted_only_within_the_family",
+      "lean_definition": "StarRail.CityChallenge7Checks.news_is_predicted_only_within_the_family",
+      "source_refs": [
+        "bw103402L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "内部知晓的预测限定家族成员。",
+      "assumptions": [
+        "给定家族成员，采纳舒翁预测。"
+      ]
+    },
+    {
+      "id": "passing_the_test_is_separate_from_consent",
+      "lean_definition": "StarRail.CityChallenge7Checks.passing_the_test_is_separate_from_consent",
+      "source_refs": [
+        "bw103402L16Ref0",
+        "bw103402L20Ref0",
+        "bw103402LT2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通过测试、尚未认可和未同意加入可以同时报告。",
+      "assumptions": [
+        "分开知更鸟与旅团的认可方向，另采纳梗概。"
+      ]
+    },
+    {
+      "id": "the_freedom_claim_is_for_members",
+      "lean_definition": "StarRail.CityChallenge7Checks.the_freedom_claim_is_for_members",
+      "source_refs": [
+        "bw103402L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自由保证以旅团成员为范围。",
+      "assumptions": [
+        "需给成员资格，不默认邀请对象已经加入。"
+      ]
+    },
+    {
+      "id": "disagreement_remains_conditional",
+      "lean_definition": "StarRail.CityChallenge7Checks.disagreement_remains_conditional",
+      "source_refs": [
+        "bw103402L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来期许不同属附条件的推测。",
+      "assumptions": [
+        "需给仅收留不顺从者的前件。"
+      ]
+    },
+    {
+      "id": "the_cornerstone_counterfactual_has_a_selected_witness",
+      "lean_definition": "StarRail.CityChallenge7Checks.the_cornerstone_counterfactual_has_a_selected_witness",
+      "source_refs": [
+        "bw103402L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "提前知晓交情的反事实有被选中的见证。",
+      "assumptions": [
+        "采纳砂金反事实且给前件可行性，不修改现实中的基石历史。"
+      ]
+    },
+    {
+      "id": "the_two_lines_complete_one_warning",
+      "lean_definition": "StarRail.CityChallenge7Checks.the_two_lines_complete_one_warning",
+      "source_refs": [
+        "bw103402L42Ref0",
+        "bw103402L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨句条件与后件对应同一警告。",
+      "assumptions": [
+        "比较回接的预测内容，不累计两次处罚。"
+      ]
+    },
+    {
+      "id": "present_qualification_does_not_cancel_the_conditional_warning",
+      "lean_definition": "StarRail.CityChallenge7Checks.present_qualification_does_not_cancel_the_conditional_warning",
+      "source_refs": [
+        "bw103402L42Ref0",
+        "bw103402L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此次证明资格与将来有条件制裁并存。",
+      "assumptions": [
+        "采纳两层内容且给出未来前件。"
+      ]
+    },
+    {
+      "id": "scrutiny_is_in_aventurines_belief",
+      "lean_definition": "StarRail.CityChallenge7Checks.scrutiny_is_in_aventurines_belief",
+      "source_refs": [
+        "bw103402L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "直接审视说限定于砂金信念。",
+      "assumptions": [
+        "指定信念可及状态和进入石心十人者。"
+      ]
+    },
+    {
+      "id": "watching_is_necessary_in_the_belief",
+      "lean_definition": "StarRail.CityChallenge7Checks.watching_is_necessary_in_the_belief",
+      "source_refs": [
+        "bw103402L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "观赏他人坠落是必要条件。",
+      "assumptions": [
+        "在砂金信念中由填补空虚推回观赏，不取逆命题。"
+      ]
+    },
+    {
+      "id": "two_distinct_prospective_contacts",
+      "lean_definition": "StarRail.CityChallenge7Checks.two_distinct_prospective_contacts",
+      "source_refs": [
+        "bw103402L50Ref0",
+        "bw103402L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两名拟接触者可分别见证。",
+      "assumptions": [
+        "采纳舒俱的人数预测及后续点名，不主张已登车。"
+      ]
+    },
+    {
+      "id": "the_donation_tension_needs_an_exhaustive_common_pool",
+      "lean_definition": "StarRail.CityChallenge7Checks.the_donation_tension_needs_an_exhaustive_common_pool",
+      "source_refs": [
+        "bw103402L64Ref0",
+        "bw103402L66Ref0",
+        "bw103402L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全部捐出与仍有百亿需同一资金池才冲突。",
+      "assumptions": [
+        "采纳百亿估计，另假设捐出的款项穷尽所有份额。"
+      ]
+    },
+    {
+      "id": "separate_shares_can_satisfy_the_estimate_and_donation",
+      "lean_definition": "StarRail.CityChallenge7Checks.separate_shares_can_satisfy_the_estimate_and_donation",
+      "source_refs": [
+        "bw103402L64Ref0",
+        "bw103402L66Ref0",
+        "bw103402L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分开知更鸟所捐与开拓者所留可相容。",
+      "assumptions": [
+        "接受百亿下界并给正捐款额，单位为亿信用点。"
+      ]
+    },
+    {
+      "id": "purchase_and_premium_have_different_witnesses",
+      "lean_definition": "StarRail.CityChallenge7Checks.purchase_and_premium_have_different_witnesses",
+      "source_refs": [
+        "bw103402L76Ref0",
+        "bw103402LT4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "支付保费与已购保险分别有据。",
+      "assumptions": [
+        "采纳开拓者陈述和社区梗概。"
+      ]
+    },
+    {
+      "id": "the_insurer_story_is_nested_testimony",
+      "lean_definition": "StarRail.CityChallenge7Checks.the_insurer_story_is_nested_testimony",
+      "source_refs": [
+        "bw103402L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保险亏损判断属于嵌套转述。",
+      "assumptions": [
+        "核对内层发言者与语气，不当作已赔付。"
+      ]
+    },
+    {
+      "id": "recognition_does_not_require_points",
+      "lean_definition": "StarRail.CityChallenge7Checks.recognition_does_not_require_points",
+      "source_refs": [
+        "bw103402L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "挑战胜负被承认与不计正赛积分并列。",
+      "assumptions": [
+        "采纳知更鸟的表演赛说明，区分两种排名。"
+      ]
+    },
+    {
+      "id": "the_video_amount_matches_the_reported_transfer",
+      "lean_definition": "StarRail.CityChallenge7Checks.the_video_amount_matches_the_reported_transfer",
+      "source_refs": [
+        "bw103402L85Ref0",
+        "bw102178LT11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大禽自述损失与上节转款额数值相同。",
+      "assumptions": [
+        "采用视频口径及上一节社区梗概，不合并所有成本。"
+      ]
+    },
+    {
+      "id": "the_contact_claim_is_list_limited",
+      "lean_definition": "StarRail.CityChallenge7Checks.the_contact_claim_is_list_limited",
+      "source_refs": [
+        "bw103402L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一夜断联全称只限两千名通讯录联系人。",
+      "assumptions": [
+        "给出属于该通讯录的前提。"
+      ]
+    },
+    {
+      "id": "headline_and_pitch_count_the_same_number",
+      "lean_definition": "StarRail.CityChallenge7Checks.headline_and_pitch_count_the_same_number",
+      "source_refs": [
+        "bw103402L84Ref0",
+        "bw103402L87Ref0",
+        "bw103402L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "视频标题与自述事项数一致。",
+      "assumptions": [
+        "不从数量推出三种不同操作。"
+      ]
+    },
+    {
+      "id": "visitor_opportunities_have_separate_witnesses",
+      "lean_definition": "StarRail.CityChallenge7Checks.visitor_opportunities_have_separate_witnesses",
+      "source_refs": [
+        "bw103402L91Ref0",
+        "bw103402L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个访客机会可各有见证。",
+      "assumptions": [
+        "采用系统提示的可能模态，不推导同次或已实际相遇。"
+      ]
+    }
+  ]
+}
