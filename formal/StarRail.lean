@@ -272,3 +272,7 @@ import StarRail.AmphoreusNight5060
 import StarRail.AmphoreusNight5060Extra
 import StarRail.AmphoreusNightGraph
 import StarRail.AmphoreusNightChecks
+import StarRail.AmphoreusRust5057
+import StarRail.AmphoreusRust5057Extra
+import StarRail.AmphoreusRustGraph
+import StarRail.AmphoreusRustChecks

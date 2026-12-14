@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "unknown_interest",
+      "lean_definition": "StarRail.AmphoreusRustChecks.unknown_interest",
+      "source_refs": [
+        "q5057L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄不知道欧洛尼斯对开拓者感兴趣的具体原因",
+      "assumptions": [
+        "仅否认能指明原因，不否认兴趣本身"
+      ]
+    },
+    {
+      "id": "disputed_description",
+      "lean_definition": "StarRail.AmphoreusRustChecks.disputed_description",
+      "source_refs": [
+        "q5057L5Ref0",
+        "q5057L6Ref0",
+        "q5057L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄的宠物评价与迷迷的否认有分歧",
+      "assumptions": [
+        "若同时采纳并将两个谓词视作互斥"
+      ]
+    },
+    {
+      "id": "stronger_retelling",
+      "lean_definition": "StarRail.AmphoreusRustChecks.stronger_retelling",
+      "source_refs": [
+        "q5060L572Ref0",
+        "q5057L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "结合白厄的转述可以有条件地恢复丹恒的信念判断",
+      "assumptions": [
+        "额外认定天外神明关系指向浮黎，保留转述强度"
+      ]
+    },
+    {
+      "id": "separate_tasks",
+      "lean_definition": "StarRail.AmphoreusRustChecks.separate_tasks",
+      "source_refs": [
+        "q5057LT1Ref9",
+        "q5057L14Ref0",
+        "q5057L15Ref0",
+        "q5057L25Ref0",
+        "q5057L26Ref0",
+        "q5057L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒与白厄支援万敌，开拓者收集记忆，遐蝶负责保护",
+      "assumptions": [
+        "第37段按任务说明取丹恒视角，两个代词变体均指开拓者"
+      ]
+    },
+    {
+      "id": "partial_recall",
+      "lean_definition": "StarRail.AmphoreusRustChecks.partial_recall",
+      "source_refs": [
+        "q5057L65Ref0",
+        "q5057L68Ref0",
+        "q5057L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "工匠记不全与迷迷有取忆方法可以同时陈述",
+      "assumptions": [
+        "记忆能力与取回手段分开"
+      ]
+    },
+    {
+      "id": "promised_freedom",
+      "lean_definition": "StarRail.AmphoreusRustChecks.promised_freedom",
+      "source_refs": [
+        "q5057L87Ref0",
+        "q5057L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "族长承诺符合酬劳请求，覆盖每位山之民及以后时间",
+      "assumptions": [
+        "只核对追忆中承诺的内容，不推出现实履行情况"
+      ]
+    },
+    {
+      "id": "alternate_interrogation",
+      "lean_definition": "StarRail.AmphoreusRustChecks.alternate_interrogation",
+      "source_refs": [
+        "q5057L99Ref0",
+        "q5057L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若反事实前件可行，则有一个没有此前行为也没有遭审讯的备选状态",
+      "assumptions": [
+        "限于反事实模型，不改写实际历史"
+      ]
+    },
+    {
+      "id": "free_with_a_vow",
+      "lean_definition": "StarRail.AmphoreusRustChecks.free_with_a_vow",
+      "source_refs": [
+        "q5057L108Ref0",
+        "q5057L109Ref0",
+        "q5057L110Ref0",
+        "q5057L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "释放回家和不再犯的承诺分列",
+      "assumptions": [
+        "取陈述与承诺内容，未确认未来已履约"
+      ]
+    },
+    {
+      "id": "festival_memory",
+      "lean_definition": "StarRail.AmphoreusRustChecks.festival_memory",
+      "source_refs": [
+        "q5057L118Ref0",
+        "q5057L119Ref0",
+        "q5057L123Ref0",
+        "q5057L124Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "往昔祭典时间与当前取得照片记忆区分",
+      "assumptions": [
+        "按达米亚诺斯证言限定往事"
+      ]
+    },
+    {
+      "id": "division_of_labor",
+      "lean_definition": "StarRail.AmphoreusRustChecks.division_of_labor",
+      "source_refs": [
+        "q5057L125Ref0",
+        "q5057L133Ref0",
+        "q5057L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "收集与准备完成，阿格莱雅承诺稳定政局",
+      "assumptions": [
+        "承诺与已完成事件有别"
+      ]
+    },
+    {
+      "id": "majority_not_half",
+      "lean_definition": "StarRail.AmphoreusRustChecks.majority_not_half",
+      "source_refs": [
+        "q5057L139Ref0",
+        "q5057L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大多数的比例严格超过一半",
+      "assumptions": [
+        "以语境人群为分母，按万分比建模"
+      ]
+    }
+  ]
+}
