@@ -90,7 +90,8 @@
 | 反身指代修正 | 25 份任务解读、32 份 Lean 来源模块、10 份检查 | `0d95222` | [#84](https://github.com/mengmengjiang1999/hksr_database/pull/84)，基于 #83 | 102 项测试、46488 条声明审计通过 |
 | 英雄未死之前·游子啊，审谛蜡板的印痕 | 1 篇，263 条组合记录，18 条剧情定理 | `de1f5a5` | [#85](https://github.com/mengmengjiang1999/hksr_database/pull/85)，基于 #84 | [102 项测试、46798 条声明审计通过](amphoreus-wax-acceptance.md) |
 | 英雄未死之前·归风啊，席卷旧尘登云天 | 1 篇，206 条组合记录，19 条剧情定理 | `bf151a7` | [#86](https://github.com/mengmengjiang1999/hksr_database/pull/86)，基于 #85 | [102 项测试、47069 条声明审计通过](amphoreus-wind-acceptance.md) |
-| 英雄未死之前·花醴啊，盈满空心的树干 | 1 篇，221 条组合记录，15 条剧情定理 | `lean/04-06-05-nectar` | 基于 #86 单独交付 | [102 项测试、47341 条声明审计通过](amphoreus-nectar-acceptance.md) |
+| 英雄未死之前·花醴啊，盈满空心的树干 | 1 篇，221 条组合记录，15 条剧情定理 | `50986ce` | [#87](https://github.com/mengmengjiang1999/hksr_database/pull/87)，基于 #86 | [102 项测试、47341 条声明审计通过](amphoreus-nectar-acceptance.md) |
+| 英雄未死之前·大海啊，埋葬暗酒色的梦 | 1 篇，376 条组合记录，22 条剧情定理 | `lean/04-06-06-sea` | 基于 #87 单独交付 | [102 项测试、47779 条声明审计通过](amphoreus-sea-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
