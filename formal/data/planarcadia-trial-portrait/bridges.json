@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "uncontained_havoc_destroys_cities",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.uncontained_havoc_destroys_cities",
+      "source_refs": [
+        "q7182L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未遏制祸级灾异的充分破坏条件",
+      "assumptions": [
+        "祸级sort、无对策及采用朽叶规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "avoided_destruction_requires_countermeasure",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.avoided_destruction_requires_countermeasure",
+      "source_refs": [
+        "q7182L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一预测含义下的逆否推论",
+      "assumptions": [
+        "不将有对策推成必然安全 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "scale_damage_triggers_response_obligation",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.scale_damage_triggers_response_obligation",
+      "source_refs": [
+        "q7182L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "造成相应破坏触发讨伐规范",
+      "assumptions": [
+        "规范采用而非已执行 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ghost_harm_is_disjunctive",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.ghost_harm_is_disjunctive",
+      "source_refs": [
+        "q7182L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幽级保留无害或轻微困扰析取",
+      "assumptions": [
+        "不强言每幽级皆已伤人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ghost_neglect_stays_limited",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.ghost_neglect_stays_limited",
+      "source_refs": [
+        "q7182L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幽级放任仍不会复杂群体灾害",
+      "assumptions": [
+        "文档内容采用 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "incompatible_rank_reading_needs_damage_bridge",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.incompatible_rank_reading_needs_damage_bridge",
+      "source_refs": [
+        "q7182L23Ref0",
+        "q7182L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同时强赋幽/祸两种评级的条件冲突",
+      "assumptions": [
+        "需双sort、放任无对策、摧城与非群害不相容三类显式前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "named_doom_danger_uses_rank_bridge",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.named_doom_danger_uses_rank_bridge",
+      "source_refs": [
+        "q7182L23Ref0",
+        "q7182L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "告死魔评级联通祸级规则",
+      "assumptions": [
+        "显式级别标签→sort桥接，尚需无遏制前件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_person_at_most_once",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.each_person_at_most_once",
+      "source_refs": [
+        "q7182L282Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每人谒者次数最多一次",
+      "assumptions": [
+        "人sort不偷等于游戏届数 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_games_do_not_mean_same_person_twice",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.two_games_do_not_mean_same_person_twice",
+      "source_refs": [
+        "q7182L266Ref0",
+        "q7182L282Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "15年两次举办不表示同人两次参赛",
+      "assumptions": [
+        "错误等同两种计数才会矛盾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hereditary_rule_only_covers_described_subgroup",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.hereditary_rule_only_covers_described_subgroup",
+      "source_refs": [
+        "q7182L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "多数子群中的逐人症状",
+      "assumptions": [
+        "多数不等于所有血裔、活过30极少不等于无幸存者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "conditional_treatment_promise_not_treatment",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.conditional_treatment_promise_not_treatment",
+      "source_refs": [
+        "q7182L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "反例保留条件承诺但实际未治疗",
+      "assumptions": [
+        "话语非事实模型 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "alibi_speech_and_moral_belief_not_factual_alibi",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.alibi_speech_and_moral_belief_not_factual_alibi",
+      "source_refs": [
+        "q7182L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "道德信念与不在场断言都不自动成为证据真值",
+      "assumptions": [
+        "反例非剧情宣称二人确实无证明 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "past_cure_does_not_erase_time",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.past_cure_does_not_erase_time",
+      "source_refs": [
+        "q7182L257Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十五年前克服诅咒不擦掉时间标签",
+      "assumptions": [
+        "双状态显式见证；不宣称现实复发 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "percent_sixteen_is_not_headcount_sixteen",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.percent_sixteen_is_not_headcount_sixteen",
+      "source_refs": [
+        "q7182L524Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "16%不是16名员工",
+      "assumptions": [
+        "见证允许人数37，未增加比例与总员工整数关系 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "extinction_risk_not_actual_extinction",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.extinction_risk_not_actual_extinction",
+      "source_refs": [
+        "q7182L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灭世可能性不证明当前已经灭世",
+      "assumptions": [
+        "已按原文修为真正Y算子；双状态模型 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "substantive_template_tombstone_not_death",
+      "lean_definition": "StarRail.PlanarcadiaTrial1Checks.substantive_template_tombstone_not_death",
+      "source_refs": [
+        "q7182LT2Ref0",
+        "q7182L94Ref0",
+        "q7182L105Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实质T2墓碑叙述不蕴含真死亡",
+      "assumptions": [
+        "包含T2十二跨度的真实编译公式，模型只否定所欲误推事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

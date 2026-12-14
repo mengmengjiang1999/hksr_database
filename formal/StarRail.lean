@@ -604,3 +604,7 @@ import StarRail.PlanarcadiaWelcome106997
 import StarRail.PlanarcadiaWelcome106997Extra
 import StarRail.PlanarcadiaWelcome10Graph
 import StarRail.PlanarcadiaWelcome10Checks
+import StarRail.PlanarcadiaTrial17182
+import StarRail.PlanarcadiaTrial17182Extra
+import StarRail.PlanarcadiaTrial1Graph
+import StarRail.PlanarcadiaTrial1Checks
