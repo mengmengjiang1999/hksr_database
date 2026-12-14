@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "each_life_has_carried_name",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.each_life_has_carried_name",
+      "source_refs": [
+        "q6619L238Ref0",
+        "q6619L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个生灵有随承诺带往星空的名字",
+      "assumptions": [
+        "保留∀人∃名依赖，不强制全体共享一个名字 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "epic_character_is_living",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.epic_character_is_living",
+      "source_refs": [
+        "q6619L239Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "史诗角色在丹恒断言中是鲜活生命",
+      "assumptions": [
+        "不擅作数字模拟不是真生命的相反公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rational_rounds_cooperation",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.rational_rounds_cooperation",
+      "source_refs": [
+        "q6619L349Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保有理智轮回中关系止于合作",
+      "assumptions": [
+        "不扩展至所有轮回 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_demiurge_is_not_original",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.current_demiurge_is_not_original",
+      "source_refs": [
+        "q6562L563Ref0",
+        "q6619L374Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前德谬歌与原始昔涟不同",
+      "assumptions": [
+        "明确增加当前昔涟/现昔涟名称桥接，不把赠名传承当本体同一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reunions_one_more_than_old_rounds",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.reunions_one_more_than_old_rounds",
+      "source_refs": [
+        "q5778L170Ref0",
+        "q6619L482Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重逢数比旧完整轮回数多1的数值关系",
+      "assumptions": [
+        "两个不同度量对象，仅算术比较，不认定每轮恰好重逢一次 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "steel_has_only_destruction",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.steel_has_only_destruction",
+      "source_refs": [
+        "q6619L505Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "钢印允许追寻目标仅毁灭",
+      "assumptions": [
+        "目标sort限制 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shaping_wish_requires_freedom",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.shaping_wish_requires_freedom",
+      "source_refs": [
+        "q6619L542Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能勾勒愿望需要真正自由",
+      "assumptions": [
+        "保留必要条件，不由自由推出可勾勒任何愿望 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sole_missing_element",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.sole_missing_element",
+      "source_refs": [
+        "q6619L570Ref0",
+        "q6619L571Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此处唯一缺失白厄要素为自我",
+      "assumptions": [
+        "限定此处要素，不等于所有地方不存在自我 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "synchronization_needs_clock_bridge",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.synchronization_needs_clock_bridge",
+      "source_refs": [
+        "q6619L625Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前同步可经明确测量解释变成流速相等",
+      "assumptions": [
+        "额外测量解释；不回写旧轮回或后续停滞忆域 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "destruction_only_after_heartbeat_condition",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.destruction_only_after_heartbeat_condition",
+      "source_refs": [
+        "q6619L920Ref0",
+        "q6619L919Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十三次心跳条件下预测唯一解",
+      "assumptions": [
+        "预测且需前件，不声明实际已应验 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fourth_end_not_one_of_named_three",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.fourth_end_not_one_of_named_three",
+      "source_refs": [
+        "q6619L1096Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "演算中的第四终点区别于三个已名终点",
+      "assumptions": [
+        "先解包黑塔转述与博识尊断言，不给第四取名，不把全时态变当前事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "perceived_things_are_under_dissolution",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.perceived_things_are_under_dissolution",
+      "source_refs": [
+        "q6619L1177Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可感知对象正在被消解",
+      "assumptions": [
+        "正在不等于已经消失，不能与仍在直接构造矛盾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "holding_seeds_enables_domain",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.holding_seeds_enables_domain",
+      "source_refs": [
+        "q6619L1193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前纯洁种子与捧住后可造忆域",
+      "assumptions": [
+        "可造不等于已经创造 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_known_location",
+      "lean_definition": "StarRail.AmphoreusMortalsChecks.no_known_location",
+      "source_refs": [
+        "q6619L1213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有昔涟已知的自身地点",
+      "assumptions": [
+        "不是不存在任何真实所在地 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
