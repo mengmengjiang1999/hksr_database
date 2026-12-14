@@ -372,3 +372,7 @@ import StarRail.AmphoreusTruth5181
 import StarRail.AmphoreusTruth5181Extra
 import StarRail.AmphoreusTruthGraph
 import StarRail.AmphoreusTruthChecks
+import StarRail.AmphoreusReturn5183
+import StarRail.AmphoreusReturn5183Extra
+import StarRail.AmphoreusReturnGraph
+import StarRail.AmphoreusReturnChecks
