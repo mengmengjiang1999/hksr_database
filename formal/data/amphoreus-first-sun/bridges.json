@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "continuation",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.continuation",
+      "source_refs": [
+        "q5665L994Ref0",
+        "q5665L999Ref0",
+        "q5665L1001Ref0",
+        "q5693L2Ref0",
+        "q5693L7Ref0",
+        "q5693L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两篇交界重复初次回溯",
+      "assumptions": [
+        "进入各自叙事框后比较内容，不计第二次回溯"
+      ]
+    },
+    {
+      "id": "visitor_in_time",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.visitor_in_time",
+      "source_refs": [
+        "q5693L72Ref0",
+        "q5693L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本世白厄尚未出生与跨轮回来访者",
+      "assumptions": [
+        "同源不假定同一具身体"
+      ]
+    },
+    {
+      "id": "changed_history",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.changed_history",
+      "source_refs": [
+        "q5693L82Ref0",
+        "q5693L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原历史与第一轮的大地战役",
+      "assumptions": [
+        "参战人类和陨落泰坦分开统计"
+      ]
+    },
+    {
+      "id": "first_ending",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.first_ending",
+      "source_refs": [
+        "q5693L96Ref0",
+        "q5693L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "该世半神传承和首次十二火种",
+      "assumptions": [
+        "缇里西庇俄丝之后限定本世"
+      ]
+    },
+    {
+      "id": "undecided",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.undecided",
+      "source_refs": [
+        "q5693L108Ref0",
+        "q5693L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不记得谁留下与谁继续",
+      "assumptions": [
+        "对两名对象都不能推出已知去向"
+      ]
+    },
+    {
+      "id": "unique_traveler",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.unique_traveler",
+      "source_refs": [
+        "q5693L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当下能跨轮回者唯一",
+      "assumptions": [
+        "只采纳那刻夏此时说法"
+      ]
+    },
+    {
+      "id": "tally_at_134",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.tally_at_134",
+      "source_refs": [
+        "q5693L101Ref0",
+        "q5693L192Ref0",
+        "q5693L193Ref0",
+        "q5693L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第一百三十四轮报数为已结束的133轮乘十二",
+      "assumptions": [
+        "数字吻合不保证所有轮次的取得方式相同"
+      ]
+    },
+    {
+      "id": "agreement_on_tally",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.agreement_on_tally",
+      "source_refs": [
+        "q5693L190Ref0",
+        "q5693L192Ref0",
+        "q5693L193Ref0",
+        "q5693L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两人确认序数和数量",
+      "assumptions": [
+        "补全跨句内容而不叠加数值"
+      ]
+    },
+    {
+      "id": "strife_count",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.strife_count",
+      "source_refs": [
+        "q5693L279Ref0",
+        "q5693L324Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "纷争火种的同类序数等于经历轮次",
+      "assumptions": [
+        "不是所有火种总数"
+      ]
+    },
+    {
+      "id": "death_count",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.death_count",
+      "source_refs": [
+        "q5693L345Ref0",
+        "q5693L385Ref0",
+        "q5693L387Ref0",
+        "q5693L388Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二百万三千四百三十二轮取种前后恰差一枚",
+      "assumptions": [
+        "两个时点必须有别，取后为该轮数乘十二"
+      ]
+    },
+    {
+      "id": "at_departure",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.at_departure",
+      "source_refs": [
+        "q5693L393Ref0",
+        "q5693L406Ref0",
+        "q5693L410Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第四百万零一轮出发时已完成四百万轮",
+      "assumptions": [
+        "按完成量计算承载数"
+      ]
+    },
+    {
+      "id": "at_sky",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.at_sky",
+      "source_refs": [
+        "q5693L499Ref0",
+        "q5693L508Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二千三百五十七万轮终点总数",
+      "assumptions": [
+        "按结束时点与每轮十二枚比较"
+      ]
+    },
+    {
+      "id": "no_backup",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.no_backup",
+      "source_refs": [
+        "q5693L423Ref0",
+        "q5693L428Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有后备方案与此前没有意外",
+      "assumptions": [
+        "量词只覆盖当时已经执行的轮次"
+      ]
+    },
+    {
+      "id": "earlier_captions",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.earlier_captions",
+      "source_refs": [
+        "q5693L2Ref0",
+        "q5693L133Ref0",
+        "q5693L134Ref0",
+        "q5693L276Ref0",
+        "q5693L277Ref0",
+        "q5693L337Ref0",
+        "q5693L338Ref0",
+        "q5693L392Ref0",
+        "q5693L393Ref0",
+        "q5693L445Ref0",
+        "q5693L446Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五组序号与字幕倒计数之和均等于初值",
+      "assumptions": [
+        "按每一对相邻字幕配对，未推断中间所有轮"
+      ]
+    },
+    {
+      "id": "final_caption",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.final_caption",
+      "source_refs": [
+        "q5693L2Ref0",
+        "q5693L515Ref0",
+        "q5693L516Ref0",
+        "q5693L517Ref0",
+        "q5693L518Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后一组之和比初始值多一，且预计下一轮恰为此和",
+      "assumptions": [
+        "预期未必实现，剩一次是否包含本轮待核"
+      ]
+    },
+    {
+      "id": "no_fixed_offset",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.no_fixed_offset",
+      "source_refs": [
+        "q5693L133Ref0",
+        "q5693L134Ref0",
+        "q5693L515Ref0",
+        "q5693L516Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "单一固定总数无法同时拟合这两组字幕",
+      "assumptions": [
+        "同时采用轮次加剩余次数的统一口径才构成不相容"
+      ]
+    },
+    {
+      "id": "offset_rows",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.offset_rows",
+      "source_refs": [
+        "q5693L126Ref0",
+        "q5693L254Ref0",
+        "q5693L256Ref0",
+        "q5693L260Ref0",
+        "q5693L261Ref0",
+        "q5693L262Ref0",
+        "q5693L263Ref0",
+        "q5693L264Ref0",
+        "q5693L265Ref0",
+        "q5693L266Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十条日志所报轮次比失败序号均大三十一",
+      "assumptions": [
+        "仅检验所列离散样本，未补写中间日志"
+      ]
+    },
+    {
+      "id": "weight",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.weight",
+      "source_refs": [
+        "q5693L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目标为十万分之十八",
+      "assumptions": [
+        "趋近不表示当前值已经等于目标"
+      ]
+    },
+    {
+      "id": "dilemma",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.dilemma",
+      "source_refs": [
+        "q5693L559Ref0",
+        "q5693L561Ref0",
+        "q5693L583Ref0",
+        "q5693L585Ref0",
+        "q5693L588Ref0",
+        "q5693L589Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分支中的交接询问与回应复述",
+      "assumptions": [
+        "只比较相同内容，未认定所有分支都已执行"
+      ]
+    },
+    {
+      "id": "projection",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.projection",
+      "source_refs": [
+        "q5693L536Ref0",
+        "q5693L550Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "心中英雄是白厄的自我投影",
+      "assumptions": [
+        "不把投影与真正到来的开拓者合为一人"
+      ]
+    },
+    {
+      "id": "two_directions",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.two_directions",
+      "source_refs": [
+        "q5693L588Ref0",
+        "q5693L590Ref0",
+        "q5693L591Ref0",
+        "q5693L616Ref0",
+        "q5693L617Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄拟赴未来并请求送开拓者回起点",
+      "assumptions": [
+        "预测有接任条件，本节尚不能证明已送达"
+      ]
+    },
+    {
+      "id": "literal_threshold",
+      "lean_definition": "StarRail.AmphoreusFirstSunChecks.literal_threshold",
+      "source_refs": [
+        "q5693L189Ref0",
+        "q5693L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "累计1596大于十二但不等于十二",
+      "assumptions": [
+        "不把承载本轮十二枚的预测直接代入累计量"
+      ]
+    }
+  ]
+}
