@@ -92,7 +92,8 @@
 | 英雄未死之前·归风啊，席卷旧尘登云天 | 1 篇，206 条组合记录，19 条剧情定理 | `bf151a7` | [#86](https://github.com/mengmengjiang1999/hksr_database/pull/86)，基于 #85 | [102 项测试、47069 条声明审计通过](amphoreus-wind-acceptance.md) |
 | 英雄未死之前·花醴啊，盈满空心的树干 | 1 篇，221 条组合记录，15 条剧情定理 | `50986ce` | [#87](https://github.com/mengmengjiang1999/hksr_database/pull/87)，基于 #86 | [102 项测试、47341 条声明审计通过](amphoreus-nectar-acceptance.md) |
 | 英雄未死之前·大海啊，埋葬暗酒色的梦 | 1 篇，376 条组合记录，22 条剧情定理 | `0f9396c` | [#88](https://github.com/mengmengjiang1999/hksr_database/pull/88)，基于 #87 | [102 项测试、47779 条声明审计通过](amphoreus-sea-acceptance.md) |
-| 英雄未死之前·囚人啊，踏过日影见沧溟 | 1 篇，311 条组合记录，22 条剧情定理 | `lean/04-06-07-shadow` | 基于 #88 单独交付 | [102 项测试、48145 条声明审计通过](amphoreus-shadow-acceptance.md) |
+| 英雄未死之前·囚人啊，踏过日影见沧溟 | 1 篇，311 条组合记录，22 条剧情定理 | `c2d7043` | [#89](https://github.com/mengmengjiang1999/hksr_database/pull/89)，基于 #88 | [102 项测试、48145 条声明审计通过](amphoreus-shadow-acceptance.md) |
+| 于长夜重返大地·长夜啊，先于黎明前到来 | 1 篇，228 条组合记录，21 条剧情定理 | `lean/04-07-01-long-night` | 基于 #89 单独交付 | [102 项测试、48437 条声明审计通过](amphoreus-long-night-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
