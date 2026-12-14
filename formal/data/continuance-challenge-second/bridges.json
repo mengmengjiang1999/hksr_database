@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "the_family_score_is_optional_under_the_same_condition",
+      "lean_definition": "StarRail.CityChallenge3Checks.the_family_score_is_optional_under_the_same_condition",
+      "source_refs": [
+        "bw102167L19Ref0",
+        "bw102167L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "家族谱面不合时的改写许可相同。",
+      "assumptions": [
+        "合读衔接的条件及后件。"
+      ]
+    },
+    {
+      "id": "a_students_own_song_finishes_the_introduction",
+      "lean_definition": "StarRail.CityChallenge3Checks.a_students_own_song_finishes_the_introduction",
+      "source_refs": [
+        "bw102167L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "学生有个人歌曲后，早期引子的使命完成。",
+      "assumptions": [
+        "采纳哈乐黛判断与前件。"
+      ]
+    },
+    {
+      "id": "earnings_during_the_challenge_count",
+      "lean_definition": "StarRail.CityChallenge3Checks.earnings_during_the_challenge_count",
+      "source_refs": [
+        "bw102167L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三天内产生的收益计入资金。",
+      "assumptions": [
+        "展示对应分支，按小勤说法给出收益域和时间条件。"
+      ]
+    },
+    {
+      "id": "leaving_the_shops_idle_would_continue_to_generate_income",
+      "lean_definition": "StarRail.CityChallenge3Checks.leaving_the_shops_idle_would_continue_to_generate_income",
+      "source_refs": [
+        "bw102167L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不处置的商铺按此说法将继续赚钱。",
+      "assumptions": [
+        "采用条件句且另给不处置条件。"
+      ]
+    },
+    {
+      "id": "applying_the_earlier_asset_clause_to_the_shops",
+      "lean_definition": "StarRail.CityChallenge3Checks.applying_the_earlier_asset_clause_to_the_shops",
+      "source_refs": [
+        "bw102167L41Ref0",
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按此前禁购规则和商铺的资产认定，可推得挑战款不得购置。",
+      "assumptions": [
+        "须归入物品域、把认定带回条款时点。未断言已认定违规。"
+      ]
+    },
+    {
+      "id": "the_profit_alone_does_not_explain_the_morning_balance",
+      "lean_definition": "StarRail.CityChallenge3Checks.the_profit_alone_does_not_explain_the_morning_balance",
+      "source_refs": [
+        "bw102167L37Ref0",
+        "bw102167L45Ref0",
+        "bw102167L46Ref0",
+        "bw102144L237Ref0",
+        "q8139L228Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目标减首日报数再加新增收益，比出售后余额少七十七亿六千六百万。",
+      "assumptions": [
+        "同一挑战信用点。仅算差额，不将差额直接归给售铺或视为矛盾。"
+      ]
+    },
+    {
+      "id": "a_salary_outside_the_reported_band_excludes_those_grades",
+      "lean_definition": "StarRail.CityChallenge3Checks.a_salary_outside_the_reported_band_excludes_those_grades",
+      "source_refs": [
+        "bw102167L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "年薪高于五千万排除所报区间内职级。",
+      "assumptions": [
+        "按小勤给出的年薪上界，不混用含股权年包。"
+      ]
+    },
+    {
+      "id": "the_equity_inclusive_band_is_possible_only",
+      "lean_definition": "StarRail.CityChallenge3Checks.the_equity_inclusive_band_is_possible_only",
+      "source_refs": [
+        "bw102167L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "更高职级年包上亿只在可能状态中见证。",
+      "assumptions": [
+        "按小勤说法及其认知可达关系。"
+      ]
+    },
+    {
+      "id": "planned_payoff_uses_the_reported_package",
+      "lean_definition": "StarRail.CityChallenge3Checks.planned_payoff_uses_the_reported_package",
+      "source_refs": [
+        "bw102167L95Ref0",
+        "bw102167L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所报年包乘十得十亿六千二百万。",
+      "assumptions": [
+        "采用年包数和支付意图，不当作实际违约金额。"
+      ]
+    },
+    {
+      "id": "thirteen_per_thousand_remain_after_rejection",
+      "lean_definition": "StarRail.CityChallenge3Checks.thirteen_per_thousand_remain_after_rejection",
+      "source_refs": [
+        "bw102167L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "千分之九百八十七的淘汰率留下千分之十三。",
+      "assumptions": [
+        "采用上年转述，不推本年项目结果。"
+      ]
+    },
+    {
+      "id": "the_outfit_qualifies_for_the_summer_discount",
+      "lean_definition": "StarRail.CityChallenge3Checks.the_outfit_qualifies_for_the_summer_discount",
+      "source_refs": [
+        "bw102167L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "泳装到店触发顾客半价。",
+      "assumptions": [
+        "采用服务生所述政策，未推实际以半价结账。"
+      ]
+    },
+    {
+      "id": "the_per_seat_price_gap_and_party_threshold",
+      "lean_definition": "StarRail.CityChallenge3Checks.the_per_seat_price_gap_and_party_threshold",
+      "source_refs": [
+        "bw102167L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两套餐每席标价差二百八十二万，第二个至少十位起订。",
+      "assumptions": [
+        "只按菜单标价，不换算为人均支出。"
+      ]
+    },
+    {
+      "id": "adding_the_listed_service_charge_before_any_discount",
+      "lean_definition": "StarRail.CityChallenge3Checks.adding_the_listed_service_charge_before_any_discount",
+      "source_refs": [
+        "bw102167L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "首套餐单席标价按一成服务费计算为七百四十八万。",
+      "assumptions": [
+        "不含折扣，未视作实际消费。"
+      ]
+    },
+    {
+      "id": "the_second_evening_reconciles_with_the_original_target",
+      "lean_definition": "StarRail.CityChallenge3Checks.the_second_evening_reconciles_with_the_original_target",
+      "source_refs": [
+        "bw102167L260Ref0",
+        "bw102167L261Ref0",
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两日净花费与剩余额度合计恰好为挑战目标。",
+      "assumptions": [
+        "采用同一场挑战的条款和口播。"
+      ]
+    },
+    {
+      "id": "the_reported_net_total_is_below_the_first_day_figure",
+      "lean_definition": "StarRail.CityChallenge3Checks.the_reported_net_total_is_below_the_first_day_figure",
+      "source_refs": [
+        "bw102167L260Ref0",
+        "q8139L228Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两日净数比第一日数字少二十三亿一千六百万。",
+      "assumptions": [
+        "仅比较数字，收益冲抵前后不能直接假定单调递增。"
+      ]
+    },
+    {
+      "id": "repeating_the_announced_rate_for_twenty_four_units_falls_short",
+      "lean_definition": "StarRail.CityChallenge3Checks.repeating_the_announced_rate_for_twenty_four_units_falls_short",
+      "source_refs": [
+        "bw102167L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二十四个系统时各消费五亿六千二百万，距所报余额少一千二百万。",
+      "assumptions": [
+        "按精确口播和二十四个系统时计算。若按截位口播则不必是计算错误。"
+      ]
+    },
+    {
+      "id": "a_forecast_of_debt_does_not_supply_a_failure",
+      "lean_definition": "StarRail.CityChallenge3Checks.a_forecast_of_debt_does_not_supply_a_failure",
+      "source_refs": [
+        "bw102167L263Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "出现负债预测不推出挑战已经失败。",
+      "assumptions": [
+        "给出条件判断成立而失败为假的模型。"
+      ]
+    }
+  ]
+}
