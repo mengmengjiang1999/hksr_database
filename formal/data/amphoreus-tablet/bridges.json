@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "two_masks",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.two_masks",
+      "source_refs": [
+        "q5506L14Ref0",
+        "q5506L15Ref0",
+        "q5506L17Ref0",
+        "q5506L47Ref0",
+        "q5506L144Ref0",
+        "q5506L215Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次冒名都回指赛飞儿",
+      "assumptions": [
+        "自称身份不构成实体相等"
+      ]
+    },
+    {
+      "id": "same_opening",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.same_opening",
+      "source_refs": [
+        "q5506L30Ref0",
+        "q5506L204Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段转述的开场内容相同",
+      "assumptions": [
+        "只比较转述内容"
+      ]
+    },
+    {
+      "id": "altered_term",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.altered_term",
+      "source_refs": [
+        "q5506L32Ref0",
+        "q5506L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "照拂期限处发生变化",
+      "assumptions": [
+        "内容不同本身不构成逻辑冲突"
+      ]
+    },
+    {
+      "id": "two_accounts",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.two_accounts",
+      "source_refs": [
+        "q5506L32Ref0",
+        "q5506L36Ref0",
+        "q5506L43Ref0",
+        "q5506L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三百年与无限期的两层传述",
+      "assumptions": [
+        "采纳对应回忆的内容，保留承诺与执行之别"
+      ]
+    },
+    {
+      "id": "beyond_term",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.beyond_term",
+      "source_refs": [
+        "q5506L32Ref0",
+        "q5506L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "越过三百年仍受照拂的条件冲突",
+      "assumptions": [
+        "须把三百年解释为到期必定失效，并选取届满后的未来时刻"
+      ]
+    },
+    {
+      "id": "joint_speech",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.joint_speech",
+      "source_refs": [
+        "q5506L209Ref0",
+        "q5506L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "冒名发言和原声衔接",
+      "assumptions": [
+        "二者合为一段预测"
+      ]
+    },
+    {
+      "id": "projected_belief",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.projected_belief",
+      "source_refs": [
+        "q5506L208Ref0",
+        "q5506L209Ref0",
+        "q5506L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "百日宴的目标是形成信念",
+      "assumptions": [
+        "连续庆典实现且采纳预测，仅在各人信念可及世界中成立"
+      ]
+    },
+    {
+      "id": "secrecy",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.secrecy",
+      "source_refs": [
+        "q5506L48Ref0",
+        "q5506L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此前未告诉巴特鲁斯与当前初次讲述",
+      "assumptions": [
+        "限定此前听众范围"
+      ]
+    },
+    {
+      "id": "search",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.search",
+      "source_refs": [
+        "q5506L55Ref0",
+        "q5506L56Ref0",
+        "q5506L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "清点中断和领袖缺席线索",
+      "assumptions": [
+        "四为已数数量，缺少线索不证明死亡"
+      ]
+    },
+    {
+      "id": "two_flames",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.two_flames",
+      "source_refs": [
+        "q5487L233Ref0",
+        "q5506L59Ref0",
+        "q5506L99Ref0",
+        "q5506L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "艾格勒取火与刻法勒火种转移",
+      "assumptions": [
+        "威胁仅剩一个是赛飞儿猜测"
+      ]
+    },
+    {
+      "id": "motive",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.motive",
+      "source_refs": [
+        "q5506L112Ref0",
+        "q5506L113Ref0",
+        "q5506L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对盗火行者等待时机的推测",
+      "assumptions": [
+        "无翼无同伴不自动蕴含唯一行动方式"
+      ]
+    },
+    {
+      "id": "bait_tension",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.bait_tension",
+      "source_refs": [
+        "q5506L59Ref0",
+        "q5506L118Ref0",
+        "q5506L226Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "诱敌话术与保管地点",
+      "assumptions": [
+        "须采信两次说法且身上可推出同一时地的在此"
+      ]
+    },
+    {
+      "id": "speed",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.speed",
+      "source_refs": [
+        "q5506L133Ref0",
+        "q5506L164Ref0",
+        "q5506L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "速度自夸遇到第一个反例",
+      "assumptions": [
+        "若按同一时点、同一速度标准理解且盗火行者属于对手"
+      ]
+    },
+    {
+      "id": "longevity",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.longevity",
+      "source_refs": [
+        "q5506L186Ref0",
+        "q5506L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "半神经验差小于赛飞儿自述的存活年数",
+      "assumptions": [
+        "两项按年，不能推出万敌年龄"
+      ]
+    },
+    {
+      "id": "copies_by_request",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.copies_by_request",
+      "source_refs": [
+        "q5506L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分身按需产生的能力",
+      "assumptions": [
+        "只在自述所需数量范围内量化"
+      ]
+    },
+    {
+      "id": "judgments",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.judgments",
+      "source_refs": [
+        "q5506L198Ref0",
+        "q5506L223Ref0",
+        "q5506L224Ref0",
+        "q5506L226Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战时自判胜利与事后自评",
+      "assumptions": [
+        "不借此直接推出生死"
+      ]
+    },
+    {
+      "id": "two_readings",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.two_readings",
+      "source_refs": [
+        "q5506L211Ref0",
+        "q5506L212Ref0",
+        "q5506L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分文的两种读法确有不同",
+      "assumptions": [
+        "仅检验预言内容的结构"
+      ]
+    },
+    {
+      "id": "common_prophecy",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.common_prophecy",
+      "source_refs": [
+        "q5506L211Ref0",
+        "q5506L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种预言读法都保留贪婪",
+      "assumptions": [
+        "只取候选共同点和析取，未裁决具体死因"
+      ]
+    },
+    {
+      "id": "departure",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.departure",
+      "source_refs": [
+        "q5506L217Ref0",
+        "q5506L218Ref0",
+        "q5506L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离开动机和留在身边的风险",
+      "assumptions": [
+        "须采信赛飞儿假设下的判断"
+      ]
+    },
+    {
+      "id": "becoming_true",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.becoming_true",
+      "source_refs": [
+        "q5506L236Ref0",
+        "q5506L237Ref0",
+        "q5506L238Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "骗过所有人是否成真",
+      "assumptions": [
+        "须额外采纳疑问内容、存在合格谎言且成真与始终是谎言互斥"
+      ]
+    },
+    {
+      "id": "value_of_a_lie",
+      "lean_definition": "StarRail.AmphoreusTabletChecks.value_of_a_lie",
+      "source_refs": [
+        "q5506L238Ref0",
+        "q5506L239Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "某些情境下的价值比较",
+      "assumptions": [
+        "保留末段声音来源，不外推到所有情形"
+      ]
+    }
+  ]
+}

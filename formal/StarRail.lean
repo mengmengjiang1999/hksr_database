@@ -408,3 +408,7 @@ import StarRail.AmphoreusDescentSong5487
 import StarRail.AmphoreusDescentSong5487Extra
 import StarRail.AmphoreusDescentSongGraph
 import StarRail.AmphoreusDescentSongChecks
+import StarRail.AmphoreusTablet5506
+import StarRail.AmphoreusTablet5506Extra
+import StarRail.AmphoreusTabletGraph
+import StarRail.AmphoreusTabletChecks
