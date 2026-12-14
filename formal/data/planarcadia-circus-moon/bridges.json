@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "opening_predictions_match",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.opening_predictions_match",
+      "source_refs": [
+        "bw109043L2Ref0",
+        "bw109043L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次开场预测一致。",
+      "assumptions": [
+        "比较内容，不推出代理已经履职。"
+      ]
+    },
+    {
+      "id": "the_proxy_must_fill_both_roles",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.the_proxy_must_fill_both_roles",
+      "source_refs": [
+        "bw109043L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "代言和前线召集指挥必须由同一名代理人承担。",
+      "assumptions": [
+        "按所述规范寻找见证。"
+      ]
+    },
+    {
+      "id": "the_speakers_identity_requires_adopting_the_claim",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.the_speakers_identity_requires_adopting_the_claim",
+      "source_refs": [
+        "bw109043L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳虚照自称，混沌之王可替换为阿哈。",
+      "assumptions": [
+        "采纳带同一性声明的完整说法。"
+      ]
+    },
+    {
+      "id": "an_address_does_not_identify_the_player",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.an_address_does_not_identify_the_player",
+      "source_refs": [
+        "bw109043L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "称呼开拓者为阿基维利不强制身份等同。",
+      "assumptions": [
+        "在相应展示条件下给常元分离的模型。"
+      ]
+    },
+    {
+      "id": "both_readings_and_the_exchange_have_the_same_guard",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.both_readings_and_the_exchange_have_the_same_guard",
+      "source_refs": [
+        "bw109043L32Ref0",
+        "bw109043L33Ref0",
+        "bw109043L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种读法与随后的问答展示条件相同。",
+      "assumptions": [
+        "只比较展示条件。"
+      ]
+    },
+    {
+      "id": "the_numeric_reading_matches_the_question",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.the_numeric_reading_matches_the_question",
+      "source_refs": [
+        "bw109043L32Ref0",
+        "bw109043L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "概率字面读法与开拓者的提问数值吻合。",
+      "assumptions": [
+        "展示此问答，采用第一候选和提问内数值，不认定实际胜率。"
+      ]
+    },
+    {
+      "id": "shared_responsibility_does_not_fix_actual_odds",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.shared_responsibility_does_not_fix_actual_odds",
+      "source_refs": [
+        "bw109043L32Ref0",
+        "bw109043L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双方各承担一半不锁定客观胜率。",
+      "assumptions": [
+        "展示对应问答并采用贡献读法及解释，给出实际胜率非五成的反模型。"
+      ]
+    },
+    {
+      "id": "the_promise_is_to_attempt_a_reversal",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.the_promise_is_to_attempt_a_reversal",
+      "source_refs": [
+        "bw109043L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不如意时承诺尝试扭转。",
+      "assumptions": [
+        "按承诺给出前件，未保证成功。"
+      ]
+    },
+    {
+      "id": "empowerment_and_the_later_impression_need_a_visibility_rule_to_conflict",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.empowerment_and_the_later_impression_need_a_visibility_rule_to_conflict",
+      "source_refs": [
+        "bw109043L43Ref0",
+        "bw109043L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已强化与似无变化的冲突依赖可见性。",
+      "assumptions": [
+        "采纳双方且规定强化必然排除无变化印象。"
+      ]
+    },
+    {
+      "id": "both_impressions_and_limited_blessing_can_coexist",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.both_impressions_and_limited_blessing_can_coexist",
+      "source_refs": [
+        "bw109043LO11Ref0",
+        "bw109043L44Ref0",
+        "bw109043L42Ref0",
+        "bw109043L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "涌来感、随后似无变化、敕封和未给指定能力可共存。",
+      "assumptions": [
+        "选取两个不同菜单的对应项，保留主观感受的区别。"
+      ]
+    },
+    {
+      "id": "every_lie_by_the_player_today",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.every_lie_by_the_player_today",
+      "source_refs": [
+        "bw109043L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "该日开拓者说的谎不会被识破。",
+      "assumptions": [
+        "采纳承诺并限定该日、对象域及说话人。"
+      ]
+    },
+    {
+      "id": "every_magic_trick_by_the_player_today",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.every_magic_trick_by_the_player_today",
+      "source_refs": [
+        "bw109043L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "该日开拓者施展的魔术会成真。",
+      "assumptions": [
+        "采纳承诺并限定该日、对象域及施术者。"
+      ]
+    },
+    {
+      "id": "the_blessing_does_not_guarantee_tomorrows_trick",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.the_blessing_does_not_guarantee_tomorrows_trick",
+      "source_refs": [
+        "bw109043L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "祝福不保证其他日子的魔术成真。",
+      "assumptions": [
+        "给出当天有效而另一天失效的模型。"
+      ]
+    },
+    {
+      "id": "kaspers_promise_under_the_stated_condition",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.kaspers_promise_under_the_stated_condition",
+      "source_refs": [
+        "bw109043L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受伤者不乱动是给出安全承诺的前提。",
+      "assumptions": [
+        "采用卡斯佩的承诺并假设遵守。"
+      ]
+    },
+    {
+      "id": "simultaneous_events_need_not_be_causal",
+      "lean_definition": "StarRail.PlanarcadiaCircus1Checks.simultaneous_events_need_not_be_causal",
+      "source_refs": [
+        "bw109043L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同时发生并未说明阿哈归来使贪饕增强。",
+      "assumptions": [
+        "给出观察真而因果假模型。"
+      ]
+    }
+  ]
+}
