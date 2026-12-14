@@ -187,7 +187,8 @@
 | 劫火啊，黯于群星的浪潮 | 2 份既有来源，新增 9 条组合记录、15 条剧情定理 | `8fd7762` | [#181](https://github.com/mengmengjiang1999/hksr_database/pull/181)，基于 #180 | [132 项测试、80831 条声明审计通过](amphoreus-raid.md) |
 | 流程提示中的陈述和转述 | 5 份来源，新增 26 条剧情定理 | `1e423d4` | [#182](https://github.com/mengmengjiang1999/hksr_database/pull/182)，基于 #181 | [132 项测试、80888 条声明审计通过](task-hints.md) |
 | 冬梦激醒·未来市场·序 | 1 篇，193 条组合记录，12 条剧情定理 | `19ce202` | [#183](https://github.com/mengmengjiang1999/hksr_database/pull/183)，基于 #182 | [132 项测试、81108 条声明审计通过](continuance-market-prologue-acceptance.md) |
-| 冬梦激醒·未来市场·其一 | 1 篇，374 条组合记录，16 条剧情定理 | `lean/06-01-02-offer` | 基于 #183 单独交付 | [132 项测试、81514 条声明审计通过](continuance-market-offer-acceptance.md) |
+| 冬梦激醒·未来市场·其一 | 1 篇，374 条组合记录，16 条剧情定理 | `ab9cf20` | [#184](https://github.com/mengmengjiang1999/hksr_database/pull/184)，基于 #183 | [132 项测试、81514 条声明审计通过](continuance-market-offer-acceptance.md) |
+| 冬梦激醒·未来市场·其二 | 1 篇，533 条组合记录，16 条剧情定理 | `lean/06-01-03-decision` | 基于 #184 单独交付 | [132 项测试、82078 条声明审计通过](continuance-market-decision-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
