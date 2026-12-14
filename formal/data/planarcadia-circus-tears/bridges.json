@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "the_survival_account_is_a_belief",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.the_survival_account_is_a_belief",
+      "source_refs": [
+        "bw107567L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失去原身体仍能活是相关人的信念。",
+      "assumptions": [
+        "采纳讲述，取相关人和其信念可达情境。"
+      ]
+    },
+    {
+      "id": "free_will_in_the_sandbox",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.free_will_in_the_sandbox",
+      "source_refs": [
+        "bw107567L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自由意志断言覆盖银河沙盘中人。",
+      "assumptions": [
+        "采纳虚照说法并给出域和归属。"
+      ]
+    },
+    {
+      "id": "four_answers_share_the_wish_but_not_the_selection",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.four_answers_share_the_wish_but_not_the_selection",
+      "source_refs": [
+        "bw107567L108Ref0",
+        "bw107567L110Ref0",
+        "bw107567L112Ref0",
+        "bw107567L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四个回答共有祝愿内容，但展示条件有差别。",
+      "assumptions": [
+        "比较四个分支的内容与两对展示条件，不将所有回答串联。"
+      ]
+    },
+    {
+      "id": "continuing_imagination_would_allow_change",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.continuing_imagination_would_allow_change",
+      "source_refs": [
+        "bw107567L120Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "想象力未枯竭时仍可改写群星。",
+      "assumptions": [
+        "采纳虚照判断且给出条件。"
+      ]
+    },
+    {
+      "id": "a_literal_denial_of_presence_clashes_with_staying",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.a_literal_denial_of_presence_clashes_with_staying",
+      "source_refs": [
+        "bw107567L132Ref0",
+        "bw107567L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若全按同一时点字面意思，归寂自称不在与留下来冲突。",
+      "assumptions": [
+        "同指归寂，采纳两句且同一在场含义。"
+      ]
+    },
+    {
+      "id": "the_clarification_only_excludes_the_living",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.the_clarification_only_excludes_the_living",
+      "source_refs": [
+        "bw107567L135Ref0",
+        "bw107567L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "澄清后只排除以活人身份在场。",
+      "assumptions": [
+        "采用澄清和在场说法，归寂落在人域中。"
+      ]
+    },
+    {
+      "id": "a_presence_compatible_with_the_clarification",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.a_presence_compatible_with_the_clarification",
+      "source_refs": [
+        "bw107567L135Ref0",
+        "bw107567L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "澄清和幽灵留在现场可以共存。",
+      "assumptions": [
+        "给出在场且不是活人的见证模型。"
+      ]
+    },
+    {
+      "id": "attribution_is_limited_to_the_performance",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.attribution_is_limited_to_the_performance",
+      "source_refs": [
+        "bw107567L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归因于阿哈的猜测限于本次演出。",
+      "assumptions": [
+        "采纳归寂的猜测并给出事件及范围。"
+      ]
+    },
+    {
+      "id": "the_criterion_is_for_a_name",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.the_criterion_is_for_a_name",
+      "source_refs": [
+        "bw107567L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按归寂标准，能骗过全宇宙者可获阿哈称号。",
+      "assumptions": [
+        "采纳命名规则，未建立实体等式。"
+      ]
+    },
+    {
+      "id": "the_confession_of_defeat_needs_a_same_contest_premise_to_conflict",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.the_confession_of_defeat_needs_a_same_contest_premise_to_conflict",
+      "source_refs": [
+        "bw107567L193Ref0",
+        "bw107567L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四魔术中认输与幻月游戏获胜只有在同一赛事解释下才可能冲突。",
+      "assumptions": [
+        "另要求认输准确描述同场最终落败且排斥获胜。"
+      ]
+    },
+    {
+      "id": "this_winner_receives_more_than_the_minute",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.this_winner_receives_more_than_the_minute",
+      "source_refs": [
+        "bw107567L100Ref0",
+        "bw107567L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "胜者按本轮规则不再只体验一分钟。",
+      "assumptions": [
+        "采纳规则与结果，对齐游戏轮次并给出归寂在资格域内。"
+      ]
+    },
+    {
+      "id": "the_earlier_announcement_and_the_reveal_agree",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.the_earlier_announcement_and_the_reveal_agree",
+      "source_refs": [
+        "bw107567L198Ref0",
+        "bw107567L206Ref0",
+        "q7448L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "早先幻月宣言与第五魔术揭晓均对归寂给出永久奖赏。",
+      "assumptions": [
+        "采纳姬子的转述中幻月承诺、虚照对胜者和获奖的说明。须对齐同一轮次及域。"
+      ]
+    },
+    {
+      "id": "the_ninth_seeker_needs_an_identity_bridge",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.the_ninth_seeker_needs_an_identity_bridge",
+      "source_refs": [
+        "bw107567L205Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若第九谒者即归寂，可将获奖判断给归寂。",
+      "assumptions": [
+        "采用说明并单独给出身份桥。"
+      ]
+    },
+    {
+      "id": "the_two_uniqueness_counts_are_not_an_identity",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.the_two_uniqueness_counts_are_not_an_identity",
+      "source_refs": [
+        "bw107567L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有机会的人数和可行命途数均为一。",
+      "assumptions": [
+        "仅核对计数，不由数量识别实体。"
+      ]
+    },
+    {
+      "id": "permanent_award_and_later_vacancy_conflict_under_uninterrupted_rule",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.permanent_award_and_later_vacancy_conflict_under_uninterrupted_rule",
+      "source_refs": [
+        "bw107567L206Ref0",
+        "bw107567L208Ref0",
+        "bw107567L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "将永久理解为之后必定持续主宰，则与无主冲突。",
+      "assumptions": [
+        "临界获奖和此后无主都采纳，归寂仍在主宰候选域并额外采用不可终止的解释。"
+      ]
+    },
+    {
+      "id": "a_grant_without_a_timer_can_precede_a_vacancy",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.a_grant_without_a_timer_can_precede_a_vacancy",
+      "source_refs": [
+        "bw107567L206Ref0",
+        "bw107567L208Ref0",
+        "bw107567L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不设持续在位公理时可以先获不设时限的权柄、后来无主。",
+      "assumptions": [
+        "用不同状态解释临界时刻和此后，未从永久称号补不灭。"
+      ]
+    },
+    {
+      "id": "death_and_transformation_require_a_definition_of_death_to_conflict",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.death_and_transformation_require_a_definition_of_death_to_conflict",
+      "source_refs": [
+        "bw107567L321Ref0",
+        "bw107567L339Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿哈原身死亡与欢愉存在形式变化的潜在冲突。",
+      "assumptions": [
+        "采纳两句且另设形式变化排除所说的原身死亡。"
+      ]
+    },
+    {
+      "id": "erosion_is_claimed_for_desire_born_drives",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.erosion_is_claimed_for_desire_born_drives",
+      "source_refs": [
+        "bw107567L348Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "侵蚀断言限定在欲望所生原动力。",
+      "assumptions": [
+        "采用虚照判断并给出来源。"
+      ]
+    },
+    {
+      "id": "hope_leaves_a_way_to_answers",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.hope_leaves_a_way_to_answers",
+      "source_refs": [
+        "bw107567L355Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有希望导向有办法找全答案。",
+      "assumptions": [
+        "采纳条件说法，不推答案已经找到。"
+      ]
+    },
+    {
+      "id": "effort_suffices_for_the_intended_message",
+      "lean_definition": "StarRail.PlanarcadiaCircus4Checks.effort_suffices_for_the_intended_message",
+      "source_refs": [
+        "bw107567L359Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "努力即在告知奖赏的意图范围内。",
+      "assumptions": [
+        "采纳意图并给出努力，未要求已经成功。"
+      ]
+    }
+  ]
+}
