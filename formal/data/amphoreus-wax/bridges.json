@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "elapsed_inside",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.elapsed_inside",
+      "source_refs": [
+        "q5772L1277Ref0",
+        "q5779L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "监牢时流慢与内部已过若干年并列",
+      "assumptions": [
+        "分开两地时点，不设绝对换算"
+      ]
+    },
+    {
+      "id": "temporary_gap",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.temporary_gap",
+      "source_refs": [
+        "q5779L5Ref0",
+        "q5779L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "干预暂时有效与彻底破牢仍耗时",
+      "assumptions": [
+        "限定黄金裔尚未完全掌握律法"
+      ]
+    },
+    {
+      "id": "remembered_paths",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.remembered_paths",
+      "source_refs": [
+        "q5779L17Ref0",
+        "q5779L34Ref0",
+        "q5779L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回忆里三种力量各有取得时点",
+      "assumptions": [
+        "取同一个开拓者信念可达状态，保留三个历史标签"
+      ]
+    },
+    {
+      "id": "distinct_outcomes",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.distinct_outcomes",
+      "source_refs": [
+        "q5779L32Ref0",
+        "q5779L46Ref0",
+        "q5779L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "毁灭主动放弃、存护无回应与同谐受阻有别",
+      "assumptions": [
+        "仅对照三次尝试，不设所有命途均无效"
+      ]
+    },
+    {
+      "id": "visitor",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.visitor",
+      "source_refs": [
+        "q5779L70Ref0",
+        "q5779L71Ref0",
+        "q5779L73Ref0",
+        "q5779L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "异常访客实际出现并自称监牢拦不住",
+      "assumptions": [
+        "不把按规则不应出现解释为没有出现"
+      ]
+    },
+    {
+      "id": "separate_roles",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.separate_roles",
+      "source_refs": [
+        "q5779L78Ref0",
+        "q5779L157Ref0",
+        "q5779L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "引路和忆者趁隙分开",
+      "assumptions": [
+        "不把引路者与忆者合为同一个体"
+      ]
+    },
+    {
+      "id": "suspicion",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.suspicion",
+      "source_refs": [
+        "q5779L135Ref0",
+        "q5779L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若无丹恒告知，三月无法知道详情",
+      "assumptions": [
+        "额外给定没有转述，不能从未返车直接得出"
+      ]
+    },
+    {
+      "id": "borrowed_face",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.borrowed_face",
+      "source_refs": [
+        "q5779L139Ref0",
+        "q5779L143Ref0",
+        "q5779L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "主角识破与借取记忆外形的说法相照",
+      "assumptions": [
+        "限主角信念和忆者说法，不断言真实三月的状态"
+      ]
+    },
+    {
+      "id": "two_routes",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.two_routes",
+      "source_refs": [
+        "q5779L145Ref0",
+        "q5779L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有条件的送回承诺和无需交易的替代路径并列",
+      "assumptions": [
+        "给定愿帮忆庭才取承诺后件，不推出已交易"
+      ]
+    },
+    {
+      "id": "forecast",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.forecast",
+      "source_refs": [
+        "q5779L152Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若计划失败且银河未遭灾则可排除铁墓逃出",
+      "assumptions": [
+        "采纳伪装者的条件预测"
+      ]
+    },
+    {
+      "id": "reconstruction",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.reconstruction",
+      "source_refs": [
+        "q5779L153Ref0",
+        "q5779L154Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忆庭索求与有条件重建能力有别",
+      "assumptions": [
+        "取回所求为显式前提，未称重建发生"
+      ]
+    },
+    {
+      "id": "alternatives_rejoin",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.alternatives_rejoin",
+      "source_refs": [
+        "q5779L152Ref0",
+        "q5779L153Ref0",
+        "q5779L154Ref0",
+        "q5779L157Ref0",
+        "q5779L158Ref0",
+        "q5779L159Ref0",
+        "q5779L168Ref0",
+        "q5779L169Ref0",
+        "q5779L170Ref0",
+        "q5779L173Ref0",
+        "q5779L174Ref0",
+        "q5779L175Ref0",
+        "q5779L185Ref0",
+        "q5779L186Ref0",
+        "q5779L187Ref0",
+        "q5779L190Ref0",
+        "q5779L191Ref0",
+        "q5779L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三条路径的条件、请求和救援说明相同",
+      "assumptions": [
+        "公式相同不等于经历三次"
+      ]
+    },
+    {
+      "id": "montage",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.montage",
+      "source_refs": [
+        "q5779L197Ref0",
+        "q5779L198Ref0",
+        "q5779L199Ref0",
+        "q5779L207Ref0",
+        "q5779L208Ref0",
+        "q5779L209Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两组旧记忆片段复用",
+      "assumptions": [
+        "片段里的角色扮演不成为当下事实"
+      ]
+    },
+    {
+      "id": "temporary_name",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.temporary_name",
+      "source_refs": [
+        "q5779L204Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "暂用称呼与当地三月历法并列",
+      "assumptions": [
+        "不凭名字认定与三月七严格同一"
+      ]
+    },
+    {
+      "id": "time_pressure",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.time_pressure",
+      "source_refs": [
+        "q5779L216Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不阻止两命途的危机条件与倒计时尺度",
+      "assumptions": [
+        "尚无精确秒数"
+      ]
+    },
+    {
+      "id": "carried_fire",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.carried_fire",
+      "source_refs": [
+        "q5779L218Ref0",
+        "q5779L219Ref0",
+        "q5779L220Ref0",
+        "q5779L222Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔日藏火、当前祝福与携火请求",
+      "assumptions": [
+        "不预先补定火种及藏火者完整身份"
+      ]
+    },
+    {
+      "id": "identical_dates",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.identical_dates",
+      "source_refs": [
+        "q5779L229Ref0",
+        "q5779L234Ref0",
+        "q5779L239Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个字幕的轮次与光历年完全一致",
+      "assumptions": [
+        "每处仍保留独立来源"
+      ]
+    },
+    {
+      "id": "same_cycle",
+      "lean_definition": "StarRail.AmphoreusWaxChecks.same_cycle",
+      "source_refs": [
+        "q5757L378Ref0",
+        "q5779L229Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一轮回两个场景相差971光历年",
+      "assumptions": [
+        "只计算内部年份差，不等于离牢本身所耗时间"
+      ]
+    }
+  ]
+}
