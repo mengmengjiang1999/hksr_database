@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "honest_dialogue_requires_faithful_role",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.honest_dialogue_requires_faithful_role",
+      "source_refs": [
+        "q7934L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不说谎的必要角色扮演条件",
+      "assumptions": [
+        "忠实扮演并非足以保证不被骗 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "completed_painting_reveals_some_secret",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.completed_painting_reveals_some_secret",
+      "source_refs": [
+        "q7934L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完成画才适用揭密承诺",
+      "assumptions": [
+        "不推两方秘密全部揭露 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_revealer_is_declared_winner",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.first_revealer_is_declared_winner",
+      "source_refs": [
+        "q7934L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先揭对方底牌者宣胜",
+      "assumptions": [
+        "局部游戏双方sort，与幻月冠军不同 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "any_vehicle_reaching_unreached_is_train",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.any_vehicle_reaching_unreached_is_train",
+      "source_refs": [
+        "q7934L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能往未抵之地的唯一载具",
+      "assumptions": [
+        "来源为姬子一般化主张 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_vehicles_reaching_unreached_equal",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.two_vehicles_reaching_unreached_equal",
+      "source_refs": [
+        "q7934L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个符合条件载具同一",
+      "assumptions": [
+        "不无条件证明列车实际已抵达终点 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "observation_also_requires_dominating_alternative",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.observation_also_requires_dominating_alternative",
+      "source_refs": [
+        "q7934L554Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "观测及压倒幻造共同使能力失效",
+      "assumptions": [
+        "严格保留第二条件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "continued_power_with_observation_excludes_dominance",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.continued_power_with_observation_excludes_dominance",
+      "source_refs": [
+        "q7934L554Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已观测却未失效排除压倒条件",
+      "assumptions": [
+        "不是观测失败的唯一解释脱离前提 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_vacuum_construct_ceases",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.each_vacuum_construct_ceases",
+      "source_refs": [
+        "q7934L520Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真空中幻造种逐个不存",
+      "assumptions": [
+        "需属于真空域，不套在尚未启飞素子 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "entering_vacuum_predicts_suzi_disappearance",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.entering_vacuum_predicts_suzi_disappearance",
+      "source_refs": [
+        "q7934L520Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "启飞进入真空才有消失结局",
+      "assumptions": [
+        "当前启飞事件未由规则产生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "absent_suzi_allows_moon_address",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.absent_suzi_allows_moon_address",
+      "source_refs": [
+        "q7934L534Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "找不到素子时可向月诉说",
+      "assumptions": [
+        "许可不等实际执行 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "false_documentary_conflicts_only_if_adopted_as_same_game_history",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.false_documentary_conflicts_only_if_adopted_as_same_game_history",
+      "source_refs": [
+        "q7934L412Ref0",
+        "q7934L498Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "错误纪录胜者说与后文无胜者",
+      "assumptions": [
+        "两层记录有明确误构；只有同局史实化桥才冲突 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "observing_alone_does_not_defeat_illusion",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.observing_alone_does_not_defeat_illusion",
+      "source_refs": [
+        "q7934L554Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缺压倒条件时观测仍未败敌的模型",
+      "assumptions": [
+        "实际规则成立且观测为真；不靠前件全假 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "corrected_identity_preserves_prior_wrong_guess_as_guess",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.corrected_identity_preserves_prior_wrong_guess_as_guess",
+      "source_refs": [
+        "q7934L190Ref0",
+        "q7934L454Ref0",
+        "q7934L461Ref0",
+        "q7934L462Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先猜少女已死后知原少女存活",
+      "assumptions": [
+        "原猜内容未强采用，仅保留其发言；成长造成误认非换人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "special_signal_crossing_does_not_mean_people_escaped",
+      "lean_definition": "StarRail.PlanarcadiaShow3Checks.special_signal_crossing_does_not_mean_people_escaped",
+      "source_refs": [
+        "q7934L556Ref0",
+        "q7934L557Ref0",
+        "q7934L559Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重力波穿画域与人员难逃不冲突",
+      "assumptions": [
+        "信号域/人身域分别，不擅同能力 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
