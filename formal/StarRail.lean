@@ -921,3 +921,7 @@ import StarRail.WardanceB34247
 import StarRail.WardanceB34247Extra
 import StarRail.WardanceB3Graph
 import StarRail.WardanceB3Checks
+import StarRail.WardanceB44241
+import StarRail.WardanceB44241Extra
+import StarRail.WardanceB4Graph
+import StarRail.WardanceB4Checks
