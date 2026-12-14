@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "current_guard_team_lacks_identification_method",
+      "lean_definition": "StarRail.WardanceB9Checks.current_guard_team_lacks_identification_method",
+      "source_refs": [
+        "q4248L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无区分方法限当前卫队",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unscheduled_shuttle_can_still_have_formal_documents",
+      "lean_definition": "StarRail.WardanceB9Checks.unscheduled_shuttle_can_still_have_formal_documents",
+      "source_refs": [
+        "q4248L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "表外来船仍可持正式通牒",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "demolition_threat_depends_on_countdown_expiry_and_no_exit",
+      "lean_definition": "StarRail.WardanceB9Checks.demolition_threat_depends_on_countdown_expiry_and_no_exit",
+      "source_refs": [
+        "q4248L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "数完十且不出才触发砸船预测",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "countdown_middle_and_final_readings_have_distinct_indices",
+      "lean_definition": "StarRail.WardanceB9Checks.countdown_middle_and_final_readings_have_distinct_indices",
+      "source_refs": [
+        "q4248L50Ref0",
+        "q4248L51Ref0",
+        "q4248L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "补足九至四和三二所有读数，索引区分",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "countdown_final_readings_differ_by_one_not_same_time_values",
+      "lean_definition": "StarRail.WardanceB9Checks.countdown_final_readings_differ_by_one_not_same_time_values",
+      "source_refs": [
+        "q4248L51Ref0",
+        "q4248L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "末两数差一不补实际一秒",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yanqing_returns_for_ship_reinforcement_not_resumed_defender_role",
+      "lean_definition": "StarRail.WardanceB9Checks.yanqing_returns_for_ship_reinforcement_not_resumed_defender_role",
+      "source_refs": [
+        "q4248L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "彦卿援舰不等重新取三月守擂位",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "engine_room_has_two_discovered_wolves_not_total_ship_population",
+      "lean_definition": "StarRail.WardanceB9Checks.engine_room_has_two_discovered_wolves_not_total_ship_population",
+      "source_refs": [
+        "q4248L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两狼只数引擎舱发现",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hoolays_later_arrival_is_independently_narrated",
+      "lean_definition": "StarRail.WardanceB9Checks.hoolays_later_arrival_is_independently_narrated",
+      "source_refs": [
+        "q4248L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后实际到场独立于此前猜测",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "announcer_denies_expected_spectators_on_this_ship",
+      "lean_definition": "StarRail.WardanceB9Checks.announcer_denies_expected_spectators_on_this_ship",
+      "source_refs": [
+        "q4248L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否定期待观众存在",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_current_attendee_is_claimed_to_have_come_for_hoolay",
+      "lean_definition": "StarRail.WardanceB9Checks.every_current_attendee_is_claimed_to_have_come_for_hoolay",
+      "source_refs": [
+        "q4248L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全称限定本场到场者不映射每NPC身份",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fake_ceremony_intention_occurs_in_prior_strategy_meeting",
+      "lean_definition": "StarRail.WardanceB9Checks.fake_ceremony_intention_occurs_in_prior_strategy_meeting",
+      "source_refs": [
+        "q4248L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "假仪典计划位于三时辰前",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "replacement_plan_suffices_for_good_hunting_ground_in_jingyuan_belief",
+      "lean_definition": "StarRail.WardanceB9Checks.replacement_plan_suffices_for_good_hunting_ground_in_jingyuan_belief",
+      "source_refs": [
+        "q4248L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全替换作为猎场充分条件在信念里",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "huaiyans_fallback_is_prior_jade_gate_guarding_plan",
+      "lean_definition": "StarRail.WardanceB9Checks.huaiyans_fallback_is_prior_jade_gate_guarding_plan",
+      "source_refs": [
+        "q4248L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "怀炎玉界门后备计划在倒叙中",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_discoveries_do_not_logically_entail_other_infiltrators",
+      "lean_definition": "StarRail.WardanceB9Checks.two_discoveries_do_not_logically_entail_other_infiltrators",
+      "source_refs": [
+        "q4248L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "发现两狼不能单凭逻辑推其他更多狼",
+      "assumptions": [
+        "云璃视角；103后倒叙三时辰前时标签完整；全称范围和当前未知能力限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
