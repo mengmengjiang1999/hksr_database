@@ -1029,3 +1029,7 @@ import StarRail.GrailNight4101647
 import StarRail.GrailNight4101647Extra
 import StarRail.GrailNight4Graph
 import StarRail.GrailNight4Checks
+import StarRail.GrailNight5100418
+import StarRail.GrailNight5100418Extra
+import StarRail.GrailNight5Graph
+import StarRail.GrailNight5Checks

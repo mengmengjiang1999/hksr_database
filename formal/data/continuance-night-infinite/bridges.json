@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "cooperation_only_promises_consideration",
+      "lean_definition": "StarRail.GrailNight5Checks.cooperation_only_promises_consideration",
+      "source_refs": [
+        "bw100418L15Ref0",
+        "bw100418L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "配合只承诺考虑慈悲",
+      "assumptions": [
+        "保留此前威胁层与承诺内容，考虑不等同实施"
+      ]
+    },
+    {
+      "id": "cooperation_and_consideration_do_not_guarantee_mercy",
+      "lean_definition": "StarRail.GrailNight5Checks.cooperation_and_consideration_do_not_guarantee_mercy",
+      "source_refs": [
+        "bw100418L15Ref0",
+        "bw100418L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实际配合且考虑仍可未获宽恕",
+      "assumptions": [
+        "非空模型以前件真检验，未靠空前件"
+      ]
+    },
+    {
+      "id": "continuous_threat_is_not_two_independent_events",
+      "lean_definition": "StarRail.GrailNight5Checks.continuous_threat_is_not_two_independent_events",
+      "source_refs": [
+        "bw100418L15Ref0",
+        "bw100418L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨两段同一威胁内容",
+      "assumptions": [
+        "原文同一句续文，不重复计算证言数量"
+      ]
+    },
+    {
+      "id": "companionship_refutes_nobody_needs_only_with_need_bridge",
+      "lean_definition": "StarRail.GrailNight5Checks.companionship_refutes_nobody_needs_only_with_need_bridge",
+      "source_refs": [
+        "bw100418L17Ref0",
+        "bw100418L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有人一路陪伴与无人需要的候选张力",
+      "assumptions": [
+        "需要把陪伴者归为人且陪伴意味着需要的解释桥，原文未给逻辑等价"
+      ]
+    },
+    {
+      "id": "companionship_alone_does_not_logically_entail_need",
+      "lean_definition": "StarRail.GrailNight5Checks.companionship_alone_does_not_logically_entail_need",
+      "source_refs": [
+        "bw100418L17Ref0",
+        "bw100418L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缺陪伴到需要桥时两说法相容",
+      "assumptions": [
+        "同一非空人真实陪伴但need关系假，不强判女神话语吃书"
+      ]
+    },
+    {
+      "id": "all_offerings_claim_includes_a_humble_offering",
+      "lean_definition": "StarRail.GrailNight5Checks.all_offerings_claim_includes_a_humble_offering",
+      "source_refs": [
+        "bw100418L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任何供奉包含卑微供奉",
+      "assumptions": [
+        "须明确该对象属于供奉域，无全物宇宙扩张"
+      ]
+    },
+    {
+      "id": "rejecting_offer_does_not_logically_preclude_excellence",
+      "lean_definition": "StarRail.GrailNight5Checks.rejecting_offer_does_not_logically_preclude_excellence",
+      "source_refs": [
+        "bw100418L43Ref0",
+        "bw100418L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝条件不推出永不能魔道极致",
+      "assumptions": [
+        "女神只给充分路径，不准反推必要性"
+      ]
+    },
+    {
+      "id": "defeated_goddess_and_later_ended_obsession_have_ordered_model",
+      "lean_definition": "StarRail.GrailNight5Checks.defeated_goddess_and_later_ended_obsession_have_ordered_model",
+      "source_refs": [
+        "bw100418L87Ref0",
+        "bw100418L95Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "歼灭后执念残留再终结是不同阶段",
+      "assumptions": [
+        "同一共享状态模型，不能把事件后状态合成同刻矛盾"
+      ]
+    },
+    {
+      "id": "inability_belief_conflicts_only_if_actual_state_is_believed",
+      "lean_definition": "StarRail.GrailNight5Checks.inability_belief_conflicts_only_if_actual_state_is_believed",
+      "source_refs": [
+        "bw100418L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无法维持现界是凛的信念",
+      "assumptions": [
+        "只有采用事实性/实际可达和同Archer同现界含义才冲突"
+      ]
+    },
+    {
+      "id": "reappearance_can_coexist_with_rins_mistaken_belief",
+      "lean_definition": "StarRail.GrailNight5Checks.reappearance_can_coexist_with_rins_mistaken_belief",
+      "source_refs": [
+        "bw100418L131Ref0",
+        "bw100418L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凛可持错误信念而对方仍现界",
+      "assumptions": [
+        "非空信念可达状态，未用空可达域回避，未强认决战/终幕同实体"
+      ]
+    },
+    {
+      "id": "believing_reunion_in_every_world_does_not_prove_actual_reunion",
+      "lean_definition": "StarRail.GrailNight5Checks.believing_reunion_in_every_world_does_not_prove_actual_reunion",
+      "source_refs": [
+        "bw100418L148Ref0",
+        "bw100418L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "跨世界再会信念及愿望不保证事实",
+      "assumptions": [
+        "非空世界域和信念可达状态，实际世界重逢仍未强定"
+      ]
+    },
+    {
+      "id": "reunion_request_does_not_erase_the_two_bodies_before_fusion",
+      "lean_definition": "StarRail.GrailNight5Checks.reunion_request_does_not_erase_the_two_bodies_before_fusion",
+      "source_refs": [
+        "bw101646L133Ref0",
+        "bw100418L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "请求重新融合不追溯成始终同一身体",
+      "assumptions": [
+        "源3明确另一个具名幻造体；请求不推出已融合，不把玩家形象作两人"
+      ]
+    }
+  ]
+}
