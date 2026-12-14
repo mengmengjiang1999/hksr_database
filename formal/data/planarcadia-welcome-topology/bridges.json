@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "drawing_and_naming_enable_creation",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.drawing_and_naming_enable_creation",
+      "source_refs": [
+        "q6986L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "画形与命名共同使带入现实成为可能",
+      "assumptions": [
+        "不把任一单条件当充分 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_game_age_does_not_impose_one_year_cycle",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.current_game_age_does_not_impose_one_year_cycle",
+      "source_refs": [
+        "q6986L113Ref0",
+        "q6995L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上次游戏距今十五年",
+      "assumptions": [
+        "与上节满盈间隔不同measure，不直接制造同一历史事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wish_may_form_dust_without_actuality",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.wish_may_form_dust_without_actuality",
+      "source_refs": [
+        "q6986L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿望凝尘灵仍可能世界",
+      "assumptions": [
+        "不消除可能模态到当前事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_creature_conjecture_requires_true_legend",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.first_creature_conjecture_requires_true_legend",
+      "source_refs": [
+        "q6986L156Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幻月第一幻造种猜测以传说为真为前提",
+      "assumptions": [
+        "不逆推出阿哈已亲画 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "competition_requires_both_selected_mask_and_seeker",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.competition_requires_both_selected_mask_and_seeker",
+      "source_refs": [
+        "q6986L166Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选面具且成谒者才可与七人竞争",
+      "assumptions": [
+        "参赛资格不等获胜 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rewarded_miracle_must_be_exciting",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.rewarded_miracle_must_be_exciting",
+      "source_refs": [
+        "q6986L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只赏激动奇迹的必要方向",
+      "assumptions": [
+        "不从激动直接推出奖励 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "won_card_game_triggers_name_disclosure",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.won_card_game_triggers_name_disclosure",
+      "source_refs": [
+        "q6986L275Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "牌局胜出触发透露姓名承诺",
+      "assumptions": [
+        "不由承诺证明已透露 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "false_guide_candidate_needs_lexical_bridge",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.false_guide_candidate_needs_lexical_bridge",
+      "source_refs": [
+        "q6995L304Ref0",
+        "q6986L288Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "花火受公司差遣自述被三月否认",
+      "assumptions": [
+        "需同次接待差事和两句否定关系桥接，不默认发言真实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shared_moon_witness_precedes_all_observers",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.shared_moon_witness_precedes_all_observers",
+      "source_refs": [
+        "q6986L290Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "存在共同幻月再量化谒者和时刻",
+      "assumptions": [
+        "非每人各有独立幻月，也不凭此定形状 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seeker_status_requires_mask",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.seeker_status_requires_mask",
+      "source_refs": [
+        "q6986L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谒者必须持假面",
+      "assumptions": [
+        "不逆推任意持面具者为谒者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "officer_excludes_sparkle_streamer_seeker_status",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.officer_excludes_sparkle_streamer_seeker_status",
+      "source_refs": [
+        "q6986L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "治安官当时否认火花谒者资格",
+      "assumptions": [
+        "不泛化后续不能参赛 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "game_brand_does_not_cancel_law_rule",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.game_brand_does_not_cancel_law_rule",
+      "source_refs": [
+        "q6986L415Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "违法仍受严惩的角色制度主张",
+      "assumptions": [
+        "不引用现实法律且不说已实际惩治 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "senior_dog_officer_has_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.senior_dog_officer_has_witness",
+      "source_refs": [
+        "q6986L434Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有犬灵资历更深",
+      "assumptions": [
+        "不推全部犬灵资历更深 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feeling_loved_requires_watching_in_fan_claim",
+      "lean_definition": "StarRail.PlanarcadiaWelcome2Checks.feeling_loved_requires_watching_in_fan_claim",
+      "source_refs": [
+        "q6986L448Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "粉丝感觉爱只能在看直播时",
+      "assumptions": [
+        "感觉不是火花客观爱该人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
