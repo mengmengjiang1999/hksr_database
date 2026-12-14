@@ -37,7 +37,8 @@
 | 在第八日启程·醒来与归来 | 2 篇，357 条组合记录，15 条剧情定理 | `4176dc6` | [#31](https://github.com/mengmengjiang1999/hksr_database/pull/31)，基于 #30 | [96 项测试、21600 条声明审计通过](penacony-awakening-acceptance.md) |
 | 在第八日启程·幸存者与回声 | 2 篇，598 条组合记录，14 条剧情定理 | `bdcf0fb` | [#32](https://github.com/mengmengjiang1999/hksr_database/pull/32)，基于 #31 | [96 项测试、22239 条声明审计通过](penacony-echo-acceptance.md) |
 | 在第八日启程·离别与启程 | 2 篇，346 条组合记录，12 条剧情定理 | `c4f946e` | [#33](https://github.com/mengmengjiang1999/hksr_database/pull/33)，基于 #32 | [96 项测试、22622 条声明审计通过](penacony-departure-acceptance.md) |
-| 未知答案的量词范围 | 雅利洛、罗浮 10 篇中 19 处解读的 21 个量词与双状态反例 | `lean/00-04-unknown-answers` | 基于 #33 单独交付 | [98 项测试、22623 条声明审计通过](numbered-readings.md#不确定具体答案与不确定是否存在) |
+| 未知答案的量词范围 | 雅利洛、罗浮 10 篇中 19 处解读的 21 个量词与双状态反例 | `28b389f` | [#34](https://github.com/mengmengjiang1999/hksr_database/pull/34)，基于 #33 | [98 项测试、22623 条声明审计通过](numbered-readings.md#不确定具体答案与不确定是否存在) |
+| 落木逐火英雄纪·银辇啊，迅赴那黑色大地 | 1 篇，890 条组合记录，17 条剧情定理 | `lean/04-01-01-black-shore` | 基于 #34 单独交付 | [98 项测试、23562 条声明审计通过](amphoreus-descent-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "previous_attitude_controls_followups",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.previous_attitude_controls_followups",
+      "source_refs": [
+        "q5059LO4Ref0",
+        "q5059LO7Ref0",
+        "q5059LO8Ref0",
+        "q5059LO9Ref0",
+        "q5059LO10Ref0",
+        "q5059LO11Ref0",
+        "q5059LO12Ref0",
+        "q5059LO13Ref0",
+        "q5059LO14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前对星期日登车的态度引出两组三选项，相同回应各在一条路径上",
+      "assumptions": [
+        "核对原图后继和独立节点，不猜测旧选项的归类"
+      ]
+    },
+    {
+      "id": "incompatible_attitude_labels",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.incompatible_attitude_labels",
+      "source_refs": [
+        "q5059LO7Ref0",
+        "q5059LO8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "负面与正面或中立不可同时满足",
+      "assumptions": [
+        "同一轮态度唯一，负面有别于另外两类"
+      ]
+    },
+    {
+      "id": "destination_without_ballot_protocol",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.destination_without_ballot_protocol",
+      "source_refs": [
+        "q5059LT1Ref9",
+        "q5059L47Ref0",
+        "q5059L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任务概要记投票决定目的地，帕姆判断无需准备方案，下一站仍为翁法罗斯",
+      "assumptions": [
+        "区分投票结果与准备方案，不推出未投票"
+      ]
+    },
+    {
+      "id": "unusual_travel",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.unusual_travel",
+      "source_refs": [
+        "q5059L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前往认知外世界需要例外条件",
+      "assumptions": [
+        "采纳常规限制且能前往"
+      ]
+    },
+    {
+      "id": "mirror_rule_continues",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.mirror_rule_continues",
+      "source_refs": [
+        "q3699L178Ref0",
+        "q5059L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧段落可推出新述镜面规则",
+      "assumptions": [
+        "取两次陈述的共同内容"
+      ]
+    },
+    {
+      "id": "path_count_and_trace",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.path_count_and_trace",
+      "source_refs": [
+        "q4547L10Ref0",
+        "q4547L11Ref0",
+        "q5059L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次命途计数相等，重述仍支持通常无迹可寻",
+      "assumptions": [
+        "在同一世界和口径下比较复述内容"
+      ]
+    },
+    {
+      "id": "estimate_is_a_lower_bound",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.estimate_is_a_lower_bound",
+      "source_refs": [
+        "q5059L141Ref0",
+        "q5059L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姬子的推断给出堪比令使者数量的含等下界三",
+      "assumptions": [
+        "采纳该推断，不据此确认真实身份"
+      ]
+    },
+    {
+      "id": "memory_and_unidentified_third",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.memory_and_unidentified_third",
+      "source_refs": [
+        "q5059L146Ref0",
+        "q5059L148Ref0",
+        "q5059L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记忆在三者之中，黑天鹅不知道第三条的具体所指",
+      "assumptions": [
+        "按命途逐个量化，不把未知当作不存在"
+      ]
+    },
+    {
+      "id": "shared_passenger_duty",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.shared_passenger_duty",
+      "source_refs": [
+        "q4565L39Ref0",
+        "q4565L45Ref0",
+        "q4565L49Ref0",
+        "q5059L214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种下车期限内的乘客义务在新段落重现",
+      "assumptions": [
+        "仅比较承诺的共同部分"
+      ]
+    },
+    {
+      "id": "landing_conflict_needs_an_extra_premise",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.landing_conflict_needs_an_extra_premise",
+      "source_refs": [
+        "q5059L269Ref0",
+        "q5059L291Ref0",
+        "q5059L292Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安全着陆的预测可能与遭击后坠谷相冲突",
+      "assumptions": [
+        "采纳预测且另设该次遇袭坠谷排除安全着陆"
+      ]
+    },
+    {
+      "id": "same_choice_in_both_options",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.same_choice_in_both_options",
+      "source_refs": [
+        "q5059LO120Ref0",
+        "q5059LO181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两组选项读取同一开拓者的固定载体",
+      "assumptions": [
+        "按兄弟措辞推断未标注的对应，按标识解读另一组"
+      ]
+    },
+    {
+      "id": "no_variant_before_selection",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.no_variant_before_selection",
+      "source_refs": [
+        "q5059LO120Ref0",
+        "q5059LO181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未选择载体时两组变体均未启用",
+      "assumptions": [
+        "玩家形象尚未设置"
+      ]
+    },
+    {
+      "id": "conditional_protection",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.conditional_protection",
+      "source_refs": [
+        "q5059L491Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在仍有黄金裔的时刻，保护承诺覆盖每一位泰坦子民",
+      "assumptions": [
+        "实例化同一时刻和个人，保留前提"
+      ]
+    },
+    {
+      "id": "poetic_count",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.poetic_count",
+      "source_refs": [
+        "q5059L521Ref0",
+        "q5059L522Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "诗中四组职责的计数之和等于十二星宿",
+      "assumptions": [
+        "限定诗歌语境，不假定四组互斥"
+      ]
+    },
+    {
+      "id": "city_attack_conflict",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.city_attack_conflict",
+      "source_refs": [
+        "q5059L549Ref0",
+        "q5059L554Ref0",
+        "q5059L556Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "绝对安全与遭袭在特定解释下冲突",
+      "assumptions": [
+        "两者同一时段且绝对安全排除遇袭"
+      ]
+    },
+    {
+      "id": "disputed_safety",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.disputed_safety",
+      "source_refs": [
+        "q5059L584Ref0",
+        "q5059L585Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒与固执的市民给出相反的安全判断",
+      "assumptions": [
+        "同一时地同时采纳两人判断"
+      ]
+    },
+    {
+      "id": "body_and_core",
+      "lean_definition": "StarRail.AmphoreusDescentChecks.body_and_core",
+      "source_refs": [
+        "q5059L745Ref0",
+        "q5059L746Ref0",
+        "q5059L747Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "眼前神躯是多具之一，非本尊且火种不在场",
+      "assumptions": [
+        "采纳关于当前神躯与火种的说明"
+      ]
+    }
+  ]
+}
