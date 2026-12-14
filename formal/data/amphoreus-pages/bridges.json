@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "existence_requires_attachment",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.existence_requires_attachment",
+      "source_refs": [
+        "q6620L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "德谬歌存在依附开拓者记忆",
+      "assumptions": [
+        "旧判读明确采纳，不自动提升成所有阶段生存规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "forgetting_triggers_disappearance",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.forgetting_triggers_disappearance",
+      "source_refs": [
+        "q6620L14Ref0",
+        "q6620L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遗忘触发消失预测",
+      "assumptions": [
+        "无虚构安全宽限期 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "severance_leaves_no_trace",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.severance_leaves_no_trace",
+      "source_refs": [
+        "q6620L14Ref0",
+        "q6620L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失去最后联系触发无痕预测",
+      "assumptions": [
+        "两种前件析取，非都要发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "bad_future_only_two_lives",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.bad_future_only_two_lives",
+      "source_refs": [
+        "q6620L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "较坏善见天未来只剩两生命",
+      "assumptions": [
+        "限定较坏可能性，不宣布当前宇宙毁灭 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_required_memory_omitted",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.no_required_memory_omitted",
+      "source_refs": [
+        "q6620L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "应承接记忆无遗漏",
+      "assumptions": [
+        "仅应承接范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "entropy_does_not_remove_resistance",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.entropy_does_not_remove_resistance",
+      "source_refs": [
+        "q6620L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归于熵增的生命仍努力活着反抗",
+      "assumptions": [
+        "不从努力推实际胜利 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "conviction_keeps_condition",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.conviction_keeps_condition",
+      "source_refs": [
+        "q6620L94Ref0",
+        "q6620L95Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "践行信念保留铁墓力量来源条件",
+      "assumptions": [
+        "跨人物接续未变前件事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "literal_factor_seed_gap",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.literal_factor_seed_gap",
+      "source_refs": [
+        "q6620L100Ref0",
+        "q6620L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "精确读法中三千万乘十二与四亿相差四千万",
+      "assumptions": [
+        "只比较数值，不认定逐火者和火种必须一一对应；量级读法未排除 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seed_epic_numeric_equality",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.seed_epic_numeric_equality",
+      "source_refs": [
+        "q6620L101Ref0",
+        "q6620L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种精确读法火种与史诗数量相等",
+      "assumptions": [
+        "数量相等不意味着集合对象或事件同一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_fragment_has_reflected_world",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.every_fragment_has_reflected_world",
+      "source_refs": [
+        "q6620L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每块童话碎片都有映照世界",
+      "assumptions": [
+        "童话域；∀片∃世界不强迫同一世界 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fuli_tension_needs_effect_bridge",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.fuli_tension_needs_effect_bridge",
+      "source_refs": [
+        "q6620L71Ref0",
+        "q6620L292Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔涟汇聚记忆与浮黎尚未作用的张力候选",
+      "assumptions": [
+        "须显式把该目光归给浮黎、视为已作用并持续至外部时点，不默认这些桥接 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mentor_death_not_poison_causation",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.mentor_death_not_poison_causation",
+      "source_refs": [
+        "q6620L288Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "导师两年后肺癌且与赞达尔无因果",
+      "assumptions": [
+        "吕枯轶事转述显式采纳，不推尝试投毒已成功 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "formula_help_is_conditional",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.formula_help_is_conditional",
+      "source_refs": [
+        "q6620L296Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公式助力依赖未来必须亲毁智识",
+      "assumptions": [
+        "未实际发生毁灭智识 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "refusal_prediction_literal_conflict",
+      "lean_definition": "StarRail.AmphoreusPagesChecks.refusal_prediction_literal_conflict",
+      "source_refs": [
+        "q6620L297Ref0",
+        "q6620L298Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝遗愿与会实现预言只能在共同兑现强读下冲突",
+      "assumptions": [
+        "显式词义和同一遗愿时间桥接；不同话语行为本身不冲突 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

@@ -516,3 +516,7 @@ import StarRail.AmphoreusMortals6619
 import StarRail.AmphoreusMortals6619Extra
 import StarRail.AmphoreusMortalsGraph
 import StarRail.AmphoreusMortalsChecks
+import StarRail.AmphoreusPages6620
+import StarRail.AmphoreusPages6620Extra
+import StarRail.AmphoreusPagesGraph
+import StarRail.AmphoreusPagesChecks
