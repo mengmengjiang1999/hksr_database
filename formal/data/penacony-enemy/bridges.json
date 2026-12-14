@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "correction_precludes_unrestricted_reading",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.correction_precludes_unrestricted_reading",
+      "source_refs": [
+        "q2879L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若把重新接纳故事纳入此前所述，原全称与修正不能同取。",
+      "assumptions": [
+        "并置同一语境的陈述内容，实际对话是当场改口。"
+      ]
+    },
+    {
+      "id": "stellaron_by_elimination",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.stellaron_by_elimination",
+      "source_refs": [
+        "q2879L112Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若已建立梦想之地且排除两种令使出手，只余使用星核。",
+      "assumptions": [
+        "接受加拉赫的三种解释且逐项排除。"
+      ]
+    },
+    {
+      "id": "no_instant_perfection",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.no_instant_perfection",
+      "source_refs": [
+        "q2879L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有大量时间便无法做到声称的完美建设。",
+      "assumptions": [
+        "仅取加拉赫列出的必要条件。"
+      ]
+    },
+    {
+      "id": "promise_spans_two_turns",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.promise_spans_two_turns",
+      "source_refs": [
+        "q2879L161Ref0",
+        "q2879L162Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前句条件与后句承诺拼合为同一内容。",
+      "assumptions": [
+        "按连续话轮和互相支持的引用比较。"
+      ]
+    },
+    {
+      "id": "family_condition",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.family_condition",
+      "source_refs": [
+        "q2879L161Ref0",
+        "q2879L162Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "家族真的偏离同谐才触发这条承诺中的中止大典与同战线。",
+      "assumptions": [
+        "条件成立并且承诺兑现，不认为已实际中止。"
+      ]
+    },
+    {
+      "id": "robin_refuses_even_without_an_order",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.robin_refuses_even_without_an_order",
+      "source_refs": [
+        "q2879L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知更鸟的拒演承诺无需假设确有叛徒来下令。",
+      "assumptions": [
+        "只检验承诺的内容。"
+      ]
+    },
+    {
+      "id": "bubble_conflict_if_belief_is_factive",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.bubble_conflict_if_belief_is_factive",
+      "source_refs": [
+        "q2879L236Ref0",
+        "q2879L249Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若姬子在此事上的信念必真，与空梦泡判断冲突。",
+      "assumptions": [
+        "采用叙述判断且把实际状态纳入姬子的信念可及范围。"
+      ]
+    },
+    {
+      "id": "empty_bubble_with_dissent",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.empty_bubble_with_dissent",
+      "source_refs": [
+        "q2879L233Ref0",
+        "q2879L236Ref0",
+        "q2879L249Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未见幻影、空梦泡叙述和姬子认为有内容可以共存。",
+      "assumptions": [
+        "两状态模型允许姬子的信念与实际不同。"
+      ]
+    },
+    {
+      "id": "circular_checkin",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.circular_checkin",
+      "source_refs": [
+        "q2878L22Ref0",
+        "q2878L23Ref0",
+        "q2878L24Ref0",
+        "q2878L25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前台两项严格互相前置的流程都无法率先完成。",
+      "assumptions": [
+        "同一次核验和联系各有唯一时间，先于须严格，未考虑家主介入。"
+      ]
+    },
+    {
+      "id": "departure_is_required",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.departure_is_required",
+      "source_refs": [
+        "q2878L181Ref0",
+        "q2878L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按黄泉的说法，若已能保障众人安全，就需要列车立即离开。",
+      "assumptions": [
+        "把黄泉请求的行动作为必要条件，不反推保证。"
+      ]
+    },
+    {
+      "id": "keeping_the_promise_requires_contact",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.keeping_the_promise_requires_contact",
+      "source_refs": [
+        "q2878L187Ref0",
+        "q2878L188Ref0",
+        "q2878L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若兑现旧约则需要找到真正游侠并以借名方式联络。",
+      "assumptions": [
+        "将两句唯有如此按连续的必要条件理解。"
+      ]
+    },
+    {
+      "id": "elder_does_not_know_either_answer",
+      "lean_definition": "StarRail.PenaconyEnemyChecks.elder_does_not_know_either_answer",
+      "source_refs": [
+        "q2878L219Ref0",
+        "q2878L220Ref0",
+        "q2878L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "是否应改变血罪灵的两种答案都在老者的认识可能中。",
+      "assumptions": [
+        "按往事中的双向未知解释，不把老者问题当当下结论。"
+      ]
+    }
+  ]
+}
