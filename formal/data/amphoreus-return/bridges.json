@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "shared_summary",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.shared_summary",
+      "source_refs": [
+        "q5183LT1Ref9",
+        "q5181LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "嵌套段与父任务共用概述",
+      "assumptions": [
+        "对照语义，不增加一次事件"
+      ]
+    },
+    {
+      "id": "identity",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.identity",
+      "source_refs": [
+        "q5183L5Ref0",
+        "q5183L13Ref0",
+        "q5182L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶成为死亡半神仍为生之侧面",
+      "assumptions": [
+        "取双方陈述内容，区分半神身份与泰坦侧面"
+      ]
+    },
+    {
+      "id": "first_rain",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.first_rain",
+      "source_refs": [
+        "q5183L8Ref0",
+        "q5183L10Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "冥河首雨前后的花海与花朵终点",
+      "assumptions": [
+        "无生无灭限首雨前"
+      ]
+    },
+    {
+      "id": "final_cycle",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.final_cycle",
+      "source_refs": [
+        "q5183L11Ref0",
+        "q5183L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同魂循环到世界尽头，当前等不到下轮花开",
+      "assumptions": [
+        "世界末尾截断循环，未给定余下周期"
+      ]
+    },
+    {
+      "id": "cultivation",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.cultivation",
+      "source_refs": [
+        "q5183L9Ref0",
+        "q5183L13Ref0",
+        "q5183L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "留下照料花海与引开拓者返回分属不同主体",
+      "assumptions": [
+        "区分意向、职责和去向"
+      ]
+    },
+    {
+      "id": "exchange",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.exchange",
+      "source_refs": [
+        "q5183L14Ref0",
+        "q5183L15Ref0",
+        "q5183LO3Ref0",
+        "q5181L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者获火、受托、承诺及后续献火",
+      "assumptions": [
+        "取答应携火的分支，不由承诺推出全部逐火完成"
+      ]
+    },
+    {
+      "id": "capacity",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.capacity",
+      "source_refs": [
+        "q5183L29Ref0",
+        "q5181L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此生可救的生命与千年实际救回者指向同一人",
+      "assumptions": [
+        "先分别给出两种资格，未宣称论域相等"
+      ]
+    },
+    {
+      "id": "necessary_resolve",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.necessary_resolve",
+      "source_refs": [
+        "q5183L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未被牵制者不能意志不足",
+      "assumptions": [
+        "限试图返回人间的人，未作充分条件推断"
+      ]
+    },
+    {
+      "id": "matching_warning",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.matching_warning",
+      "source_refs": [
+        "q5183L27Ref0",
+        "q5183L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶和提示给出的意志条件一致",
+      "assumptions": [
+        "只核对条件内容，保留来源区别"
+      ]
+    },
+    {
+      "id": "fading",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.fading",
+      "source_refs": [
+        "q5179L493Ref0",
+        "q5183L30Ref0",
+        "q5181L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "几近消散、尚未消散与之后灵魂完满",
+      "assumptions": [
+        "分寻找、引渡和走出冥界三个时点"
+      ]
+    },
+    {
+      "id": "rescue_not_revival",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.rescue_not_revival",
+      "source_refs": [
+        "q5183L30Ref0",
+        "q5175L331Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次返世无需真正复生",
+      "assumptions": [
+        "以开拓者属于人为条件并取那刻夏判断"
+      ]
+    },
+    {
+      "id": "language_of_restoration",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.language_of_restoration",
+      "source_refs": [
+        "q5160L477Ref0",
+        "q5183L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归还生命按死而复生理解时冲突",
+      "assumptions": [
+        "须采纳承诺内容并按同一次真正复生解读"
+      ]
+    },
+    {
+      "id": "backward_call",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.backward_call",
+      "source_refs": [
+        "q5183L44Ref0",
+        "q5183L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死者呼唤只在回头时触发",
+      "assumptions": [
+        "假设玩家回头才能取得相应请求"
+      ]
+    },
+    {
+      "id": "prior_voices",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.prior_voices",
+      "source_refs": [
+        "q5183L51Ref0",
+        "q5183L79Ref0",
+        "q5183L82Ref0",
+        "q5183L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同伴声音和往事闪回",
+      "assumptions": [
+        "只列声音所表达内容，未将人物肉身移入冥界"
+      ]
+    },
+    {
+      "id": "temptation",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.temptation",
+      "source_refs": [
+        "q5183L74Ref0",
+        "q5183LO8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "想再回望和催促自己前进",
+      "assumptions": [
+        "可能状态不当作实际选择"
+      ]
+    },
+    {
+      "id": "same_instruction",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.same_instruction",
+      "source_refs": [
+        "q5183LO8Ref0",
+        "q5183LO9Ref0",
+        "q5183LO10Ref0",
+        "q5183LO11Ref0",
+        "q5183LO12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五个独立选择的命题相同",
+      "assumptions": [
+        "只比较命令内容"
+      ]
+    },
+    {
+      "id": "homeward",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.homeward",
+      "source_refs": [
+        "q5183L75Ref0",
+        "q5183L85Ref0",
+        "q5183L87Ref0",
+        "q5183L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黄泉的身影进入意识与迷迷引路",
+      "assumptions": [
+        "未指定匿名声音就是黄泉"
+      ]
+    },
+    {
+      "id": "ending",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.ending",
+      "source_refs": [
+        "q5183L88Ref0",
+        "q5183L89Ref0",
+        "q5183L90Ref0",
+        "q5183L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种告别选项的结果相同",
+      "assumptions": [
+        "对照各自紧接的两段命题"
+      ]
+    },
+    {
+      "id": "cost_is_optional",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.cost_is_optional",
+      "source_refs": [
+        "q5183LO1Ref0",
+        "q5183LO2Ref0",
+        "q5183LO3Ref0",
+        "q5183LO4Ref0",
+        "q5183LO5Ref0",
+        "q5183LO6Ref0",
+        "q5183LO7Ref0",
+        "q5183L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "询问代价才能看到明确否认复生的答复",
+      "assumptions": [
+        "源图存在绕开该问答的路径"
+      ]
+    },
+    {
+      "id": "five_choices",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.five_choices",
+      "source_refs": [
+        "q5183L74Ref0",
+        "q5183LO8Ref0",
+        "q5183LO9Ref0",
+        "q5183LO10Ref0",
+        "q5183LO11Ref0",
+        "q5183LO12Ref0",
+        "q5183L75Ref0",
+        "q5183LO13Ref0",
+        "q5183LO14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前看指令是五个并列分支，共同汇入同一节点",
+      "assumptions": [
+        "节点互异，不串成五次决策"
+      ]
+    },
+    {
+      "id": "restoration_without_revival",
+      "lean_definition": "StarRail.AmphoreusReturnChecks.restoration_without_revival",
+      "source_refs": [
+        "q5160L477Ref0",
+        "q5183L30Ref0",
+        "q5175L331Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "承诺内容、引渡解释与不能死而复生存在共同模型",
+      "assumptions": [
+        "只检验三个命题的相容性，未证明剧情中的全部承诺已兑现"
+      ]
+    }
+  ]
+}
