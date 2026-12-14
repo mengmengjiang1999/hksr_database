@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "liar_accusation_conflicts_with_adopted_true_utterance",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.liar_accusation_conflicts_with_adopted_true_utterance",
+      "source_refs": [
+        "q7485L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一句不真实的指责只有采纳为全称才与真话冲突",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_all_recipients_consent_has_unwilling_recipient",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.not_all_recipients_consent_has_unwilling_recipient",
+      "source_refs": [
+        "q7485L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非全自愿推出确有非自愿受术者",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sunday_help_does_not_depend_on_seeker_status",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.sunday_help_does_not_depend_on_seeker_status",
+      "source_refs": [
+        "q7485L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非谒者仍助的承诺",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "attention_comparison_only_covers_seen_notables",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.attention_comparison_only_covers_seen_notables",
+      "source_refs": [
+        "q7485L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最吸眼球仅比较曾见大人物",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "advocacy_promise_requires_need_and_signal",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.advocacy_promise_requires_need_and_signal",
+      "source_refs": [
+        "q7485L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "需要且示意才帮助发言",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reforming_bodies_not_claimed_dead",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.reforming_bodies_not_claimed_dead",
+      "source_refs": [
+        "q7485L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "肉块复原中且未终结生命非已死亡",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_killing_predicts_repeated_rising",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.repeated_killing_predicts_repeated_rising",
+      "source_refs": [
+        "q7485L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任意次数再起为预测",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mutated_civilians_remain_locally_classified_as_ordinary",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.mutated_civilians_remain_locally_classified_as_ordinary",
+      "source_refs": [
+        "q7485L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "伦理称普通人与变异形态不自动互斥",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_game_taboo_matches_one_guarded_rule",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.one_game_taboo_matches_one_guarded_rule",
+      "source_refs": [
+        "q7485L128Ref0",
+        "q7485L129Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两计数各一不证明任意现实法律已豁免",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "myth_defeater_is_unique_to_named_fire_bird",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.myth_defeater_is_unique_to_named_fire_bird",
+      "source_refs": [
+        "q7485L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧折枝败者唯一不从外部补姓名",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "three_rescue_invocations_are_historical_count",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.three_rescue_invocations_are_historical_count",
+      "source_refs": [
+        "q7485L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三次唤力不是恰三场全部危机",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_rescue_invocation_left_irreversible_scars",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.each_rescue_invocation_left_irreversible_scars",
+      "source_refs": [
+        "q7485L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每次救危留不可逆创痕",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "game_end_has_no_known_witness_in_yaoguang_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.game_end_has_no_known_witness_in_yaoguang_claim",
+      "source_refs": [
+        "q7485L161Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人知结局不等结局不存在",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "self_restraint_exempts_abundance_creation_from_monster_label",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.self_restraint_exempts_abundance_creation_from_monster_label",
+      "source_refs": [
+        "q7485L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "懂自制的丰饶造物不称孽物",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unrestrained_hunt_has_destructive_consequences_in_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.unrestrained_hunt_has_destructive_consequences_in_claim",
+      "source_refs": [
+        "q7485L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不节制巡猎后果似毁灭非命途实体同一",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "arbitration_requires_evidence_and_actual_seeker",
+      "lean_definition": "StarRail.PlanarcadiaLaugh7Checks.arbitration_requires_evidence_and_actual_seeker",
+      "source_refs": [
+        "q7485L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仲裁要铁证证明某谒者越规，非单有灾难即有权",
+      "assumptions": [
+        "仅在明确采用角色内容后推导；伦理分类、物种、裁断资格和法条不暗自同义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
