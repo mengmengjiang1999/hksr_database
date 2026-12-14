@@ -136,7 +136,8 @@
 | 献给破晓的失控·一个正义罪人的忏悔 | 1 篇，382 条组合记录，13 条剧情定理 | `36df606` | [#130](https://github.com/mengmengjiang1999/hksr_database/pull/130)，基于 #129 | [114 项测试、64916 条声明审计通过](planarcadia-trial-confession-acceptance.md) |
 | 献给破晓的失控·浪子与六翼天使一般神圣 | 1 篇，217 条组合记录，13 条剧情定理 | `0d56b8f` | [#131](https://github.com/mengmengjiang1999/hksr_database/pull/131)，基于 #130 | [114 项测试、65169 条声明审计通过](planarcadia-trial-prodigal-acceptance.md) |
 | 献给破晓的失控·拟像与仿真，或向正义追索 | 1 篇，692 条组合记录，13 条剧情定理 | `59fa7a7` | [#132](https://github.com/mengmengjiang1999/hksr_database/pull/132)，基于 #131 | [114 项测试、65892 条声明审计通过](planarcadia-trial-simulation-acceptance.md) |
-| 献给破晓的失控·来自昏暗国度的回音 | 1 篇，268 条组合记录，12 条剧情定理 | `lean/05-02-06-echoes` | 基于 #132 单独交付 | [114 项测试、66190 条声明审计通过](planarcadia-trial-echoes-acceptance.md) |
+| 献给破晓的失控·来自昏暗国度的回音 | 1 篇，268 条组合记录，12 条剧情定理 | `02a806c` | [#133](https://github.com/mengmengjiang1999/hksr_database/pull/133)，基于 #132 | [114 项测试、66190 条声明审计通过](planarcadia-trial-echoes-acceptance.md) |
+| 献给破晓的失控·多么神圣的笑声！ | 1 篇，219 条组合记录，14 条剧情定理 | `lean/05-02-07-laughter` | 基于 #133 单独交付 | [114 项测试、66446 条声明审计通过](planarcadia-trial-laughter-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
