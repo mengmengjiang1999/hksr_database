@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "overlap",
+      "lean_definition": "StarRail.AmphoreusTombChecks.overlap",
+      "source_refs": [
+        "q5932L464Ref0",
+        "q5932L471Ref0",
+        "q5932L472Ref0",
+        "q5932L473Ref0",
+        "q5932L474Ref0",
+        "q5932L479Ref0",
+        "q5932L493Ref0",
+        "q5950L9Ref0",
+        "q5950L17Ref0",
+        "q5950L18Ref0",
+        "q5950L19Ref0",
+        "q5950L20Ref0",
+        "q5950L25Ref0",
+        "q5950L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两节七段对应对白命题相同",
+      "assumptions": [
+        "不重复统计剧情事件"
+      ]
+    },
+    {
+      "id": "differing_prompt",
+      "lean_definition": "StarRail.AmphoreusTombChecks.differing_prompt",
+      "source_refs": [
+        "q5932LO7Ref0",
+        "q5932LO8Ref0",
+        "q5932L473Ref0",
+        "q5950LO6Ref0",
+        "q5950LO7Ref0",
+        "q5950L18Ref0",
+        "q5950L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "与列车组答复相连的选项在本节明确询问列车组",
+      "assumptions": [
+        "保留前节同问昔涟的源分支，未裁定实机"
+      ]
+    },
+    {
+      "id": "invitation",
+      "lean_definition": "StarRail.AmphoreusTombChecks.invitation",
+      "source_refs": [
+        "q5950L57Ref0",
+        "q5950L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凯旋后晚宴承诺",
+      "assumptions": [
+        "仅该行内话轮"
+      ]
+    },
+    {
+      "id": "change_of_access",
+      "lean_definition": "StarRail.AmphoreusTombChecks.change_of_access",
+      "source_refs": [
+        "q5950L160Ref0",
+        "q5950L168Ref0",
+        "q5950L171Ref0",
+        "q5950L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "访问拒绝、随后授权、暂停和传输",
+      "assumptions": [
+        "三月七初入大墓的内层回忆"
+      ]
+    },
+    {
+      "id": "kinship",
+      "lean_definition": "StarRail.AmphoreusTombChecks.kinship",
+      "source_refs": [
+        "q5950L184Ref0",
+        "q5950L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "称呼母亲与泛称假说",
+      "assumptions": [
+        "不等于亲子关系"
+      ]
+    },
+    {
+      "id": "unseen",
+      "lean_definition": "StarRail.AmphoreusTombChecks.unseen",
+      "source_refs": [
+        "q5950L189Ref0",
+        "q5950L190Ref0",
+        "q5950L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "九十七天及当时无人看见",
+      "assumptions": [
+        "只限演算内该阶段的人"
+      ]
+    },
+    {
+      "id": "offsets",
+      "lean_definition": "StarRail.AmphoreusTombChecks.offsets",
+      "source_refs": [
+        "q5950L181Ref0",
+        "q5950L255Ref0",
+        "q5950L521Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "讲述序号、传输目标与访问索引各相差一",
+      "assumptions": [
+        "不合并三个计数对象"
+      ]
+    },
+    {
+      "id": "same_access",
+      "lean_definition": "StarRail.AmphoreusTombChecks.same_access",
+      "source_refs": [
+        "q5950L255Ref0",
+        "q5950L404Ref0",
+        "q5950L490Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三次访问标签相同",
+      "assumptions": [
+        "不假定访问成功"
+      ]
+    },
+    {
+      "id": "shared_cycle",
+      "lean_definition": "StarRail.AmphoreusTombChecks.shared_cycle",
+      "source_refs": [
+        "q5950L255Ref0",
+        "q5950L281Ref0",
+        "q5950L432Ref0",
+        "q5950L505Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个分支归档对象与访问索引一致",
+      "assumptions": [
+        "据权杖显示"
+      ]
+    },
+    {
+      "id": "nonmonotone",
+      "lean_definition": "StarRail.AmphoreusTombChecks.nonmonotone",
+      "source_refs": [
+        "q5950L281Ref0",
+        "q5950L432Ref0",
+        "q5950L505Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第一与第三归档读数相同，第二至第三回落18.182个百分点",
+      "assumptions": [
+        "分支独立计量，不预设单一累计表"
+      ]
+    },
+    {
+      "id": "keys_left",
+      "lean_definition": "StarRail.AmphoreusTombChecks.keys_left",
+      "source_refs": [
+        "q5950L360Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三把密钥取一余二",
+      "assumptions": [
+        "丹恒当时判断"
+      ]
+    },
+    {
+      "id": "archive",
+      "lean_definition": "StarRail.AmphoreusTombChecks.archive",
+      "source_refs": [
+        "q5950L286Ref0",
+        "q5950L436Ref0",
+        "q5950L509Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三分支各有完成报告",
+      "assumptions": [
+        "分支归档独立于回忆格式化"
+      ]
+    },
+    {
+      "id": "gaze_insufficient",
+      "lean_definition": "StarRail.AmphoreusTombChecks.gaze_insufficient",
+      "source_refs": [
+        "q5950L337Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无赐力则不满足令使必要条件",
+      "assumptions": [
+        "不由一瞥推断令使"
+      ]
+    },
+    {
+      "id": "page_condition",
+      "lean_definition": "StarRail.AmphoreusTombChecks.page_condition",
+      "source_refs": [
+        "q5950L345Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "书页身份与注视触发条件分开",
+      "assumptions": [
+        "岁月消失且所记一切佚失"
+      ]
+    },
+    {
+      "id": "each_future",
+      "lean_definition": "StarRail.AmphoreusTombChecks.each_future",
+      "source_refs": [
+        "q5950L346Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来每一昔涟实例的能力",
+      "assumptions": [
+        "仅采纳昔涟预测"
+      ]
+    },
+    {
+      "id": "increasing_A",
+      "lean_definition": "StarRail.AmphoreusTombChecks.increasing_A",
+      "source_refs": [
+        "q5950L234Ref0",
+        "q5950L238Ref0",
+        "q5950L243Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "片段A三次显示递增",
+      "assumptions": [
+        "千分之一百分点"
+      ]
+    },
+    {
+      "id": "increasing_C",
+      "lean_definition": "StarRail.AmphoreusTombChecks.increasing_C",
+      "source_refs": [
+        "q5950L375Ref0",
+        "q5950L380Ref0",
+        "q5950L385Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "片段C三次显示递增",
+      "assumptions": [
+        "独立取样"
+      ]
+    },
+    {
+      "id": "increasing_D",
+      "lean_definition": "StarRail.AmphoreusTombChecks.increasing_D",
+      "source_refs": [
+        "q5950L470Ref0",
+        "q5950L473Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "片段D两次显示递增",
+      "assumptions": [
+        "有报错也保留显示次序"
+      ]
+    },
+    {
+      "id": "same_reading",
+      "lean_definition": "StarRail.AmphoreusTombChecks.same_reading",
+      "source_refs": [
+        "q5950L238Ref0",
+        "q5950L523Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "片段A第二读数与E相同",
+      "assumptions": [
+        "只比较数值"
+      ]
+    },
+    {
+      "id": "statuses",
+      "lean_definition": "StarRail.AmphoreusTombChecks.statuses",
+      "source_refs": [
+        "q5950L247Ref0",
+        "q5950L328Ref0",
+        "q5950L386Ref0",
+        "q5950L388Ref0",
+        "q5950L393Ref0",
+        "q5950L474Ref0",
+        "q5950L483Ref0",
+        "q5950L524Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "A至D的完成内容相同，E只见报错",
+      "assumptions": [
+        "不假定片段E已经结束"
+      ]
+    },
+    {
+      "id": "interrupted",
+      "lean_definition": "StarRail.AmphoreusTombChecks.interrupted",
+      "source_refs": [
+        "q5950L386Ref0",
+        "q5950L393Ref0",
+        "q5950L474Ref0",
+        "q5950L483Ref0",
+        "q5950L524Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "C与D先报错又显示完成，E保留报错",
+      "assumptions": [
+        "不把错误当作失败终态"
+      ]
+    },
+    {
+      "id": "book",
+      "lean_definition": "StarRail.AmphoreusTombChecks.book",
+      "source_refs": [
+        "q5950L546Ref0",
+        "q5950L552Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "扉页和旧声同文不同来源",
+      "assumptions": [
+        "核对引述内文"
+      ]
+    },
+    {
+      "id": "matrix",
+      "lean_definition": "StarRail.AmphoreusTombChecks.matrix",
+      "source_refs": [
+        "q5950L556Ref0",
+        "q5950L557Ref0",
+        "q5950L569Ref0",
+        "q5950L570Ref0",
+        "q5950L583Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "访问目标、称号与当前空无",
+      "assumptions": [
+        "不回填其他协议名，不断言从未存在"
+      ]
+    },
+    {
+      "id": "departure",
+      "lean_definition": "StarRail.AmphoreusTombChecks.departure",
+      "source_refs": [
+        "q5950L559Ref0",
+        "q5950L560Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "循环内的照看可能与超出循环的去向",
+      "assumptions": [
+        "反事实内才引入可能情形"
+      ]
+    },
+    {
+      "id": "disputed",
+      "lean_definition": "StarRail.AmphoreusTombChecks.disputed",
+      "source_refs": [
+        "q5950L591Ref0",
+        "q5950L592Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合作之说受黑天鹅质疑",
+      "assumptions": [
+        "怀疑本身不是否定命题"
+      ]
+    },
+    {
+      "id": "reinterpretation",
+      "lean_definition": "StarRail.AmphoreusTombChecks.reinterpretation",
+      "source_refs": [
+        "q5950L600Ref0",
+        "q5950L602Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重编承诺和后来对无瑕的解释",
+      "assumptions": [
+        "不倒推承诺初义"
+      ]
+    },
+    {
+      "id": "necessity",
+      "lean_definition": "StarRail.AmphoreusTombChecks.necessity",
+      "source_refs": [
+        "q5950L615Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三月七安宁所需条件",
+      "assumptions": [
+        "只核人物预测，不推出充分性"
+      ]
+    },
+    {
+      "id": "protection",
+      "lean_definition": "StarRail.AmphoreusTombChecks.protection",
+      "source_refs": [
+        "q5950L620Ref0",
+        "q5950L622Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "伪装被识破与保护仍有效",
+      "assumptions": [
+        "不推真身被夺"
+      ]
+    },
+    {
+      "id": "contested_plan",
+      "lean_definition": "StarRail.AmphoreusTombChecks.contested_plan",
+      "source_refs": [
+        "q5950L631Ref0",
+        "q5950L633Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救银河预言与丹恒反驳",
+      "assumptions": [
+        "各自条件单独检验"
+      ]
+    },
+    {
+      "id": "necessary_pair",
+      "lean_definition": "StarRail.AmphoreusTombChecks.necessary_pair",
+      "source_refs": [
+        "q5950L645Ref0",
+        "q5950L646Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新生要求舍弃并忘却",
+      "assumptions": [
+        "战斗结束未注明胜者"
+      ]
+    },
+    {
+      "id": "local_failure",
+      "lean_definition": "StarRail.AmphoreusTombChecks.local_failure",
+      "source_refs": [
+        "q5950L256Ref0",
+        "q5950L349Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "访问失败与存忆机制继续的条件解释",
+      "assumptions": [
+        "采纳丹恒推断且假定机制持续"
+      ]
+    },
+    {
+      "id": "distinct_samples",
+      "lean_definition": "StarRail.AmphoreusTombChecks.distinct_samples",
+      "source_refs": [
+        "q5950L234Ref0",
+        "q5950L320Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "片段B与A首读数相差0.012个百分点",
+      "assumptions": [
+        "不同片段读数差不作同一进度"
+      ]
+    }
+  ]
+}
