@@ -472,3 +472,7 @@ import StarRail.AmphoreusWayHome5934
 import StarRail.AmphoreusWayHome5934Extra
 import StarRail.AmphoreusWayHomeGraph
 import StarRail.AmphoreusWayHomeChecks
+import StarRail.AmphoreusWanderer5946
+import StarRail.AmphoreusWanderer5946Extra
+import StarRail.AmphoreusWandererGraph
+import StarRail.AmphoreusWandererChecks
