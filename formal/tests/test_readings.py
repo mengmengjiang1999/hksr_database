@@ -64,3 +64,24 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual(f["left"]["left"], {"op": "lit", "value": 223})
         self.assertEqual(f["right"]["right"]["args"], [])
         self.assertNotEqual(f["right"]["right"]["name"], f["left"]["right"]["name"])
+
+    def test_winter_questions_and_requests_keep_the_source_voice(self):
+        base = Path(__file__).resolve().parents[1] / "data" / "jarilo-winter"
+        for task, key, speaker, force, role in [
+            (261, "203", "三月七", "question", "丹恒"),
+            (1928, "370", "三月七", "question", "丹恒"),
+            (1928, "417", "克拉拉", "request", "提米"),
+            (1928, "418", "游荡机器人", "question", "克拉拉"),
+        ]:
+            with self.subTest(task=task, key=key):
+                line = readings.annotations((base / f"{task}.txt").read_text())[key][0]
+                expr = readings.parse(line, speaker, readings.empty_pack())
+                speech = expr["left" if force == "request" else "right"]
+                self.assertEqual(speech["force"], force)
+                self.assertEqual(speech["speaker"], {"const": speaker})
+                body = speech["body"]
+                if key == "418":
+                    self.assertEqual(body["force"], "permission")
+                    self.assertEqual(body["speaker"], {"const": role})
+                else:
+                    self.assertIn({"const": role}, body["args"])

@@ -2362,15 +2362,15 @@ def q261L202Record : SourceReading :=
 theorem q261L202_contents_closed : q261L202Record.ContentsClosed := by decide
 
 def q261L203 : StarRail.Rich.Formula :=
-  .conj (.ascription .conjecture (.const "三月七") (none) (.forallE "过去开拓旅程" "t" (.pred "折腾不轻/2" [(.var "t"), (.const "首日")]))) (.ascription .question (.const "丹恒") (none) (.pred "认同/2" [(.const "丹恒"), (.const "首日折腾概括")]))
+  .conj (.ascription .conjecture (.const "三月七") (none) (.forallE "过去开拓旅程" "t" (.pred "折腾不轻/2" [(.var "t"), (.const "首日")]))) (.ascription .question (.const "三月七") (none) (.pred "认同/2" [(.const "丹恒"), (.const "首日折腾概括")]))
 
 def q261L203Record : SourceReading :=
   { id := "q261L203",
     sourceRefs := ["q261L203Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q261L:node:3v9ymtszfj6T1704869872830", "reported:三月七", "node:3v9ymtszfj6T1704869872830"⟩,
-    reading := "G:F过去开拓旅程,t:折腾不轻 $t 首日&Q丹恒:认同 丹恒 首日折腾概括", status := .formalized,
+    reading := "G:F过去开拓旅程,t:折腾不轻 $t 首日&Q:认同 丹恒 首日折腾概括", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "G:F过去开拓旅程,t:折腾不轻 $t 首日&Q丹恒:认同 丹恒 首日折腾概括", content := q261L203 }] }
+    alternatives := [{ id := "selected", reason := "G:F过去开拓旅程,t:折腾不轻 $t 首日&Q:认同 丹恒 首日折腾概括", content := q261L203 }] }
 
 theorem q261L203_contents_closed : q261L203Record.ContentsClosed := by decide
 

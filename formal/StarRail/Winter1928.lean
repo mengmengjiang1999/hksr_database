@@ -4377,15 +4377,15 @@ def q1928L369Record : SourceReading :=
 theorem q1928L369_contents_closed : q1928L369Record.ContentsClosed := by decide
 
 def q1928L370 : StarRail.Rich.Formula :=
-  .conj (.ascription .promise (.const "三月七") (none) (.pred "能修好/2" [(.const "众人"), (.const "供能装置")])) (.ascription .question (.const "丹恒") (none) (.pred "确认/1" [(.const "能修好供能装置")]))
+  .conj (.ascription .promise (.const "三月七") (none) (.pred "能修好/2" [(.const "众人"), (.const "供能装置")])) (.ascription .question (.const "三月七") (none) (.pred "确认/2" [(.const "丹恒"), (.const "能修好供能装置")]))
 
 def q1928L370Record : SourceReading :=
   { id := "q1928L370",
     sourceRefs := ["q1928L370Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1928L:node:72wfooonjqlT1704965830764", "reported:三月七", "node:72wfooonjqlT1704965830764"⟩,
-    reading := "M:能修好 众人 供能装置&Q丹恒:确认 能修好供能装置", status := .formalized,
+    reading := "M:能修好 众人 供能装置&Q:确认 丹恒 能修好供能装置", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "M:能修好 众人 供能装置&Q丹恒:确认 能修好供能装置", content := q1928L370 }] }
+    alternatives := [{ id := "selected", reason := "M:能修好 众人 供能装置&Q:确认 丹恒 能修好供能装置", content := q1928L370 }] }
 
 theorem q1928L370_contents_closed : q1928L370Record.ContentsClosed := by decide
 
@@ -4936,28 +4936,28 @@ def q1928L416Record : SourceReading :=
 theorem q1928L416_contents_closed : q1928L416Record.ContentsClosed := by decide
 
 def q1928L417 : StarRail.Rich.Formula :=
-  .conj (.ascription .request (.const "提米") (none) (.pred "开门/1" [(.const "提米")])) (.ascription .wish (.const "克拉拉") (none) (.pred "见到/2" [(.const "克拉拉"), (.const "史瓦罗")]))
+  .conj (.ascription .request (.const "克拉拉") (none) (.pred "开门/1" [(.const "提米")])) (.ascription .wish (.const "克拉拉") (none) (.pred "见到/2" [(.const "克拉拉"), (.const "史瓦罗")]))
 
 def q1928L417Record : SourceReading :=
   { id := "q1928L417",
     sourceRefs := ["q1928L417Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1928L:node:newv49c4mxT1704966063092", "reported:克拉拉", "node:newv49c4mxT1704966063092"⟩,
-    reading := "R提米:开门 提米&W克拉拉:见到 克拉拉 史瓦罗", status := .formalized,
+    reading := "R:开门 提米&W克拉拉:见到 克拉拉 史瓦罗", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "R提米:开门 提米&W克拉拉:见到 克拉拉 史瓦罗", content := q1928L417 }] }
+    alternatives := [{ id := "selected", reason := "R:开门 提米&W克拉拉:见到 克拉拉 史瓦罗", content := q1928L417 }] }
 
 theorem q1928L417_contents_closed : q1928L417Record.ContentsClosed := by decide
 
 def q1928L418 : StarRail.Rich.Formula :=
-  .conj (.pred "检测到/2" [(.const "游荡机器人"), (.const "外来者")]) (.ascription .question (.const "克拉拉") (none) (.ascription .permission (.const "克拉拉") (none) (.pred "放行/2" [(.const "游荡机器人"), (.const "众人")])))
+  .conj (.pred "检测到/2" [(.const "游荡机器人"), (.const "外来者")]) (.ascription .question (.const "游荡机器人") (none) (.ascription .permission (.const "克拉拉") (none) (.pred "放行/2" [(.const "游荡机器人"), (.const "众人")])))
 
 def q1928L418Record : SourceReading :=
   { id := "q1928L418",
     sourceRefs := ["q1928L418Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1928L:node:newv49c4mxT1704966063092", "reported:游荡机器人", "node:newv49c4mxT1704966063092"⟩,
-    reading := "检测到 游荡机器人 外来者&Q克拉拉:A克拉拉:放行 游荡机器人 众人", status := .formalized,
+    reading := "检测到 游荡机器人 外来者&Q:A克拉拉:放行 游荡机器人 众人", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "检测到 游荡机器人 外来者&Q克拉拉:A克拉拉:放行 游荡机器人 众人", content := q1928L418 }] }
+    alternatives := [{ id := "selected", reason := "检测到 游荡机器人 外来者&Q:A克拉拉:放行 游荡机器人 众人", content := q1928L418 }] }
 
 theorem q1928L418_contents_closed : q1928L418Record.ContentsClosed := by decide
 
