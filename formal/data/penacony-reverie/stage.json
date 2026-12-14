@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "penacony-reverie",
+  "scope": "喧哗与骚动·酒店与入梦",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2681",
+      "raw_sha256": "67a52b865633efdbabf861f36558dc394444a30fcafa370446e25fda7c0f6812",
+      "readings": "penacony-reverie/2681.txt",
+      "namespace": "StarRail.PenaconyReverie2681",
+      "extra_namespace": "StarRail.PenaconyReverie2681Extra",
+      "inline_choices": [
+        [
+          394,
+          395
+        ],
+        [
+          396,
+          399
+        ],
+        [
+          400,
+          401
+        ]
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2682",
+      "raw_sha256": "dc47591ae461a7a56568881b8329f27fd79c6a99c0135c6554cd2436dcdf547f",
+      "readings": "penacony-reverie/2682.txt",
+      "namespace": "StarRail.PenaconyReverie2682",
+      "extra_namespace": "StarRail.PenaconyReverie2682Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json"
+  ],
+  "graph_data": "penacony-reverie/graphs.json",
+  "graph_namespace": "StarRail.PenaconyReverieGraph",
+  "bridge_data": "penacony-reverie/bridges.json"
+}
