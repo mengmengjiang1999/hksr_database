@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "any_firefly_entry_method_detected",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.any_firefly_entry_method_detected",
+      "source_refs": [
+        "q6748L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤任一潜入方法均在被发现预报范围",
+      "assumptions": [
+        "只针对流萤，且银狼援引情报 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mere_attempt_triggers_detection",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.mere_attempt_triggers_detection",
+      "source_refs": [
+        "q6748L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "流萤尝试入梦即被察觉条件",
+      "assumptions": [
+        "不泛化所有客人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "success_does_not_end_pursuit",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.success_does_not_end_pursuit",
+      "source_refs": [
+        "q6748L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "潜入成功仍无法摆脱家族追捕",
+      "assumptions": [
+        "进入成功不等于安全 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unprotected_entry_keeps_risk_condition",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.unprotected_entry_keeps_risk_condition",
+      "source_refs": [
+        "q6748L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "普通人贸然入无保护忆域才适用遭苦预测",
+      "assumptions": [
+        "不称所有忆域必伤害所有人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fighting_permission_is_conditional",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.fighting_permission_is_conditional",
+      "source_refs": [
+        "q6748L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "处理虫群许可依赖能好受",
+      "assumptions": [
+        "许可不等于已发生战斗或所有敌人可打 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "memory_overload_is_conditional",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.memory_overload_is_conditional",
+      "source_refs": [
+        "q6748L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "海量回忆同时涌入触发难承受预测",
+      "assumptions": [
+        "不把每次恢复都当致命 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "free_movement_requires_memoria_mastery",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.free_movement_requires_memoria_mastery",
+      "source_refs": [
+        "q6748L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦中自由行动要求掌握忆质性质",
+      "assumptions": [
+        "必要不反转为充分，不要求掌握全部理论 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_mastery_no_free_movement",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.no_mastery_no_free_movement",
+      "source_refs": [
+        "q6748L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同规则的逆否检查",
+      "assumptions": [
+        "人物sort和同一梦范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "opening_noise_promise_scope",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.opening_noise_promise_scope",
+      "source_refs": [
+        "q6748L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开幕杂音承诺覆盖所有该sort",
+      "assumptions": [
+        "承诺非已兑现，开幕时不扩到永久 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "attack_plan_is_not_executed_fact",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.attack_plan_is_not_executed_fact",
+      "source_refs": [
+        "q6748L16Ref0",
+        "q6748L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "突袭计划发言不证明实际袭击",
+      "assumptions": [
+        "显式反例模型，保留后文不可行纠正 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "asking_armor_cause_does_not_supply_it",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.asking_armor_cause_does_not_supply_it",
+      "source_refs": [
+        "q6748L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "机甲不能启动的原因问句不提供原因",
+      "assumptions": [
+        "不补操控者或机制 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "bodily_container_and_region_are_compatible",
+      "lean_definition": "StarRail.PenaconyFinale2Checks.bodily_container_and_region_are_compatible",
+      "source_refs": [
+        "q6742L190Ref0",
+        "q6748L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "维生舱和阿斯德纳边缘两个身体描述可以共存",
+      "assumptions": [
+        "显式一致模型；容器和空间坐标不互斥，不认为梦景即肉身所在地 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
