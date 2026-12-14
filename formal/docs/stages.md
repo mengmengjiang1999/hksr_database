@@ -175,7 +175,8 @@
 | 此刻，将群星付之一笑·月与魔术师，王与马戏团 | 1 篇，86 条组合记录，15 条剧情定理 | `92dced1` | [#169](https://github.com/mengmengjiang1999/hksr_database/pull/169)，基于 #168 | [132 项测试、78248 条声明审计通过](planarcadia-circus-moon-acceptance.md) |
 | 此刻，将群星付之一笑·世界图像的时代 | 1 篇，299 条组合记录，16 条剧情定理 | `47761db` | [#170](https://github.com/mengmengjiang1999/hksr_database/pull/170)，基于 #169 | [132 项测试、78588 条声明审计通过](planarcadia-circus-pictures-acceptance.md) |
 | 此刻，将群星付之一笑·普尔奇内拉的奇妙冒险 | 1 篇，480 条组合记录，18 条剧情定理 | `584e01d` | [#171](https://github.com/mengmengjiang1999/hksr_database/pull/171)，基于 #170 | [132 项测试、79122 条声明审计通过](planarcadia-circus-adventure-acceptance.md) |
-| 此刻，将群星付之一笑·笑吧！我的眼泪 | 1 篇，514 条组合记录，20 条剧情定理 | `lean/05-08-04-tears` | 基于 #171 单独交付 | [132 项测试、79684 条声明审计通过](planarcadia-circus-tears-acceptance.md) |
+| 此刻，将群星付之一笑·笑吧！我的眼泪 | 1 篇，514 条组合记录，20 条剧情定理 | `83fe57f` | [#172](https://github.com/mengmengjiang1999/hksr_database/pull/172)，基于 #171 | [132 项测试、79684 条声明审计通过](planarcadia-circus-tears-acceptance.md) |
+| 此刻，将群星付之一笑·愚者们的片尾 | 1 篇，817 条组合记录，19 条剧情定理 | `lean/05-08-05-credits` | 基于 #172 单独交付 | [132 项测试、80567 条声明审计通过](planarcadia-circus-credits-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
