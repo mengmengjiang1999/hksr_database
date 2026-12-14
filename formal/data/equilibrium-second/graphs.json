@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "equilibrium-second",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:2100",
+      "title": "「均衡」的试炼·贰",
+      "raw_sha256": "85e5138203000ebfcc3716aea6ba87a91d69f2e0677de9e8b15d6ab8a42e34d1",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "3005df46839520c9a0731ad8c85b4809aa8c784b40861b83349481b16d64932d",
+      "roots": [
+        "qh8w8ocpfmjT1703235417941"
+      ],
+      "nodes": [
+        {
+          "id": "qh8w8ocpfmjT1703235417941",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "qh8w8ocpfmjT1703235417941"
+        ],
+        "terminals": [
+          "qh8w8ocpfmjT1703235417941"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "qh8w8ocpfmjT1703235417941": [
+            "qh8w8ocpfmjT1703235417941"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}

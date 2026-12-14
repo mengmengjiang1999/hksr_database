@@ -177,7 +177,8 @@
 | 此刻，将群星付之一笑·普尔奇内拉的奇妙冒险 | 1 篇，480 条组合记录，18 条剧情定理 | `584e01d` | [#171](https://github.com/mengmengjiang1999/hksr_database/pull/171)，基于 #170 | [132 项测试、79122 条声明审计通过](planarcadia-circus-adventure-acceptance.md) |
 | 此刻，将群星付之一笑·笑吧！我的眼泪 | 1 篇，514 条组合记录，20 条剧情定理 | `83fe57f` | [#172](https://github.com/mengmengjiang1999/hksr_database/pull/172)，基于 #171 | [132 项测试、79684 条声明审计通过](planarcadia-circus-tears-acceptance.md) |
 | 此刻，将群星付之一笑·愚者们的片尾 | 1 篇，817 条组合记录，19 条剧情定理 | `b86c0af` | [#173](https://github.com/mengmengjiang1999/hksr_database/pull/173)，基于 #172 | [132 项测试、80567 条声明审计通过](planarcadia-circus-credits-acceptance.md) |
-| 宇宙均衡·「均衡」的试炼·壹 | 1 篇，24 条组合记录，11 条剧情定理 | `lean/00-01-01-first` | 基于 #173 单独交付 | [132 项测试、80619 条声明审计通过](equilibrium-first-acceptance.md) |
+| 宇宙均衡·「均衡」的试炼·壹 | 1 篇，24 条组合记录，11 条剧情定理 | `b75db13` | [#174](https://github.com/mengmengjiang1999/hksr_database/pull/174)，基于 #173 | [132 项测试、80619 条声明审计通过](equilibrium-first-acceptance.md) |
+| 宇宙均衡·「均衡」的试炼·贰 | 1 篇，4 条组合记录，8 条剧情定理 | `lean/00-01-02-second` | 基于 #174 单独交付 | [132 项测试、80641 条声明审计通过](equilibrium-second-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
