@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "common_origin_does_not_erase_current_form_difference",
+      "lean_definition": "StarRail.WardanceB2Checks.common_origin_does_not_erase_current_form_difference",
+      "source_refs": [
+        "q4150L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同源近基因不等于同形态",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "similar_drug_mechanism_does_not_mean_same_composition",
+      "lean_definition": "StarRail.WardanceB2Checks.similar_drug_mechanism_does_not_mean_same_composition",
+      "source_refs": [
+        "q4150L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同机制不等同成分同药性",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "toxin_suppression_does_not_guarantee_no_fear_from_brutality",
+      "lean_definition": "StarRail.WardanceB2Checks.toxin_suppression_does_not_guarantee_no_fear_from_brutality",
+      "source_refs": [
+        "q4150L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "狼毒抑制不保证对凶威无恐惧",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_fresh_food_implies_hunger_not_death",
+      "lean_definition": "StarRail.WardanceB2Checks.no_fresh_food_implies_hunger_not_death",
+      "source_refs": [
+        "q4150L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无血肉→饥饿不补必死",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "joint_inspection_identifies_processed_borisin_tissue",
+      "lean_definition": "StarRail.WardanceB2Checks.joint_inspection_identifies_processed_borisin_tissue",
+      "source_refs": [
+        "q4150L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "机甲来源组织进一步明确为步离",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "moonrage_has_different_cultural_evaluations_and_unsolved_therapy",
+      "lean_definition": "StarRail.WardanceB2Checks.moonrage_has_different_cultural_evaluations_and_unsolved_therapy",
+      "source_refs": [
+        "q4150L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "月狂理解不同且治疗未明",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "shared_alliance_future_requires_three_peoples_cooperation",
+      "lean_definition": "StarRail.WardanceB2Checks.shared_alliance_future_requires_three_peoples_cooperation",
+      "source_refs": [
+        "q4150L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三族共盟为联盟未来必要条件",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "recovery_treatment_was_applied_after_rebirth_not_proven_success",
+      "lean_definition": "StarRail.WardanceB2Checks.recovery_treatment_was_applied_after_rebirth_not_proven_success",
+      "source_refs": [
+        "q4150L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "施恢复术不证明全部恢复成功",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "teachers_hoped_political_results_remain_belief_worlds",
+      "lean_definition": "StarRail.WardanceB2Checks.teachers_hoped_political_results_remain_belief_worlds",
+      "source_refs": [
+        "q4150L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "政治好处是施术者信念",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "office_vacancy_follows_treatment_event",
+      "lean_definition": "StarRail.WardanceB2Checks.office_vacancy_follows_treatment_event",
+      "source_refs": [
+        "q4150L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "撤司鼎职在施术之后",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "danhengt_recollection_reports_two_groups",
+      "lean_definition": "StarRail.WardanceB2Checks.danhengt_recollection_reports_two_groups",
+      "source_refs": [
+        "q4150L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒转述两个群体",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reported_two_is_compatible_with_mozes_earlier_minimum_two",
+      "lean_definition": "StarRail.WardanceB2Checks.reported_two_is_compatible_with_mozes_earlier_minimum_two",
+      "source_refs": [
+        "q4150L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二符合此前至少二但不抹转述精度差",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "maintaining_fox_appearance_requires_continued_medicine",
+      "lean_definition": "StarRail.WardanceB2Checks.maintaining_fox_appearance_requires_continued_medicine",
+      "source_refs": [
+        "q4150L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "维持伪装必须持续服药",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "chaos_is_necessary_for_hope_of_restored_power_in_danheng_belief",
+      "lean_definition": "StarRail.WardanceB2Checks.chaos_is_necessary_for_hope_of_restored_power_in_danheng_belief",
+      "source_refs": [
+        "q4150L183Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "混乱仅为复权希望必要条件",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "arrest_requires_irrefutable_evidence_not_suspicion",
+      "lean_definition": "StarRail.WardanceB2Checks.arrest_requires_irrefutable_evidence_not_suspicion",
+      "source_refs": [
+        "q4150L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "嫌疑不够，需要铁证拿人",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "invitation_plan_carries_corpse_and_route_to_dragon_masters",
+      "lean_definition": "StarRail.WardanceB2Checks.invitation_plan_carries_corpse_and_route_to_dragon_masters",
+      "source_refs": [
+        "q4150L190Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "送遗体路线图是相邀计划",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "applied_memory_treatment_does_not_establish_full_recovery",
+      "lean_definition": "StarRail.WardanceB2Checks.applied_memory_treatment_does_not_establish_full_recovery",
+      "source_refs": [
+        "q4150L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "治疗存在与恢复未发生可兼容",
+      "assumptions": [
+        "灵砂视角；回忆、角色推论和法定证据门槛不混合；跨节仅作显式候选桥接。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
