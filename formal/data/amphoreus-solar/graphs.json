@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-solar",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7160",
+      "title": "烈阳啊，为迷途照明前路",
+      "raw_sha256": "69cce6253e59ec5f1a26d802c75157e33a3b37b458228ebf18cc8e428cf58503",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "53e68e1d90e6d6b168f933043198b6b366756a26ee3fea1f69f5665ae8995a15",
+      "roots": [
+        "1eolez1wxjqT1775722279148"
+      ],
+      "nodes": [
+        {
+          "id": "1eolez1wxjqT1775722279148",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "1eolez1wxjqT1775722279148"
+        ],
+        "terminals": [
+          "1eolez1wxjqT1775722279148"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "1eolez1wxjqT1775722279148": [
+            "1eolez1wxjqT1775722279148"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
