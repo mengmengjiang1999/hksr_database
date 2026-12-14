@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "one_observation_cannot_be_both_empty_and_detailed",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.one_observation_cannot_be_both_empty_and_detailed",
+      "source_refs": [
+        "bw105367L54Ref0",
+        "bw105367L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归寂的骰先说看不见，后称看到大量星际遗物。",
+      "assumptions": [
+        "同时采纳两次观察且按同域互斥解释才矛盾。"
+      ]
+    },
+    {
+      "id": "a_retracted_report_can_coexist_with_the_correction",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.a_retracted_report_can_coexist_with_the_correction",
+      "source_refs": [
+        "bw105367L54Ref0",
+        "bw105367L55Ref0",
+        "bw105367L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可以记录早先发言，采纳亚婆离质疑和后一次更正，同时否定先前内容。",
+      "assumptions": [
+        "给出言说与内容分离的反模型。"
+      ]
+    },
+    {
+      "id": "satiety_conflict_requires_common_history_and_meaning",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.satiety_conflict_requires_common_history_and_meaning",
+      "source_refs": [
+        "bw105367L57Ref0",
+        "bw107925L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归寂的骰称从未满足，虚照回溯太初称曾获首次也是末次满足。",
+      "assumptions": [
+        "须展示相应双层问答并选全旧恩怨项，采纳双方，贪饕与奥博洛斯同指，太初属于所称过往且理解所得也算满足。"
+      ]
+    },
+    {
+      "id": "the_two_horns_of_the_dilemma",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.the_two_horns_of_the_dilemma",
+      "source_refs": [
+        "bw105367L146Ref0",
+        "bw105367L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "继续转化与失去幻月分别引向吞城与全亡的风险。",
+      "assumptions": [
+        "采纳两项说法，另假设至少发生其一。"
+      ]
+    },
+    {
+      "id": "the_predicament_is_not_an_exhaustive_choice",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.the_predicament_is_not_an_exhaustive_choice",
+      "source_refs": [
+        "bw105367L146Ref0",
+        "bw105367L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两项条件预测本身没有穷尽可能方案。",
+      "assumptions": [
+        "展示两个前件都假的模型。"
+      ]
+    },
+    {
+      "id": "two_survival_tests",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.two_survival_tests",
+      "source_refs": [
+        "bw105367L151Ref0",
+        "bw105710L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次全亡警告各自允许从幸存者反推。",
+      "assumptions": [
+        "两次均采纳不死途的话，分别给出符合各自范围的幸存条件，不偷换时间或群体。"
+      ]
+    },
+    {
+      "id": "surviving_among_beasts_requires_commitment",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.surviving_among_beasts_requires_commitment",
+      "source_refs": [
+        "bw105367L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若未贯彻道路，依该说法无法在兽群存续。",
+      "assumptions": [
+        "把不死途的判断作为必要条件采纳。"
+      ]
+    },
+    {
+      "id": "predicted_costs_share_a_condition",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.predicted_costs_share_a_condition",
+      "source_refs": [
+        "bw105367L211Ref0",
+        "bw105367L212Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接替幻月将同时面临公司介入和不人道研究两项预警。",
+      "assumptions": [
+        "采纳两句预测并另设接替成立。"
+      ]
+    },
+    {
+      "id": "miracle_has_a_price_if_adopted",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.miracle_has_a_price_if_adopted",
+      "source_refs": [
+        "bw105367L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "创造若等同奇迹，代价高昂。",
+      "assumptions": [
+        "采纳虚照条件判断并满足其前件。"
+      ]
+    },
+    {
+      "id": "rescue_numbers_are_consecutive",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.rescue_numbers_are_consecutive",
+      "source_refs": [
+        "bw105367L237Ref0",
+        "bw105367L242Ref0",
+        "bw105367L246Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "连续报数每步加一。",
+      "assumptions": [
+        "三次序号在各自时点采纳，未用作总人口。"
+      ]
+    },
+    {
+      "id": "first_and_last_counts_require_distinct_states",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.first_and_last_counts_require_distinct_states",
+      "source_refs": [
+        "bw105367L237Ref0",
+        "bw105367L246Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "首末报数不能共用一次快照。",
+      "assumptions": [
+        "采用相同灯塔和序号量度。"
+      ]
+    },
+    {
+      "id": "temporary_local_respite_is_not_permanent_global_survival",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.temporary_local_respite_is_not_permanent_global_survival",
+      "source_refs": [
+        "bw105367L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "交换换得附近短期存续不保证全城永续。",
+      "assumptions": [
+        "给出局部判断真且全城永续假的模型。"
+      ]
+    },
+    {
+      "id": "reported_lower_bound_exceeds_the_factory_count",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.reported_lower_bound_exceeds_the_factory_count",
+      "source_refs": [
+        "bw105367L265Ref0",
+        "bw105710L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灯塔回忆中转述的城内数量下界比产线所见至少多九百二十二。",
+      "assumptions": [
+        "采纳产线报数与嵌套引语，按上千的字面下界计算。"
+      ]
+    },
+    {
+      "id": "the_counts_cannot_be_of_the_same_unchanged_stock",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.the_counts_cannot_be_of_the_same_unchanged_stock",
+      "source_refs": [
+        "bw105367L265Ref0",
+        "bw105710L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上千与七十八无法描述同一不变库存。",
+      "assumptions": [
+        "除采纳双方和字面下界，还需数量同域同值，记忆与产线未自动对齐。"
+      ]
+    },
+    {
+      "id": "death_would_disclose_the_secret",
+      "lean_definition": "StarRail.PlanarcadiaBeast4Checks.death_would_disclose_the_secret",
+      "source_refs": [
+        "bw105367L276Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死亡条件触发公开秘密的预言。",
+      "assumptions": [
+        "采纳预言并另外给出死亡事实。"
+      ]
+    }
+  ]
+}

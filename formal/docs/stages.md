@@ -169,7 +169,8 @@
 | 挥掷千星的筹码·神话哲学与公正游戏 | 1 篇，181 条组合记录，16 条剧情定理 | `f21c8d5` | [#163](https://github.com/mengmengjiang1999/hksr_database/pull/163)，基于 #162 | [132 项测试、76016 条声明审计通过](planarcadia-chips-justice-acceptance.md) |
 | 月升之前，与兽共舞·剧场及其复象 | 1 篇，654 条组合记录，16 条剧情定理 | `63c222e` | [#164](https://github.com/mengmengjiang1999/hksr_database/pull/164)，基于 #163 | [132 项测试、76709 条声明审计通过](planarcadia-beast-theatre-acceptance.md) |
 | 月升之前，与兽共舞·知识、沉默、擦肩而过 | 1 篇，416 条组合记录，15 条剧情定理 | `9eaf7b9` | [#165](https://github.com/mengmengjiang1999/hksr_database/pull/165)，基于 #164 | [132 项测试、77166 条声明审计通过](planarcadia-beast-knowledge-acceptance.md) |
-| 月升之前，与兽共舞·无私的基因 | 1 篇，218 条组合记录，11 条剧情定理 | `lean/05-07-03-gene` | 基于 #165 单独交付 | [132 项测试、77412 条声明审计通过](planarcadia-beast-gene-acceptance.md) |
+| 月升之前，与兽共舞·无私的基因 | 1 篇，218 条组合记录，11 条剧情定理 | `045ea08` | [#166](https://github.com/mengmengjiang1999/hksr_database/pull/166)，基于 #165 | [132 项测试、77412 条声明审计通过](planarcadia-beast-gene-acceptance.md) |
+| 月升之前，与兽共舞·人造天堂，脑髓地狱 | 1 篇，285 条组合记录，15 条剧情定理 | `lean/05-07-04-heaven` | 基于 #166 单独交付 | [132 项测试、77738 条声明审计通过](planarcadia-beast-heaven-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
