@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "parasitism_implies_progressive_control",
+      "lean_definition": "StarRail.Fox1Checks.parasitism_implies_progressive_control",
+      "source_refs": [
+        "q2186L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寄生后逐渐扎根与控制宿主",
+      "assumptions": [
+        "采用寒鸦机制内容；逐渐不换成附身瞬间完全操纵 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "short_possession_cannot_fully_control",
+      "lean_definition": "StarRail.Fox1Checks.short_possession_cannot_fully_control",
+      "source_refs": [
+        "q2186L370Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "短期附身不能完全支配",
+      "assumptions": [
+        "范围为人类宿主；不能从诱骗者全面夺舍自称反推实际完整控制 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "talisman_only_claims_temporary_suppression",
+      "lean_definition": "StarRail.Fox1Checks.talisman_only_claims_temporary_suppression",
+      "source_refs": [
+        "q2186L370Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "符纸暂压岁阳影响",
+      "assumptions": [
+        "不推出解除附身或永久保护 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "achieved_goal_triggers_promised_departure",
+      "lean_definition": "StarRail.Fox1Checks.achieved_goal_triggers_promised_departure",
+      "source_refs": [
+        "q2186L293Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "达成目的则承诺离开",
+      "assumptions": [
+        "承诺非已履行，目的主体浮烟 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "departure_requires_goal_in_later_promise",
+      "lean_definition": "StarRail.Fox1Checks.departure_requires_goal_in_later_promise",
+      "source_refs": [
+        "q2186L378Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后次表述把达成目的当离开必要条件",
+      "assumptions": [
+        "与293合成双条件需离开/达成谓词同义桥，未暗中合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "visible_form_does_not_remove_reported_possession",
+      "lean_definition": "StarRail.Fox1Checks.visible_form_does_not_remove_reported_possession",
+      "source_refs": [
+        "q2186L379Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见外显仍附身",
+      "assumptions": [
+        "视觉分离不是寄生解除证据 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "immunity_excludes_a_different_spirit",
+      "lean_definition": "StarRail.Fox1Checks.immunity_excludes_a_different_spirit",
+      "source_refs": [
+        "q2186L611Ref0",
+        "q2186L679Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已有岁阳依附使另一岁阳不能占夺",
+      "assumptions": [
+        "严格sp≠other；后章修正规则尚未引用 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "immunity_does_not_exclude_the_same_spirit",
+      "lean_definition": "StarRail.Fox1Checks.immunity_does_not_exclude_the_same_spirit",
+      "source_refs": [
+        "q2186L679Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一般规则不禁止同一岁阳继续控制",
+      "assumptions": [
+        "Unit实体/状态非空且所有sort真；只展示同一者不满足不同者前件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "stronger_spirit_only_makes_fusion_possible",
+      "lean_definition": "StarRail.Fox1Checks.stronger_spirit_only_makes_fusion_possible",
+      "source_refs": [
+        "q2186L637Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "强吞弱是可能暂融合",
+      "assumptions": [
+        "可能性经epistemicReach见证，不升级实际已吞或永久同一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "external_stimulus_makes_fusion_unstable",
+      "lean_definition": "StarRail.Fox1Checks.external_stimulus_makes_fusion_unstable",
+      "source_refs": [
+        "q2186L638Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "外力刺激下融合易崩溃",
+      "assumptions": [
+        "易崩溃不等于每次必崩溃 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "freedom_application_is_conditional",
+      "lean_definition": "StarRail.Fox1Checks.freedom_application_is_conditional",
+      "source_refs": [
+        "q2186L643Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "化危机后意图申请归自由",
+      "assumptions": [
+        "意图只到申请，不是承诺批准 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "application_has_no_approval_guarantee",
+      "lean_definition": "StarRail.Fox1Checks.application_has_no_approval_guarantee",
+      "source_refs": [
+        "q2186L643Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "明确不保证审批结果",
+      "assumptions": [
+        "不把后续不自由认定违反批准承诺 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "defeat_and_survival_are_distinct_reports",
+      "lean_definition": "StarRail.Fox1Checks.defeat_and_survival_are_distinct_reports",
+      "source_refs": [
+        "q2186L776Ref0",
+        "q2186L783Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战败与尚存并不矛盾",
+      "assumptions": [
+        "击败与杀灭不同谓词；不认定尾巴已死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "undying_rule_needs_explicit_book_content",
+      "lean_definition": "StarRail.Fox1Checks.undying_rule_needs_explicit_book_content",
+      "source_refs": [
+        "q2186L783Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "典籍声称岁阳不灭",
+      "assumptions": [
+        "采用引述内容作为前提，不创全局自然公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
