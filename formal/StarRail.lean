@@ -292,3 +292,7 @@ import StarRail.AmphoreusCoreflame5054
 import StarRail.AmphoreusCoreflame5054Extra
 import StarRail.AmphoreusCoreflameGraph
 import StarRail.AmphoreusCoreflameChecks
+import StarRail.AmphoreusStrife5053
+import StarRail.AmphoreusStrife5053Extra
+import StarRail.AmphoreusStrifeGraph
+import StarRail.AmphoreusStrifeChecks
