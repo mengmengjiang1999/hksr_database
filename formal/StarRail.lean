@@ -388,3 +388,7 @@ import StarRail.AmphoreusScroll5420
 import StarRail.AmphoreusScroll5420Extra
 import StarRail.AmphoreusScrollGraph
 import StarRail.AmphoreusScrollChecks
+import StarRail.AmphoreusChest5430
+import StarRail.AmphoreusChest5430Extra
+import StarRail.AmphoreusChestGraph
+import StarRail.AmphoreusChestChecks

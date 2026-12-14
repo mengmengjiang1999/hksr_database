@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "shares",
+      "lean_definition": "StarRail.AmphoreusChestChecks.shares",
+      "source_refs": [
+        "q5420L310Ref0",
+        "q5420L313Ref0",
+        "q5430L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "巴特鲁斯拿两成，赛飞儿拿八成",
+      "assumptions": [
+        "两节是同一次分成，归属巴特鲁斯的份额按本节自述取值"
+      ]
+    },
+    {
+      "id": "two_speakers",
+      "lean_definition": "StarRail.AmphoreusChestChecks.two_speakers",
+      "source_refs": [
+        "q5419L115Ref0",
+        "q5430L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谎言成真的机制在两位说话者处分别展开",
+      "assumptions": [
+        "当前受影响者均相信才推出各自可及的可能情形，不要求同一世界"
+      ]
+    },
+    {
+      "id": "sole_survivor",
+      "lean_definition": "StarRail.AmphoreusChestChecks.sole_survivor",
+      "source_refs": [
+        "q5430L51Ref0",
+        "q5430L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赛飞儿称自己是多洛斯唯一幸存者",
+      "assumptions": [
+        "不把个人未见过他城幸存者扩成他城无人幸存"
+      ]
+    },
+    {
+      "id": "playback",
+      "lean_definition": "StarRail.AmphoreusChestChecks.playback",
+      "source_refs": [
+        "q5430L55Ref0",
+        "q5430L143Ref0",
+        "q5420L299Ref0",
+        "q5430L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回放两句表面发声者为巴特鲁斯的话",
+      "assumptions": [
+        "只验证被操纵片段与早先话轮公式一致，不断言本人自主发言"
+      ]
+    },
+    {
+      "id": "same_story",
+      "lean_definition": "StarRail.AmphoreusChestChecks.same_story",
+      "source_refs": [
+        "q5430L58Ref0",
+        "q5430L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "声称听过与表面附和内容一致",
+      "assumptions": [
+        "只比较被转述的旧事，不保证表面承认属实"
+      ]
+    },
+    {
+      "id": "contradiction",
+      "lean_definition": "StarRail.AmphoreusChestChecks.contradiction",
+      "source_refs": [
+        "q5430L60Ref0",
+        "q5430L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此前称讲过与事后否认何时冲突",
+      "assumptions": [
+        "须采纳两次说法且祭司学徒经历就是未透露的那段经历"
+      ]
+    },
+    {
+      "id": "confidence",
+      "lean_definition": "StarRail.AmphoreusChestChecks.confidence",
+      "source_refs": [
+        "q5430L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "向任何人提及的可能性都被否定",
+      "assumptions": [
+        "保留赛飞儿断言的绝对强度，未作为全知叙述"
+      ]
+    },
+    {
+      "id": "counterfactual",
+      "lean_definition": "StarRail.AmphoreusChestChecks.counterfactual",
+      "source_refs": [
+        "q5430L109Ref0",
+        "q5430L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完全掌控时仍会被识破",
+      "assumptions": [
+        "仅在假设成立的反事实状态下讨论"
+      ]
+    },
+    {
+      "id": "dispute",
+      "lean_definition": "StarRail.AmphoreusChestChecks.dispute",
+      "source_refs": [
+        "q5430L111Ref0",
+        "q5430L124Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缺少赛飞儿也能成事与无法取胜",
+      "assumptions": [
+        "两种说法都须采纳且分别满足缺席条件，成事与取胜指同一目标"
+      ]
+    },
+    {
+      "id": "response",
+      "lean_definition": "StarRail.AmphoreusChestChecks.response",
+      "source_refs": [
+        "q5430L124Ref0",
+        "q5430L126Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "考虑回去与被持续监视的条件承诺",
+      "assumptions": [
+        "未断言已经回到奥赫玛"
+      ]
+    },
+    {
+      "id": "takeover",
+      "lean_definition": "StarRail.AmphoreusChestChecks.takeover",
+      "source_refs": [
+        "q5430L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "放松警惕时可能被接管",
+      "assumptions": [
+        "可能被接管不意味着已发生，后一句需实际接管为前提"
+      ]
+    },
+    {
+      "id": "alias_alive",
+      "lean_definition": "StarRail.AmphoreusChestChecks.alias_alive",
+      "source_refs": [
+        "q5430L148Ref0",
+        "q5430L150Ref0",
+        "q5430L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赛飞儿称巴特鲁斯为扎格列斯并说祂仍活着",
+      "assumptions": [
+        "需本场称呼同指和知识可及关系自反，未把传声话轮归给祂"
+      ]
+    },
+    {
+      "id": "unique_knowledge",
+      "lean_definition": "StarRail.AmphoreusChestChecks.unique_knowledge",
+      "source_refs": [
+        "q5430L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "他人中只有赛飞儿能知晓此事",
+      "assumptions": [
+        "按当时其他世间人论域，不把被知者自己计入"
+      ]
+    },
+    {
+      "id": "terms",
+      "lean_definition": "StarRail.AmphoreusChestChecks.terms",
+      "source_refs": [
+        "q5430L181Ref0",
+        "q5430L195Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "留在织坊邀请与一天反悔期限",
+      "assumptions": [
+        "践行时过后不再赶走，回忆中分别采纳许可和要求"
+      ]
+    },
+    {
+      "id": "successor",
+      "lean_definition": "StarRail.AmphoreusChestChecks.successor",
+      "source_refs": [
+        "q5430L201Ref0",
+        "q5430L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凯妮斯是第二十七位同名身份继承者",
+      "assumptions": [
+        "按来古士的身份序数陈述，不推本人转生次数"
+      ]
+    },
+    {
+      "id": "potential_target",
+      "lean_definition": "StarRail.AmphoreusChestChecks.potential_target",
+      "source_refs": [
+        "q5430L208Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒不知道开拓者所在位置仍担心其遭跟踪",
+      "assumptions": [
+        "以自己被盯为前提，男女模板都指开拓者"
+      ]
+    },
+    {
+      "id": "public_account",
+      "lean_definition": "StarRail.AmphoreusChestChecks.public_account",
+      "source_refs": [
+        "q5430L214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死亡报告与公民认定的凶手",
+      "assumptions": [
+        "归责限定圣城公民信念范围"
+      ]
+    },
+    {
+      "id": "aftermath",
+      "lean_definition": "StarRail.AmphoreusChestChecks.aftermath",
+      "source_refs": [
+        "q5430L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "倒地者尚有气息与几天后恢复",
+      "assumptions": [
+        "恢复为白厄有照料条件的推测"
+      ]
+    },
+    {
+      "id": "mortal_end",
+      "lean_definition": "StarRail.AmphoreusChestChecks.mortal_end",
+      "source_refs": [
+        "q5430L214Ref0",
+        "q5430L269Ref0",
+        "q5430L271Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死亡消息与若虫传声分属人身和交流能力",
+      "assumptions": [
+        "接受哈托努斯对传声者的判断和阿格莱雅对自身的说明"
+      ]
+    },
+    {
+      "id": "absolute_end",
+      "lean_definition": "StarRail.AmphoreusChestChecks.absolute_end",
+      "source_refs": [
+        "q5430L269Ref0",
+        "q5430L271Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把人的旅程结束理解成必定不能再传声时有冲突",
+      "assumptions": [
+        "需要额外加入该排斥规则"
+      ]
+    },
+    {
+      "id": "vessel",
+      "lean_definition": "StarRail.AmphoreusChestChecks.vessel",
+      "source_refs": [
+        "q5430L277Ref0",
+        "q5430L278Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "千年织物的神性与孩子所赠饰品",
+      "assumptions": [
+        "不默认饰品在织物论域内"
+      ]
+    },
+    {
+      "id": "request_only",
+      "lean_definition": "StarRail.AmphoreusChestChecks.request_only",
+      "source_refs": [
+        "q5430L283Ref0",
+        "q5430L285Ref0",
+        "q5430L286Ref0",
+        "q5430L290Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "铸魂保留神性、过滤人性与当事人请求",
+      "assumptions": [
+        "取哈托努斯说明和阿格莱雅的要求，未来助力仅作可能，不推出已完成"
+      ]
+    },
+    {
+      "id": "suspicion",
+      "lean_definition": "StarRail.AmphoreusChestChecks.suspicion",
+      "source_refs": [
+        "q5430L294Ref0",
+        "q5430L295Ref0",
+        "q5430L298Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄仍在怀疑死讯可能是计划",
+      "assumptions": [
+        "需一切均为计策才推出缇宝知情的猜测"
+      ]
+    }
+  ]
+}
