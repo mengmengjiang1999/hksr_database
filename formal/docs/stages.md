@@ -9,7 +9,9 @@
 | 六任务语义回填 | 1422段对白、1615覆盖单元、1026组合记录 | `2b8ff62` | [#3](https://github.com/mengmengjiang1999/hksr_database/pull/3)，草稿，base为组合语义分支 | [来源、1719声明审计与66测试通过](clause-validation.md)；远端无CI检查 |
 | 空间站六任务验收 | 全部源文本块、图审核、共享规则与解释检查 | `7f9a30d` | [#4](https://github.com/mengmengjiang1999/hksr_database/pull/4)，草稿，base为对白回填分支 | [76测试、1995声明审计通过](chapter-acceptance.md) |
 | 列车过渡与雅利洛开章 | 完整2587与238：196段对白、41个附加块、282覆盖单元、212组合记录；其余12雅利洛任务仅盘点 | `0311afc` | [#5](https://github.com/mengmengjiang1999/hksr_database/pull/5)，草稿，base 为 PR #4 分支 | [来源、覆盖、84测试及2259声明审计通过](jarilo-opening-acceptance.md) |
-| 于枯索的冬夜里 | 251 至 1929 共 12 篇，2786 条组合记录，10 条剧情定理 | `lean/01-01-withering-wintry-night` | 基于 PR #5 分支单独交付 | [89 测试、5116 声明审计通过](jarilo-winter-acceptance.md) |
+| 于枯索的冬夜里 | 251 至 1929 共 12 篇，2786 条组合记录，10 条剧情定理 | `b089b9c` | [#6](https://github.com/mengmengjiang1999/hksr_database/pull/6)，基于 #5 | [89 测试、5116 声明审计通过](jarilo-winter-acceptance.md) |
+| 冬夜问话角色校正 | 两篇共四处发言人，附回归测试 | `679bebb` | [#7](https://github.com/mengmengjiang1999/hksr_database/pull/7)，基于 #6 | 90 项测试、5116 条声明审计通过 |
+| 于曈昽的骄阳下 | 11 篇，1859 条组合记录，13 条剧情定理 | `lean/01-02-in-the-sweltering-morning-sun` | 基于 #7 单独交付 | [90 项测试、7043 条声明审计通过](jarilo-sun-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
