@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "location_safety_requires_adopting_detective_belief",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.location_safety_requires_adopting_detective_belief",
+      "source_refs": [
+        "q7180L88Ref0",
+        "q7180L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "留筹码已定位能否接上安全条件",
+      "assumptions": [
+        "实际定位→具定位能力桥、采用侦探信念在当前成立；信念可错故显式perspective 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revenge_condition_limits_noninterference",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.revenge_condition_limits_noninterference",
+      "source_refs": [
+        "q7180L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真弘复仇才有不阻承诺",
+      "assumptions": [
+        "无实际复仇或执行假定 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_cause_excludes_known_candidate",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.unknown_cause_excludes_known_candidate",
+      "source_refs": [
+        "q7180L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未知原因是无某已知原因",
+      "assumptions": [
+        "不是不知道有原因，不把共同发生当因果 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_swallowed_warrior_is_herald",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.each_swallowed_warrior_is_herald",
+      "source_refs": [
+        "q7180L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每位被吞三战士为谒者",
+      "assumptions": [
+        "按局部sort，不把全部世界战士泛化 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_swallowed_warrior_once_wore_mask",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.each_swallowed_warrior_once_wore_mask",
+      "source_refs": [
+        "q7180L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每人曾戴面具",
+      "assumptions": [
+        "不推各有独占面具或同刻佩戴 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "swallowed_cannot_lie",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.swallowed_cannot_lie",
+      "source_refs": [
+        "q7180L182Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "影吞物不能说谎",
+      "assumptions": [
+        "对实际对象需影吞sort，不能偷及所有生物 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "warriors_accepted_into_game_requires_shared_domain",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.warriors_accepted_into_game_requires_shared_domain",
+      "source_refs": [
+        "q7180L180Ref0",
+        "q7180L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三战士接谒者入局规则",
+      "assumptions": [
+        "明确同为战队成员和采用姬子信念视角，期望1人不当实际人数1 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "physiological_scope_is_explicit",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.physiological_scope_is_explicit",
+      "source_refs": [
+        "q7180L153Ref0",
+        "q7180L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "早先抹生理痛觉是范围有限陈述",
+      "assumptions": [
+        "210补丰饶技术不等于153早先已知全部 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "score_ninetytwo_not_certainty",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.score_ninetytwo_not_certainty",
+      "source_refs": [
+        "q7180L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "92%预测不是100%",
+      "assumptions": [
+        "数值仍是角色推测，非客观定罪概率 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_identity_does_not_remove_actual_cause",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.unknown_identity_does_not_remove_actual_cause",
+      "source_refs": [
+        "q7180L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无已知原因但实际有原因的可满足模型",
+      "assumptions": [
+        "双状态非真空知识模型，正确否定存在已知项 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "absent_evidence_not_exoneration",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.absent_evidence_not_exoneration",
+      "source_refs": [
+        "q7180L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未找到指使证据不推未指使",
+      "assumptions": [
+        "模型采用实际无证据命题而拒绝所欲推论 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "inability_to_compute_risk_not_zero_risk",
+      "lean_definition": "StarRail.PlanarcadiaTrial6Checks.inability_to_compute_risk_not_zero_risk",
+      "source_refs": [
+        "q7180L211Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未算出风险不等风险0",
+      "assumptions": [
+        "显式风险7反例，不声称剧情真实等级7 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
