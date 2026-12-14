@@ -301,6 +301,46 @@
       "assumptions": [
         "需一切均为计策才推出缇宝知情的猜测"
       ]
+    },
+    {
+      "id": "adopted_remaining_hint",
+      "lean_definition": "StarRail.NavigationChestChecks.adopted_remaining_hint",
+      "source_refs": [
+        "q5430LT2Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "还有宝藏保留任务提示断言",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "adopted_appearance_hint",
+      "lean_definition": "StarRail.NavigationChestChecks.adopted_appearance_hint",
+      "source_refs": [
+        "q5430LT2Ref11"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "宝藏出现保留任务提示断言",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "appearance_does_not_complete_take_objective",
+      "lean_definition": "StarRail.NavigationChestChecks.appearance_does_not_complete_take_objective",
+      "source_refs": [
+        "q5430LT2Ref11"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非空反例中宝藏出现而未拿走；祈使目标不视为完成",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。",
+        "负面结论的反例实体域及状态域均为 Unit，所有相关分类都为 True，未靠空域成立。"
+      ]
     }
   ]
 }

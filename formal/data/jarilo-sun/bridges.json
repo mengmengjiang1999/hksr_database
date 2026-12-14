@@ -208,6 +208,33 @@
         "采用Wiki转录的战斗触发提示；不同触发阶段不视作同一状态。",
         "两个已采纳数值不同会排除该组时点映射相等；并非无条件假定所有不同标签都对应不同状态。"
       ]
+    },
+    {
+      "id": "ceremony_waiting_hint_matches_dialogue",
+      "lean_definition": "StarRail.NavigationSunChecks.ceremony_waiting_hint_matches_dialogue",
+      "source_refs": [
+        "q1923LT2Ref4",
+        "q1923L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "候场尚未开始在模板与正文一致",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "ceremony_has_not_started_at_waiting_stage",
+      "lean_definition": "StarRail.NavigationSunChecks.ceremony_has_not_started_at_waiting_stage",
+      "source_refs": [
+        "q1923LT2Ref4"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否定仅在候场阶段成立，休息目标不视为已完成",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
     }
   ]
 }

@@ -281,8 +281,21 @@ def q1923LT1Part1Record : SourceReading :=
 
 theorem q1923LT1Part1_contents_closed : q1923LT1Part1Record.ContentsClosed := by decide
 
+def q1923LT2Part1 : StarRail.Rich.Formula :=
+  .at "继任仪式候场" (.neg (.pred "开始/1" [(.const "布洛妮娅继任仪式")]))
+
+def q1923LT2Part1Record : SourceReading :=
+  { id := "q1923LT2Part1",
+    sourceRefs := ["q1923LT2Ref4"],
+    scope := ⟨"hsr-mainline-1.0", "q1923L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "@继任仪式候场:!开始 布洛妮娅继任仪式", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "@继任仪式候场:!开始 布洛妮娅继任仪式", content := q1923LT2Part1 }] }
+
+theorem q1923LT2Part1_contents_closed : q1923LT2Part1Record.ContentsClosed := by decide
+
 -- Metadata and alternatives remain grouped; there is no implicit conjunction.
-def records : List SourceReading := [q1923LO1Record, q1923LO2Record, q1923LO3Record, q1923LO4Record, q1923LO5Record, q1923LO6Record, q1923LO7Record, q1923LO8Record, q1923LO9Record, q1923LO10Record, q1923LO11Record, q1923LO12Record, q1923LO13Record, q1923LO14Record, q1923LO15Record, q1923LO16Record, q1923LO17Record, q1923LO18Record, q1923LO19Record, q1923LO20Record, q1923LT1Part1Record]
+def records : List SourceReading := [q1923LO1Record, q1923LO2Record, q1923LO3Record, q1923LO4Record, q1923LO5Record, q1923LO6Record, q1923LO7Record, q1923LO8Record, q1923LO9Record, q1923LO10Record, q1923LO11Record, q1923LO12Record, q1923LO13Record, q1923LO14Record, q1923LO15Record, q1923LO16Record, q1923LO17Record, q1923LO18Record, q1923LO19Record, q1923LO20Record, q1923LT1Part1Record, q1923LT2Part1Record]
 
 theorem all_record_contents_closed : ∀ record ∈ records, record.ContentsClosed := by decide
 

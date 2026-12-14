@@ -150,6 +150,89 @@
       "assumptions": [
         "仅固定两项观测，独立改变其生死。"
       ]
+    },
+    {
+      "id": "parting_request_matches_memory",
+      "lean_definition": "StarRail.NavigationShadowChecks.parting_request_matches_memory",
+      "source_refs": [
+        "q2742LT2Ref3",
+        "q2742L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分别请求保留原记忆转述",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "escape_request_matches_memory",
+      "lean_definition": "StarRail.NavigationShadowChecks.escape_request_matches_memory",
+      "source_refs": [
+        "q2742LT2Ref4",
+        "q2742L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "逃跑仍请求而不是已完成",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "fearless_request_matches_memory",
+      "lean_definition": "StarRail.NavigationShadowChecks.fearless_request_matches_memory",
+      "source_refs": [
+        "q2742LT2Ref5",
+        "q2742L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不惧不回头仍为请求",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "reunion_forecast_matches_memory",
+      "lean_definition": "StarRail.NavigationShadowChecks.reunion_forecast_matches_memory",
+      "source_refs": [
+        "q2742LT2Ref6",
+        "q2742L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重逢仍属预测",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "adopting_quote_retains_prediction_force",
+      "lean_definition": "StarRail.NavigationShadowChecks.adopting_quote_retains_prediction_force",
+      "source_refs": [
+        "q2742LT2Ref6"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采用回忆引用仍只得到姐姐预测话语",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。"
+      ]
+    },
+    {
+      "id": "predicted_reunion_is_not_actual_reunion",
+      "lean_definition": "StarRail.NavigationShadowChecks.predicted_reunion_is_not_actual_reunion",
+      "source_refs": [
+        "q2742LT2Ref6"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非空反例：重逢预测不证明现实已重逢",
+      "assumptions": [
+        "模板和正文同阶段、同句的重复仅证明所选择编码相同；不同来源引用独立保留。",
+        "Holds 前提显式采用对应内容；证言、猜测、请求和预测不自动成为现实事实。",
+        "负面结论的反例实体域及状态域均为 Unit，所有相关分类都为 True，未靠空域成立。"
+      ]
     }
   ]
 }

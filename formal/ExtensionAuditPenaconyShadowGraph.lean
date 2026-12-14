@@ -12,3 +12,9 @@ import StarRail
 #check StarRail.PenaconyShadowChecks.testimony_and_list_counts
 #check StarRail.PenaconyShadowChecks.three_named_features
 #check StarRail.PenaconyShadowChecks.distinct_stones_leave_fate_open
+#check StarRail.NavigationShadowChecks.parting_request_matches_memory
+#check StarRail.NavigationShadowChecks.escape_request_matches_memory
+#check StarRail.NavigationShadowChecks.fearless_request_matches_memory
+#check StarRail.NavigationShadowChecks.reunion_forecast_matches_memory
+#check StarRail.NavigationShadowChecks.adopting_quote_retains_prediction_force
+#check StarRail.NavigationShadowChecks.predicted_reunion_is_not_actual_reunion

@@ -812,3 +812,8 @@ import StarRail.Equilibrium62101
 import StarRail.Equilibrium62101Extra
 import StarRail.Equilibrium6Graph
 import StarRail.Equilibrium6Checks
+import StarRail.NavigationStationChecks
+import StarRail.NavigationSunChecks
+import StarRail.NavigationShadowChecks
+import StarRail.NavigationChestChecks
+import StarRail.NavigationFirstSunChecks

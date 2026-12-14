@@ -138,8 +138,50 @@ def q5693LT1Part1Record : SourceReading :=
 
 theorem q5693LT1Part1_contents_closed : q5693LT1Part1Record.ContentsClosed := by decide
 
+def q5693LT2Part1_reading1 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "任务引语") (none) (.ascription .prediction (.const "神谕") (none) (.forallE "神谕持续阶段" "t" (.implies (.neg (.pred "灰白黎明显著于/1" [(.var "t")])) (.pred "肩负于/3" [(.const "神谕受言者"), (.const "骄阳"), (.var "t")]))))
+
+def q5693LT2Part1_reading2 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "任务引语") (none) (.ascription .prediction (.const "神谕") (none) (.conj (.forallE "神谕持续阶段" "t" (.implies (.neg (.pred "灰白黎明显著于/1" [(.var "t")])) (.pred "肩负于/3" [(.const "神谕受言者"), (.const "骄阳"), (.var "t")]))) (.existsE "未来时点" "u" (.pred "灰白黎明显著于/1" [(.var "u")]))))
+
+def q5693LT2Part1Record : SourceReading :=
+  { id := "q5693LT2Part1",
+    sourceRefs := ["q5693LT2Ref5"],
+    scope := ⟨"hsr-mainline-3.4", "q5693L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "H任务引语:P神谕:F神谕持续阶段,t:(!灰白黎明显著于 $t>肩负于 神谕受言者 骄阳 $t) || H任务引语:P神谕:((F神谕持续阶段,t:(!灰白黎明显著于 $t>肩负于 神谕受言者 骄阳 $t))&E未来时点,u:灰白黎明显著于 $u)", status := .candidateReadings,
+    incomplete := none,
+    alternatives := [{ id := "reading1", reason := "H任务引语:P神谕:F神谕持续阶段,t:(!灰白黎明显著于 $t>肩负于 神谕受言者 骄阳 $t)", content := q5693LT2Part1_reading1 }, { id := "reading2", reason := "H任务引语:P神谕:((F神谕持续阶段,t:(!灰白黎明显著于 $t>肩负于 神谕受言者 骄阳 $t))&E未来时点,u:灰白黎明显著于 $u)", content := q5693LT2Part1_reading2 }] }
+
+theorem q5693LT2Part1_contents_closed : q5693LT2Part1Record.ContentsClosed := by decide
+
+def q5693LT2Part2 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "任务引语") (none) (.ascription .prediction (.const "神谕") (none) (.conj (.pred "肩负/2" [(.const "神谕受言者"), (.const "骄阳")]) (.existsE "终止条件" "c" (.pred "持续界限为/2" [(.const "当前肩负"), (.var "c")]))))
+
+def q5693LT2Part2Record : SourceReading :=
+  { id := "q5693LT2Part2",
+    sourceRefs := ["q5693LT2Ref6"],
+    scope := ⟨"hsr-mainline-3.4", "q5693L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "?H任务引语:P神谕:(肩负 神谕受言者 骄阳&E终止条件,c:持续界限为 当前肩负 $c)", status := .modeledUnknown,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "?H任务引语:P神谕:(肩负 神谕受言者 骄阳&E终止条件,c:持续界限为 当前肩负 $c)", content := q5693LT2Part2 }] }
+
+theorem q5693LT2Part2_contents_closed : q5693LT2Part2Record.ContentsClosed := by decide
+
+def q5693LT2Part4 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "任务引语") (none) (.ascription .prediction (.const "神谕") (none) (.conj (.pred "肩负/2" [(.const "神谕受言者"), (.const "骄阳")]) (.existsE "终止条件" "c" (.pred "持续界限为/2" [(.const "当前肩负"), (.var "c")]))))
+
+def q5693LT2Part4Record : SourceReading :=
+  { id := "q5693LT2Part4",
+    sourceRefs := ["q5693LT2Ref8"],
+    scope := ⟨"hsr-mainline-3.4", "q5693L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "?H任务引语:P神谕:(肩负 神谕受言者 骄阳&E终止条件,c:持续界限为 当前肩负 $c)", status := .modeledUnknown,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "?H任务引语:P神谕:(肩负 神谕受言者 骄阳&E终止条件,c:持续界限为 当前肩负 $c)", content := q5693LT2Part4 }] }
+
+theorem q5693LT2Part4_contents_closed : q5693LT2Part4Record.ContentsClosed := by decide
+
 -- Metadata and alternatives remain grouped; there is no implicit conjunction.
-def records : List SourceReading := [q5693LO1Record, q5693LO2Record, q5693LO3Record, q5693LO4Record, q5693LO5Record, q5693LO6Record, q5693LO7Record, q5693LO8Record, q5693LO9Record, q5693LT1Part1Record]
+def records : List SourceReading := [q5693LO1Record, q5693LO2Record, q5693LO3Record, q5693LO4Record, q5693LO5Record, q5693LO6Record, q5693LO7Record, q5693LO8Record, q5693LO9Record, q5693LT1Part1Record, q5693LT2Part1Record, q5693LT2Part2Record, q5693LT2Part4Record]
 
 theorem all_record_contents_closed : ∀ record ∈ records, record.ContentsClosed := by decide
 

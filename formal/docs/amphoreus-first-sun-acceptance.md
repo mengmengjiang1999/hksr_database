@@ -1,5 +1,7 @@
 # 《因为太阳将要毁伤·英雄啊，点燃那最初的骄阳》验收
 
+[流程提示复核](task-hints.md)补入 7 条有出处的检查，最新统计见该页。下文保留分阶段验收记录。
+
 按 [BWIKI 社区目录存档](https://wiki.biligame.com/sr/index.php?title=因为太阳将要毁伤&oldid=63533) 核对分节与阅读顺序。解读只使用本地米游社 Wiki 转录的[固定来源](../data/amphoreus-first-sun/stage.json)。阅读顺序和对话导航边均不直接代表游戏事件的时序。
 
 | 编号与解读 | 任务 | 对白段 | 非空选项 | 图节点 |

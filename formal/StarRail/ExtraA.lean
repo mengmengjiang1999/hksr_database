@@ -398,8 +398,63 @@ def caExtra2199N30Record : SourceReading :=
 
 theorem caExtra2199N30_contents_closed : caExtra2199N30Record.ContentsClosed := by decide
 
+def nav2200T2P4 : StarRail.Rich.Formula :=
+  .ascription .conjecture (.const "任务提示") (none) (.pred "有异常/1" [(.const "当前监控室")])
+
+def nav2200T2P4Record : SourceReading :=
+  { id := "nav2200T2P4",
+    sourceRefs := ["nav2200T2P4Ref"],
+    scope := ⟨"hsr-mainline-1.0", "q2200:monitor-room-stage:112", "interpretation:task-stage-prompt", "T2"⟩,
+    reading := "或许的异常猜测，非确认存在阴谋。", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "或许的异常猜测，非确认存在阴谋。", content := nav2200T2P4 }] }
+
+theorem nav2200T2P4_contents_closed : nav2200T2P4Record.ContentsClosed := by decide
+
+def nav2200T2P6 : StarRail.Rich.Formula :=
+  .ascription .conjecture (.const "任务提示") (none) (.forallE "当前调查事项" "p" (.pred "理解/2" [(.const "银狼"), (.var "p")]))
+
+def nav2200T2P6Record : SourceReading :=
+  { id := "nav2200T2P6",
+    sourceRefs := ["nav2200T2P6Ref"],
+    scope := ⟨"hsr-mainline-1.0", "q2200:monitor-room-stage:142", "interpretation:task-stage-prompt", "T2"⟩,
+    reading := "似乎为推测；一切限当前监控室调查事项，不是银狼全知。", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "似乎为推测；一切限当前监控室调查事项，不是银狼全知。", content := nav2200T2P6 }] }
+
+theorem nav2200T2P6_contents_closed : nav2200T2P6Record.ContentsClosed := by decide
+
+def nav2200T2P8 : StarRail.Rich.Formula :=
+  .conj (.pred "点头/1" [(.const "银狼")]) (.ascription .conjecture (.const "任务提示") (none) (.pred "不简单/1" [(.const "当前事态")]))
+
+def nav2200T2P8Record : SourceReading :=
+  { id := "nav2200T2P8",
+    sourceRefs := ["nav2200T2P8Ref"],
+    scope := ⟨"hsr-mainline-1.0", "q2200:monitor-room-stage:156", "interpretation:task-stage-prompt", "T2"⟩,
+    reading := "点头行为与看来复杂的推测分开，不赋数值复杂度。", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "点头行为与看来复杂的推测分开，不赋数值复杂度。", content := nav2200T2P8 }] }
+
+theorem nav2200T2P8_contents_closed : nav2200T2P8Record.ContentsClosed := by decide
+
+def nav2200T2P9_reading1 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "任务提示") (none) (.ascription .assertion (.const "银狼") (none) (.forallE "当前操作者" "p" (.implies (.pred "触碰/2" [(.var "p"), (.const "当前光幕")]) (.ascription .prediction (.const "银狼") (none) (.existsE "怪现象" "e" (.pred "发生于触幕后/2" [(.var "e"), (.var "p")]))))))
+
+def nav2200T2P9_reading2 : StarRail.Rich.Formula :=
+  .ascription .hearsay (.const "任务提示") (none) (.ascription .assertion (.const "卡芙卡") (none) (.forallE "当前操作者" "p" (.implies (.pred "触碰/2" [(.var "p"), (.const "当前光幕")]) (.ascription .prediction (.const "卡芙卡") (none) (.existsE "怪现象" "e" (.pred "发生于触幕后/2" [(.var "e"), (.var "p")]))))))
+
+def nav2200T2P9Record : SourceReading :=
+  { id := "nav2200T2P9",
+    sourceRefs := ["nav2200T2P9Ref"],
+    scope := ⟨"hsr-mainline-1.0", "q2200:monitor-room-stage:160", "interpretation:task-stage-prompt", "T2"⟩,
+    reading := "她的指代为银狼/卡芙卡两候选；158银狼说明影像外壳、159卡芙卡提议穿过，不能强选。转述条件预测不证明已触碰或怪现象已发生。", status := .candidateReadings,
+    incomplete := none,
+    alternatives := [{ id := "reading1", reason := "H任务提示:S银狼:F当前操作者,p:(触碰 $p 当前光幕>P银狼:E怪现象,e:发生于触幕后 $e $p)", content := nav2200T2P9_reading1 }, { id := "reading2", reason := "H任务提示:S卡芙卡:F当前操作者,p:(触碰 $p 当前光幕>P卡芙卡:E怪现象,e:发生于触幕后 $e $p)", content := nav2200T2P9_reading2 }] }
+
+theorem nav2200T2P9_contents_closed : nav2200T2P9Record.ContentsClosed := by decide
+
 -- Metadata and alternatives remain grouped; there is no implicit conjunction.
-def records : List SourceReading := [caExtra2200N0P9Record, caExtra2200N0P10Record, caExtra2200N2Record, caExtra2200N3Record, caExtra2200N4Record, caExtra2200N5Record, caExtra2200N6Record, caExtra2200N7Record, caExtra2200N8Record, caExtra2199N11P9Record, caExtra2199N11P10Record, caExtra2199N11P11Record, caExtra2199N11P12Record, caExtra2199N13Record, caExtra2199N14Record, caExtra2199N15Record, caExtra2199N16Record, caExtra2199N17Record, caExtra2199N18Record, caExtra2199N19Record, caExtra2199N20Record, caExtra2199N21Record, caExtra2199N22Record, caExtra2199N24Record, caExtra2199N25Record, caExtra2199N26Record, caExtra2199N27Record, caExtra2199N28Record, caExtra2199N29Record, caExtra2199N30Record]
+def records : List SourceReading := [caExtra2200N0P9Record, caExtra2200N0P10Record, caExtra2200N2Record, caExtra2200N3Record, caExtra2200N4Record, caExtra2200N5Record, caExtra2200N6Record, caExtra2200N7Record, caExtra2200N8Record, caExtra2199N11P9Record, caExtra2199N11P10Record, caExtra2199N11P11Record, caExtra2199N11P12Record, caExtra2199N13Record, caExtra2199N14Record, caExtra2199N15Record, caExtra2199N16Record, caExtra2199N17Record, caExtra2199N18Record, caExtra2199N19Record, caExtra2199N20Record, caExtra2199N21Record, caExtra2199N22Record, caExtra2199N24Record, caExtra2199N25Record, caExtra2199N26Record, caExtra2199N27Record, caExtra2199N28Record, caExtra2199N29Record, caExtra2199N30Record, nav2200T2P4Record, nav2200T2P6Record, nav2200T2P8Record, nav2200T2P9Record]
 
 theorem all_record_contents_closed : ∀ record ∈ records, record.ContentsClosed := by decide
 

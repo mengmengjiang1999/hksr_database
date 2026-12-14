@@ -125,8 +125,34 @@ def q5430LT1Part1Record : SourceReading :=
 
 theorem q5430LT1Part1_contents_closed : q5430LT1Part1Record.ContentsClosed := by decide
 
+def q5430LT2Part1 : StarRail.Rich.Formula :=
+  .ascription .assertion (.const "任务提示") (none) (.pred "仍有/1" [(.const "后续可寻宝藏")])
+
+def q5430LT2Part1Record : SourceReading :=
+  { id := "q5430LT2Part1",
+    sourceRefs := ["q5430LT2Ref9"],
+    scope := ⟨"hsr-mainline-3.3", "q5430L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "S任务提示:仍有 后续可寻宝藏", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "S任务提示:仍有 后续可寻宝藏", content := q5430LT2Part1 }] }
+
+theorem q5430LT2Part1_contents_closed : q5430LT2Part1Record.ContentsClosed := by decide
+
+def q5430LT2Part3 : StarRail.Rich.Formula :=
+  .ascription .assertion (.const "任务提示") (none) (.pred "出现/1" [(.const "末尾提示宝藏")])
+
+def q5430LT2Part3Record : SourceReading :=
+  { id := "q5430LT2Part3",
+    sourceRefs := ["q5430LT2Ref11"],
+    scope := ⟨"hsr-mainline-3.3", "q5430L:template:T2", "interpretation:task-description", "T2"⟩,
+    reading := "S任务提示:出现 末尾提示宝藏", status := .formalized,
+    incomplete := none,
+    alternatives := [{ id := "selected", reason := "S任务提示:出现 末尾提示宝藏", content := q5430LT2Part3 }] }
+
+theorem q5430LT2Part3_contents_closed : q5430LT2Part3Record.ContentsClosed := by decide
+
 -- Metadata and alternatives remain grouped; there is no implicit conjunction.
-def records : List SourceReading := [q5430LO1Record, q5430LO2Record, q5430LO3Record, q5430LO4Record, q5430LO5Record, q5430LO6Record, q5430LO7Record, q5430LO8Record, q5430LT1Part1Record]
+def records : List SourceReading := [q5430LO1Record, q5430LO2Record, q5430LO3Record, q5430LO4Record, q5430LO5Record, q5430LO6Record, q5430LO7Record, q5430LO8Record, q5430LT1Part1Record, q5430LT2Part1Record, q5430LT2Part3Record]
 
 theorem all_record_contents_closed : ∀ record ∈ records, record.ContentsClosed := by decide
 

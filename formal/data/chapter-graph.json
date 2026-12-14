@@ -25,7 +25,7 @@
     },
     {
       "path": "formal/data/pack-rich-a.json",
-      "sha256": "a8fd1c2f840bd46700facd368c484f8b1c02c1a5ada7e37a38bd7233e0ff87bb"
+      "sha256": "1a1bc91ae83a0253c499839bfcac432c8c4c4edf4a069a16b6e1ca7ba3640ba1"
     },
     {
       "path": "formal/data/pack-rich-b.json",
@@ -41,7 +41,7 @@
     },
     {
       "path": "formal/data/pack-extra-a.json",
-      "sha256": "52957f8255e9ae331bfe6bdd5f8182a41369e282ff6f45bef1edfcb3b9fa3d61"
+      "sha256": "0aeb7632614e504c42cd91f4798668924a0467502e0616961e82340ae9f4a46b"
     },
     {
       "path": "formal/data/pack-extra-b.json",
@@ -1650,6 +1650,7 @@
             "ca2200n03n022Ref",
             "ca2200n03n023Ref",
             "ca2200n03n026Ref",
+            "nav2200Dialogue112Ref",
             "q2200Ref27",
             "q2200Ref28",
             "q2200Ref29",
@@ -1996,6 +1997,20 @@
                 "ca2200n03n026Ref"
               ],
               "primary_at_this_node": true
+            },
+            {
+              "kind": "rich",
+              "id": "nav2200Dialogue112",
+              "scope": {
+                "timeline": "hsr-mainline-1.0",
+                "phase": "q2200:monitor-room-stage:112",
+                "perspective": "interpretation:task-stage-prompt",
+                "branch": "node:am07nwh4iagT1702470010274"
+              },
+              "matching_refs": [
+                "nav2200Dialogue112Ref"
+              ],
+              "primary_at_this_node": true
             }
           ]
         },
@@ -2057,6 +2072,9 @@
             "ca2200n04n065Ref",
             "ca2200n04n066Ref",
             "ca2200n04n067Ref",
+            "nav2200Dialogue142Ref",
+            "nav2200Dialogue156Ref",
+            "nav2200Dialogue160Ref",
             "q2200Ref34",
             "q2200Ref35",
             "q2200Ref36",
@@ -3143,6 +3161,48 @@
               },
               "matching_refs": [
                 "ca2200n04n067Ref"
+              ],
+              "primary_at_this_node": true
+            },
+            {
+              "kind": "rich",
+              "id": "nav2200Dialogue142",
+              "scope": {
+                "timeline": "hsr-mainline-1.0",
+                "phase": "q2200:monitor-room-stage:142",
+                "perspective": "interpretation:task-stage-prompt",
+                "branch": "node:sti3q8o39oT1702470282923"
+              },
+              "matching_refs": [
+                "nav2200Dialogue142Ref"
+              ],
+              "primary_at_this_node": true
+            },
+            {
+              "kind": "rich",
+              "id": "nav2200Dialogue156",
+              "scope": {
+                "timeline": "hsr-mainline-1.0",
+                "phase": "q2200:monitor-room-stage:156",
+                "perspective": "interpretation:task-stage-prompt",
+                "branch": "node:sti3q8o39oT1702470282923"
+              },
+              "matching_refs": [
+                "nav2200Dialogue156Ref"
+              ],
+              "primary_at_this_node": true
+            },
+            {
+              "kind": "rich",
+              "id": "nav2200Dialogue160",
+              "scope": {
+                "timeline": "hsr-mainline-1.0",
+                "phase": "q2200:monitor-room-stage:160",
+                "perspective": "interpretation:task-stage-prompt",
+                "branch": "node:sti3q8o39oT1702470282923"
+              },
+              "matching_refs": [
+                "nav2200Dialogue160Ref"
               ],
               "primary_at_this_node": true
             }
