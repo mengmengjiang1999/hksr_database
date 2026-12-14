@@ -488,3 +488,7 @@ import StarRail.AmphoreusEarth5932
 import StarRail.AmphoreusEarth5932Extra
 import StarRail.AmphoreusEarthGraph
 import StarRail.AmphoreusEarthChecks
+import StarRail.AmphoreusTomb5950
+import StarRail.AmphoreusTomb5950Extra
+import StarRail.AmphoreusTombGraph
+import StarRail.AmphoreusTombChecks
