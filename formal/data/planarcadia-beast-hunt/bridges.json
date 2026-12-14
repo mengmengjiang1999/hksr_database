@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "avoiding_trouble_excludes_staying",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.avoiding_trouble_excludes_staying",
+      "source_refs": [
+        "bw106603L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "避免再遇麻烦排除滞留。",
+      "assumptions": [
+        "采纳虚照预测并假设确实避免麻烦。"
+      ]
+    },
+    {
+      "id": "the_dice_answer_needs_both_the_branch_and_the_request",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.the_dice_answer_needs_both_the_branch_and_the_request",
+      "source_refs": [
+        "bw106603L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "骰的附着物回应只在相应追问下适用。",
+      "assumptions": [
+        "给定两层展示条件、采纳许可并额外给出意愿。"
+      ]
+    },
+    {
+      "id": "materials_ready_across_three_prompts",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.materials_ready_across_three_prompts",
+      "source_refs": [
+        "bw106603L47Ref0",
+        "bw106603L91Ref0",
+        "bw106603L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三处提示所需齐备的内容相同。",
+      "assumptions": [
+        "比较内容结构，不合并场景。"
+      ]
+    },
+    {
+      "id": "proposed_increase_is_half_the_existing_fee",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.proposed_increase_is_half_the_existing_fee",
+      "source_refs": [
+        "bw106603L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "再提高五成的提议对应原报酬的三倍除以二。",
+      "assumptions": [
+        "采纳提议，以同一基数交叉相乘，不假设实际支付或整数舍入。"
+      ]
+    },
+    {
+      "id": "acting_on_a_revelation_in_pearls_alternatives",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.acting_on_a_revelation_in_pearls_alternatives",
+      "source_refs": [
+        "bw106603L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "秘密暴露时两人至少一人行动。",
+      "assumptions": [
+        "采纳不死途归给真珠的知识，在可达情景内假设秘密暴露。"
+      ]
+    },
+    {
+      "id": "actual_actor_if_knowledge_is_factive",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.actual_actor_if_knowledge_is_factive",
+      "source_refs": [
+        "bw106603L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若不死途未行动，能推出朽叶行动。",
+      "assumptions": [
+        "归因可信且知识可达关系自反，实际暴露并排除不死途。"
+      ]
+    },
+    {
+      "id": "recording_nine_requires_the_presence_premise_in_this_command",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.recording_nine_requires_the_presence_premise_in_this_command",
+      "source_refs": [
+        "bw106603L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在场触发切换录像的命令。",
+      "assumptions": [
+        "采纳命令内容并给出在场条件，未区分两个玩家实体。"
+      ]
+    },
+    {
+      "id": "being_watched_blocks_the_summons",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.being_watched_blocks_the_summons",
+      "source_refs": [
+        "bw106603L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "监视未结束时不能召集游侠。",
+      "assumptions": [
+        "展示对应回忆，采纳不死途条件判断并给出前件。"
+      ]
+    },
+    {
+      "id": "both_invitation_prompts_preserve_eligibility",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.both_invitation_prompts_preserve_eligibility",
+      "source_refs": [
+        "bw106603L186Ref0",
+        "bw106603L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次唤醒提示资格限制一致。",
+      "assumptions": [
+        "按同一嘉宾提示比较命题。"
+      ]
+    },
+    {
+      "id": "only_the_trailblazer_qualifies",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.only_the_trailblazer_qualifies",
+      "source_refs": [
+        "bw106603L186Ref0",
+        "bw106603L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在人这一域内，具备唤醒资格当且仅当是开拓者。",
+      "assumptions": [
+        "采纳提示的正面资格与唯一性。"
+      ]
+    },
+    {
+      "id": "option_to_compete_when_leaving_unavailable",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.option_to_compete_when_leaving_unavailable",
+      "source_refs": [
+        "bw106603L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "排除可离开后尚有可参赛。",
+      "assumptions": [
+        "按许可析取采纳，另排除离开许可，不断言已参赛。"
+      ]
+    },
+    {
+      "id": "the_game_cannot_end_with_the_shell_undefeated",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.the_game_cannot_end_with_the_shell_undefeated",
+      "source_refs": [
+        "bw106603L253Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "兽蜕未败时不能落幕。",
+      "assumptions": [
+        "采用绯英裁判规则，未把必要条件反向当充分条件。"
+      ]
+    },
+    {
+      "id": "imminent_game_predictions_match",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.imminent_game_predictions_match",
+      "source_refs": [
+        "bw106603L234Ref0",
+        "bw106603L268Ref0",
+        "bw106603L290Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三处开幕预告内容一致。",
+      "assumptions": [
+        "仅按预测内容比较。"
+      ]
+    },
+    {
+      "id": "a_loss_with_intent_would_require_exceptional_circumstances",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.a_loss_with_intent_would_require_exceptional_circumstances",
+      "source_refs": [
+        "bw106603L283Ref0",
+        "bw106603L284Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若想赢却输，则不能按平常情形解释。",
+      "assumptions": [
+        "采纳砂金一贯判断和途中报告，并把这次输映射为该次失手。"
+      ]
+    },
+    {
+      "id": "two_hypotheses_form_one_disjunction",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.two_hypotheses_form_one_disjunction",
+      "source_refs": [
+        "bw106603L310Ref0",
+        "bw106603L311Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个相连的猜测保留同一完整析取。",
+      "assumptions": [
+        "按或者跨行合读。"
+      ]
+    },
+    {
+      "id": "eliminating_the_killing_hypothesis_leaves_assimilation",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.eliminating_the_killing_hypothesis_leaves_assimilation",
+      "source_refs": [
+        "bw106603L310Ref0",
+        "bw106603L311Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若排除被杀假说，剩下胜后同化说。",
+      "assumptions": [
+        "采纳完整析取且另排除被杀，不假定二者天然互斥。"
+      ]
+    },
+    {
+      "id": "either_account_would_imply_the_same_result",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.either_account_would_imply_the_same_result",
+      "source_refs": [
+        "bw106603L310Ref0",
+        "bw106603L311Ref0",
+        "bw106603L312Ref0",
+        "bw106603L313Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种猜想按归寂的骰给出的条件通向同一个结果。",
+      "assumptions": [
+        "同时采纳析取及相应推断规则。"
+      ]
+    },
+    {
+      "id": "a_single_witness_for_the_new_path_and_its_location",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.a_single_witness_for_the_new_path_and_its_location",
+      "source_refs": [
+        "bw106603L313Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新命途与在古兽腹中形成共用一个见证。",
+      "assumptions": [
+        "只在采纳这句话后引入见证。"
+      ]
+    },
+    {
+      "id": "death_language_does_not_force_the_killing_account",
+      "lean_definition": "StarRail.PlanarcadiaBeast5Checks.death_language_does_not_force_the_killing_account",
+      "source_refs": [
+        "bw106603L309Ref0",
+        "bw106603L310Ref0",
+        "bw106603L311Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死亡措辞与同化假说可以并存而不采用被杀说。",
+      "assumptions": [
+        "不另设死亡必由奥博洛斯所杀的规则。"
+      ]
+    }
+  ]
+}
