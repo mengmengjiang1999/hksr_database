@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-memokeeper",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5947",
+      "title": "忆者啊，命途长河上溯洄",
+      "raw_sha256": "2e4955ccce164958fda232e785bb9ad3932fc199e227bb22ca67c86dfc8cf840",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "99bb364e4a7521d97b3540c336c0a72b7a6af77bd8ba74ffa5c6b38eabd49989",
+      "roots": [
+        "qzj7raqv6rT1759495217541"
+      ],
+      "nodes": [
+        {
+          "id": "qzj7raqv6rT1759495217541",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "qzj7raqv6rT1759495217541"
+        ],
+        "terminals": [
+          "qzj7raqv6rT1759495217541"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "qzj7raqv6rT1759495217541": [
+            "qzj7raqv6rT1759495217541"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}

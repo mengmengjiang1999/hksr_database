@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "breach",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.breach",
+      "source_refs": [
+        "q5946L273Ref0",
+        "q5947L2Ref0",
+        "q5947L3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忆庭禁令与黑天鹅违令行动并存",
+      "assumptions": [
+        "当事人的实际行为不从规范推出"
+      ]
+    },
+    {
+      "id": "opportunity",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.opportunity",
+      "source_refs": [
+        "q5946L272Ref0",
+        "q5947L2Ref0",
+        "q5947L5Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救援骚动、短暂碰撞与黑天鹅潜入相互印证",
+      "assumptions": [
+        "分别采纳黑塔判断与本节叙述"
+      ]
+    },
+    {
+      "id": "empty_shell",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.empty_shell",
+      "source_refs": [
+        "q5947L16Ref0",
+        "q5947L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "法身空壳、心识消失和无反应并列",
+      "assumptions": [
+        "不将溺水比喻当作死因"
+      ]
+    },
+    {
+      "id": "separate_witnesses",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.separate_witnesses",
+      "source_refs": [
+        "q5947L24Ref0",
+        "q5947L34Ref0",
+        "q5947L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后续所触者与首具空壳分开",
+      "assumptions": [
+        "读取中断不提供原因"
+      ]
+    },
+    {
+      "id": "changed_access",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.changed_access",
+      "source_refs": [
+        "q5947L26Ref0",
+        "q5947L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白光带屡次阻挡与后来阻力消失可以先后成立",
+      "assumptions": [
+        "在残留记忆内采纳两人口述"
+      ]
+    },
+    {
+      "id": "conditional_plan",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.conditional_plan",
+      "source_refs": [
+        "q5947L31Ref0",
+        "q5947L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若无名客先找到种子则计划转向窃取，另需避开两名观察者",
+      "assumptions": [
+        "计划及命令均不保证实施"
+      ]
+    },
+    {
+      "id": "first_party",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.first_party",
+      "source_refs": [
+        "q5947L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先出发者被吞没且无心识残留",
+      "assumptions": [
+        "全称只限该人群"
+      ]
+    },
+    {
+      "id": "remnant_excludes_first",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.remnant_excludes_first",
+      "source_refs": [
+        "q5947L49Ref0",
+        "q5947L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仍有残留心识者不属上述先发人群",
+      "assumptions": [
+        "须采纳证言并确认同一记忆层内存在残留"
+      ]
+    },
+    {
+      "id": "charges",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.charges",
+      "source_refs": [
+        "q5947L61Ref0",
+        "q5947L62Ref0",
+        "q5947L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受害指控与转述的姐妹回收意图分层",
+      "assumptions": [
+        "不绑定代词所指或断言完成"
+      ]
+    },
+    {
+      "id": "quoted_maxim",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.quoted_maxim",
+      "source_refs": [
+        "q6029L132Ref0",
+        "q5947L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次引用的格言内文相同，外层报告不同",
+      "assumptions": [
+        "不提升为普遍规则"
+      ]
+    },
+    {
+      "id": "promised_arrangement",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.promised_arrangement",
+      "source_refs": [
+        "q5947L70Ref0",
+        "q5947L71Ref0",
+        "q5947L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若承诺兑现则满足脱身前提，带离与镜中安置同时成立",
+      "assumptions": [
+        "分别显式采纳承诺内容与必要条件"
+      ]
+    },
+    {
+      "id": "unsafe_blocks_fulfillment",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.unsafe_blocks_fulfillment",
+      "source_refs": [
+        "q5947L73Ref0",
+        "q5947L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能全身而退则无法兑现承诺",
+      "assumptions": [
+        "相遇本身不能推出脱身失败"
+      ]
+    },
+    {
+      "id": "meanwhile",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.meanwhile",
+      "source_refs": [
+        "q5946L256Ref0",
+        "q5947L75Ref0",
+        "q5947L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未救出开拓者与昔涟发现其被卷走对读",
+      "assumptions": [
+        "同时切换视角，保留不同状态"
+      ]
+    },
+    {
+      "id": "impressions",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.impressions",
+      "source_refs": [
+        "q5947L79Ref0",
+        "q5947L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "毁灭气息同源与忘却气息归属强度不同",
+      "assumptions": [
+        "后者须额外采纳猜测"
+      ]
+    },
+    {
+      "id": "following_signal",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.following_signal",
+      "source_refs": [
+        "q5947L84Ref0",
+        "q5947L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记忆位置、气息未衰减和接近感分开",
+      "assumptions": [
+        "不推出持有星核实体"
+      ]
+    },
+    {
+      "id": "camera",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.camera",
+      "source_refs": [
+        "q5947L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忆灵静止与被石机吸引的解释分开",
+      "assumptions": [
+        "显式采用猜想才合取"
+      ]
+    },
+    {
+      "id": "unsettled",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.unsettled",
+      "source_refs": [
+        "q5947L95Ref0",
+        "q5947L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "储存问题和忆灵身份都没有断言式读法",
+      "assumptions": [
+        "限定所列两句"
+      ]
+    },
+    {
+      "id": "if_march",
+      "lean_definition": "StarRail.AmphoreusMemokeeperChecks.if_march",
+      "source_refs": [
+        "q5947L96Ref0",
+        "q5947L100Ref0",
+        "q5947L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若接受三月七身份假设，才能代换伙伴称谓与求助对象",
+      "assumptions": [
+        "本节不裁定该等式"
+      ]
+    }
+  ]
+}

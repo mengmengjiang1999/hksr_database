@@ -95,7 +95,8 @@
 | 英雄未死之前·囚人啊，踏过日影见沧溟 | 1 篇，311 条组合记录，22 条剧情定理 | `c2d7043` | [#89](https://github.com/mengmengjiang1999/hksr_database/pull/89)，基于 #88 | [102 项测试、48145 条声明审计通过](amphoreus-shadow-acceptance.md) |
 | 于长夜重返大地·长夜啊，先于黎明前到来 | 1 篇，228 条组合记录，21 条剧情定理 | `c66297c` | [#90](https://github.com/mengmengjiang1999/hksr_database/pull/90)，基于 #89 | [102 项测试、48437 条声明审计通过](amphoreus-long-night-acceptance.md) |
 | 于长夜重返大地·归途啊，近在咫尺难抵达 | 1 篇，167 条组合记录，17 条剧情定理 | `c82e31e` | [#91](https://github.com/mengmengjiang1999/hksr_database/pull/91)，基于 #90 | [102 项测试、48658 条声明审计通过](amphoreus-way-home-acceptance.md) |
-| 于长夜重返大地·旅者啊，徘徊中忘却失真 | 1 篇，279 条组合记录，16 条剧情定理 | `lean/04-07-03-wanderer` | 基于 #91 单独交付 | [102 项测试、48994 条声明审计通过](amphoreus-wanderer-acceptance.md) |
+| 于长夜重返大地·旅者啊，徘徊中忘却失真 | 1 篇，279 条组合记录，16 条剧情定理 | `3f1f4c1` | [#92](https://github.com/mengmengjiang1999/hksr_database/pull/92)，基于 #91 | [102 项测试、48994 条声明审计通过](amphoreus-wanderer-acceptance.md) |
+| 于长夜重返大地·忆者啊，命途长河上溯洄 | 1 篇，89 条组合记录，18 条剧情定理 | `lean/04-07-04-memokeeper` | 基于 #92 单独交付 | [102 项测试、49138 条声明审计通过](amphoreus-memokeeper-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
