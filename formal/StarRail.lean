@@ -296,3 +296,7 @@ import StarRail.AmphoreusStrife5053
 import StarRail.AmphoreusStrife5053Extra
 import StarRail.AmphoreusStrifeGraph
 import StarRail.AmphoreusStrifeChecks
+import StarRail.AmphoreusHonor5000
+import StarRail.AmphoreusHonor5000Extra
+import StarRail.AmphoreusHonorGraph
+import StarRail.AmphoreusHonorChecks
