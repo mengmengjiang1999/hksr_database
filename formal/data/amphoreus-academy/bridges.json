@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "clarification",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.clarification",
+      "source_refs": [
+        "q5436L16Ref0",
+        "q5436L21Ref0",
+        "q5436L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后一课经更正专指本人最后授课，扣分指令为一学分",
+      "assumptions": [
+        "只采纳回忆中的话语内容，不推课程停办或成绩已改"
+      ]
+    },
+    {
+      "id": "duty",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.duty",
+      "source_refs": [
+        "q5436L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "讲义要求教师在最后课时谈理想",
+      "assumptions": [
+        "规定不等于所有教师实际都遵守"
+      ]
+    },
+    {
+      "id": "interpretation",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.interpretation",
+      "source_refs": [
+        "q5436L34Ref0",
+        "q5436L35Ref0",
+        "q5436L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保护身边的人、想做英雄与没说过是不同判断",
+      "assumptions": [
+        "白厄的愿望、那刻夏的解读、白厄对措辞的否认分开"
+      ]
+    },
+    {
+      "id": "epics",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.epics",
+      "source_refs": [
+        "q5436L49Ref0",
+        "q5436L50Ref0",
+        "q5436L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "史诗着重英雄功业，很少述及凡人的经历",
+      "assumptions": [
+        "无署名续句归于风堇，未把极少理解成零"
+      ]
+    },
+    {
+      "id": "two_wishes",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.two_wishes",
+      "source_refs": [
+        "q5436L59Ref0",
+        "q5436L63Ref0",
+        "q5436L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧时不必重返天空的愿望与现在返天计划",
+      "assumptions": [
+        "保留理想和计划的差异，不推现在已经出发"
+      ]
+    },
+    {
+      "id": "bridge_required",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.bridge_required",
+      "source_refs": [
+        "q5436L67Ref0",
+        "q5436L68Ref0",
+        "q5436L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "取回火种或前往天上国度都需要仪式赐福",
+      "assumptions": [
+        "相邻语境的虹桥指同一座桥，保留原方向"
+      ]
+    },
+    {
+      "id": "blocked",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.blocked",
+      "source_refs": [
+        "q5436L68Ref0",
+        "q5436L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未完成召灵获福无法造桥或取火",
+      "assumptions": [
+        "逆否推论，不推出有赐福便必得火种"
+      ]
+    },
+    {
+      "id": "custom_and_return",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.custom_and_return",
+      "source_refs": [
+        "q5436L89Ref0",
+        "q5436L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后裔应先祭祖，被选者重登天空需要获福",
+      "assumptions": [
+        "分别限定祖训的规范与被选者的必要条件"
+      ]
+    },
+    {
+      "id": "recorder",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.recorder",
+      "source_refs": [
+        "q5436L65Ref0",
+        "q5436L73Ref0",
+        "q5436L75Ref0",
+        "q5436L76Ref0",
+        "q5436L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒记录智库和回程的两个条件",
+      "assumptions": [
+        "回列车后才成为条目，能回家以破咒为必要条件，怀疑不证明虚假"
+      ]
+    },
+    {
+      "id": "blessings",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.blessings",
+      "source_refs": [
+        "q5436L126Ref0",
+        "q5436L127Ref0",
+        "q5436L209Ref0",
+        "q5436L278Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三位先祖的赐福按序号严格递增",
+      "assumptions": [
+        "用实际获福叙述，顺序要求另取自风堇"
+      ]
+    },
+    {
+      "id": "water_gate",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.water_gate",
+      "source_refs": [
+        "q5436L132Ref0",
+        "q5436L137Ref0",
+        "q5436L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "随身带灵水可开门与临时通道限制",
+      "assumptions": [
+        "至多一人仅为丹恒推测，入口也是出口据祭司设计"
+      ]
+    },
+    {
+      "id": "lit_stars",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.lit_stars",
+      "source_refs": [
+        "q5419L5Ref0",
+        "q5436L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已点亮十颗星辰与前文十尊归火相符",
+      "assumptions": [
+        "比较数目，不把尚未点亮的逐一点名"
+      ]
+    },
+    {
+      "id": "priority",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.priority",
+      "source_refs": [
+        "q5436L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "天空崩离的后果与天空火种留在最后",
+      "assumptions": [
+        "取世界未被碾碎前提，安排顺序另据人物说明"
+      ]
+    },
+    {
+      "id": "wording",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.wording",
+      "source_refs": [
+        "q5436L198Ref0",
+        "q5436L199Ref0",
+        "q5436L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒复述风堇所引的预言",
+      "assumptions": [
+        "核对嵌套引文，未指认具体哪一位缇里西庇俄丝"
+      ]
+    },
+    {
+      "id": "interpretation_pending",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.interpretation_pending",
+      "source_refs": [
+        "q5436L200Ref0",
+        "q5436L201Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先祖没有解读出本次含义与既有预言从未落空",
+      "assumptions": [
+        "区分可解读性和过去的应验记录"
+      ]
+    },
+    {
+      "id": "warning",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.warning",
+      "source_refs": [
+        "q5436L229Ref0",
+        "q5436L230Ref0",
+        "q5436L231Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌捎信与风堇对万敌状态的推测",
+      "assumptions": [
+        "取角色的推断，不外推永久免疫"
+      ]
+    },
+    {
+      "id": "family",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.family",
+      "source_refs": [
+        "q5436L239Ref0",
+        "q5436L242Ref0",
+        "q5436L244Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "祖母祭典后伤势恶化，风堇曾救下对手",
+      "assumptions": [
+        "未把死亡提前到决斗当场"
+      ]
+    },
+    {
+      "id": "festival",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.festival",
+      "source_refs": [
+        "q5436L261Ref0",
+        "q5436L262Ref0",
+        "q5436L264Ref0",
+        "q5436L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "八周岁首次祭礼与四件备选中的微光吊坠",
+      "assumptions": [
+        "结合上下文确认吊坠，友善是其象征"
+      ]
+    },
+    {
+      "id": "prior_children",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.prior_children",
+      "source_refs": [
+        "q5436L264Ref0",
+        "q5436L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选微光吊坠的风堇不属于此前数百年未选者",
+      "assumptions": [
+        "量化范围截止到她作出选择之前"
+      ]
+    },
+    {
+      "id": "durations",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.durations",
+      "source_refs": [
+        "q5436L284Ref0",
+        "q5436L285Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段传说的战争年数字面比为十比一",
+      "assumptions": [
+        "仅按传说的千年和百年取值"
+      ]
+    },
+    {
+      "id": "legend",
+      "lean_definition": "StarRail.AmphoreusAcademyChecks.legend",
+      "source_refs": [
+        "q5436L289Ref0",
+        "q5436L297Ref0",
+        "q5436L300Ref0",
+        "q5436L301Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "九十九目与最后一目共百目，随后英雄融为一体再撑天空",
+      "assumptions": [
+        "限祖母重述的传说，不推出当前已归火"
+      ]
+    }
+  ]
+}
