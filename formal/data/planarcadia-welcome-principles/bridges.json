@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "teacher_correct_answer_suffices_for_promise",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.teacher_correct_answer_suffices_for_promise",
+      "source_refs": [
+        "q7094L336Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "答对充分兑现承诺，没说答对才交",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "used_mask_belongs_to_first_user_during_game",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.used_mask_belongs_to_first_user_during_game",
+      "source_refs": [
+        "q7094L365Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已戴及首用且游戏期间才归属",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "same_used_mask_has_unique_owner",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.same_used_mask_has_unique_owner",
+      "source_refs": [
+        "q7094L365Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一已戴面具所有人唯一",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "exclusive_eligibility_claim_excludes_distinct_candidate",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.exclusive_eligibility_claim_excludes_distinct_candidate",
+      "source_refs": [
+        "q7094L367Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "火花唯一资格强宣称与另一个已资格者候选冲突",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failing_bargain_assigns_soul_to_enemy",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.failing_bargain_assigns_soul_to_enemy",
+      "source_refs": [
+        "q7094L501Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "借力失败灵魂归火花而非绯英",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failing_bargain_predicts_servitude",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.failing_bargain_predicts_servitude",
+      "source_refs": [
+        "q7094L501Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昼夜内失败的奴仆结果为预测",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "attention_independence_limits_creator_control",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.attention_independence_limits_creator_control",
+      "source_refs": [
+        "q7094L546Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "关注生独立思想后作者无法控制",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "completed_game_generates_miracle_in_account",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.completed_game_generates_miracle_in_account",
+      "source_refs": [
+        "q7094L573Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每届结束产生奇迹仍花火解释",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prophecy_keeps_honesty_condition",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.prophecy_keeps_honesty_condition",
+      "source_refs": [
+        "q7094L596Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "诚信条件的占卜预测",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "capture_estimate_is_below_ten_percent",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.capture_estimate_is_below_ten_percent",
+      "source_refs": [
+        "q7094L625Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "严格不足9.8%所以不足10%",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "confidence_is_belief_not_probability_rewrite",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.confidence_is_belief_not_probability_rewrite",
+      "source_refs": [
+        "q7094L627Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "半成机会与十足决心不改为百分之百客观率",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mission_success_needs_tingyun_ability",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.mission_success_needs_tingyun_ability",
+      "source_refs": [
+        "q7094L645Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成功所需停云能力保留必要方向",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "casualty_complicates_account_to_yukong",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.casualty_complicates_account_to_yukong",
+      "source_refs": [
+        "q7094L642Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安全担忧非停云实际已出意外",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "official_mission_meal_count_is_five",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.official_mission_meal_count_is_five",
+      "source_refs": [
+        "q7094L662Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五餐只限玉阙公务使团",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "packet_permission_requires_indecision",
+      "lean_definition": "StarRail.PlanarcadiaWelcome4Checks.packet_permission_requires_indecision",
+      "source_refs": [
+        "q7094L671Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遇事难决可开锦囊非方案必实际成功",
+      "assumptions": [
+        "采用该场景的内容为显式前提；不从认知修正、扮演或预言推出实际历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
