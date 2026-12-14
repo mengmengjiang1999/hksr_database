@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "sequence",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.sequence",
+      "source_refs": [
+        "q5001L1218Ref0",
+        "q5009L2Ref0",
+        "q5009L56Ref0",
+        "q5009L58Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上节计划和本节请求衔接，慰问范围限于那刻夏记得的同僚家属",
+      "assumptions": [
+        "按慰问结束后的总结理解，不推及全部罹难者家属"
+      ]
+    },
+    {
+      "id": "loss_and_defense",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.loss_and_defense",
+      "source_refs": [
+        "q5009L7Ref0",
+        "q5009L9Ref0",
+        "q5009L11Ref0",
+        "q5009L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "卡林尼库斯守住的是火种，树庭本身仍可倾覆",
+      "assumptions": [
+        "守住火种与守住整座城的对象不同"
+      ]
+    },
+    {
+      "id": "wife_and_scholar",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.wife_and_scholar",
+      "source_refs": [
+        "q5009L14Ref0",
+        "q5009L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "妻子自称普通悬锋人，卡林尼库斯兼有学者和黄金裔身份",
+      "assumptions": [
+        "限妻子自述"
+      ]
+    },
+    {
+      "id": "possible_goodbye",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.possible_goodbye",
+      "source_refs": [
+        "q5009L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寻常道别可能成为永别",
+      "assumptions": [
+        "在当前时代内分别量化，可能性不推出必然性"
+      ]
+    },
+    {
+      "id": "prophecy_scope",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.prophecy_scope",
+      "source_refs": [
+        "q5009L25Ref0",
+        "q5009L31Ref0",
+        "q5009L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "老费贝尔的两个女儿遇难，非预言黄金裔限定阿塔卡玛",
+      "assumptions": [
+        "英雄称呼是反问，未将非黄金裔扩到姐妹二人"
+      ]
+    },
+    {
+      "id": "father_and_son",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.father_and_son",
+      "source_refs": [
+        "q5009L43Ref0",
+        "q5009L44Ref0",
+        "q5009L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "老提图斯去世，儿子已物色养老住处却未能见最后一面",
+      "assumptions": [
+        "按那刻夏说明区分父子"
+      ]
+    },
+    {
+      "id": "no_audience",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.no_audience",
+      "source_refs": [
+        "q5009L61Ref0",
+        "q5009L64Ref0",
+        "q5009L65Ref0",
+        "q5009L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "转述的无暇接待也涵盖那刻夏，旁白归因事务多",
+      "assumptions": [
+        "不推出专门拒见或下达监禁令"
+      ]
+    },
+    {
+      "id": "group_message",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.group_message",
+      "source_refs": [
+        "q5009L71Ref0",
+        "q5009L74Ref0",
+        "q5009L78Ref0",
+        "q5009L79Ref0",
+        "q5009L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "账号要求明日再议，代笔人为衣匠仅是遐蝶推测",
+      "assumptions": [
+        "额外采用代笔猜测及转告承诺，未认定已转达"
+      ]
+    },
+    {
+      "id": "trouble_not_emergency",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.trouble_not_emergency",
+      "source_refs": [
+        "q5009L73Ref0",
+        "q5009L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采信两处陈述可推出至少一件枝节不属于显著突发状况",
+      "assumptions": [
+        "在同一时间窗比较，没什么按没有显著事件理解"
+      ]
+    },
+    {
+      "id": "conflict_if_equated",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.conflict_if_equated",
+      "source_refs": [
+        "q5009L73Ref0",
+        "q5009L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若所有枝节都是显著突发状况，两句会冲突",
+      "assumptions": [
+        "需额外全称包含关系及相同时间窗"
+      ]
+    },
+    {
+      "id": "busy_but_quiet",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.busy_but_quiet",
+      "source_refs": [
+        "q5009L73Ref0",
+        "q5009L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "日常杂务和没有显著突发状况可以同时成立",
+      "assumptions": [
+        "构造局部模型，未选定某一真实事件"
+      ]
+    },
+    {
+      "id": "flame_status",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.flame_status",
+      "source_refs": [
+        "q5054L92Ref0",
+        "q5009L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同时采信火种归还完成与当前缺位就不能用前者直接排除后者",
+      "assumptions": [
+        "将两处陈述按回顾归还和当前状态并列，不认定缺位的具体机制"
+      ]
+    },
+    {
+      "id": "former_barrier",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.former_barrier",
+      "source_refs": [
+        "q5009L89Ref0",
+        "q5009L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "纷争势力曾威胁圣城，也曾阻挡黑潮，黑潮后来卷土重来",
+      "assumptions": [
+        "采信遐蝶对两个时段的判断"
+      ]
+    },
+    {
+      "id": "source_of_aura",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.source_of_aura",
+      "source_refs": [
+        "q5009L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "探到的死亡气息不被遐蝶归因于塞纳托斯",
+      "assumptions": [
+        "不据此否定其他关联"
+      ]
+    },
+    {
+      "id": "limited_contact",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.limited_contact",
+      "source_refs": [
+        "q5009L97Ref0",
+        "q5009L98Ref0",
+        "q5009L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "假如仅是指尖轻触，则存在解释未受影响的可能",
+      "assumptions": [
+        "没有认定实际仅指尖接触，也未推出普遍免疫"
+      ]
+    },
+    {
+      "id": "before_visit",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.before_visit",
+      "source_refs": [
+        "q5009L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见面前开拓者不了解丹恒近几日的状况",
+      "assumptions": [
+        "知识缺失不否定丹恒实际经历"
+      ]
+    },
+    {
+      "id": "sealed_sky",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.sealed_sky",
+      "source_refs": [
+        "q5053L230Ref0",
+        "q5009L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本节对天空封锁的说明与早先隔绝的观察相接",
+      "assumptions": [
+        "不把艾格勒封锁天空直接推为黑潮起因"
+      ]
+    },
+    {
+      "id": "bath_warning",
+      "lean_definition": "StarRail.AmphoreusLamentChecks.bath_warning",
+      "source_refs": [
+        "q5009L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "外出闲逛才触发暂避高温浴池的建议",
+      "assumptions": [
+        "不推断开拓者已经外出或服从"
+      ]
+    }
+  ]
+}
