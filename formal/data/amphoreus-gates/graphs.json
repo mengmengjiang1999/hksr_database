@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-gates",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5006",
+      "title": "门扉啊，叩声仍激荡梦中",
+      "raw_sha256": "423332009a236d301ebecf1da6106f635f7265a67a0455931ec2e0fbe1f2eb2b",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "4fd2ef7d53a1b696cdb0fb8838224ac3c12bd2327af38ae9a7c50e683ba20565",
+      "roots": [
+        "9xxxok1h5cuT1722431822236"
+      ],
+      "nodes": [
+        {
+          "id": "9xxxok1h5cuT1722431822236",
+          "successors": [
+            "fomf0twtkfpT1740910148676"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "fomf0twtkfpT1740910148676",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 2,
+        "edge_count": 1,
+        "roots": [
+          "9xxxok1h5cuT1722431822236"
+        ],
+        "terminals": [
+          "fomf0twtkfpT1740910148676"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "9xxxok1h5cuT1722431822236": [
+            "9xxxok1h5cuT1722431822236"
+          ],
+          "fomf0twtkfpT1740910148676": [
+            "9xxxok1h5cuT1722431822236",
+            "fomf0twtkfpT1740910148676"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 2,
+    "edges": 1
+  }
+}

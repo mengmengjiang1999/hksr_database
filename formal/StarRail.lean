@@ -312,3 +312,7 @@ import StarRail.AmphoreusSteam5008
 import StarRail.AmphoreusSteam5008Extra
 import StarRail.AmphoreusSteamGraph
 import StarRail.AmphoreusSteamChecks
+import StarRail.AmphoreusGates5006
+import StarRail.AmphoreusGates5006Extra
+import StarRail.AmphoreusGatesGraph
+import StarRail.AmphoreusGatesChecks

@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "nested_dream",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.nested_dream",
+      "source_refs": [
+        "q5006L5Ref0",
+        "q5006L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦中儿时所述分裂与当下分裂陈述有不同场景",
+      "assumptions": [
+        "两重梦境均保留，不认定童梦决定现实"
+      ]
+    },
+    {
+      "id": "guidance",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.guidance",
+      "source_refs": [
+        "q5006L23Ref0",
+        "q5006L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "雅努斯若被吞噬，圣女负有指引义务",
+      "assumptions": [
+        "梦境中的条件，未确认吞噬"
+      ]
+    },
+    {
+      "id": "professions",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.professions",
+      "source_refs": [
+        "q5006L46Ref0",
+        "q5006L60Ref0",
+        "q5006L66Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "航海和执教各有要求，领航玩偶取名缇宝",
+      "assumptions": [
+        "仅在梦中，不以名字相同推出玩偶等于人物"
+      ]
+    },
+    {
+      "id": "melody",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.melody",
+      "source_refs": [
+        "q5006L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合适放置且触发时八音盒转动奏乐",
+      "assumptions": [
+        "保留两个前提"
+      ]
+    },
+    {
+      "id": "four_groups",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.four_groups",
+      "source_refs": [
+        "q5006L82Ref0",
+        "q5006L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "歌谣四组各三，分组计数之和为十二",
+      "assumptions": [
+        "不据加总断言各组无交叉，保持梦中歌谣作用域"
+      ]
+    },
+    {
+      "id": "only_witness",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.only_witness",
+      "source_refs": [
+        "q5006L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在该预言下，觐见奇迹的旅途成员就是众人与之离别的人",
+      "assumptions": [
+        "限定梦中旅途成员，不补姓名"
+      ]
+    },
+    {
+      "id": "joining_predictions",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.joining_predictions",
+      "source_refs": [
+        "q5006L106Ref0",
+        "q5006L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "要将两次预言归为同一个人，可另给能走到最后必觐见奇迹的前提",
+      "assumptions": [
+        "第106段有遮挡，须采纳残文读法和额外联系"
+      ]
+    },
+    {
+      "id": "no_cure_by_stopping",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.no_cure_by_stopping",
+      "source_refs": [
+        "q5006L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使今后不再开门，按缇宝说法仍有魂息离体",
+      "assumptions": [
+        "区分已存在的损耗与新增代价"
+      ]
+    },
+    {
+      "id": "two_evaluations",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.two_evaluations",
+      "source_refs": [
+        "q5006L135Ref0",
+        "q5006L136Ref0",
+        "q5006L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "字面坏事和语境可取两读仅在额外互斥前提下冲突",
+      "assumptions": [
+        "候选不同时采纳，保留转录异文疑点"
+      ]
+    },
+    {
+      "id": "divided_body",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.divided_body",
+      "source_refs": [
+        "q5006L139Ref0",
+        "q5006L140Ref0",
+        "q5006L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分裂前的同速凋零与分裂后可选择方式分开",
+      "assumptions": [
+        "不将树的比喻实指，不引入任意决定寿命"
+      ]
+    },
+    {
+      "id": "local_opponents",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.local_opponents",
+      "source_refs": [
+        "q5006L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前奥赫玛范围内没人能敌仅是那刻夏猜想",
+      "assumptions": [
+        "限当前在场的人"
+      ]
+    },
+    {
+      "id": "exile_report",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.exile_report",
+      "source_refs": [
+        "q5001L1202Ref0",
+        "q5006L199Ref0",
+        "q5006L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "平安归来与缇安援手衔接，敌人不会再来是缇安自述",
+      "assumptions": [
+        "不能把自述当作全时永久限制"
+      ]
+    },
+    {
+      "id": "preparations",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.preparations",
+      "source_refs": [
+        "q5008L284Ref0",
+        "q5006L202Ref0",
+        "q5006L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "次日展示神谕往事的承诺与先澄清记忆的要求相接",
+      "assumptions": [
+        "展示尚属计划"
+      ]
+    },
+    {
+      "id": "cooperation",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.cooperation",
+      "source_refs": [
+        "q5006L209Ref0",
+        "q5006L212Ref0",
+        "q5006L214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有旧物作为基底是建议，借欧洛尼斯修复仍需其愿意",
+      "assumptions": [
+        "假设不愿意才能排除此方式，夺走火种不等于遭拒"
+      ]
+    },
+    {
+      "id": "target_lists",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.target_lists",
+      "source_refs": [
+        "q5006L263Ref0",
+        "q5006L264Ref0",
+        "q5006L265Ref0",
+        "q5006L273Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初列三处与白厄后续优先考虑两处相差一处",
+      "assumptions": [
+        "采纳猎火种假说，按奥赫玛不是首选理解，未认定实际目标仅两个"
+      ]
+    },
+    {
+      "id": "unknown_location",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.unknown_location",
+      "source_refs": [
+        "q5006L267Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人知道塞纳托斯去处是对人和地点双重量化",
+      "assumptions": [
+        "采用那刻夏的说法，并非塞纳托斯不存在"
+      ]
+    },
+    {
+      "id": "wings_inference",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.wings_inference",
+      "source_refs": [
+        "q5001L1214Ref0",
+        "q5006L272Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "那刻夏生还可检验有翼假说",
+      "assumptions": [
+        "采纳他自己的条件判断，并额外承认生还排除不可能活返，未推出绝无飞行能力"
+      ]
+    },
+    {
+      "id": "steps_range",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.steps_range",
+      "source_refs": [
+        "q5006L286Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "由脚步估计人数在三至四之间",
+      "assumptions": [
+        "不据此确定人数和身份"
+      ]
+    },
+    {
+      "id": "different_goodbyes",
+      "lean_definition": "StarRail.AmphoreusGatesChecks.different_goodbyes",
+      "source_refs": [
+        "q5006L116Ref0",
+        "q5006L277Ref0",
+        "q5006L295Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次明天见的说话者、对象及梦境层次不同",
+      "assumptions": [
+        "最后目击地点为转述，不证明重逢或死亡"
+      ]
+    }
+  ]
+}
