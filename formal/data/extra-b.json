@@ -1,0 +1,1594 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2198",
+    "mihoyo_wiki:2197"
+  ],
+  "review_metadata": {
+    "reviewer": "assistant /root/clauses_b",
+    "date": "2026-12-14",
+    "method": "逐一审读 47 个非空玩家选项及 4 个非空 template_prose 块（共36段），每项明确处置；rendered_tab 是已抽取内容的重复汇总，不二计。",
+    "limits": "selected 分支才采纳选项言语；不可同时把互斥回答当现实事实。模板奖励/等级/步骤不提升为世界事件；重复描述不是独立来源见证。"
+  },
+  "blocks": [
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:jiu5gzxgxgT1704289000440/option",
+      "kind": "player_option",
+      "sha256": "b4be035c6eb2176ee4e6de7a6db2d40908ef0c2ab28e84ee88a483efff0ef618",
+      "units": [
+        {
+          "id": "cbExtra2198Option00Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "没见过如此冒失的其他人是玩家局部经历评价，不断言三月客观宇宙最冒失。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option00"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:7qg8yiab8b6T1704289036876/option",
+      "kind": "player_option",
+      "sha256": "f4540ba3e3e38005bef101c322c2fa7e88a1fd626b3d3a4edf1da3dfb45ac6f3",
+      "units": [
+        {
+          "id": "cbExtra2198Option01Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "同结构的活泼评价，比较域限玩家自称此前见过的其他人。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option01"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:vznnomdgwbT1704289043971/option",
+      "kind": "player_option",
+      "sha256": "35b90b9e28791c22ed1c77223bd1f9931e07fd833b477f1c8968ebd7122a2363",
+      "units": [
+        {
+          "id": "cbExtra2198Option02Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "放弃回答的意图，不意味着角色丧失说话能力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option02"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:o6zrv62bpwrT1704289670553/option",
+      "kind": "player_option",
+      "sha256": "3dfeedde9184c80987b283ab4822a1555da5225ce9ef969247afcca0faee8339",
+      "units": [
+        {
+          "id": "cbExtra2198Option03Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "问阿兰是否还好，不预先断言伤愈。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option03"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:cb8xcrtzncuT1704289676827/option",
+      "kind": "player_option",
+      "sha256": "5eec86f6661922687d7ff7166911a90ed0c528c541ee0247ef19c000279a8e76",
+      "units": [
+        {
+          "id": "cbExtra2198Option04Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "问空间站当前状况，答案由阿兰后续提供。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option04"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:31azrdycwptT1704289688027/option",
+      "kind": "player_option",
+      "sha256": "d5b209b8e29ef8c091bf591394fca92247e9af31b6c6baa3a79636632eb723bf",
+      "units": [
+        {
+          "id": "cbExtra2198Option05Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "询问艾丝妲品性，不发明具体性格。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option05"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:1etfjcx868eT1704289705449/option",
+      "kind": "player_option",
+      "sha256": "266d78fea42d08cdfacd4c413bc6c7376e425465fd399f8233a40cf2eae8aee4",
+      "units": [
+        {
+          "id": "cbExtra2198Option06Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "休息/停说建议不当阿兰已休息。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option06"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:d4dayant7boT1704289759638/option",
+      "kind": "player_option",
+      "sha256": "bb91248c007935199fed9623407c8c6122fb342908794619cbb37995d32eb830",
+      "units": [
+        {
+          "id": "cbExtra2198Option07Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "帮助辛克尔的意图，操作结果在后续分支。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option07"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qsz9co7th4T1704289768218/option",
+      "kind": "player_option",
+      "sha256": "506af7ac6f1a21c51540635ab64371ef94d376f1a00da3f4979b59ddbc1ad965",
+      "units": [
+        {
+          "id": "cbExtra2198Option08Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "玩家声称记住，与没记住选项分别建分支，非共同事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option08"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:277ys90eeleT1704289774750/option",
+      "kind": "player_option",
+      "sha256": "9f2e6e6db6e4bd5fa77cfe1a1332ca573ea4acf38f8508f47d1f49e00bce7948",
+      "units": [
+        {
+          "id": "cbExtra2198Option09Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "玩家声称没记住，不能与另一选项同时合取。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option09"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:3g5dekz3oinT1704289789200/option",
+      "kind": "player_option",
+      "sha256": "2a28bac82f677ec940473ea9edaaf27ae55e099f9373453d5712db00da392770",
+      "units": [
+        {
+          "id": "cbExtra2198Option10Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "按序指定三个方向；序号是语义参数，不能当无序集合，亦不预断言操作成功。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0bkxy25b94cT1704289802853/option",
+      "kind": "player_option",
+      "sha256": "ffad583761e4956bfbbadb3095ef162e3ca82d2c3892d367d0cb659f098431f9",
+      "units": [
+        {
+          "id": "cbExtra2198Option11Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "第二条所选操作序列，保持方向及先后。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:u3v1vf0o2aT1704289818480/option",
+      "kind": "player_option",
+      "sha256": "a14354eed45c9e2ab5fbe5769c58345682170cad12f31d0fd7293fbb5bc9db00",
+      "units": [
+        {
+          "id": "cbExtra2198Option12Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "第三条所选操作序列；规范满足由 StationB 既有推论核验。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:3i0ifprs283T1704289920478/option",
+      "kind": "player_option",
+      "sha256": "6616e49c54b30121c6264a831c2f7c1c5410d6fd3f489c5405514edb1c3ea6c9",
+      "units": [
+        {
+          "id": "cbExtra2198Option13Unit",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "安慰者关于人类终有一死与此刻不会死的言语断言；量词不扩展星神或一切生命，不在世界层证明永生不存在。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:9h7gpdzs1n7T1704289918496/option",
+      "kind": "player_option",
+      "sha256": "35c77e6be599f182f6617e0a26ffec86be089eedf3c72ac8023a0cf79542b58b",
+      "units": [
+        {
+          "id": "cbExtra2198Option14Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "会好起来是安慰性预测，不是已经好转。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Option14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0000/data/text",
+      "kind": "template_prose",
+      "sha256": "fed0aa4fa7285c702c62f931a739723419450931da3183a0e6763d1890ff6fe5",
+      "units": [
+        {
+          "id": "cbExtra2198Prose0P00Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P01Unit",
+          "start": 4,
+          "end": 10,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P02Unit",
+          "start": 11,
+          "end": 15,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P03Unit",
+          "start": 16,
+          "end": 23,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P04Unit",
+          "start": 24,
+          "end": 28,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P05Unit",
+          "start": 29,
+          "end": 33,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P06Unit",
+          "start": 34,
+          "end": 38,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P07Unit",
+          "start": 39,
+          "end": 40,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P08Unit",
+          "start": 41,
+          "end": 45,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P09Unit",
+          "start": 46,
+          "end": 89,
+          "status": "formalized",
+          "note": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。已相救、现登场、外来者被卷入与笃定评价；几乎忘记不作实际失忆。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Prose0P09"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P10Unit",
+          "start": 90,
+          "end": 124,
+          "status": "formalized",
+          "note": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。只有艾丝妲知道是否缓和：知道 p 或知道非 p；唯一性量词限定当前观察者，绝不把知道排中律误当知道答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2198Prose0P10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P11Unit",
+          "start": 125,
+          "end": 127,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose0P12Unit",
+          "start": 128,
+          "end": 171,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0001/data/content/0000/content",
+      "kind": "template_prose",
+      "sha256": "e59af533b90c7ac4dcefddae00343511a690288932e19e0939a4ec1ccb3781a2",
+      "units": [
+        {
+          "id": "cbExtra2198Prose1P00Unit",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose1P01Unit",
+          "start": 9,
+          "end": 19,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose1P02Unit",
+          "start": 20,
+          "end": 31,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2198Prose1P03Unit",
+          "start": 32,
+          "end": 51,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:65x7pnwgvrT1704291477225/option",
+      "kind": "player_option",
+      "sha256": "22dfaf211bfc264b9b62b5b954816558c88e7b7f6bae965994124e9deb44056a",
+      "units": [
+        {
+          "id": "cbExtra2197Option00Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "姑且应付不了是玩家此时的能力自述，不保证未来也无力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option00"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:vu20npn36yeT1704291524013/option",
+      "kind": "player_option",
+      "sha256": "fa2f2de1069d0b825f390d3e0df85e018a4a4bb3bd24d67a03486b9fd99b2c04",
+      "units": [
+        {
+          "id": "cbExtra2197Option01Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "追问毁灭令使，未给身份答案。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option01"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:kpzgwcxwi3bT1704291530129/option",
+      "kind": "player_option",
+      "sha256": "022e210d4b54491e8137931fcfd17d91aeb6080c51c78c53bcddc717e46c353e",
+      "units": [
+        {
+          "id": "cbExtra2197Option02Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "总觉得是预感猜想，不直接令局势恶化。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option02"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qbcuat608kcT1704293219009/option",
+      "kind": "player_option",
+      "sha256": "56cd8ee6685c815565340ce90509488dd63587421c9345b2baaf793e40ef943c",
+      "units": [
+        {
+          "id": "cbExtra2197Option03Unit",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "女开拓者星的性别/角色分支标签；呈现可选路径，不声称星穹两个角色同时作为当前玩家。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "女开拓者星的性别/角色分支标签；呈现可选路径，不声称星穹两个角色同时作为当前玩家。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:07e6fa4xt68pT1704293259166/option",
+      "kind": "player_option",
+      "sha256": "094bc07e6df7579bd44fa1bf5c07b5bc743f0eb99cce49e10923963ef9e94c0d",
+      "units": [
+        {
+          "id": "cbExtra2197Option04Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "胜利问句，回应在丹恒分支。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option04"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:5153wepi5xlT1704293281185/option",
+      "kind": "player_option",
+      "sha256": "7fb0085f81466cb696d02755e8a5f5b240f6e5cd695a097f370126b80ea8fffd",
+      "units": [
+        {
+          "id": "cbExtra2197Option05Unit",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "手下败的省略式自夸按该分支后续有限接受解释为末日兽被击败，不把夸口当独立客观证据。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option05"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:4vn8y2l6pdrT1704293289227/option",
+      "kind": "player_option",
+      "sha256": "eec148575519ea7e778e781b52d3e5c359a211c67e34e2386b00d974eee9e73b",
+      "units": [
+        {
+          "id": "cbExtra2197Option06Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "身份和所在位置是两个问题，不自动判定真实失忆。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option06"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:chgc6myutwqT1704293429368/option",
+      "kind": "player_option",
+      "sha256": "d1ba46f535fc56c8075e06612c29def44f4319bec772592c1ac7431788222a81",
+      "units": [
+        {
+          "id": "cbExtra2197Option07Unit",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "男开拓者穹的性别/角色分支标签，与星分支互斥的呈现选择，不造双主角同时存在。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "男开拓者穹的性别/角色分支标签，与星分支互斥的呈现选择，不造双主角同时存在。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/option",
+      "kind": "player_option",
+      "sha256": "094bc07e6df7579bd44fa1bf5c07b5bc743f0eb99cce49e10923963ef9e94c0d",
+      "units": [
+        {
+          "id": "cbExtra2197Option08Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "男性主角路径重复胜利问句，保留独立分支来源。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option08"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/option",
+      "kind": "player_option",
+      "sha256": "7fb0085f81466cb696d02755e8a5f5b240f6e5cd695a097f370126b80ea8fffd",
+      "units": [
+        {
+          "id": "cbExtra2197Option09Unit",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "另一分支的相同省略自夸，不作为第二次独立击败事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option09"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:s9axsydjioT1704293485298/option",
+      "kind": "player_option",
+      "sha256": "eec148575519ea7e778e781b52d3e5c359a211c67e34e2386b00d974eee9e73b",
+      "units": [
+        {
+          "id": "cbExtra2197Option10Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "另一主角分支同样两个问句，不与自知身份选项共同实际断言。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:7ra7nqbtod4T1704293681600/option",
+      "kind": "player_option",
+      "sha256": "67d83b93373a0f9569b18b117a7f5982a64a843b30b3b21b477e5b99ff4d7ff1",
+      "units": [
+        {
+          "id": "cbExtra2197Option11Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "对空间站名称和黑塔关系的确认问题，不提前肯定拥有权。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:nu2es5k897cT1704293692650/option",
+      "kind": "player_option",
+      "sha256": "0118363ee40d92d43d282175280a53d9d38f5d11fea124c600745c5d272b5ead",
+      "units": [
+        {
+          "id": "cbExtra2197Option12Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "询问眼前身体是否机器人，随后人偶解释另有来源；不将身体同控制者判等。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:x1s8u0be7pjT1704293699839/option",
+      "kind": "player_option",
+      "sha256": "33c9e6fa628048b6464a09e6640a5ffa6057af6df6180e6388ebc6a6720c3d6b",
+      "units": [
+        {
+          "id": "cbExtra2197Option13Unit",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "对天才俱乐部名称发笑的反应，不含可判真的新世界命题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "对天才俱乐部名称发笑的反应，不含可判真的新世界命题。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:cb2faro1v68T1704293744412/option",
+      "kind": "player_option",
+      "sha256": "590ba1206b24831895bf76f881c4f1414aea0439747ad475cca9133d7c61e50f",
+      "units": [
+        {
+          "id": "cbExtra2197Option14Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "拒绝小家伙称呼是自我称谓评价，不据此推精确年龄。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:oloama3b29tT1704293750679/option",
+      "kind": "player_option",
+      "sha256": "1126d21fb12a27448c30b509469ecc644089e0af98f02ff467c8a5284d860f7d",
+      "units": [
+        {
+          "id": "cbExtra2197Option15Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "按来源占位称呼自我介绍；不声明真实世界法定姓名。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option15"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6vi54rot8r4T1704293758858/option",
+      "kind": "player_option",
+      "sha256": "5a4131d0b8cd6dee0b8276e1b400e6d05cebd1be4ae53005a79ea0d60a5ae04a",
+      "units": [
+        {
+          "id": "cbExtra2197Option16Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "质问是否必须当面讨论，不等同授权或阻止研究。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option16"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:kjkqrj4hi9nT1704293880977/option",
+      "kind": "player_option",
+      "sha256": "d873b698f6812e8e212b49fb3125fb3f54f2d3dc8598539a113d45f7705b5863",
+      "units": [
+        {
+          "id": "cbExtra2197Option17Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "没门儿表示当前拒绝同意研究，是玩家的立场言语，不断言黑塔在物理上无法研究。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:r6zpb9umajaT1704293897100/option",
+      "kind": "player_option",
+      "sha256": "d5f5b92821aae7ec28c65e7aa6d2834c146a5985a6300f341c9f5098314d2289",
+      "units": [
+        {
+          "id": "cbExtra2197Option18Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "问具体研究方案，不给未披露项目细节。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option18"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:yr3sayfkzweT1704293934113/option",
+      "kind": "player_option",
+      "sha256": "4eb241c847dc1625313b373beeff8102805499aeb0ad8898e855f205e40efc1f",
+      "units": [
+        {
+          "id": "cbExtra2197Option19Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "问酬劳数量，不把询价当已同意研究或收到款项。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9p5fhjlrfanT1704293971797/option",
+      "kind": "player_option",
+      "sha256": "14a1448429b05da73278b1a75258a7e241a9fd6f806fc9b69c90cf44242421f4",
+      "units": [
+        {
+          "id": "cbExtra2197Option20Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "梳理当前两种选择，不肯定已经选任一，也不声明宇宙再无其他生活方式。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option20"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:go85e586akgT1704293986023/option",
+      "kind": "player_option",
+      "sha256": "855c91062326c609f6db2f04c95cce8dd18ac4f6cf24b5bf7d8953a1162d34d7",
+      "units": [
+        {
+          "id": "cbExtra2197Option21Unit",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "最自私为玩家已见者域的评价，不推出客观人格排序。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:rgtkdk1wy1eT1704293995682/option",
+      "kind": "player_option",
+      "sha256": "0625ba16739ae59a70f1bfb103c4677c21c6856e64a559014429f6b6ab6a2aba",
+      "units": [
+        {
+          "id": "cbExtra2197Option22Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "将考虑邀请是意图，不当同意登车。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option22"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:tqh5oji5kucT1704294322340/option",
+      "kind": "player_option",
+      "sha256": "cccc78a1703095a9c5788a5512ef816223f8a17c7e6a6f9b77bc84dd50f14385",
+      "units": [
+        {
+          "id": "cbExtra2197Option23Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "问怎么到了，所指为眼前表现；原文随后指出远程人偶。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option23"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:66zjwgogj3kT1704294331697/option",
+      "kind": "player_option",
+      "sha256": "1d341edb4b36eebcc0b79ac62885de9a77e474bd4cef1d33c922c3dbcdde3d47",
+      "units": [
+        {
+          "id": "cbExtra2197Option24Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "是否等久的问句，不证明黑塔实际干等。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option24"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:fxt8etyk5l9T1704294356990/option",
+      "kind": "player_option",
+      "sha256": "bc5d1e5c9d5e4872fe99af60a46f69868f51f924de0b06ba9cdd9c48a4df0656",
+      "units": [
+        {
+          "id": "cbExtra2197Option25Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "日思夜想是高频自述，不设置每24小时或绝无中断的周期。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option25"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:yg41moo04hT1704294363821/option",
+      "kind": "player_option",
+      "sha256": "7ebb3b073d3630bca5722e557fa6a1b7ad6169ee5adf8794665e5d84da42e2db",
+      "units": [
+        {
+          "id": "cbExtra2197Option26Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "反问与己何干，保留问句不自动推出无任何因果关联。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option26"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:hzl7zu5qhh6T1704294392740/option",
+      "kind": "player_option",
+      "sha256": "77d44a629106f40e8fc4721ce64da0acb6fdd12bf5dae487b6ebd2fee31ed0b5",
+      "units": [
+        {
+          "id": "cbExtra2197Option27Unit",
+          "start": 0,
+          "end": 5,
+          "status": "nontruth",
+          "note": "四十二是对终极问题话题的玩笑式应答，没有提供独立世界常数或具体理论。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "四十二是对终极问题话题的玩笑式应答，没有提供独立世界常数或具体理论。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6yov4gu7lbnT1704294413713/option",
+      "kind": "player_option",
+      "sha256": "5ddfc601ee159db099d2500a0a9346a5c65feeab97bc56e18a3e8138395578d0",
+      "units": [
+        {
+          "id": "cbExtra2197Option28Unit",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "不要蹭热度是命名劝阻，不证明项目技术内容依赖热点。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option28"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:losr0wyqzmsT1704294425423/option",
+      "kind": "player_option",
+      "sha256": "66e9af29956dda4d7e86b309e80e08d17f0a97e99f7ed7745cf5424fd9f60696",
+      "units": [
+        {
+          "id": "cbExtra2197Option29Unit",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "请求朴实命名，是否采用由后续回答决定。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option29"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:kiwfh0bubucT1715658207233/option",
+      "kind": "player_option",
+      "sha256": "b8945320d9a1b8be411e8a565166a3cbe790458168a4a3e7048e22a29bab4084",
+      "units": [
+        {
+          "id": "cbExtra2197Option30Unit",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "抱怨可当面直说的会话评价，不新增遥控机制或位置事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "抱怨可当面直说的会话评价，不新增遥控机制或位置事实。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:0fwcd8ggvqflT1715658205970/option",
+      "kind": "player_option",
+      "sha256": "1e80aca54a6c44973b959691e0ea1f2d0078cbf75a01e8c153268f023b73010c",
+      "units": [
+        {
+          "id": "cbExtra2197Option31Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "指眼前人偶在旁，不推出控制者本体也在旁。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Option31"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0000/data/text",
+      "kind": "template_prose",
+      "sha256": "9f5605d17dac4829464d68f7dbd1bfc5ba6e81cc211f7c50f318f1313f988f52",
+      "units": [
+        {
+          "id": "cbExtra2197Prose0P00Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P01Unit",
+          "start": 4,
+          "end": 10,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P02Unit",
+          "start": 11,
+          "end": 15,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P03Unit",
+          "start": 16,
+          "end": 23,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P04Unit",
+          "start": 24,
+          "end": 28,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P05Unit",
+          "start": 29,
+          "end": 33,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P06Unit",
+          "start": 34,
+          "end": 38,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P07Unit",
+          "start": 39,
+          "end": 40,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P08Unit",
+          "start": 41,
+          "end": 45,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P09Unit",
+          "start": 46,
+          "end": 74,
+          "status": "formalized",
+          "note": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。末日兽袭来叙述与开拓者似乎关键的推测分层。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Prose0P09"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P10Unit",
+          "start": 75,
+          "end": 133,
+          "status": "formalized",
+          "note": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。或许只有会合才有解法：猜测中的必要条件，不推出已会合或足够成功。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cbExtra2197Prose0P10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P11Unit",
+          "start": 134,
+          "end": 136,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose0P12Unit",
+          "start": 137,
+          "end": 176,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0001/data/content/0000/content",
+      "kind": "template_prose",
+      "sha256": "e266e0895e8d67913b7e6ea1f5e117f068550cc0135c4e50ea4fcae8a5d2f77f",
+      "units": [
+        {
+          "id": "cbExtra2197Prose1P00Unit",
+          "start": 0,
+          "end": 9,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose1P01Unit",
+          "start": 10,
+          "end": 21,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose1P02Unit",
+          "start": 22,
+          "end": 28,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose1P03Unit",
+          "start": 29,
+          "end": 33,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose1P04Unit",
+          "start": 34,
+          "end": 42,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        },
+        {
+          "id": "cbExtra2197Prose1P05Unit",
+          "start": 43,
+          "end": 48,
+          "status": "nontruth",
+          "note": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名/地区/类型/开放等级/奖励或步骤导航；游戏呈现层，不当作角色收到奖励或完成任务的世界事件。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "relations": {
+    "respect": 2,
+    "authorityToCommandAtWill": 2,
+    "enterAgain": 2,
+    "likes": 2,
+    "morePracticalThan": 2,
+    "trusts": 2,
+    "createdBy": 2,
+    "enterAs": 3,
+    "attemptToLearnFrom": 3
+  },
+  "measures": {},
+  "sorts": [],
+  "references": [
+    {
+      "id": "cdExtra9Ref",
+      "source_key": "mihoyo_wiki:2241",
+      "source_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "黑塔要求你以「开拓」的身份进入天才俱乐部制作的「模拟宇宙」，试着从虚拟星神口中套出星神与命途的奥秘。",
+      "start": 49,
+      "end": 99
+    },
+    {
+      "id": "cdExtra16Ref",
+      "source_key": "mihoyo_wiki:2241",
+      "source_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:1jvmicebvkmT1704376577928/option",
+      "quote": "你应该给我点尊重了。",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "cdExtra17Ref",
+      "source_key": "mihoyo_wiki:2241",
+      "source_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:2iocdm9bn8iT1704376582988/option",
+      "quote": "你没资格随便指使我。",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "cdExtra18Ref",
+      "source_key": "mihoyo_wiki:2241",
+      "source_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:k79dknsilwkT1704376592732/option",
+      "quote": "好的，我这就去。",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "cdExtra19Ref",
+      "source_key": "mihoyo_wiki:2241",
+      "source_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:tyxssdg95ddT1704376642125/option",
+      "quote": "好耶，我喜欢有趣的游戏！",
+      "start": 0,
+      "end": 12
+    },
+    {
+      "id": "cdExtra20Ref",
+      "source_key": "mihoyo_wiki:2241",
+      "source_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:juyr5q2wwnT1704376648686/option",
+      "quote": "不如多给点奖赏来得实际。",
+      "start": 0,
+      "end": 12
+    },
+    {
+      "id": "cdExtra21Ref",
+      "source_key": "mihoyo_wiki:2241",
+      "source_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:e58rmfm15boT1704376655636/option",
+      "quote": "我不信任你们的「有趣」…",
+      "start": 0,
+      "end": 12
+    }
+  ],
+  "records": [
+    {
+      "id": "cdExtra9",
+      "source_refs": [
+        "cdExtra9Ref"
+      ],
+      "reading": "任务简介重复黑塔研究委托；描述的是要求与尝试目标，不保证知识已经取得。",
+      "status": "formalized",
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2241:source-block:tab:0000/part:0000/data/text",
+        "perspective": "interpretation:quest-description",
+        "branch": "tab:0000/part:0000/data/text"
+      },
+      "adoption_basis": "模板任务简介报告黑塔的研究要求；重复出处不作为独立证据。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "createdBy",
+          "args": [
+            {
+              "const": "模拟宇宙"
+            },
+            {
+              "const": "天才俱乐部"
+            }
+          ]
+        },
+        "right": {
+          "op": "ascription",
+          "force": "request",
+          "speaker": {
+            "const": "黑塔"
+          },
+          "addressee": null,
+          "body": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "enterAs",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "const": "模拟宇宙"
+                },
+                {
+                  "const": "开拓身份"
+                }
+              ]
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "attemptToLearnFrom",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "虚拟星神"
+                  },
+                  {
+                    "const": "星神奥秘"
+                  }
+                ]
+              },
+              "right": {
+                "op": "pred",
+                "name": "attemptToLearnFrom",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "虚拟星神"
+                  },
+                  {
+                    "const": "命途奥秘"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "cdExtra16",
+      "source_refs": [
+        "cdExtra16Ref"
+      ],
+      "reading": "要求黑塔给予尊重，不自动断言先前从未尊重。",
+      "status": "formalized",
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2241:source-block:tab:0000/part:0002/node:1jvmicebvkmT1704376577928/option",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:1jvmicebvkmT1704376577928/option"
+      },
+      "adoption_basis": "仅在该玩家选项被选择时采用其话语；模板任务简介作为要求的叙述，重复出处非独立证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "respect",
+          "args": [
+            {
+              "const": "黑塔"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cdExtra17",
+      "source_refs": [
+        "cdExtra17Ref"
+      ],
+      "reading": "玩家关于随意指使资格的否定主张；不作为世界全局权限公理。",
+      "status": "formalized",
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2241:source-block:tab:0000/part:0002/node:2iocdm9bn8iT1704376582988/option",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:2iocdm9bn8iT1704376582988/option"
+      },
+      "adoption_basis": "仅在该玩家选项被选择时采用其话语；模板任务简介作为要求的叙述，重复出处非独立证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "authorityToCommandAtWill",
+            "args": [
+              {
+                "const": "黑塔"
+              },
+              {
+                "const": "开拓者"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "cdExtra18",
+      "source_refs": [
+        "cdExtra18Ref"
+      ],
+      "reading": "回应再测试请求的意图，不保证选中后已经执行。",
+      "status": "formalized",
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2241:source-block:tab:0000/part:0002/node:k79dknsilwkT1704376592732/option",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:k79dknsilwkT1704376592732/option"
+      },
+      "adoption_basis": "仅在该玩家选项被选择时采用其话语；模板任务简介作为要求的叙述，重复出处非独立证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "enterAgain",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "模拟宇宙"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cdExtra19",
+      "source_refs": [
+        "cdExtra19Ref"
+      ],
+      "reading": "玩家表达喜好，不证明模拟宇宙实际有趣。",
+      "status": "formalized",
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2241:source-block:tab:0000/part:0002/node:tyxssdg95ddT1704376642125/option",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:tyxssdg95ddT1704376642125/option"
+      },
+      "adoption_basis": "仅在该玩家选项被选择时采用其话语；模板任务简介作为要求的叙述，重复出处非独立证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "likes",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "有趣的游戏"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cdExtra20",
+      "source_refs": [
+        "cdExtra20Ref"
+      ],
+      "reading": "玩家对奖赏和趣味的实用性比较。",
+      "status": "formalized",
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2241:source-block:tab:0000/part:0002/node:juyr5q2wwnT1704376648686/option",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:juyr5q2wwnT1704376648686/option"
+      },
+      "adoption_basis": "仅在该玩家选项被选择时采用其话语；模板任务简介作为要求的叙述，重复出处非独立证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "morePracticalThan",
+          "args": [
+            {
+              "const": "更多奖赏"
+            },
+            {
+              "const": "增加趣味"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cdExtra21",
+      "source_refs": [
+        "cdExtra21Ref"
+      ],
+      "reading": "玩家不信任项目组的趣味评价，非否定所有实际乐趣。",
+      "status": "formalized",
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2241:source-block:tab:0000/part:0002/node:e58rmfm15boT1704376655636/option",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:e58rmfm15boT1704376655636/option"
+      },
+      "adoption_basis": "仅在该玩家选项被选择时采用其话语；模板任务简介作为要求的叙述，重复出处非独立证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "trusts",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "项目组的趣味评价"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

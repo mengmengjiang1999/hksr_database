@@ -19,6 +19,22 @@ FORCES = {"assertion", "hearsay", "conjecture", "prediction", "intention", "prom
           "invitation", "command"}
 
 
+def validate_family(packs):
+    """One spelling cannot silently change arity in a shared interpretation.
+
+    This is a signature check, not a guarantee that similarly named predicates
+    have identical natural-language meanings. Semantic bridges remain explicit.
+    """
+    symbols = {"relations": {}, "measures": {}}
+    for pack in packs:
+        for category in symbols:
+            for name, arity in pack[category].items():
+                if name in symbols[category] and symbols[category][name] != arity:
+                    raise ValueError("cross-pack symbol arity conflict: " + category + "/" + name)
+                symbols[category][name] = arity
+    return {category: len(table) for category, table in symbols.items()}
+
+
 def fields(value, expected):
     if not isinstance(value, dict) or set(value) != set(expected):
         raise ValueError("unexpected or missing semantic fields; expected " + str(sorted(expected)))

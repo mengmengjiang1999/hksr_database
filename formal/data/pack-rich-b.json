@@ -6,7 +6,6 @@
     "accepts": 2,
     "acceptsHelpFrom": 2,
     "accommodates": 2,
-    "accompanies": 3,
     "accountOf": 2,
     "accustomedTo": 2,
     "achievedContainmentUsing": 3,
@@ -70,7 +69,6 @@
     "calmerAfter": 2,
     "calmsDown": 1,
     "canSwitchControlTo": 2,
-    "capableOf": 3,
     "careful": 1,
     "caresAbout": 2,
     "caresMoreAbout": 3,
@@ -308,7 +306,6 @@
     "nameOf": 2,
     "namedBy": 2,
     "names": 3,
-    "nearby": 1,
     "needContact": 2,
     "needs": 2,
     "needsAvoidance": 1,
@@ -535,7 +532,10 @@
     "writes": 2,
     "wroteProgram": 2,
     "young": 1,
-    "youngRelativeTo": 2
+    "youngRelativeTo": 2,
+    "nearCurrentScene": 1,
+    "accompaniesTogetherWith": 3,
+    "capableOfActionOn": 3
   },
   "measures": {
     "clubMemberNumber": 1,
@@ -2860,7 +2860,7 @@
           "op": "and",
           "left": {
             "op": "pred",
-            "name": "capableOf",
+            "name": "capableOfActionOn",
             "args": [
               {
                 "const": "姬子"
@@ -5137,7 +5137,7 @@
           "op": "and",
           "left": {
             "op": "pred",
-            "name": "capableOf",
+            "name": "capableOfActionOn",
             "args": [
               {
                 "const": "光锥"
@@ -5156,7 +5156,7 @@
               "op": "implies",
               "left": {
                 "op": "pred",
-                "name": "capableOf",
+                "name": "capableOfActionOn",
                 "args": [
                   {
                     "const": "光锥"
@@ -5173,7 +5173,7 @@
                 "op": "and",
                 "left": {
                   "op": "pred",
-                  "name": "capableOf",
+                  "name": "capableOfActionOn",
                   "args": [
                     {
                       "const": "光锥"
@@ -5188,7 +5188,7 @@
                 },
                 "right": {
                   "op": "pred",
-                  "name": "capableOf",
+                  "name": "capableOfActionOn",
                   "args": [
                     {
                       "const": "光锥"
@@ -6428,7 +6428,7 @@
             "op": "not",
             "arg": {
               "op": "pred",
-              "name": "capableOf",
+              "name": "capableOfActionOn",
               "args": [
                 {
                   "const": "黑塔"
@@ -6448,7 +6448,7 @@
               "op": "not",
               "arg": {
                 "op": "pred",
-                "name": "capableOf",
+                "name": "capableOfActionOn",
                 "args": [
                   {
                     "const": "黑塔"
@@ -6466,7 +6466,7 @@
               "op": "and",
               "left": {
                 "op": "pred",
-                "name": "capableOf",
+                "name": "capableOfActionOn",
                 "args": [
                   {
                     "const": "艾丝妲"
@@ -6481,7 +6481,7 @@
               },
               "right": {
                 "op": "pred",
-                "name": "capableOf",
+                "name": "capableOfActionOn",
                 "args": [
                   {
                     "const": "艾丝妲"
@@ -7986,7 +7986,7 @@
             "op": "not",
             "arg": {
               "op": "pred",
-              "name": "capableOf",
+              "name": "capableOfActionOn",
               "args": [
                 {
                   "const": "当前科员"
@@ -9398,7 +9398,7 @@
             "op": "not",
             "arg": {
               "op": "pred",
-              "name": "capableOf",
+              "name": "capableOfActionOn",
               "args": [
                 {
                   "const": "亚伯拉罕"
@@ -14041,7 +14041,7 @@
         "op": "and",
         "left": {
           "op": "pred",
-          "name": "capableOf",
+          "name": "capableOfActionOn",
           "args": [
             {
               "const": "末日兽"
@@ -14633,7 +14633,7 @@
       "reading": "同段已提供的完整子句，与缺失的条件后件分开。如果毁灭令使也来之后没有给出后件；不能补成必毁灭。",
       "formula": {
         "op": "pred",
-        "name": "capableOf",
+        "name": "capableOfActionOn",
         "args": [
           {
             "const": "当前列车组"
@@ -15273,7 +15273,7 @@
           },
           "body": {
             "op": "pred",
-            "name": "nearby",
+            "name": "nearCurrentScene",
             "args": [
               {
                 "const": "星穹列车"
@@ -17416,7 +17416,7 @@
                 "op": "not",
                 "arg": {
                   "op": "pred",
-                  "name": "accompanies",
+                  "name": "accompaniesTogetherWith",
                   "args": [
                     {
                       "const": "三月七"
@@ -17674,7 +17674,7 @@
                 "op": "not",
                 "arg": {
                   "op": "pred",
-                  "name": "accompanies",
+                  "name": "accompaniesTogetherWith",
                   "args": [
                     {
                       "const": "三月七"
@@ -17921,7 +17921,7 @@
                 "op": "not",
                 "arg": {
                   "op": "pred",
-                  "name": "accompanies",
+                  "name": "accompaniesTogetherWith",
                   "args": [
                     {
                       "const": "三月七"
@@ -18189,7 +18189,7 @@
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "nearby",
+              "name": "nearCurrentScene",
               "args": [
                 {
                   "const": "姬子"
@@ -19401,7 +19401,7 @@
       "reading": "转回能容纳星核的议题，能力不同于永久安全。",
       "formula": {
         "op": "pred",
-        "name": "capableOf",
+        "name": "capableOfActionOn",
         "args": [
           {
             "const": "开拓者"
@@ -19663,7 +19663,7 @@
           "op": "not",
           "arg": {
             "op": "pred",
-            "name": "capableOf",
+            "name": "capableOfActionOn",
             "args": [
               {
                 "const": "姬子"
@@ -19758,7 +19758,7 @@
           },
           "right": {
             "op": "pred",
-            "name": "capableOf",
+            "name": "capableOfActionOn",
             "args": [
               {
                 "const": "黑塔"
@@ -20338,7 +20338,7 @@
                   "op": "not",
                   "arg": {
                     "op": "pred",
-                    "name": "capableOf",
+                    "name": "capableOfActionOn",
                     "args": [
                       {
                         "const": "星际和平公司"
@@ -20626,7 +20626,7 @@
         "op": "and",
         "left": {
           "op": "pred",
-          "name": "capableOf",
+          "name": "capableOfActionOn",
           "args": [
             {
               "const": "列车组"
@@ -21701,7 +21701,7 @@
                 },
                 "right": {
                   "op": "pred",
-                  "name": "capableOf",
+                  "name": "capableOfActionOn",
                   "args": [
                     {
                       "const": "项目成果"
@@ -21870,7 +21870,7 @@
             "op": "not",
             "arg": {
               "op": "pred",
-              "name": "capableOf",
+              "name": "capableOfActionOn",
               "args": [
                 {
                   "const": "几句话"

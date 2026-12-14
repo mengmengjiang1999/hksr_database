@@ -15,3 +15,12 @@ import StarRail
 #check StarRail.StationC.DestructionAlias
 #check StarRail.StationC.joint_station_c_nonempty
 #check StarRail.RichInstances.path_formula_iff_persistence
+#check StarRail.ChapterCases.fallible_prediction_and_exit_have_joint_model
+#check StarRail.ChapterCases.later_upgrade_need_not_violate_run_scoped_promise
+#check StarRail.ChapterCases.generated_content_exposes_shutdown_interpretation_choice
+#check StarRail.ChapterRules.ascension_formula_iff
+#check StarRail.ChapterRules.aligned_designation_formula_iff
+#check StarRail.ChapterRules.empowered_designation_formula_iff
+#check StarRail.ChapterRules.every_actual_recipient_becomes_emanator
+#check StarRail.ChapterRules.source_establishes_fragmentum_rule
+#check StarRail.ChapterRules.joint_lore_reading_exists

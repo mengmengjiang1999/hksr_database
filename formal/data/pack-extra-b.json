@@ -1,0 +1,2644 @@
+{
+  "schema_version": 1,
+  "relations": {
+    "answers": 2,
+    "appearsAt": 2,
+    "atLeastAsLivelyAs": 2,
+    "atLeastAsRecklessAs": 2,
+    "atLeastAsSelfishAs": 2,
+    "attacked": 2,
+    "availableChoice": 2,
+    "composed": 1,
+    "consentsTo": 2,
+    "considers": 2,
+    "considersFrequently": 2,
+    "continuesSpeaking": 1,
+    "crisisEased": 1,
+    "defeated": 1,
+    "diesAt": 2,
+    "emanatorOf": 2,
+    "goesSmoothly": 1,
+    "goesTo": 2,
+    "hasCondition": 2,
+    "helps": 2,
+    "identityOf": 2,
+    "improves": 1,
+    "keyToResolution": 1,
+    "littleOne": 1,
+    "locatedAt": 2,
+    "locatedBeside": 2,
+    "meets": 2,
+    "namesakeOf": 2,
+    "necessary": 1,
+    "okay": 1,
+    "outsiderTo": 2,
+    "proposedResearch": 3,
+    "rejoins": 2,
+    "relevantTo": 2,
+    "remembers": 2,
+    "rescued": 2,
+    "researchCompensation": 2,
+    "resolvesWithoutDestruction": 1,
+    "rests": 1,
+    "robot": 1,
+    "selectedDirectionAt": 3,
+    "selfNamed": 2,
+    "traitOf": 2,
+    "usesPlainName": 2,
+    "usesTrendingName": 2,
+    "waitedLongFor": 2,
+    "won": 1,
+    "arrivedUsingMethod": 2,
+    "capableOfActionOn": 3
+  },
+  "measures": {},
+  "sorts": [
+    "Amount",
+    "CharacterTrait",
+    "Condition",
+    "CurrentObserver",
+    "Entity",
+    "FutureTime",
+    "Human",
+    "Identity",
+    "Method",
+    "Place",
+    "PreviouslyMetPerson",
+    "PreviouslySeenOtherGirl",
+    "ResearchPlan"
+  ],
+  "records": [
+    {
+      "id": "cbExtra2198Option00",
+      "source_refs": [
+        "cbExtra2198Option00Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:jiu5gzxgxgT1704289000440/option:selected"
+      },
+      "status": "formalized",
+      "reading": "没见过如此冒失的其他人是玩家局部经历评价，不断言三月客观宇宙最冒失。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "PreviouslySeenOtherGirl",
+          "var": "girl",
+          "body": {
+            "op": "not",
+            "arg": {
+              "op": "pred",
+              "name": "atLeastAsRecklessAs",
+              "args": [
+                {
+                  "var": "girl"
+                },
+                {
+                  "const": "三月七"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option01",
+      "source_refs": [
+        "cbExtra2198Option01Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:7qg8yiab8b6T1704289036876/option:selected"
+      },
+      "status": "formalized",
+      "reading": "同结构的活泼评价，比较域限玩家自称此前见过的其他人。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "PreviouslySeenOtherGirl",
+          "var": "girl",
+          "body": {
+            "op": "not",
+            "arg": {
+              "op": "pred",
+              "name": "atLeastAsLivelyAs",
+              "args": [
+                {
+                  "var": "girl"
+                },
+                {
+                  "const": "三月七"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option02",
+      "source_refs": [
+        "cbExtra2198Option02Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:vznnomdgwbT1704289043971/option:selected"
+      },
+      "status": "formalized",
+      "reading": "放弃回答的意图，不意味着角色丧失说话能力。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "answers",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "姬子关于三月的问题"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option03",
+      "source_refs": [
+        "cbExtra2198Option03Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:o6zrv62bpwrT1704289670553/option:selected"
+      },
+      "status": "formalized",
+      "reading": "问阿兰是否还好，不预先断言伤愈。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "okay",
+          "args": [
+            {
+              "const": "阿兰"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option04",
+      "source_refs": [
+        "cbExtra2198Option04Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:cb8xcrtzncuT1704289676827/option:selected"
+      },
+      "status": "formalized",
+      "reading": "问空间站当前状况，答案由阿兰后续提供。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Condition",
+          "var": "condition",
+          "body": {
+            "op": "pred",
+            "name": "hasCondition",
+            "args": [
+              {
+                "const": "空间站「黑塔」"
+              },
+              {
+                "var": "condition"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option05",
+      "source_refs": [
+        "cbExtra2198Option05Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:31azrdycwptT1704289688027/option:selected"
+      },
+      "status": "formalized",
+      "reading": "询问艾丝妲品性，不发明具体性格。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "CharacterTrait",
+          "var": "trait",
+          "body": {
+            "op": "pred",
+            "name": "traitOf",
+            "args": [
+              {
+                "const": "艾丝妲"
+              },
+              {
+                "var": "trait"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option06",
+      "source_refs": [
+        "cbExtra2198Option06Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:1etfjcx868eT1704289705449/option:selected"
+      },
+      "status": "formalized",
+      "reading": "休息/停说建议不当阿兰已休息。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "not",
+            "arg": {
+              "op": "pred",
+              "name": "continuesSpeaking",
+              "args": [
+                {
+                  "const": "阿兰"
+                }
+              ]
+            }
+          },
+          "right": {
+            "op": "pred",
+            "name": "rests",
+            "args": [
+              {
+                "const": "阿兰"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option07",
+      "source_refs": [
+        "cbExtra2198Option07Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:d4dayant7boT1704289759638/option:selected"
+      },
+      "status": "formalized",
+      "reading": "帮助辛克尔的意图，操作结果在后续分支。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "helps",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "辛克尔"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option08",
+      "source_refs": [
+        "cbExtra2198Option08Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:qsz9co7th4T1704289768218/option:selected"
+      },
+      "status": "formalized",
+      "reading": "玩家声称记住，与没记住选项分别建分支，非共同事实。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "remembers",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "预调试说明"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option09",
+      "source_refs": [
+        "cbExtra2198Option09Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:277ys90eeleT1704289774750/option:selected"
+      },
+      "status": "formalized",
+      "reading": "玩家声称没记住，不能与另一选项同时合取。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "remembers",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "预调试说明"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option10",
+      "source_refs": [
+        "cbExtra2198Option10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:3g5dekz3oinT1704289789200/option:selected"
+      },
+      "status": "formalized",
+      "reading": "按序指定三个方向；序号是语义参数，不能当无序集合，亦不预断言操作成功。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "selectedDirectionAt",
+            "args": [
+              {
+                "const": "本次预调试选项上-下-左"
+              },
+              {
+                "const": "第一步"
+              },
+              {
+                "const": "上"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "selectedDirectionAt",
+              "args": [
+                {
+                  "const": "本次预调试选项上-下-左"
+                },
+                {
+                  "const": "第二步"
+                },
+                {
+                  "const": "下"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "selectedDirectionAt",
+              "args": [
+                {
+                  "const": "本次预调试选项上-下-左"
+                },
+                {
+                  "const": "第三步"
+                },
+                {
+                  "const": "左"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option11",
+      "source_refs": [
+        "cbExtra2198Option11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:0bkxy25b94cT1704289802853/option:selected"
+      },
+      "status": "formalized",
+      "reading": "第二条所选操作序列，保持方向及先后。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "selectedDirectionAt",
+            "args": [
+              {
+                "const": "本次预调试选项下-上-右"
+              },
+              {
+                "const": "第一步"
+              },
+              {
+                "const": "下"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "selectedDirectionAt",
+              "args": [
+                {
+                  "const": "本次预调试选项下-上-右"
+                },
+                {
+                  "const": "第二步"
+                },
+                {
+                  "const": "上"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "selectedDirectionAt",
+              "args": [
+                {
+                  "const": "本次预调试选项下-上-右"
+                },
+                {
+                  "const": "第三步"
+                },
+                {
+                  "const": "右"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option12",
+      "source_refs": [
+        "cbExtra2198Option12Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:u3v1vf0o2aT1704289818480/option:selected"
+      },
+      "status": "formalized",
+      "reading": "第三条所选操作序列；规范满足由 StationB 既有推论核验。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "selectedDirectionAt",
+            "args": [
+              {
+                "const": "本次预调试选项上-右-下"
+              },
+              {
+                "const": "第一步"
+              },
+              {
+                "const": "上"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "selectedDirectionAt",
+              "args": [
+                {
+                  "const": "本次预调试选项上-右-下"
+                },
+                {
+                  "const": "第二步"
+                },
+                {
+                  "const": "右"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "selectedDirectionAt",
+              "args": [
+                {
+                  "const": "本次预调试选项上-右-下"
+                },
+                {
+                  "const": "第三步"
+                },
+                {
+                  "const": "下"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option13",
+      "source_refs": [
+        "cbExtra2198Option13Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:3i0ifprs283T1704289920478/option:selected"
+      },
+      "status": "formalized",
+      "reading": "安慰者关于人类终有一死与此刻不会死的言语断言；量词不扩展星神或一切生命，不在世界层证明永生不存在。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "forall",
+            "sort": "Human",
+            "var": "human",
+            "body": {
+              "op": "exists",
+              "sort": "FutureTime",
+              "var": "time",
+              "body": {
+                "op": "pred",
+                "name": "diesAt",
+                "args": [
+                  {
+                    "var": "human"
+                  },
+                  {
+                    "var": "time"
+                  }
+                ]
+              }
+            }
+          },
+          "right": {
+            "op": "not",
+            "arg": {
+              "op": "pred",
+              "name": "diesAt",
+              "args": [
+                {
+                  "const": "亚伯拉罕"
+                },
+                {
+                  "const": "此刻"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Option14",
+      "source_refs": [
+        "cbExtra2198Option14Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:9h7gpdzs1n7T1704289918496/option:selected"
+      },
+      "status": "formalized",
+      "reading": "会好起来是安慰性预测，不是已经好转。",
+      "formula": {
+        "op": "ascription",
+        "force": "prediction",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "improves",
+          "args": [
+            {
+              "const": "当前危机"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2198Prose0P09",
+      "source_refs": [
+        "cbExtra2198Prose0P09Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:quest-briefing",
+        "perspective": "narrator",
+        "branch": "tab:0000/part:0000/data/text:summary"
+      },
+      "status": "formalized",
+      "reading": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。已相救、现登场、外来者被卷入与笃定评价；几乎忘记不作实际失忆。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "at",
+          "label": "先前相救",
+          "body": {
+            "op": "pred",
+            "name": "rescued",
+            "args": [
+              {
+                "const": "姬子"
+              },
+              {
+                "const": "开拓者一行"
+              }
+            ]
+          }
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "appearsAt",
+            "args": [
+              {
+                "const": "姬子"
+              },
+              {
+                "const": "当前会合"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "outsiderTo",
+              "args": [
+                {
+                  "const": "列车组"
+                },
+                {
+                  "const": "空间站危机"
+                }
+              ]
+            },
+            "right": {
+              "op": "ascription",
+              "force": "evaluation",
+              "speaker": {
+                "const": "叙述者"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "composed",
+                "args": [
+                  {
+                    "const": "姬子"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "cbExtra2198Prose0P10",
+      "source_refs": [
+        "cbExtra2198Prose0P10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2198:quest-briefing",
+        "perspective": "narrator",
+        "branch": "tab:0000/part:0000/data/text:summary"
+      },
+      "status": "formalized",
+      "reading": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。只有艾丝妲知道是否缓和：知道 p 或知道非 p；唯一性量词限定当前观察者，绝不把知道排中律误当知道答案。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "or",
+          "left": {
+            "op": "knows",
+            "agent": {
+              "const": "艾丝妲"
+            },
+            "body": {
+              "op": "pred",
+              "name": "crisisEased",
+              "args": [
+                {
+                  "const": "空间站「黑塔」"
+                }
+              ]
+            }
+          },
+          "right": {
+            "op": "knows",
+            "agent": {
+              "const": "艾丝妲"
+            },
+            "body": {
+              "op": "not",
+              "arg": {
+                "op": "pred",
+                "name": "crisisEased",
+                "args": [
+                  {
+                    "const": "空间站「黑塔」"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "right": {
+          "op": "forall",
+          "sort": "CurrentObserver",
+          "var": "x",
+          "body": {
+            "op": "implies",
+            "left": {
+              "op": "or",
+              "left": {
+                "op": "knows",
+                "agent": {
+                  "var": "x"
+                },
+                "body": {
+                  "op": "pred",
+                  "name": "crisisEased",
+                  "args": [
+                    {
+                      "const": "空间站「黑塔」"
+                    }
+                  ]
+                }
+              },
+              "right": {
+                "op": "knows",
+                "agent": {
+                  "var": "x"
+                },
+                "body": {
+                  "op": "not",
+                  "arg": {
+                    "op": "pred",
+                    "name": "crisisEased",
+                    "args": [
+                      {
+                        "const": "空间站「黑塔」"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "right": {
+              "op": "eq",
+              "left": {
+                "var": "x"
+              },
+              "right": {
+                "const": "艾丝妲"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "cbExtra2197Option00",
+      "source_refs": [
+        "cbExtra2197Option00Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:65x7pnwgvrT1704291477225/option:selected"
+      },
+      "status": "formalized",
+      "reading": "姑且应付不了是玩家此时的能力自述，不保证未来也无力。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "capableOfActionOn",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "应付"
+              },
+              {
+                "const": "末日兽"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option01",
+      "source_refs": [
+        "cbExtra2197Option01Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:vu20npn36yeT1704291524013/option:selected"
+      },
+      "status": "formalized",
+      "reading": "追问毁灭令使，未给身份答案。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Entity",
+          "var": "emanator",
+          "body": {
+            "op": "pred",
+            "name": "emanatorOf",
+            "args": [
+              {
+                "var": "emanator"
+              },
+              {
+                "const": "毁灭"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option02",
+      "source_refs": [
+        "cbExtra2197Option02Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:kpzgwcxwi3bT1704291530129/option:selected"
+      },
+      "status": "formalized",
+      "reading": "总觉得是预感猜想，不直接令局势恶化。",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "goesSmoothly",
+            "args": [
+              {
+                "const": "眼前局势"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option04",
+      "source_refs": [
+        "cbExtra2197Option04Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:07e6fa4xt68pT1704293259166/option:selected"
+      },
+      "status": "formalized",
+      "reading": "胜利问句，回应在丹恒分支。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "won",
+          "args": [
+            {
+              "const": "当前队伍"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option05",
+      "source_refs": [
+        "cbExtra2197Option05Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:5153wepi5xlT1704293281185/option:selected"
+      },
+      "status": "formalized",
+      "reading": "手下败的省略式自夸按该分支后续有限接受解释为末日兽被击败，不把夸口当独立客观证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "defeated",
+          "args": [
+            {
+              "const": "末日兽"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option06",
+      "source_refs": [
+        "cbExtra2197Option06Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:4vn8y2l6pdrT1704293289227/option:selected"
+      },
+      "status": "formalized",
+      "reading": "身份和所在位置是两个问题，不自动判定真实失忆。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "ascription",
+          "force": "question",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "exists",
+            "sort": "Identity",
+            "var": "identity",
+            "body": {
+              "op": "pred",
+              "name": "identityOf",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "var": "identity"
+                }
+              ]
+            }
+          }
+        },
+        "right": {
+          "op": "ascription",
+          "force": "question",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "exists",
+            "sort": "Place",
+            "var": "place",
+            "body": {
+              "op": "pred",
+              "name": "locatedAt",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "var": "place"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option08",
+      "source_refs": [
+        "cbExtra2197Option08Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/option:selected"
+      },
+      "status": "formalized",
+      "reading": "男性主角路径重复胜利问句，保留独立分支来源。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "won",
+          "args": [
+            {
+              "const": "当前队伍"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option09",
+      "source_refs": [
+        "cbExtra2197Option09Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/option:selected"
+      },
+      "status": "formalized",
+      "reading": "另一分支的相同省略自夸，不作为第二次独立击败事件。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "defeated",
+          "args": [
+            {
+              "const": "末日兽"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option10",
+      "source_refs": [
+        "cbExtra2197Option10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:s9axsydjioT1704293485298/option:selected"
+      },
+      "status": "formalized",
+      "reading": "另一主角分支同样两个问句，不与自知身份选项共同实际断言。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "ascription",
+          "force": "question",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "exists",
+            "sort": "Identity",
+            "var": "identity",
+            "body": {
+              "op": "pred",
+              "name": "identityOf",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "var": "identity"
+                }
+              ]
+            }
+          }
+        },
+        "right": {
+          "op": "ascription",
+          "force": "question",
+          "speaker": {
+            "const": "开拓者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "exists",
+            "sort": "Place",
+            "var": "place",
+            "body": {
+              "op": "pred",
+              "name": "locatedAt",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "var": "place"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option11",
+      "source_refs": [
+        "cbExtra2197Option11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:7ra7nqbtod4T1704293681600/option:selected"
+      },
+      "status": "formalized",
+      "reading": "对空间站名称和黑塔关系的确认问题，不提前肯定拥有权。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "namesakeOf",
+          "args": [
+            {
+              "const": "空间站「黑塔」"
+            },
+            {
+              "const": "黑塔"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option12",
+      "source_refs": [
+        "cbExtra2197Option12Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:nu2es5k897cT1704293692650/option:selected"
+      },
+      "status": "formalized",
+      "reading": "询问眼前身体是否机器人，随后人偶解释另有来源；不将身体同控制者判等。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "robot",
+          "args": [
+            {
+              "description": "当前所见黑塔身体"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option14",
+      "source_refs": [
+        "cbExtra2197Option14Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:cb2faro1v68T1704293744412/option:selected"
+      },
+      "status": "formalized",
+      "reading": "拒绝小家伙称呼是自我称谓评价，不据此推精确年龄。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "littleOne",
+            "args": [
+              {
+                "const": "开拓者"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option15",
+      "source_refs": [
+        "cbExtra2197Option15Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:oloama3b29tT1704293750679/option:selected"
+      },
+      "status": "formalized",
+      "reading": "按来源占位称呼自我介绍；不声明真实世界法定姓名。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "selfNamed",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option16",
+      "source_refs": [
+        "cbExtra2197Option16Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:6vi54rot8r4T1704293758858/option:selected"
+      },
+      "status": "formalized",
+      "reading": "质问是否必须当面讨论，不等同授权或阻止研究。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "necessary",
+          "args": [
+            {
+              "const": "当面讨论开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option17",
+      "source_refs": [
+        "cbExtra2197Option17Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:kjkqrj4hi9nT1704293880977/option:selected"
+      },
+      "status": "formalized",
+      "reading": "没门儿表示当前拒绝同意研究，是玩家的立场言语，不断言黑塔在物理上无法研究。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "consentsTo",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "黑塔研究自己"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option18",
+      "source_refs": [
+        "cbExtra2197Option18Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:r6zpb9umajaT1704293897100/option:selected"
+      },
+      "status": "formalized",
+      "reading": "问具体研究方案，不给未披露项目细节。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "ResearchPlan",
+          "var": "plan",
+          "body": {
+            "op": "pred",
+            "name": "proposedResearch",
+            "args": [
+              {
+                "const": "黑塔"
+              },
+              {
+                "const": "开拓者"
+              },
+              {
+                "var": "plan"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option19",
+      "source_refs": [
+        "cbExtra2197Option19Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:yr3sayfkzweT1704293934113/option:selected"
+      },
+      "status": "formalized",
+      "reading": "问酬劳数量，不把询价当已同意研究或收到款项。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Amount",
+          "var": "amount",
+          "body": {
+            "op": "pred",
+            "name": "researchCompensation",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "var": "amount"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option20",
+      "source_refs": [
+        "cbExtra2197Option20Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:9p5fhjlrfanT1704293971797/option:selected"
+      },
+      "status": "formalized",
+      "reading": "梳理当前两种选择，不肯定已经选任一，也不声明宇宙再无其他生活方式。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "availableChoice",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "登车"
+              }
+            ]
+          },
+          "right": {
+            "op": "pred",
+            "name": "availableChoice",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "留站"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option21",
+      "source_refs": [
+        "cbExtra2197Option21Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:go85e586akgT1704293986023/option:selected"
+      },
+      "status": "formalized",
+      "reading": "最自私为玩家已见者域的评价，不推出客观人格排序。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "PreviouslyMetPerson",
+          "var": "person",
+          "body": {
+            "op": "pred",
+            "name": "atLeastAsSelfishAs",
+            "args": [
+              {
+                "const": "黑塔"
+              },
+              {
+                "var": "person"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option22",
+      "source_refs": [
+        "cbExtra2197Option22Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:rgtkdk1wy1eT1704293995682/option:selected"
+      },
+      "status": "formalized",
+      "reading": "将考虑邀请是意图，不当同意登车。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "considers",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "姬子邀请"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option23",
+      "source_refs": [
+        "cbExtra2197Option23Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:tqh5oji5kucT1704294322340/option:selected"
+      },
+      "status": "formalized",
+      "reading": "问怎么到了，所指为眼前表现；原文随后指出远程人偶。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Method",
+          "var": "method",
+          "body": {
+            "op": "pred",
+            "name": "arrivedUsingMethod",
+            "args": [
+              {
+                "description": "当前眼前黑塔身体"
+              },
+              {
+                "var": "method"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option24",
+      "source_refs": [
+        "cbExtra2197Option24Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:66zjwgogj3kT1704294331697/option:selected"
+      },
+      "status": "formalized",
+      "reading": "是否等久的问句，不证明黑塔实际干等。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "waitedLongFor",
+          "args": [
+            {
+              "const": "黑塔"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option25",
+      "source_refs": [
+        "cbExtra2197Option25Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:fxt8etyk5l9T1704294356990/option:selected"
+      },
+      "status": "formalized",
+      "reading": "日思夜想是高频自述，不设置每24小时或绝无中断的周期。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "considersFrequently",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "星神诞生问题"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option26",
+      "source_refs": [
+        "cbExtra2197Option26Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:yg41moo04hT1704294363821/option:selected"
+      },
+      "status": "formalized",
+      "reading": "反问与己何干，保留问句不自动推出无任何因果关联。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "relevantTo",
+          "args": [
+            {
+              "const": "星神研究项目"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option28",
+      "source_refs": [
+        "cbExtra2197Option28Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:6yov4gu7lbnT1704294413713/option:selected"
+      },
+      "status": "formalized",
+      "reading": "不要蹭热度是命名劝阻，不证明项目技术内容依赖热点。",
+      "formula": {
+        "op": "ascription",
+        "force": "command",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "usesTrendingName",
+            "args": [
+              {
+                "const": "黑塔"
+              },
+              {
+                "const": "元宇宙"
+              }
+            ]
+          }
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option29",
+      "source_refs": [
+        "cbExtra2197Option29Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:losr0wyqzmsT1704294425423/option:selected"
+      },
+      "status": "formalized",
+      "reading": "请求朴实命名，是否采用由后续回答决定。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "usesPlainName",
+          "args": [
+            {
+              "const": "黑塔"
+            },
+            {
+              "const": "模拟宇宙程序"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Option31",
+      "source_refs": [
+        "cbExtra2197Option31Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:0fwcd8ggvqflT1715658205970/option:selected"
+      },
+      "status": "formalized",
+      "reading": "指眼前人偶在旁，不推出控制者本体也在旁。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "locatedBeside",
+          "args": [
+            {
+              "description": "当前眼前黑塔身体"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      },
+      "adoption_basis": "只在此选项被选择的分支中采用该话语功能；并列可选项不等于同时被说出。玩家断言、猜测、预测与意图均保留言语行为层，不提升为世界实际事实。"
+    },
+    {
+      "id": "cbExtra2197Prose0P09",
+      "source_refs": [
+        "cbExtra2197Prose0P09Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:quest-briefing",
+        "perspective": "narrator",
+        "branch": "tab:0000/part:0000/data/text:summary"
+      },
+      "status": "formalized",
+      "reading": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。末日兽袭来叙述与开拓者似乎关键的推测分层。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "attacked",
+          "args": [
+            {
+              "const": "末日兽"
+            },
+            {
+              "const": "空间站「黑塔」"
+            }
+          ]
+        },
+        "right": {
+          "op": "ascription",
+          "force": "conjecture",
+          "speaker": {
+            "const": "叙述者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "keyToResolution",
+            "args": [
+              {
+                "const": "开拓者"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "cbExtra2197Prose0P10",
+      "source_refs": [
+        "cbExtra2197Prose0P10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2197:quest-briefing",
+        "perspective": "narrator",
+        "branch": "tab:0000/part:0000/data/text:summary"
+      },
+      "status": "formalized",
+      "reading": "任务描述重现对白叙述；使用同一内容结构并记录此模板精确来源，不作为独立见证。或许只有会合才有解法：猜测中的必要条件，不推出已会合或足够成功。",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "叙述者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "implies",
+          "left": {
+            "op": "pred",
+            "name": "resolvesWithoutDestruction",
+            "args": [
+              {
+                "const": "当前危机"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "goesTo",
+              "args": [
+                {
+                  "const": "列车组"
+                },
+                {
+                  "const": "月台"
+                }
+              ]
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "meets",
+                "args": [
+                  {
+                    "const": "列车组"
+                  },
+                  {
+                    "const": "瓦尔特"
+                  }
+                ]
+              },
+              "right": {
+                "op": "pred",
+                "name": "rejoins",
+                "args": [
+                  {
+                    "const": "列车组"
+                  },
+                  {
+                    "const": "星穹列车"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "cbExtra2198Option00Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:jiu5gzxgxgT1704289000440/option",
+      "quote": "没见过这么冒失的姑娘。",
+      "start": 0,
+      "end": 11,
+      "quote_sha256": "b4be035c6eb2176ee4e6de7a6db2d40908ef0c2ab28e84ee88a483efff0ef618"
+    },
+    {
+      "id": "cbExtra2198Option01Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:7qg8yiab8b6T1704289036876/option",
+      "quote": "没见过这么活泼的姑娘。",
+      "start": 0,
+      "end": 11,
+      "quote_sha256": "f4540ba3e3e38005bef101c322c2fa7e88a1fd626b3d3a4edf1da3dfb45ac6f3"
+    },
+    {
+      "id": "cbExtra2198Option02Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:vznnomdgwbT1704289043971/option",
+      "quote": "那我还是放弃回答吧。",
+      "start": 0,
+      "end": 10,
+      "quote_sha256": "35b90b9e28791c22ed1c77223bd1f9931e07fd833b477f1c8968ebd7122a2363"
+    },
+    {
+      "id": "cbExtra2198Option03Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:o6zrv62bpwrT1704289670553/option",
+      "quote": "你还好吗？",
+      "start": 0,
+      "end": 5,
+      "quote_sha256": "3dfeedde9184c80987b283ab4822a1555da5225ce9ef969247afcca0faee8339"
+    },
+    {
+      "id": "cbExtra2198Option04Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:cb8xcrtzncuT1704289676827/option",
+      "quote": "空间站情况如何？",
+      "start": 0,
+      "end": 8,
+      "quote_sha256": "5eec86f6661922687d7ff7166911a90ed0c528c541ee0247ef19c000279a8e76"
+    },
+    {
+      "id": "cbExtra2198Option05Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:31azrdycwptT1704289688027/option",
+      "quote": "艾丝妲是怎样的人？",
+      "start": 0,
+      "end": 9,
+      "quote_sha256": "d5b209b8e29ef8c091bf591394fca92247e9af31b6c6baa3a79636632eb723bf"
+    },
+    {
+      "id": "cbExtra2198Option06Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:1etfjcx868eT1704289705449/option",
+      "quote": "别说话了，好好休息。",
+      "start": 0,
+      "end": 10,
+      "quote_sha256": "266d78fea42d08cdfacd4c413bc6c7376e425465fd399f8233a40cf2eae8aee4"
+    },
+    {
+      "id": "cbExtra2198Option07Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:d4dayant7boT1704289759638/option",
+      "quote": "我来帮你。",
+      "start": 0,
+      "end": 5,
+      "quote_sha256": "bb91248c007935199fed9623407c8c6122fb342908794619cbb37995d32eb830"
+    },
+    {
+      "id": "cbExtra2198Option08Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:qsz9co7th4T1704289768218/option",
+      "quote": "记住了。",
+      "start": 0,
+      "end": 4,
+      "quote_sha256": "506af7ac6f1a21c51540635ab64371ef94d376f1a00da3f4979b59ddbc1ad965"
+    },
+    {
+      "id": "cbExtra2198Option09Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:277ys90eeleT1704289774750/option",
+      "quote": "没记住。",
+      "start": 0,
+      "end": 4,
+      "quote_sha256": "9f2e6e6db6e4bd5fa77cfe1a1332ca573ea4acf38f8508f47d1f49e00bce7948"
+    },
+    {
+      "id": "cbExtra2198Option10Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:3g5dekz3oinT1704289789200/option",
+      "quote": "上，下，左",
+      "start": 0,
+      "end": 5,
+      "quote_sha256": "2a28bac82f677ec940473ea9edaaf27ae55e099f9373453d5712db00da392770"
+    },
+    {
+      "id": "cbExtra2198Option11Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:0bkxy25b94cT1704289802853/option",
+      "quote": "下，上，右",
+      "start": 0,
+      "end": 5,
+      "quote_sha256": "ffad583761e4956bfbbadb3095ef162e3ca82d2c3892d367d0cb659f098431f9"
+    },
+    {
+      "id": "cbExtra2198Option12Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:u3v1vf0o2aT1704289818480/option",
+      "quote": "上，右，下",
+      "start": 0,
+      "end": 5,
+      "quote_sha256": "a14354eed45c9e2ab5fbe5769c58345682170cad12f31d0fd7293fbb5bc9db00"
+    },
+    {
+      "id": "cbExtra2198Option13Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:3i0ifprs283T1704289920478/option",
+      "quote": "人总是要死的，但不是现在。",
+      "start": 0,
+      "end": 13,
+      "quote_sha256": "6616e49c54b30121c6264a831c2f7c1c5410d6fd3f489c5405514edb1c3ea6c9"
+    },
+    {
+      "id": "cbExtra2198Option14Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:9h7gpdzs1n7T1704289918496/option",
+      "quote": "会好起来的。",
+      "start": 0,
+      "end": 6,
+      "quote_sha256": "35c77e6be599f182f6617e0a26ffec86be089eedf3c72ac8023a0cf79542b58b"
+    },
+    {
+      "id": "cbExtra2198Prose0P09Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "先前出手相救的姬子终于登场，她的笃定与从容几乎让你忘了他们也是被卷入这场险境的外来者。",
+      "start": 46,
+      "end": 89,
+      "quote_sha256": "f40aead07d1ef2a1ab6da3e3f261ad247ebdd7caec16b81c433d81576cedf022"
+    },
+    {
+      "id": "cbExtra2198Prose0P10Ref",
+      "source_key": "mihoyo_wiki:2198",
+      "source_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "如今，只有空间站的代理站长艾丝妲知道，这场危机是否已经得到了缓和……",
+      "start": 90,
+      "end": 124,
+      "quote_sha256": "fc749c7bc4325fb54be07f0bba0e65cd86a7147f5169310beb377b4bb8d43261"
+    },
+    {
+      "id": "cbExtra2197Option00Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:65x7pnwgvrT1704291477225/option",
+      "quote": "我…姑且应付不了…",
+      "start": 0,
+      "end": 9,
+      "quote_sha256": "22dfaf211bfc264b9b62b5b954816558c88e7b7f6bae965994124e9deb44056a"
+    },
+    {
+      "id": "cbExtra2197Option01Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:vu20npn36yeT1704291524013/option",
+      "quote": "「毁灭」的令使？",
+      "start": 0,
+      "end": 8,
+      "quote_sha256": "fa2f2de1069d0b825f390d3e0df85e018a4a4bb3bd24d67a03486b9fd99b2c04"
+    },
+    {
+      "id": "cbExtra2197Option02Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:kpzgwcxwi3bT1704291530129/option",
+      "quote": "总觉得事情没那么顺利。",
+      "start": 0,
+      "end": 11,
+      "quote_sha256": "022e210d4b54491e8137931fcfd17d91aeb6080c51c78c53bcddc717e46c353e"
+    },
+    {
+      "id": "cbExtra2197Option04Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:07e6fa4xt68pT1704293259166/option",
+      "quote": "我们赢了吗？",
+      "start": 0,
+      "end": 6,
+      "quote_sha256": "094bc07e6df7579bd44fa1bf5c07b5bc743f0eb99cce49e10923963ef9e94c0d"
+    },
+    {
+      "id": "cbExtra2197Option05Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:5153wepi5xlT1704293281185/option",
+      "quote": "强如末日兽，也不过手下败…",
+      "start": 0,
+      "end": 13,
+      "quote_sha256": "7fb0085f81466cb696d02755e8a5f5b240f6e5cd695a097f370126b80ea8fffd"
+    },
+    {
+      "id": "cbExtra2197Option06Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:4vn8y2l6pdrT1704293289227/option",
+      "quote": "我是谁，我在哪…",
+      "start": 0,
+      "end": 8,
+      "quote_sha256": "eec148575519ea7e778e781b52d3e5c359a211c67e34e2386b00d974eee9e73b"
+    },
+    {
+      "id": "cbExtra2197Option08Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/option",
+      "quote": "我们赢了吗？",
+      "start": 0,
+      "end": 6,
+      "quote_sha256": "094bc07e6df7579bd44fa1bf5c07b5bc743f0eb99cce49e10923963ef9e94c0d"
+    },
+    {
+      "id": "cbExtra2197Option09Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/option",
+      "quote": "强如末日兽，也不过手下败…",
+      "start": 0,
+      "end": 13,
+      "quote_sha256": "7fb0085f81466cb696d02755e8a5f5b240f6e5cd695a097f370126b80ea8fffd"
+    },
+    {
+      "id": "cbExtra2197Option10Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:s9axsydjioT1704293485298/option",
+      "quote": "我是谁，我在哪…",
+      "start": 0,
+      "end": 8,
+      "quote_sha256": "eec148575519ea7e778e781b52d3e5c359a211c67e34e2386b00d974eee9e73b"
+    },
+    {
+      "id": "cbExtra2197Option11Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:7ra7nqbtod4T1704293681600/option",
+      "quote": "空间站…黑塔…？",
+      "start": 0,
+      "end": 8,
+      "quote_sha256": "67d83b93373a0f9569b18b117a7f5982a64a843b30b3b21b477e5b99ff4d7ff1"
+    },
+    {
+      "id": "cbExtra2197Option12Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:nu2es5k897cT1704293692650/option",
+      "quote": "你是…机器人？",
+      "start": 0,
+      "end": 7,
+      "quote_sha256": "0118363ee40d92d43d282175280a53d9d38f5d11fea124c600745c5d272b5ead"
+    },
+    {
+      "id": "cbExtra2197Option14Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:cb2faro1v68T1704293744412/option",
+      "quote": "我不是小家伙。",
+      "start": 0,
+      "end": 7,
+      "quote_sha256": "590ba1206b24831895bf76f881c4f1414aea0439747ad475cca9133d7c61e50f"
+    },
+    {
+      "id": "cbExtra2197Option15Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:oloama3b29tT1704293750679/option",
+      "quote": "我叫开拓者。",
+      "start": 0,
+      "end": 6,
+      "quote_sha256": "1126d21fb12a27448c30b509469ecc644089e0af98f02ff467c8a5284d860f7d"
+    },
+    {
+      "id": "cbExtra2197Option16Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:6vi54rot8r4T1704293758858/option",
+      "quote": "你们非得当面讨论我吗？",
+      "start": 0,
+      "end": 11,
+      "quote_sha256": "5a4131d0b8cd6dee0b8276e1b400e6d05cebd1be4ae53005a79ea0d60a5ae04a"
+    },
+    {
+      "id": "cbExtra2197Option17Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:kjkqrj4hi9nT1704293880977/option",
+      "quote": "没门儿！",
+      "start": 0,
+      "end": 4,
+      "quote_sha256": "d873b698f6812e8e212b49fb3125fb3f54f2d3dc8598539a113d45f7705b5863"
+    },
+    {
+      "id": "cbExtra2197Option18Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:r6zpb9umajaT1704293897100/option",
+      "quote": "啥研究？",
+      "start": 0,
+      "end": 4,
+      "quote_sha256": "d5f5b92821aae7ec28c65e7aa6d2834c146a5985a6300f341c9f5098314d2289"
+    },
+    {
+      "id": "cbExtra2197Option19Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:yr3sayfkzweT1704293934113/option",
+      "quote": "多少钱？",
+      "start": 0,
+      "end": 4,
+      "quote_sha256": "4eb241c847dc1625313b373beeff8102805499aeb0ad8898e855f205e40efc1f"
+    },
+    {
+      "id": "cbExtra2197Option20Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:9p5fhjlrfanT1704293971797/option",
+      "quote": "要么上列车，要么留下…",
+      "start": 0,
+      "end": 11,
+      "quote_sha256": "14a1448429b05da73278b1a75258a7e241a9fd6f806fc9b69c90cf44242421f4"
+    },
+    {
+      "id": "cbExtra2197Option21Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:go85e586akgT1704293986023/option",
+      "quote": "你真是我见过最自私的人。",
+      "start": 0,
+      "end": 12,
+      "quote_sha256": "855c91062326c609f6db2f04c95cce8dd18ac4f6cf24b5bf7d8953a1162d34d7"
+    },
+    {
+      "id": "cbExtra2197Option22Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:rgtkdk1wy1eT1704293995682/option",
+      "quote": "我会考虑姬子的邀请…",
+      "start": 0,
+      "end": 10,
+      "quote_sha256": "0625ba16739ae59a70f1bfb103c4677c21c6856e64a559014429f6b6ab6a2aba"
+    },
+    {
+      "id": "cbExtra2197Option23Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:tqh5oji5kucT1704294322340/option",
+      "quote": "你怎么都到了。",
+      "start": 0,
+      "end": 7,
+      "quote_sha256": "cccc78a1703095a9c5788a5512ef816223f8a17c7e6a6f9b77bc84dd50f14385"
+    },
+    {
+      "id": "cbExtra2197Option24Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:66zjwgogj3kT1704294331697/option",
+      "quote": "让你等久了吧。",
+      "start": 0,
+      "end": 7,
+      "quote_sha256": "1d341edb4b36eebcc0b79ac62885de9a77e474bd4cef1d33c922c3dbcdde3d47"
+    },
+    {
+      "id": "cbExtra2197Option25Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:fxt8etyk5l9T1704294356990/option",
+      "quote": "日思夜想。",
+      "start": 0,
+      "end": 5,
+      "quote_sha256": "bc5d1e5c9d5e4872fe99af60a46f69868f51f924de0b06ba9cdd9c48a4df0656"
+    },
+    {
+      "id": "cbExtra2197Option26Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:yg41moo04hT1704294363821/option",
+      "quote": "那关我什么事？",
+      "start": 0,
+      "end": 7,
+      "quote_sha256": "7ebb3b073d3630bca5722e557fa6a1b7ad6169ee5adf8794665e5d84da42e2db"
+    },
+    {
+      "id": "cbExtra2197Option28Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": "开拓者",
+      "locator": "tab:0000/part:0002/node:6yov4gu7lbnT1704294413713/option",
+      "quote": "开拓者：这热度就别蹭了。",
+      "start": 0,
+      "end": 12,
+      "quote_sha256": "5ddfc601ee159db099d2500a0a9346a5c65feeab97bc56e18a3e8138395578d0"
+    },
+    {
+      "id": "cbExtra2197Option29Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": "开拓者",
+      "locator": "tab:0000/part:0002/node:losr0wyqzmsT1704294425423/option",
+      "quote": "开拓者：还是朴实一点吧。",
+      "start": 0,
+      "end": 12,
+      "quote_sha256": "66e9af29956dda4d7e86b309e80e08d17f0a97e99f7ed7745cf5424fd9f60696"
+    },
+    {
+      "id": "cbExtra2197Option31Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:0fwcd8ggvqflT1715658205970/option",
+      "quote": "可你就在我旁边啊",
+      "start": 0,
+      "end": 8,
+      "quote_sha256": "1e80aca54a6c44973b959691e0ea1f2d0078cbf75a01e8c153268f023b73010c"
+    },
+    {
+      "id": "cbExtra2197Prose0P09Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "新的危机——末日兽已经袭来，而你似乎成为了某种「关键」。",
+      "start": 46,
+      "end": 74,
+      "quote_sha256": "de53573f17eaa252eed21f15deb91b920fee4d800f3d18d5e4252036200a383e"
+    },
+    {
+      "id": "cbExtra2197Prose0P10Ref",
+      "source_key": "mihoyo_wiki:2197",
+      "source_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "想要摆脱这样的困境，让空间站免于毁灭的命运，或许只有前往月台，与列车、与那个被称为「瓦尔特」的男人会合后，才有解法。",
+      "start": 75,
+      "end": 133,
+      "quote_sha256": "46de3eebb263117f218356a25246b2162198055bc04f8f5c3f4bc96abe9d56e3"
+    }
+  ]
+}

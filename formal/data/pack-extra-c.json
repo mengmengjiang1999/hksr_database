@@ -1,0 +1,1507 @@
+{
+  "schema_version": 1,
+  "relations": {
+    "boards": 2,
+    "brieflyLooksInside": 2,
+    "chatsWith": 2,
+    "consents": 2,
+    "continueConsidering": 2,
+    "developed": 2,
+    "endsConversationForNow": 2,
+    "entersNow": 2,
+    "goesTo": 2,
+    "identifiedAs": 2,
+    "intendedPurpose": 2,
+    "jointlyDevelopedWith": 3,
+    "kindOf": 2,
+    "knockedYet": 2,
+    "locatedAt": 2,
+    "memberOf": 2,
+    "nextDestinationOf": 2,
+    "onlyStrolling": 1,
+    "preparationsComplete": 1,
+    "qualitativeCount": 2,
+    "reasonForInvitation": 3,
+    "represents": 2,
+    "roomLocation": 2,
+    "routeTo": 2,
+    "selfAware": 1,
+    "selfNamed": 2,
+    "stays": 2,
+    "tries": 2,
+    "waitsBriefly": 1
+  },
+  "measures": {},
+  "sorts": [
+    "Kind",
+    "Member",
+    "Place",
+    "Puppet",
+    "Reason",
+    "Route"
+  ],
+  "records": [
+    {
+      "id": "ccExtraOption00",
+      "source_refs": [
+        "ccExtraOption00Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:is9r3aje4psT1704443730495/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "想上车是愿望，不等于已经登车。",
+      "formula": {
+        "op": "ascription",
+        "force": "wish",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "boards",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "星穹列车"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption01",
+      "source_refs": [
+        "ccExtraOption01Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:hj1taastx8uT1704443794750/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "选择留站的决定；括号的解锁条件另作为界面规则处理。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "stays",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "黑塔空间站"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption02",
+      "source_refs": [
+        "ccExtraOption02Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:ca8c5pqrumiT1704443854298/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "继续聊天请求。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "姬子"
+        },
+        "body": {
+          "op": "pred",
+          "name": "chatsWith",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "姬子"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption03",
+      "source_refs": [
+        "ccExtraOption03Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:ml58mtn6ngoT1704444121822/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "玩家复述两人的同意；不替代对应角色原始许可的来源。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "consents",
+            "args": [
+              {
+                "const": "黑塔"
+              },
+              {
+                "const": "开拓者留站"
+              }
+            ]
+          },
+          "right": {
+            "op": "pred",
+            "name": "consents",
+            "args": [
+              {
+                "const": "艾丝妲"
+              },
+              {
+                "const": "开拓者留站"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption04",
+      "source_refs": [
+        "ccExtraOption04Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:a08dlzys38jT1704444133497/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "暂缓决定。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "continueConsidering",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "登车"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption06",
+      "source_refs": [
+        "ccExtraOption06Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:5avm1lf3buyT1704444165189/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "另一分支的暂缓决定。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "continueConsidering",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "登车"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption08",
+      "source_refs": [
+        "ccExtraOption08Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:n9ziio5j7yoT1704445020036/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "询问姬子事务是否完成。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "姬子"
+        },
+        "body": {
+          "op": "pred",
+          "name": "preparationsComplete",
+          "args": [
+            {
+              "const": "姬子"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption09",
+      "source_refs": [
+        "ccExtraOption09Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:o10vvje53hT1704445036589/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "下一站未在问句中给值。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "姬子"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Place",
+          "var": "next",
+          "body": {
+            "op": "pred",
+            "name": "nextDestinationOf",
+            "args": [
+              {
+                "const": "星穹列车"
+              },
+              {
+                "var": "next"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption10",
+      "source_refs": [
+        "ccExtraOption10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:kd26uz8us1pT1704445046396/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "询问邀请原因，不指定星核为唯一原因。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "姬子"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Reason",
+          "var": "reason",
+          "body": {
+            "op": "pred",
+            "name": "reasonForInvitation",
+            "args": [
+              {
+                "var": "reason"
+              },
+              {
+                "const": "姬子"
+              },
+              {
+                "const": "开拓者"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption11",
+      "source_refs": [
+        "ccExtraOption11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:q9av2p4cs2cT1704445060702/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "星核原因的追问，不作为确认。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "姬子"
+        },
+        "body": {
+          "op": "pred",
+          "name": "reasonForInvitation",
+          "args": [
+            {
+              "const": "星核"
+            },
+            {
+              "const": "姬子"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption12",
+      "source_refs": [
+        "ccExtraOption12Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:wf1uvev4dT1704445068416/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "玩家自我评价。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "selfAware",
+          "args": [
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption15",
+      "source_refs": [
+        "ccExtraOption15Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:4emou33cviT1705125752658/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "问房间路线；不等于房内有人。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "帕姆"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Route",
+          "var": "route",
+          "body": {
+            "op": "pred",
+            "name": "routeTo",
+            "args": [
+              {
+                "var": "route"
+              },
+              {
+                "const": "三月房间"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption16",
+      "source_refs": [
+        "ccExtraOption16Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:bmyztlwhb0dT1705125789000/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "省略式房间位置询问，由回答语境确定。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "帕姆"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Place",
+          "var": "place",
+          "body": {
+            "op": "pred",
+            "name": "roomLocation",
+            "args": [
+              {
+                "const": "丹恒"
+              },
+              {
+                "var": "place"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption17",
+      "source_refs": [
+        "ccExtraOption17Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:2h00rlhggs6T1705125804027/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "设备身份确认问句。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "帕姆"
+        },
+        "body": {
+          "op": "pred",
+          "name": "identifiedAs",
+          "args": [
+            {
+              "const": "眼前机器"
+            },
+            {
+              "const": "留声机"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption18",
+      "source_refs": [
+        "ccExtraOption18Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:uougaymxtxT1705125836622/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "暂时结束提问。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "endsConversationForNow",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "帕姆"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption19",
+      "source_refs": [
+        "ccExtraOption19Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:v6l3g6qdtyT1705126249523/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "自我介绍关系，不把任意描述项固定为世界唯一角色。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "丹恒"
+        },
+        "body": {
+          "op": "pred",
+          "name": "selfNamed",
+          "args": [
+            {
+              "const": "当前门外说话者"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption20",
+      "source_refs": [
+        "ccExtraOption20Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:5nha35toto7T1705126257649/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "此分支尚未敲门，不能与随后另一事件敲门合为同一时点。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "丹恒"
+        },
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "knockedYet",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "资料室门"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption21",
+      "source_refs": [
+        "ccExtraOption21Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:3vhlw5grdokT1705126290213/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "对当前目的的自述。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "丹恒"
+        },
+        "body": {
+          "op": "pred",
+          "name": "onlyStrolling",
+          "args": [
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption22",
+      "source_refs": [
+        "ccExtraOption22Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:ulw5hhqdjvjT1705126497346/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "参观选项为意图，不预先断言具体观察。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "brieflyLooksInside",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "三月房间"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption23",
+      "source_refs": [
+        "ccExtraOption23Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:r8bzz1pm5lqT1705126506773/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "与进入选项互斥的放弃意图。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "entersNow",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "三月房间"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption24",
+      "source_refs": [
+        "ccExtraOption24Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:y9u954fpdvT1705126753430/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "询问丹恒位置，支持下一回答的指称。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "帕姆"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Place",
+          "var": "place",
+          "body": {
+            "op": "pred",
+            "name": "locatedAt",
+            "args": [
+              {
+                "const": "丹恒"
+              },
+              {
+                "var": "place"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption25",
+      "source_refs": [
+        "ccExtraOption25Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:2565xnp31ahjT1705126763164/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "询问递来物品的类别，未虚构具体奖励。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "帕姆"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Kind",
+          "var": "kind",
+          "body": {
+            "op": "pred",
+            "name": "kindOf",
+            "args": [
+              {
+                "const": "帕姆递来的物品"
+              },
+              {
+                "var": "kind"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption26",
+      "source_refs": [
+        "ccExtraOption26Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:6vy3be7jpalT1705131495238/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "下一站询问，不提前填雅利洛位置。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Place",
+          "var": "next",
+          "body": {
+            "op": "pred",
+            "name": "nextDestinationOf",
+            "args": [
+              {
+                "const": "星穹列车"
+              },
+              {
+                "var": "next"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption27",
+      "source_refs": [
+        "ccExtraOption27Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:jj4xpg7wdcrT1705131500139/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "暂等请求。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "waitsBriefly",
+          "args": [
+            {
+              "const": "当前同行者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraOption28",
+      "source_refs": [
+        "ccExtraOption28Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:2z8wymg45ycT1715651146982/option:selected"
+      },
+      "adoption_basis": "仅在该选项被选中时采用其话语/行动功能；选项同时可用不等于同时被说出；玩家断言保留为归属话语。",
+      "status": "formalized",
+      "reading": "结束该轮提问，不代表从此无任何未知。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "endsConversationForNow",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "姬子"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccExtraProse0P09",
+      "source_refs": [
+        "ccExtraProse0P09Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:quest-briefing",
+        "perspective": "narrator",
+        "branch": "quest-summary"
+      },
+      "status": "formalized",
+      "reading": "多个人偶表现与去办公室的转述请求；重复前一任务内容，不能当额外独立佐证。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "exists",
+          "sort": "Puppet",
+          "var": "one",
+          "body": {
+            "op": "exists",
+            "sort": "Puppet",
+            "var": "two",
+            "body": {
+              "op": "and",
+              "left": {
+                "op": "not",
+                "arg": {
+                  "op": "eq",
+                  "left": {
+                    "var": "one"
+                  },
+                  "right": {
+                    "var": "two"
+                  }
+                }
+              },
+              "right": {
+                "op": "and",
+                "left": {
+                  "op": "pred",
+                  "name": "represents",
+                  "args": [
+                    {
+                      "var": "one"
+                    },
+                    {
+                      "const": "黑塔"
+                    }
+                  ]
+                },
+                "right": {
+                  "op": "pred",
+                  "name": "represents",
+                  "args": [
+                    {
+                      "var": "two"
+                    },
+                    {
+                      "const": "黑塔"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "op": "ascription",
+          "force": "hearsay",
+          "speaker": {
+            "const": "任务说明"
+          },
+          "addressee": null,
+          "body": {
+            "op": "ascription",
+            "force": "request",
+            "speaker": {
+              "const": "黑塔"
+            },
+            "addressee": {
+              "const": "开拓者"
+            },
+            "body": {
+              "op": "pred",
+              "name": "goesTo",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "const": "黑塔办公室"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraProse0P10",
+      "source_refs": [
+        "ccExtraProse0P10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:quest-briefing",
+        "perspective": "narrator",
+        "branch": "quest-summary"
+      },
+      "status": "formalized",
+      "reading": "黑塔联合会员开发模拟宇宙；几位保留定性数量，目的不当作已解明宇宙真理。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "developed",
+          "args": [
+            {
+              "const": "黑塔"
+            },
+            {
+              "const": "模拟宇宙"
+            }
+          ]
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "exists",
+            "sort": "Member",
+            "var": "member",
+            "body": {
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "memberOf",
+                "args": [
+                  {
+                    "var": "member"
+                  },
+                  {
+                    "const": "天才俱乐部"
+                  }
+                ]
+              },
+              "right": {
+                "op": "pred",
+                "name": "jointlyDevelopedWith",
+                "args": [
+                  {
+                    "var": "member"
+                  },
+                  {
+                    "const": "黑塔"
+                  },
+                  {
+                    "const": "模拟宇宙"
+                  }
+                ]
+              }
+            }
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "qualitativeCount",
+              "args": [
+                {
+                  "const": "合开发模拟宇宙的俱乐部会员"
+                },
+                {
+                  "const": "几位"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "intendedPurpose",
+              "args": [
+                {
+                  "const": "模拟宇宙"
+                },
+                {
+                  "const": "探求宇宙真理"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "ccExtraProse0P11",
+      "source_refs": [
+        "ccExtraProse0P11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2240:quest-briefing",
+        "perspective": "narrator",
+        "branch": "quest-summary"
+      },
+      "status": "formalized",
+      "reading": "任务说明邀请体验，不在任务开始前断言测试已完成。",
+      "formula": {
+        "op": "ascription",
+        "force": "invitation",
+        "speaker": {
+          "const": "任务说明"
+        },
+        "addressee": {
+          "const": "开拓者"
+        },
+        "body": {
+          "op": "pred",
+          "name": "tries",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "模拟宇宙"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "ccExtraOption00Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:is9r3aje4psT1704443730495/option",
+      "quote": "我想上车。",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "id": "ccExtraOption01Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:hj1taastx8uT1704443794750/option",
+      "quote": "我决定留在太空站",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "ccExtraOption02Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:ca8c5pqrumiT1704443854298/option",
+      "quote": "还想和姬子聊聊。",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "ccExtraOption03Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:ml58mtn6ngoT1704444121822/option",
+      "quote": "黑塔和艾丝妲都同意了。",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "id": "ccExtraOption04Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:a08dlzys38jT1704444133497/option",
+      "quote": "我还得再想想……",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "ccExtraOption06Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:5avm1lf3buyT1704444165189/option",
+      "quote": "我还得再想想……",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "ccExtraOption08Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:n9ziio5j7yoT1704445020036/option",
+      "quote": "你的事都打理完了么？",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "ccExtraOption09Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:o10vvje53hT1704445036589/option",
+      "quote": "列车接下来会去哪里？",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "ccExtraOption10Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:kd26uz8us1pT1704445046396/option",
+      "quote": "为什么邀请我上车？",
+      "start": 0,
+      "end": 9
+    },
+    {
+      "id": "ccExtraOption11Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:q9av2p4cs2cT1704445060702/option",
+      "quote": "又是因为星核么？",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "ccExtraOption12Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:wf1uvev4dT1704445068416/option",
+      "quote": "我很有自知之明。",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "ccExtraOption15Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:4emou33cviT1705125752658/option",
+      "quote": "三月七的房间怎么走？",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "ccExtraOption16Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:bmyztlwhb0dT1705125789000/option",
+      "quote": "丹恒的房间……",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "id": "ccExtraOption17Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:2h00rlhggs6T1705125804027/option",
+      "quote": "说起来那是…留声机？",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "ccExtraOption18Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:uougaymxtxT1705125836622/option",
+      "quote": "今天暂时就问到这里了。",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "id": "ccExtraOption19Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:v6l3g6qdtyT1705126249523/option",
+      "quote": "是我，开拓者",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "id": "ccExtraOption20Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:5nha35toto7T1705126257649/option",
+      "quote": "我这都还没敲门呢……",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "ccExtraOption21Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:3vhlw5grdokT1705126290213/option",
+      "quote": "闲逛而已。",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "id": "ccExtraOption22Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:ulw5hhqdjvjT1705126497346/option",
+      "quote": "稍微看看吧？",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "id": "ccExtraOption23Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:r8bzz1pm5lqT1705126506773/option",
+      "quote": "还是算了吧。",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "id": "ccExtraOption24Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:y9u954fpdvT1705126753430/option",
+      "quote": "丹恒呢？",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "id": "ccExtraOption25Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:2565xnp31ahjT1705126763164/option",
+      "quote": "这是？",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "id": "ccExtraOption26Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:6vy3be7jpalT1705131495238/option",
+      "quote": "下一站，会去哪里呢？",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "ccExtraOption27Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:jj4xpg7wdcrT1705131500139/option",
+      "quote": "先等等…",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "id": "ccExtraOption28Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:2z8wymg45ycT1715651146982/option",
+      "quote": "我没有想问的了。",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "ccExtraProse0P09Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "黑塔原来不止一个……仔细想想，倒也合理。这位黑塔要求你前往她的办公室。",
+      "start": 51,
+      "end": 86
+    },
+    {
+      "id": "ccExtraProse0P10Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "原来，黑塔联合天才俱乐部的几位会员开发了一个「模拟宇宙」，用来探求宇宙的真理。",
+      "start": 87,
+      "end": 126
+    },
+    {
+      "id": "ccExtraProse0P11Ref",
+      "source_key": "mihoyo_wiki:2240",
+      "source_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "体验一下试试吧。",
+      "start": 127,
+      "end": 135
+    }
+  ]
+}

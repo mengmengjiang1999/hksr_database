@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "chapter-ascension-generated-formula",
+      "source_refs": [
+        "q2240ClauseRef411"
+      ],
+      "lean_definition": "StarRail.ChapterRules.ascension_formula_iff",
+      "reading": "实际生成的升格公式等价于任意实体域的存在命途后果规则；不会把存在命途替成任意指定命途。",
+      "assumptions": [
+        "明确采纳该来源视角的规则；并不因姬子说过就自动成为全局事实。",
+        "Being/Path由模型谓词给出，非有限姓名表；原动力名称绑定模型anchor。",
+        "实际升格实例需要额外前提；规则不给升格条件或机制。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "chapter-pathwalker-aligned-designation",
+      "source_refs": [
+        "q2240ClauseRef422"
+      ],
+      "lean_definition": "StarRail.ChapterRules.aligned_designation_formula_iff",
+      "reading": "称谓回指意志重叠者的候选公式，等价于原WorldRules.PathwalkerRule及广义称谓规则。",
+      "assumptions": [
+        "选定alignedDesignation候选，不能把两种候选默认当同一解释。",
+        "Person/Path包括任意String标签；强意志是参数谓词，无虚构数值阈值。",
+        "意志重叠→行走，意志重叠且强意志→汲取力量，仅充分条件方向。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "chapter-pathwalker-empowered-designation",
+      "source_refs": [
+        "q2240ClauseRef422"
+      ],
+      "lean_definition": "StarRail.ChapterRules.empowered_designation_formula_iff",
+      "reading": "称谓回指强意志重叠者的候选公式，保持相同能力推论；弱行者见证显示两个称谓解释可不同。",
+      "assumptions": [
+        "选定empoweredDesignation候选，未断言该候选比另一项更忠实。",
+        "两个候选都支持同一充分条件规则；不因此使称谓范围相同。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "chapter-emanation-all-recipients",
+      "source_refs": [
+        "q2240ClauseRef423"
+      ],
+      "lean_definition": "StarRail.ChapterRules.every_actual_recipient_becomes_emanator",
+      "reading": "从实际生成公式与显式直接赠予/接收者前提推出每位受赠凡人成为令使，而不只是存在一位。",
+      "assumptions": [
+        "实际赠予是实例输入，不从泛指“偶尔会”强造历史发生。",
+        "同一赠予可有多个受赠者，不强制唯一；Nat候选含两个不同收礼者。",
+        "弱强比较与偶发频率保留参数意义，不把海滴比喻换成数值比例。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "chapter-fragmentum-generated-eventual-rule",
+      "source_refs": [
+        "q2240ClauseRef471"
+      ],
+      "lean_definition": "StarRail.ChapterRules.source_establishes_fragmentum_rule",
+      "reading": "生成的裂界转化公式在接触时间/转换时间解释下接入WorldRules.FragmentumRule，并拒绝接触后永不转化的注入结论。",
+      "assumptions": [
+        "ContactTarget可为任意实体域；时间采用Int的模型坐标，不代表原作日期。",
+        "notBeforeContact(later,target)解释为接触时间≤later；不擅自设即时转化。",
+        "非空候选在0接触而1转换，明确允许接触时仍未转化。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "chapter-joint-generated-lore-reading",
+      "source_refs": [
+        "q2240ClauseRef411",
+        "q2240ClauseRef422",
+        "q2240ClauseRef423",
+        "q2240ClauseRef471",
+        "q2240Ref36P044"
+      ],
+      "lean_definition": "StarRail.ChapterRules.joint_lore_reading_exists",
+      "reading": "一个共享Rich.Model同时满足升格、选定的alignedDesignation、全受赠者令使规则、裂界最终转换和已有命途持续公式，并含非空实际测试实例。",
+      "assumptions": [
+        "使用同一String⊕Int域、名字解释、sort membership和relation函数，不把四个独立模型装成product当联合解释。",
+        "局部候选sort范围不是原作实体全集；底层域为无限String⊕Int。",
+        "候选升格者、行者、一次赠予及两个不同接收者、延后转换均是可满足性测试实例，不增加原作角色或事件。",
+        "明确选定alignedDesignation，未把所有人物说法、选项或剧情分支合取。",
+        "该联合检查覆盖列出的五条规则，不声称全部章节公式已经共享一个世界解释。"
+      ],
+      "status": "candidate_interpretation"
+    }
+  ]
+}

@@ -22,7 +22,7 @@ def cbQ2198P001Record : SourceReading :=
 theorem cbQ2198P001_contents_closed : cbQ2198P001Record.ContentsClosed := by decide
 
 def cbQ2198P002 : StarRail.Rich.Formula :=
-  .conj (.counterfactual (.pred "arrivesEarlier" [(.const "姬子")]) (.neg (.pred "improvesOutcome" [(.const "更早到场")]))) (.conj (.pred "capableOf" [(.const "姬子"), (.const "轨道炮攻击"), (.const "成片敌人")]) (.ascription .prediction (.const "姬子") (none) (.implies (.pred "seesDamage" [(.const "黑塔"), (.const "空间站「黑塔」")]) (.pred "holdsResponsible" [(.const "黑塔"), (.const "列车组")]))))
+  .conj (.counterfactual (.pred "arrivesEarlier" [(.const "姬子")]) (.neg (.pred "improvesOutcome" [(.const "更早到场")]))) (.conj (.pred "capableOfActionOn" [(.const "姬子"), (.const "轨道炮攻击"), (.const "成片敌人")]) (.ascription .prediction (.const "姬子") (none) (.implies (.pred "seesDamage" [(.const "黑塔"), (.const "空间站「黑塔」")]) (.pred "holdsResponsible" [(.const "黑塔"), (.const "列车组")]))))
 
 def cbQ2198P002Record : SourceReading :=
   { id := "cbQ2198P002",
@@ -490,7 +490,7 @@ def cbQ2198P049Record : SourceReading :=
 theorem cbQ2198P049_contents_closed : cbQ2198P049Record.ContentsClosed := by decide
 
 def cbQ2198P050 : StarRail.Rich.Formula :=
-  .conj (.ascription .question (.const "姬子") (none) (.pred "thoughtOf" [(.const "开拓者"), (.const "光锥能力推论")])) (.conj (.pred "capableOf" [(.const "光锥"), (.const "保存"), (.const "记忆")]) (.conj (.implies (.pred "capableOf" [(.const "光锥"), (.const "保存"), (.const "记忆")]) (.conj (.pred "capableOf" [(.const "光锥"), (.const "保存"), (.const "经验")]) (.pred "capableOf" [(.const "光锥"), (.const "保存"), (.const "能力")]))) (.conj (.pred "valuable" [(.const "光锥")]) (.intEq (.measure "regulatedCirculationGrade" [(.const "光锥"), (.const "IPC经济体")]) (.lit 2)))))
+  .conj (.ascription .question (.const "姬子") (none) (.pred "thoughtOf" [(.const "开拓者"), (.const "光锥能力推论")])) (.conj (.pred "capableOfActionOn" [(.const "光锥"), (.const "保存"), (.const "记忆")]) (.conj (.implies (.pred "capableOfActionOn" [(.const "光锥"), (.const "保存"), (.const "记忆")]) (.conj (.pred "capableOfActionOn" [(.const "光锥"), (.const "保存"), (.const "经验")]) (.pred "capableOfActionOn" [(.const "光锥"), (.const "保存"), (.const "能力")]))) (.conj (.pred "valuable" [(.const "光锥")]) (.intEq (.measure "regulatedCirculationGrade" [(.const "光锥"), (.const "IPC经济体")]) (.lit 2)))))
 
 def cbQ2198P050Record : SourceReading :=
   { id := "cbQ2198P050",
@@ -711,7 +711,7 @@ def cbQ2198P069Record : SourceReading :=
 theorem cbQ2198P069_contents_closed : cbQ2198P069Record.ContentsClosed := by decide
 
 def cbQ2198P070 : StarRail.Rich.Formula :=
-  .conj (.pred "genius" [(.const "黑塔")]) (.conj (.neg (.pred "capableOf" [(.const "黑塔"), (.const "管理"), (.const "意见各异科员")])) (.conj (.neg (.pred "capableOf" [(.const "黑塔"), (.const "礼貌且直接回复"), (.const "博识学会刁难")])) (.conj (.pred "capableOf" [(.const "艾丝妲"), (.const "管理"), (.const "意见各异科员")]) (.pred "capableOf" [(.const "艾丝妲"), (.const "礼貌且直接回复"), (.const "博识学会刁难")]))))
+  .conj (.pred "genius" [(.const "黑塔")]) (.conj (.neg (.pred "capableOfActionOn" [(.const "黑塔"), (.const "管理"), (.const "意见各异科员")])) (.conj (.neg (.pred "capableOfActionOn" [(.const "黑塔"), (.const "礼貌且直接回复"), (.const "博识学会刁难")])) (.conj (.pred "capableOfActionOn" [(.const "艾丝妲"), (.const "管理"), (.const "意见各异科员")]) (.pred "capableOfActionOn" [(.const "艾丝妲"), (.const "礼貌且直接回复"), (.const "博识学会刁难")]))))
 
 def cbQ2198P070Record : SourceReading :=
   { id := "cbQ2198P070",
@@ -984,7 +984,7 @@ def cbQ2198P093Record : SourceReading :=
 theorem cbQ2198P093_contents_closed : cbQ2198P093Record.ContentsClosed := by decide
 
 def cbQ2198P094 : StarRail.Rich.Formula :=
-  .conj (.conj (.intLe (.lit 0) (.measure "populationCount" [(.const "因仰慕黑塔而来的科员")])) (.conj (.intLe (.lit 0) (.measure "complementCount" [(.const "因仰慕黑塔而来的科员"), (.const "当前科员")])) (.conj (.intEq (.measure "populationCount" [(.const "当前科员")]) (.add (.measure "populationCount" [(.const "因仰慕黑塔而来的科员")]) (.measure "complementCount" [(.const "因仰慕黑塔而来的科员"), (.const "当前科员")]))) (.intLt (.measure "complementCount" [(.const "因仰慕黑塔而来的科员"), (.const "当前科员")]) (.measure "populationCount" [(.const "因仰慕黑塔而来的科员")]))))) (.conj (.neg (.pred "capableOf" [(.const "当前科员"), (.const "联系"), (.const "黑塔")])) (.conj (.neg (.pred "hasOpportunity" [(.const "当前科员"), (.const "联系家人")])) (.ascription .wish (.const "阿兰") (none) (.pred "survivesCrisis" [(.const "当前科员")]))))
+  .conj (.conj (.intLe (.lit 0) (.measure "populationCount" [(.const "因仰慕黑塔而来的科员")])) (.conj (.intLe (.lit 0) (.measure "complementCount" [(.const "因仰慕黑塔而来的科员"), (.const "当前科员")])) (.conj (.intEq (.measure "populationCount" [(.const "当前科员")]) (.add (.measure "populationCount" [(.const "因仰慕黑塔而来的科员")]) (.measure "complementCount" [(.const "因仰慕黑塔而来的科员"), (.const "当前科员")]))) (.intLt (.measure "complementCount" [(.const "因仰慕黑塔而来的科员"), (.const "当前科员")]) (.measure "populationCount" [(.const "因仰慕黑塔而来的科员")]))))) (.conj (.neg (.pred "capableOfActionOn" [(.const "当前科员"), (.const "联系"), (.const "黑塔")])) (.conj (.neg (.pred "hasOpportunity" [(.const "当前科员"), (.const "联系家人")])) (.ascription .wish (.const "阿兰") (none) (.pred "survivesCrisis" [(.const "当前科员")]))))
 
 def cbQ2198P094Record : SourceReading :=
   { id := "cbQ2198P094",
@@ -1296,7 +1296,7 @@ def cbQ2198P124Record : SourceReading :=
 theorem cbQ2198P124_contents_closed : cbQ2198P124Record.ContentsClosed := by decide
 
 def cbQ2198P125 : StarRail.Rich.Formula :=
-  .conj (.believes (.const "亚伯拉罕") (.neg (.pred "capableOf" [(.const "亚伯拉罕"), (.const "逃脱"), (.const "危机")]))) (.conj (.at "昨天可能" (.possible (.const "亚伯拉罕") (.pred "escaped" [(.const "亚伯拉罕")]))) (.conj (.at "今天可能" (.possible (.const "亚伯拉罕") (.pred "escaped" [(.const "亚伯拉罕")]))) (.ascription .prediction (.const "亚伯拉罕") (none) (.neg (.at "明天" (.pred "escaped" [(.const "亚伯拉罕")]))))))
+  .conj (.believes (.const "亚伯拉罕") (.neg (.pred "capableOfActionOn" [(.const "亚伯拉罕"), (.const "逃脱"), (.const "危机")]))) (.conj (.at "昨天可能" (.possible (.const "亚伯拉罕") (.pred "escaped" [(.const "亚伯拉罕")]))) (.conj (.at "今天可能" (.possible (.const "亚伯拉罕") (.pred "escaped" [(.const "亚伯拉罕")]))) (.ascription .prediction (.const "亚伯拉罕") (none) (.neg (.at "明天" (.pred "escaped" [(.const "亚伯拉罕")]))))))
 
 def cbQ2198P125Record : SourceReading :=
   { id := "cbQ2198P125",
@@ -2362,7 +2362,7 @@ def cbQ2197P007Record : SourceReading :=
 theorem cbQ2197P007_contents_closed : cbQ2197P007Record.ContentsClosed := by decide
 
 def cbQ2197P008 : StarRail.Rich.Formula :=
-  .conj (.pred "capableOf" [(.const "末日兽"), (.const "轻易撕开"), (.const "空间站防护罩")]) (.conj (.neg (.pred "presentAt" [(.const "黑塔"), (.const "空间站「黑塔」")])) (.pred "weakAgainst" [(.const "空间站防御系统"), (.const "反物质军团")]))
+  .conj (.pred "capableOfActionOn" [(.const "末日兽"), (.const "轻易撕开"), (.const "空间站防护罩")]) (.conj (.neg (.pred "presentAt" [(.const "黑塔"), (.const "空间站「黑塔」")])) (.pred "weakAgainst" [(.const "空间站防御系统"), (.const "反物质军团")]))
 
 def cbQ2197P008Record : SourceReading :=
   { id := "cbQ2197P008",
@@ -2492,7 +2492,7 @@ def cbQ2197P018Record : SourceReading :=
 theorem cbQ2197P018_contents_closed : cbQ2197P018Record.ContentsClosed := by decide
 
 def cbQ2197P019Supplied : StarRail.Rich.Formula :=
-  .pred "capableOf" [(.const "当前列车组"), (.const "应付"), (.const "末日兽")]
+  .pred "capableOfActionOn" [(.const "当前列车组"), (.const "应付"), (.const "末日兽")]
 
 def cbQ2197P019SuppliedRecord : SourceReading :=
   { id := "cbQ2197P019Supplied",
@@ -2648,7 +2648,7 @@ def cbQ2197P032Record : SourceReading :=
 theorem cbQ2197P032_contents_closed : cbQ2197P032Record.ContentsClosed := by decide
 
 def cbQ2197P034 : StarRail.Rich.Formula :=
-  .conj (.possible (.const "三月七") (.pred "nearby" [(.const "星穹列车")])) (.conj (.pred "goodEyesight" [(.const "三月七")]) (.ascription .intention (.const "三月七") (none) (.pred "looksFor" [(.const "三月七"), (.const "星穹列车")])))
+  .conj (.possible (.const "三月七") (.pred "nearCurrentScene" [(.const "星穹列车")])) (.conj (.pred "goodEyesight" [(.const "三月七")]) (.ascription .intention (.const "三月七") (none) (.pred "looksFor" [(.const "三月七"), (.const "星穹列车")])))
 
 def cbQ2197P034Record : SourceReading :=
   { id := "cbQ2197P034",
@@ -3155,7 +3155,7 @@ def cbQ2197P085Record : SourceReading :=
 theorem cbQ2197P085_contents_closed : cbQ2197P085Record.ContentsClosed := by decide
 
 def cbQ2197P086 : StarRail.Rich.Formula :=
-  .conj (.implies (.pred "okay" [(.const "开拓者")]) (.ascription .command (.const "三月七") (none) (.pred "getsUp" [(.const "开拓者")]))) (.conj (.ascription .hearsay (.const "三月七") (none) (.implies (.pred "awake" [(.const "开拓者")]) (.ascription .command (.const "姬子") (none) (.pred "visits" [(.const "开拓者"), (.const "姬子")])))) (.conj (.existsE "Task" "task" (.pred "hasToDo" [(.const "三月七"), (.var "task")])) (.ascription .intention (.const "三月七") (none) (.neg (.pred "accompanies" [(.const "三月七"), (.const "开拓者"), (.const "姬子")])))))
+  .conj (.implies (.pred "okay" [(.const "开拓者")]) (.ascription .command (.const "三月七") (none) (.pred "getsUp" [(.const "开拓者")]))) (.conj (.ascription .hearsay (.const "三月七") (none) (.implies (.pred "awake" [(.const "开拓者")]) (.ascription .command (.const "姬子") (none) (.pred "visits" [(.const "开拓者"), (.const "姬子")])))) (.conj (.existsE "Task" "task" (.pred "hasToDo" [(.const "三月七"), (.var "task")])) (.ascription .intention (.const "三月七") (none) (.neg (.pred "accompaniesTogetherWith" [(.const "三月七"), (.const "开拓者"), (.const "姬子")])))))
 
 def cbQ2197P086Record : SourceReading :=
   { id := "cbQ2197P086",
@@ -3194,7 +3194,7 @@ def cbQ2197P090Record : SourceReading :=
 theorem cbQ2197P090_contents_closed : cbQ2197P090Record.ContentsClosed := by decide
 
 def cbQ2197P091 : StarRail.Rich.Formula :=
-  .conj (.implies (.pred "okay" [(.const "开拓者")]) (.ascription .command (.const "三月七") (none) (.pred "getsUp" [(.const "开拓者")]))) (.conj (.ascription .hearsay (.const "三月七") (none) (.implies (.pred "awake" [(.const "开拓者")]) (.ascription .command (.const "姬子") (none) (.pred "visits" [(.const "开拓者"), (.const "姬子")])))) (.conj (.existsE "Task" "task" (.pred "hasToDo" [(.const "三月七"), (.var "task")])) (.ascription .intention (.const "三月七") (none) (.neg (.pred "accompanies" [(.const "三月七"), (.const "开拓者"), (.const "姬子")])))))
+  .conj (.implies (.pred "okay" [(.const "开拓者")]) (.ascription .command (.const "三月七") (none) (.pred "getsUp" [(.const "开拓者")]))) (.conj (.ascription .hearsay (.const "三月七") (none) (.implies (.pred "awake" [(.const "开拓者")]) (.ascription .command (.const "姬子") (none) (.pred "visits" [(.const "开拓者"), (.const "姬子")])))) (.conj (.existsE "Task" "task" (.pred "hasToDo" [(.const "三月七"), (.var "task")])) (.ascription .intention (.const "三月七") (none) (.neg (.pred "accompaniesTogetherWith" [(.const "三月七"), (.const "开拓者"), (.const "姬子")])))))
 
 def cbQ2197P091Record : SourceReading :=
   { id := "cbQ2197P091",
@@ -3233,7 +3233,7 @@ def cbQ2197P095Record : SourceReading :=
 theorem cbQ2197P095_contents_closed : cbQ2197P095Record.ContentsClosed := by decide
 
 def cbQ2197P096 : StarRail.Rich.Formula :=
-  .conj (.implies (.pred "okay" [(.const "开拓者")]) (.ascription .command (.const "三月七") (none) (.pred "getsUp" [(.const "开拓者")]))) (.conj (.ascription .hearsay (.const "三月七") (none) (.implies (.pred "awake" [(.const "开拓者")]) (.ascription .command (.const "姬子") (none) (.pred "visits" [(.const "开拓者"), (.const "姬子")])))) (.conj (.existsE "Task" "task" (.pred "hasToDo" [(.const "三月七"), (.var "task")])) (.ascription .intention (.const "三月七") (none) (.neg (.pred "accompanies" [(.const "三月七"), (.const "开拓者"), (.const "姬子")])))))
+  .conj (.implies (.pred "okay" [(.const "开拓者")]) (.ascription .command (.const "三月七") (none) (.pred "getsUp" [(.const "开拓者")]))) (.conj (.ascription .hearsay (.const "三月七") (none) (.implies (.pred "awake" [(.const "开拓者")]) (.ascription .command (.const "姬子") (none) (.pred "visits" [(.const "开拓者"), (.const "姬子")])))) (.conj (.existsE "Task" "task" (.pred "hasToDo" [(.const "三月七"), (.var "task")])) (.ascription .intention (.const "三月七") (none) (.neg (.pred "accompaniesTogetherWith" [(.const "三月七"), (.const "开拓者"), (.const "姬子")])))))
 
 def cbQ2197P096Record : SourceReading :=
   { id := "cbQ2197P096",
@@ -3298,7 +3298,7 @@ def cbQ2197P105Record : SourceReading :=
 theorem cbQ2197P105_contents_closed : cbQ2197P105Record.ContentsClosed := by decide
 
 def cbQ2197P106 : StarRail.Rich.Formula :=
-  .conj (.pred "recollects" [(.const "开拓者"), (.const "刚才经历")]) (.implies (.pred "real" [(.const "刚才经历")]) (.ascription .wish (.const "开拓者") (none) (.pred "nearby" [(.const "姬子")])))
+  .conj (.pred "recollects" [(.const "开拓者"), (.const "刚才经历")]) (.implies (.pred "real" [(.const "刚才经历")]) (.ascription .wish (.const "开拓者") (none) (.pred "nearCurrentScene" [(.const "姬子")])))
 
 def cbQ2197P106Record : SourceReading :=
   { id := "cbQ2197P106",
@@ -3584,7 +3584,7 @@ def cbQ2197P128Record : SourceReading :=
 theorem cbQ2197P128_contents_closed : cbQ2197P128Record.ContentsClosed := by decide
 
 def cbQ2197P129 : StarRail.Rich.Formula :=
-  .pred "capableOf" [(.const "开拓者"), (.const "容纳"), (.const "星核")]
+  .pred "capableOfActionOn" [(.const "开拓者"), (.const "容纳"), (.const "星核")]
 
 def cbQ2197P129Record : SourceReading :=
   { id := "cbQ2197P129",
@@ -3636,7 +3636,7 @@ def cbQ2197P132Record : SourceReading :=
 theorem cbQ2197P132_contents_closed : cbQ2197P132Record.ContentsClosed := by decide
 
 def cbQ2197P133 : StarRail.Rich.Formula :=
-  .conj (.neg (.pred "capableOf" [(.const "姬子"), (.const "决定研究许可"), (.const "开拓者")])) (.ascription .obligation (.const "姬子") (none) (.pred "asksConsent" [(.const "黑塔"), (.const "开拓者")]))
+  .conj (.neg (.pred "capableOfActionOn" [(.const "姬子"), (.const "决定研究许可"), (.const "开拓者")])) (.ascription .obligation (.const "姬子") (none) (.pred "asksConsent" [(.const "黑塔"), (.const "开拓者")]))
 
 def cbQ2197P133Record : SourceReading :=
   { id := "cbQ2197P133",
@@ -3649,7 +3649,7 @@ def cbQ2197P133Record : SourceReading :=
 theorem cbQ2197P133_contents_closed : cbQ2197P133Record.ContentsClosed := by decide
 
 def cbQ2197P134 : StarRail.Rich.Formula :=
-  .conj (.ascription .evaluation (.const "黑塔") (none) (.pred "strongTemper" [(.const "开拓者")])) (.conj (.ascription .promise (.const "黑塔") (none) (.neg (.pred "harmedBy" [(.const "开拓者"), (.const "黑塔研究")]))) (.pred "capableOf" [(.const "黑塔"), (.const "抽血而不损伤血管"), (.const "开拓者")]))
+  .conj (.ascription .evaluation (.const "黑塔") (none) (.pred "strongTemper" [(.const "开拓者")])) (.conj (.ascription .promise (.const "黑塔") (none) (.neg (.pred "harmedBy" [(.const "开拓者"), (.const "黑塔研究")]))) (.pred "capableOfActionOn" [(.const "黑塔"), (.const "抽血而不损伤血管"), (.const "开拓者")]))
 
 def cbQ2197P134Record : SourceReading :=
   { id := "cbQ2197P134",
@@ -3714,7 +3714,7 @@ def cbQ2197P139Record : SourceReading :=
 theorem cbQ2197P139_contents_closed : cbQ2197P139Record.ContentsClosed := by decide
 
 def cbQ2197P140 : StarRail.Rich.Formula :=
-  .conj (.pred "interestedIn" [(.const "黑塔"), (.const "开拓者")]) (.conj (.ascription .intention (.const "黑塔") (none) (.forallE "RequestedAccommodation" "x" (.pred "accommodates" [(.const "黑塔"), (.var "x")]))) (.conj (.pred "inside" [(.const "星核"), (.const "开拓者")]) (.conj (.ascription .command (.const "黑塔") (none) (.pred "thanks" [(.const "开拓者"), (.const "黑塔")])) (.conj (.ascription .intention (.const "黑塔") (none) (.pred "helps" [(.const "黑塔"), (.const "开拓者")])) (.neg (.pred "capableOf" [(.const "星际和平公司"), (.const "花钱获取"), (.const "黑塔此类帮助")]))))))
+  .conj (.pred "interestedIn" [(.const "黑塔"), (.const "开拓者")]) (.conj (.ascription .intention (.const "黑塔") (none) (.forallE "RequestedAccommodation" "x" (.pred "accommodates" [(.const "黑塔"), (.var "x")]))) (.conj (.pred "inside" [(.const "星核"), (.const "开拓者")]) (.conj (.ascription .command (.const "黑塔") (none) (.pred "thanks" [(.const "开拓者"), (.const "黑塔")])) (.conj (.ascription .intention (.const "黑塔") (none) (.pred "helps" [(.const "黑塔"), (.const "开拓者")])) (.neg (.pred "capableOfActionOn" [(.const "星际和平公司"), (.const "花钱获取"), (.const "黑塔此类帮助")]))))))
 
 def cbQ2197P140Record : SourceReading :=
   { id := "cbQ2197P140",
@@ -3779,7 +3779,7 @@ def cbQ2197P146Record : SourceReading :=
 theorem cbQ2197P146_contents_closed : cbQ2197P146Record.ContentsClosed := by decide
 
 def cbQ2197P147 : StarRail.Rich.Formula :=
-  .conj (.pred "capableOf" [(.const "列车组"), (.const "返回"), (.const "空间站")]) (.conj (.ascription .permission (.const "姬子") (none) (.pred "returnsForResearch" [(.const "开拓者"), (.const "黑塔")])) (.pred "interestedIn" [(.const "黑塔"), (.const "开拓者")]))
+  .conj (.pred "capableOfActionOn" [(.const "列车组"), (.const "返回"), (.const "空间站")]) (.conj (.ascription .permission (.const "姬子") (none) (.pred "returnsForResearch" [(.const "开拓者"), (.const "黑塔")])) (.pred "interestedIn" [(.const "黑塔"), (.const "开拓者")]))
 
 def cbQ2197P147Record : SourceReading :=
   { id := "cbQ2197P147",
@@ -3935,7 +3935,7 @@ def cbQ2197P162Record : SourceReading :=
 theorem cbQ2197P162_contents_closed : cbQ2197P162Record.ContentsClosed := by decide
 
 def cbQ2197P163 : StarRail.Rich.Formula :=
-  .conj (.pred "participatesIn" [(.const "黑塔"), (.const "星神研究项目")]) (.conj (.existsE "Colleague" "x" (.pred "participatesIn" [(.var "x"), (.const "星神研究项目")])) (.conj (.pred "qualitativeMagnitude" [(.const "黑塔项目同事数量"), (.const "几个")]) (.conj (.implies (.pred "succeeds" [(.const "星神研究项目")]) (.pred "capableOf" [(.const "项目成果"), (.const "解决"), (.const "星神奥秘")])) (.pred "qualitativeMagnitude" [(.const "星神奥秘困扰持续时长"), (.const "几千琥珀纪")]))))
+  .conj (.pred "participatesIn" [(.const "黑塔"), (.const "星神研究项目")]) (.conj (.existsE "Colleague" "x" (.pred "participatesIn" [(.var "x"), (.const "星神研究项目")])) (.conj (.pred "qualitativeMagnitude" [(.const "黑塔项目同事数量"), (.const "几个")]) (.conj (.implies (.pred "succeeds" [(.const "星神研究项目")]) (.pred "capableOfActionOn" [(.const "项目成果"), (.const "解决"), (.const "星神奥秘")])) (.pred "qualitativeMagnitude" [(.const "星神奥秘困扰持续时长"), (.const "几千琥珀纪")]))))
 
 def cbQ2197P163Record : SourceReading :=
   { id := "cbQ2197P163",
@@ -3948,7 +3948,7 @@ def cbQ2197P163Record : SourceReading :=
 theorem cbQ2197P163_contents_closed : cbQ2197P163Record.ContentsClosed := by decide
 
 def cbQ2197P164 : StarRail.Rich.Formula :=
-  .conj (.existsE "Aeon" "x" (.conj (.at "升格前" (.pred "ordinaryHuman" [(.var "x")])) (.conj (.pred "hasBeyondHumanPower" [(.var "x")]) (.neg (.existsE "Mechanism" "m" (.knows (.const "黑塔") (.pred "explainsAscension" [(.var "m"), (.var "x")]))))))) (.conj (.ascription .evaluation (.const "黑塔") (none) (.forallE "Aeon" "aeon" (.conj (.pred "mysterious" [(.var "aeon")]) (.conj (.pred "powerful" [(.var "aeon")]) (.conj (.pred "silent" [(.var "aeon")]) (.pred "frightening" [(.var "aeon")])))))) (.neg (.pred "capableOf" [(.const "几句话"), (.const "完整解释"), (.const "星神谜团")])))
+  .conj (.existsE "Aeon" "x" (.conj (.at "升格前" (.pred "ordinaryHuman" [(.var "x")])) (.conj (.pred "hasBeyondHumanPower" [(.var "x")]) (.neg (.existsE "Mechanism" "m" (.knows (.const "黑塔") (.pred "explainsAscension" [(.var "m"), (.var "x")]))))))) (.conj (.ascription .evaluation (.const "黑塔") (none) (.forallE "Aeon" "aeon" (.conj (.pred "mysterious" [(.var "aeon")]) (.conj (.pred "powerful" [(.var "aeon")]) (.conj (.pred "silent" [(.var "aeon")]) (.pred "frightening" [(.var "aeon")])))))) (.neg (.pred "capableOfActionOn" [(.const "几句话"), (.const "完整解释"), (.const "星神谜团")])))
 
 def cbQ2197P164Record : SourceReading :=
   { id := "cbQ2197P164",

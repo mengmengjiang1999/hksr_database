@@ -1312,7 +1312,7 @@ def q2240Clause127Record : SourceReading :=
 theorem q2240Clause127_contents_closed : q2240Clause127Record.ContentsClosed := by decide
 
 def q2240Clause128 : StarRail.Rich.Formula :=
-  .conj (.pred "discussedWith" [(.const "艾丝妲"), (.const "安保问题"), (.const "阿兰")]) (.conj (.neg (.knows (.const "艾丝妲") (.existsE "Solution" "solution" (.pred "goodCurrentSolution" [(.var "solution"), (.const "裂界入侵")])))) (.ascription .intention (.const "艾丝妲") (none) (.conj (.pred "increase" [(.const "安保人员")]) (.conj (.pred "increase" [(.const "巡逻密度")]) (.pred "protect" [(.const "科员研究")])))))
+  .conj (.pred "discussedWith" [(.const "艾丝妲"), (.const "安保问题"), (.const "阿兰")]) (.conj (.neg (.knows (.const "艾丝妲") (.existsE "Solution" "solution" (.pred "goodCurrentSolution" [(.var "solution"), (.const "裂界入侵")])))) (.ascription .intention (.const "艾丝妲") (none) (.conj (.pred "increase" [(.const "安保人员")]) (.conj (.pred "increase" [(.const "巡逻密度")]) (.pred "isProtected" [(.const "科员研究")])))))
 
 def q2240Clause128Record : SourceReading :=
   { id := "q2240Clause128",
@@ -1364,7 +1364,7 @@ def q2240Clause131Record : SourceReading :=
 theorem q2240Clause131_contents_closed : q2240Clause131Record.ContentsClosed := by decide
 
 def q2240Clause132 : StarRail.Rich.Formula :=
-  .conj (.pred "discussedWith" [(.const "艾丝妲"), (.const "安保问题"), (.const "阿兰")]) (.conj (.neg (.knows (.const "艾丝妲") (.existsE "Solution" "solution" (.pred "goodCurrentSolution" [(.var "solution"), (.const "裂界入侵")])))) (.ascription .intention (.const "艾丝妲") (none) (.conj (.pred "increase" [(.const "安保人员")]) (.conj (.pred "increase" [(.const "巡逻密度")]) (.pred "protect" [(.const "科员研究")])))))
+  .conj (.pred "discussedWith" [(.const "艾丝妲"), (.const "安保问题"), (.const "阿兰")]) (.conj (.neg (.knows (.const "艾丝妲") (.existsE "Solution" "solution" (.pred "goodCurrentSolution" [(.var "solution"), (.const "裂界入侵")])))) (.ascription .intention (.const "艾丝妲") (none) (.conj (.pred "increase" [(.const "安保人员")]) (.conj (.pred "increase" [(.const "巡逻密度")]) (.pred "isProtected" [(.const "科员研究")])))))
 
 def q2240Clause132Record : SourceReading :=
   { id := "q2240Clause132",
@@ -4489,7 +4489,7 @@ def q2240Clause475Record : SourceReading :=
 theorem q2240Clause475_contents_closed : q2240Clause475Record.ContentsClosed := by decide
 
 def q2240Clause476 : StarRail.Rich.Formula :=
-  .pred "ready" [(.const "开拓者"), (.const "下一站")]
+  .pred "readyFor" [(.const "开拓者"), (.const "下一站")]
 
 def q2240Clause476Record : SourceReading :=
   { id := "q2240Clause476",
@@ -4736,7 +4736,7 @@ def q2240Clause498Record : SourceReading :=
 theorem q2240Clause498_contents_closed : q2240Clause498Record.ContentsClosed := by decide
 
 def q2240Clause499 : StarRail.Rich.Formula :=
-  .ascription .question (.const "游戏对话提示") (none) (.pred "ready" [(.const "开拓者"), (.const "下一个星球")])
+  .ascription .question (.const "游戏对话提示") (none) (.pred "readyFor" [(.const "开拓者"), (.const "下一个星球")])
 
 def q2240Clause499Record : SourceReading :=
   { id := "q2240Clause499",

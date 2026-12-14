@@ -105,7 +105,6 @@
     "appeared": 1,
     "attractsOldFriend": 2,
     "brieflyAppeared": 1,
-    "left": 1,
     "aboutAeonRelationships": 1,
     "tellTo": 2,
     "cultivatedBy": 2,
@@ -162,7 +161,6 @@
     "instantaneous": 1,
     "feltBy": 2,
     "talkLaterInReality": 2,
-    "arrived": 1,
     "currentArriver": 1,
     "voiceFaded": 1,
     "seemsFrozen": 1,
@@ -224,7 +222,6 @@
     "enjoys": 2,
     "saidLikewise": 2,
     "fullyUnderstands": 2,
-    "agreesWith": 1,
     "trusts": 2,
     "promisesInterestingContent": 1,
     "imaginesGarbageOn": 2,
@@ -235,7 +232,10 @@
     "returnToTest": 2,
     "provideMoreHelp": 2,
     "twinOf": 2,
-    "grasps": 2
+    "grasps": 2,
+    "agreesWith": 2,
+    "arrivedAtCurrentEncounter": 1,
+    "leftCurrentScene": 1
   },
   "measures": {
     "foundingMemberCount": 1,
@@ -4042,7 +4042,7 @@
           },
           "right": {
             "op": "pred",
-            "name": "left",
+            "name": "leftCurrentScene",
             "args": [
               {
                 "const": "模拟克里珀"
@@ -5019,109 +5019,205 @@
         "perspective": "reported:黑塔",
         "branch": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue:source-entry:15"
       },
-      "reading": "不干涉承诺只在本次测试后续时段；随后给予自由游玩许可。",
-      "status": "formalized",
-      "formula": {
-        "op": "and",
-        "left": {
-          "op": "ascription",
-          "force": "evaluation",
-          "speaker": {
-            "const": "黑塔"
-          },
-          "addressee": null,
-          "body": {
-            "op": "pred",
-            "name": "overhasty",
-            "args": [
-              {
+      "reading": "不干涉承诺只在本次测试后续时段；随后给予自由游玩许可。 原文未明示承诺截止点，范围保留两种读法；终止测试是否干涉也需另行解释。",
+      "status": "candidate_readings",
+      "alternatives": [
+        {
+          "id": "runScoped",
+          "reason": "将接下来解释为本轮Alpha测试剩余时段；不禁止之后升级。",
+          "formula": {
+            "op": "and",
+            "left": {
+              "op": "ascription",
+              "force": "evaluation",
+              "speaker": {
                 "const": "黑塔"
-              }
-            ]
-          }
-        },
-        "right": {
-          "op": "and",
-          "left": {
-            "op": "ascription",
-            "force": "promise",
-            "speaker": {
-              "const": "黑塔"
-            },
-            "addressee": null,
-            "body": {
-              "op": "forall",
-              "sort": "Time",
-              "var": "t",
+              },
+              "addressee": null,
               "body": {
-                "op": "implies",
-                "left": {
-                  "op": "and",
-                  "left": {
-                    "op": "pred",
-                    "name": "afterPromise",
-                    "args": [
-                      {
-                        "var": "t"
-                      }
-                    ]
-                  },
-                  "right": {
-                    "op": "pred",
-                    "name": "withinRun",
-                    "args": [
-                      {
-                        "var": "t"
-                      },
-                      {
-                        "const": "本次Alpha测试"
-                      }
-                    ]
+                "op": "pred",
+                "name": "overhasty",
+                "args": [
+                  {
+                    "const": "黑塔"
                   }
+                ]
+              }
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "ascription",
+                "force": "promise",
+                "speaker": {
+                  "const": "黑塔"
                 },
-                "right": {
-                  "op": "not",
-                  "arg": {
-                    "op": "pred",
-                    "name": "interferesAt",
-                    "args": [
-                      {
-                        "const": "黑塔"
+                "addressee": null,
+                "body": {
+                  "op": "forall",
+                  "sort": "Time",
+                  "var": "t",
+                  "body": {
+                    "op": "implies",
+                    "left": {
+                      "op": "and",
+                      "left": {
+                        "op": "pred",
+                        "name": "afterPromise",
+                        "args": [
+                          {
+                            "var": "t"
+                          }
+                        ]
                       },
-                      {
-                        "const": "模拟宇宙"
-                      },
-                      {
-                        "var": "t"
+                      "right": {
+                        "op": "pred",
+                        "name": "withinRun",
+                        "args": [
+                          {
+                            "var": "t"
+                          },
+                          {
+                            "const": "本次Alpha测试"
+                          }
+                        ]
                       }
-                    ]
+                    },
+                    "right": {
+                      "op": "not",
+                      "arg": {
+                        "op": "pred",
+                        "name": "interferesAt",
+                        "args": [
+                          {
+                            "const": "黑塔"
+                          },
+                          {
+                            "const": "模拟宇宙"
+                          },
+                          {
+                            "var": "t"
+                          }
+                        ]
+                      }
+                    }
                   }
+                }
+              },
+              "right": {
+                "op": "ascription",
+                "force": "permission",
+                "speaker": {
+                  "const": "黑塔"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "pred",
+                  "name": "playAtWill",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    },
+                    {
+                      "const": "模拟宇宙"
+                    }
+                  ]
                 }
               }
             }
-          },
-          "right": {
-            "op": "ascription",
-            "force": "permission",
-            "speaker": {
-              "const": "黑塔"
+          }
+        },
+        {
+          "id": "indefiniteAfterPromise",
+          "reason": "接下来不明示截止点，保留承诺后持续不干涉的较宽读法。",
+          "formula": {
+            "op": "and",
+            "left": {
+              "op": "ascription",
+              "force": "evaluation",
+              "speaker": {
+                "const": "黑塔"
+              },
+              "addressee": null,
+              "body": {
+                "op": "pred",
+                "name": "overhasty",
+                "args": [
+                  {
+                    "const": "黑塔"
+                  }
+                ]
+              }
             },
-            "addressee": null,
-            "body": {
-              "op": "pred",
-              "name": "playAtWill",
-              "args": [
-                {
-                  "const": "开拓者"
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "ascription",
+                "force": "promise",
+                "speaker": {
+                  "const": "黑塔"
                 },
-                {
-                  "const": "模拟宇宙"
+                "addressee": null,
+                "body": {
+                  "op": "forall",
+                  "sort": "Time",
+                  "var": "t",
+                  "body": {
+                    "op": "implies",
+                    "left": {
+                      "op": "pred",
+                      "name": "afterPromise",
+                      "args": [
+                        {
+                          "var": "t"
+                        }
+                      ]
+                    },
+                    "right": {
+                      "op": "not",
+                      "arg": {
+                        "op": "pred",
+                        "name": "interferesAt",
+                        "args": [
+                          {
+                            "const": "黑塔"
+                          },
+                          {
+                            "const": "模拟宇宙"
+                          },
+                          {
+                            "var": "t"
+                          }
+                        ]
+                      }
+                    }
+                  }
                 }
-              ]
+              },
+              "right": {
+                "op": "ascription",
+                "force": "permission",
+                "speaker": {
+                  "const": "黑塔"
+                },
+                "addressee": null,
+                "body": {
+                  "op": "pred",
+                  "name": "playAtWill",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    },
+                    {
+                      "const": "模拟宇宙"
+                    }
+                  ]
+                }
+              }
             }
           }
         }
-      }
+      ]
     },
     {
       "id": "cdReading1_16",
@@ -5581,7 +5677,7 @@
             "addressee": null,
             "body": {
               "op": "pred",
-              "name": "arrived",
+              "name": "arrivedAtCurrentEncounter",
               "args": [
                 {
                   "const": "模拟克里珀"
@@ -5609,7 +5705,7 @@
                   "op": "and",
                   "left": {
                     "op": "pred",
-                    "name": "arrived",
+                    "name": "arrivedAtCurrentEncounter",
                     "args": [
                       {
                         "var": "a"
@@ -6953,75 +7049,136 @@
         "perspective": "interpretation:source-entry-and-simulation",
         "branch": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue:source-entry:18"
       },
-      "reading": "玩家引用先前不干涉承诺；并非直接证明发生违约。",
-      "status": "formalized",
-      "formula": {
-        "op": "ascription",
-        "force": "assertion",
-        "speaker": {
-          "const": "开拓者"
-        },
-        "addressee": null,
-        "body": {
-          "op": "ascription",
-          "force": "promise",
-          "speaker": {
-            "const": "黑塔"
-          },
-          "addressee": null,
-          "body": {
-            "op": "forall",
-            "sort": "Time",
-            "var": "t",
+      "reading": "玩家引用先前不干涉承诺；并非直接证明发生违约。 原文未明示承诺截止点，范围保留两种读法；终止测试是否干涉也需另行解释。",
+      "status": "candidate_readings",
+      "adoption_basis": "事件栏人物标签不必是口述；根据局部上下文将玩家选项、黑塔报告、模拟景象与现实叙述分别编码，保留来源标签。",
+      "alternatives": [
+        {
+          "id": "runScoped",
+          "reason": "将接下来解释为本轮Alpha测试剩余时段；不禁止之后升级。",
+          "formula": {
+            "op": "ascription",
+            "force": "assertion",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
             "body": {
-              "op": "implies",
-              "left": {
-                "op": "and",
-                "left": {
-                  "op": "pred",
-                  "name": "afterPromise",
-                  "args": [
-                    {
-                      "var": "t"
-                    }
-                  ]
-                },
-                "right": {
-                  "op": "pred",
-                  "name": "withinRun",
-                  "args": [
-                    {
-                      "var": "t"
-                    },
-                    {
-                      "const": "本次Alpha测试"
-                    }
-                  ]
-                }
+              "op": "ascription",
+              "force": "promise",
+              "speaker": {
+                "const": "黑塔"
               },
-              "right": {
-                "op": "not",
-                "arg": {
-                  "op": "pred",
-                  "name": "interferesAt",
-                  "args": [
-                    {
-                      "const": "黑塔"
+              "addressee": null,
+              "body": {
+                "op": "forall",
+                "sort": "Time",
+                "var": "t",
+                "body": {
+                  "op": "implies",
+                  "left": {
+                    "op": "and",
+                    "left": {
+                      "op": "pred",
+                      "name": "afterPromise",
+                      "args": [
+                        {
+                          "var": "t"
+                        }
+                      ]
                     },
-                    {
-                      "const": "模拟宇宙"
-                    },
-                    {
-                      "var": "t"
+                    "right": {
+                      "op": "pred",
+                      "name": "withinRun",
+                      "args": [
+                        {
+                          "var": "t"
+                        },
+                        {
+                          "const": "本次Alpha测试"
+                        }
+                      ]
                     }
-                  ]
+                  },
+                  "right": {
+                    "op": "not",
+                    "arg": {
+                      "op": "pred",
+                      "name": "interferesAt",
+                      "args": [
+                        {
+                          "const": "黑塔"
+                        },
+                        {
+                          "const": "模拟宇宙"
+                        },
+                        {
+                          "var": "t"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "indefiniteAfterPromise",
+          "reason": "接下来不明示截止点，保留承诺后持续不干涉的较宽读法。",
+          "formula": {
+            "op": "ascription",
+            "force": "assertion",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
+            "body": {
+              "op": "ascription",
+              "force": "promise",
+              "speaker": {
+                "const": "黑塔"
+              },
+              "addressee": null,
+              "body": {
+                "op": "forall",
+                "sort": "Time",
+                "var": "t",
+                "body": {
+                  "op": "implies",
+                  "left": {
+                    "op": "pred",
+                    "name": "afterPromise",
+                    "args": [
+                      {
+                        "var": "t"
+                      }
+                    ]
+                  },
+                  "right": {
+                    "op": "not",
+                    "arg": {
+                      "op": "pred",
+                      "name": "interferesAt",
+                      "args": [
+                        {
+                          "const": "黑塔"
+                        },
+                        {
+                          "const": "模拟宇宙"
+                        },
+                        {
+                          "var": "t"
+                        }
+                      ]
+                    }
+                  }
                 }
               }
             }
           }
         }
-      },
-      "adoption_basis": "事件栏人物标签不必是口述；根据局部上下文将玩家选项、黑塔报告、模拟景象与现实叙述分别编码，保留来源标签。"
+      ]
     },
     {
       "id": "cdReading2_19",
@@ -7688,6 +7845,9 @@
             "op": "pred",
             "name": "agreesWith",
             "args": [
+              {
+                "const": "黑塔"
+              },
               {
                 "const": "当前玩家说法"
               }

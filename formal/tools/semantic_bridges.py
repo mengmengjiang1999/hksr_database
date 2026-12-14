@@ -55,7 +55,14 @@ def main():
     args = parser.parse_args()
     evidence = json.loads(args.evidence.read_text())
     refs = {ref["id"]: ref for ref in evidence["references"]}
+    for pattern in ("pack-rich-?.json", "pack-extra-?.json"):
+        for path in sorted((ROOT / "data").glob(pattern)):
+            for ref in json.loads(path.read_text()).get("references", []):
+                if ref["id"] in refs and refs[ref["id"]] != ref:
+                    raise ValueError("bridge evidence ID collision")
+                refs[ref["id"]] = ref
     documents = [json.loads((ROOT / ("data/semantic-bridges-" + part + ".json")).read_text()) for part in "abc"]
+    documents += [json.loads(path.read_text()) for path in sorted((ROOT / "data").glob("chapter-*-bridges.json"))]
     bridges = validate(documents, refs)
     target = ROOT / "BridgeAudit.lean"
     text = render(bridges)

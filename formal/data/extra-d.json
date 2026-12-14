@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2241"
+  ],
+  "review_metadata": {
+    "date": "2026-12-14",
+    "reviewer": "assistant /root",
+    "method": "逐一审读6选项及2模板块；模板逐行覆盖，不重复计渲染副本。"
+  },
+  "blocks": [
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0000/data/text",
+      "kind": "template_prose",
+      "sha256": "f1b2b32aa568b5671e50517afce4bfd319384078515475c576419400d0285b81",
+      "units": [
+        {
+          "id": "cdExtra0Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra1Unit",
+          "start": 4,
+          "end": 13,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra2Unit",
+          "start": 14,
+          "end": 18,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra3Unit",
+          "start": 19,
+          "end": 26,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra4Unit",
+          "start": 27,
+          "end": 31,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra5Unit",
+          "start": 32,
+          "end": 36,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra6Unit",
+          "start": 37,
+          "end": 41,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra7Unit",
+          "start": 42,
+          "end": 43,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra8Unit",
+          "start": 44,
+          "end": 48,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra9Unit",
+          "start": 49,
+          "end": 99,
+          "status": "formalized",
+          "note": "任务简介重复黑塔研究委托；描述的是要求与尝试目标，不保证知识已经取得。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdExtra9"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "cdExtra10Unit",
+          "start": 100,
+          "end": 102,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra11Unit",
+          "start": 103,
+          "end": 149,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0001/data/content/0000/content",
+      "kind": "template_prose",
+      "sha256": "72032f1a56d7da0a5fd31d3dc66ba2c62e23bec7846999d21c131735b64c1dd6",
+      "units": [
+        {
+          "id": "cdExtra12Unit",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra13Unit",
+          "start": 9,
+          "end": 17,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra14Unit",
+          "start": 18,
+          "end": 22,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        },
+        {
+          "id": "cdExtra15Unit",
+          "start": 23,
+          "end": 28,
+          "status": "nontruth",
+          "note": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务元数据、奖励表或步骤导航；不当作剧情世界收益或已完成操作。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:1jvmicebvkmT1704376577928/option",
+      "kind": "player_option",
+      "sha256": "ecd767ce3f4c2f804b540e0057a5b5acb2cc84b76a8859aa91d066b40d8a7f70",
+      "units": [
+        {
+          "id": "cdExtra16Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "要求黑塔给予尊重，不自动断言先前从未尊重。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdExtra16"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:2iocdm9bn8iT1704376582988/option",
+      "kind": "player_option",
+      "sha256": "8af490b438ac7eb4a1328960a2baca19329338d518b370a4d93890d7b29c5128",
+      "units": [
+        {
+          "id": "cdExtra17Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "玩家关于随意指使资格的否定主张；不作为世界全局权限公理。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdExtra17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:k79dknsilwkT1704376592732/option",
+      "kind": "player_option",
+      "sha256": "73f5a28d71be34302b9849cda665031e14b6ade297ccab8da13a605d2207cdd2",
+      "units": [
+        {
+          "id": "cdExtra18Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "回应再测试请求的意图，不保证选中后已经执行。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdExtra18"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:tyxssdg95ddT1704376642125/option",
+      "kind": "player_option",
+      "sha256": "621604501f11ee2b4af8c7e68f52cd7ea6c4526dc8317dbda40b16795f1c376a",
+      "units": [
+        {
+          "id": "cdExtra19Unit",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "玩家表达喜好，不证明模拟宇宙实际有趣。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdExtra19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:juyr5q2wwnT1704376648686/option",
+      "kind": "player_option",
+      "sha256": "80d8a502ade15212624867378a5ab19f24b89952d90f67792155da4e45718114",
+      "units": [
+        {
+          "id": "cdExtra20Unit",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "玩家对奖赏和趣味的实用性比较。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdExtra20"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:e58rmfm15boT1704376655636/option",
+      "kind": "player_option",
+      "sha256": "0d26302169103051a9261f0aa8b6a5185d5043a08fa289483af361bbd1fabd9b",
+      "units": [
+        {
+          "id": "cdExtra21Unit",
+          "start": 0,
+          "end": 12,
+          "status": "formalized",
+          "note": "玩家不信任项目组的趣味评价，非否定所有实际乐趣。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "cdExtra21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    }
+  ]
+}

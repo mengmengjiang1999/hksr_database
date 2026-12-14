@@ -1,0 +1,1072 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2240"
+  ],
+  "review_metadata": {
+    "reviewer": "assistant /root/clauses_c",
+    "date": "2026-12-14",
+    "method": "逐项审读29个非空玩家选项和2个非空template_prose块（共28段），全部非空白字符有明确处置；rendered_tab是汇总重复未二计。",
+    "limits": "选项可用不等于已选择；这些selected分支不能同时合取。任务导航与奖励元数据不提升为世界事实。"
+  },
+  "blocks": [
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:is9r3aje4psT1704443730495/option",
+      "kind": "player_option",
+      "sha256": "84445e75f1c3485eea3b6ec12962e2de51a7ddd0d9bd5bf068c9516bf299d047",
+      "units": [
+        {
+          "id": "ccExtraOption00Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "想上车是愿望，不等于已经登车。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption00"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:hj1taastx8uT1704443794750/option",
+      "kind": "player_option",
+      "sha256": "e177e06b486ef5aa4f82b38ca529487863375ac167bb0eb43ae4abf8ca795d2a",
+      "units": [
+        {
+          "id": "ccExtraOption01Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "选择留站的决定；括号的解锁条件另作为界面规则处理。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption01"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "ccExtraOption01UnlockUnit",
+          "start": 8,
+          "end": 30,
+          "status": "nontruth",
+          "note": "Wiki 玩家选项的解锁条件；不得当作所有游玩分支均满足。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "Wiki 玩家选项的解锁条件；不得当作所有游玩分支均满足。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:ca8c5pqrumiT1704443854298/option",
+      "kind": "player_option",
+      "sha256": "fb24362a64e04eaccb8cf140c558ed57bc80016d3a8a7262c717cfcfb8af7ead",
+      "units": [
+        {
+          "id": "ccExtraOption02Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "继续聊天请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption02"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:ml58mtn6ngoT1704444121822/option",
+      "kind": "player_option",
+      "sha256": "192acda277a5cb75391faeb504aadec9714adce4a95a75448e09ac05a0d03710",
+      "units": [
+        {
+          "id": "ccExtraOption03Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "玩家复述两人的同意；不替代对应角色原始许可的来源。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption03"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:a08dlzys38jT1704444133497/option",
+      "kind": "player_option",
+      "sha256": "7cf5d5260daec7098ef7e50a62f13d2f5072bdfd43e93aad9bb3622e381258f4",
+      "units": [
+        {
+          "id": "ccExtraOption04Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "暂缓决定。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption04"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:aoqq4g01cpT1704444148759/option",
+      "kind": "player_option",
+      "sha256": "2b69a601c01c5237718c1887599315e80c11064665cbb10069fce991cae88f86",
+      "units": [
+        {
+          "id": "ccExtraOption05Unit",
+          "start": 0,
+          "end": 8,
+          "status": "nontruth",
+          "note": "玩家告别或致谢的礼貌功能，不包含独立世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "玩家告别或致谢的礼貌功能，不包含独立世界事实。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:5avm1lf3buyT1704444165189/option",
+      "kind": "player_option",
+      "sha256": "7cf5d5260daec7098ef7e50a62f13d2f5072bdfd43e93aad9bb3622e381258f4",
+      "units": [
+        {
+          "id": "ccExtraOption06Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "另一分支的暂缓决定。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption06"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:7q7jdjs6oumT1704445014531/option",
+      "kind": "player_option",
+      "sha256": "077c7c128a208ffa39f217839d45c4e71933851e3848c3ff252748bd3d8a20a3",
+      "units": [
+        {
+          "id": "ccExtraOption07Unit",
+          "start": 0,
+          "end": 4,
+          "status": "nontruth",
+          "note": "玩家告别或致谢的礼貌功能，不包含独立世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "玩家告别或致谢的礼貌功能，不包含独立世界事实。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:n9ziio5j7yoT1704445020036/option",
+      "kind": "player_option",
+      "sha256": "db84a8ba64fd14072265e1a1ccbb04888b9da5c28d00c6081ae70cdda77fb600",
+      "units": [
+        {
+          "id": "ccExtraOption08Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "询问姬子事务是否完成。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption08"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:o10vvje53hT1704445036589/option",
+      "kind": "player_option",
+      "sha256": "3f00ae55e42f4c82b60df0918c9cf596d2f020c32c3552273c88c23222dc25c1",
+      "units": [
+        {
+          "id": "ccExtraOption09Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "下一站未在问句中给值。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption09"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:kd26uz8us1pT1704445046396/option",
+      "kind": "player_option",
+      "sha256": "236b76c60edbfad12fe05cde7e13f660cf6174560ffad046a2293fae296578e8",
+      "units": [
+        {
+          "id": "ccExtraOption10Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "询问邀请原因，不指定星核为唯一原因。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:q9av2p4cs2cT1704445060702/option",
+      "kind": "player_option",
+      "sha256": "ec1b250ccf1f6a88e3827b31e4aa62d38c431681c0d9c2e552397455e1470214",
+      "units": [
+        {
+          "id": "ccExtraOption11Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "星核原因的追问，不作为确认。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:wf1uvev4dT1704445068416/option",
+      "kind": "player_option",
+      "sha256": "3159b67ef33c619bd0e3004af94d8996be9b5a6657df87956765e8b16abadce5",
+      "units": [
+        {
+          "id": "ccExtraOption12Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "玩家自我评价。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:rm7zswwbhnT1704445136654/option",
+      "kind": "player_option",
+      "sha256": "3f4c09afd5b00ccf7534de43fd03480878dcbef2bbfab98c3a860b9b7bb7e737",
+      "units": [
+        {
+          "id": "ccExtraOption13Unit",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "界面分支触发条件：与帕姆对话/直接离开；描述可选交互而不宣称两个动作均已发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "界面分支触发条件：与帕姆对话/直接离开；描述可选交互而不宣称两个动作均已发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:pzlpjtq40ueT1704445152989/option",
+      "kind": "player_option",
+      "sha256": "ffe9a1ba365852ce0b81212c32e01922d16cc4b805a875a7ec99d8c1e3c9da57",
+      "units": [
+        {
+          "id": "ccExtraOption14Unit",
+          "start": 0,
+          "end": 15,
+          "status": "nontruth",
+          "note": "界面分支触发条件：与帕姆对话/直接离开；描述可选交互而不宣称两个动作均已发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "界面分支触发条件：与帕姆对话/直接离开；描述可选交互而不宣称两个动作均已发生。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:4emou33cviT1705125752658/option",
+      "kind": "player_option",
+      "sha256": "0108b57c5d2900e350b798113f535a72caf566fdaf964be167f5085bdd477aaf",
+      "units": [
+        {
+          "id": "ccExtraOption15Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "问房间路线；不等于房内有人。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption15"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:bmyztlwhb0dT1705125789000/option",
+      "kind": "player_option",
+      "sha256": "8858c34eb6eae78bde67bdee0fbb6ee532d962867e892f259e6664bd559de889",
+      "units": [
+        {
+          "id": "ccExtraOption16Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "省略式房间位置询问，由回答语境确定。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption16"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:2h00rlhggs6T1705125804027/option",
+      "kind": "player_option",
+      "sha256": "cd17482d12181ecaece847c59da66c9d3167841a57ab8e878f605b99d61205c1",
+      "units": [
+        {
+          "id": "ccExtraOption17Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "设备身份确认问句。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:uougaymxtxT1705125836622/option",
+      "kind": "player_option",
+      "sha256": "101d323c54042ba833051f1496806393050a9c00d2aab8cefbc97911b5c059fc",
+      "units": [
+        {
+          "id": "ccExtraOption18Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "暂时结束提问。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption18"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:v6l3g6qdtyT1705126249523/option",
+      "kind": "player_option",
+      "sha256": "63093aad4f38aae136c6bd18edcf216019718804b59e12f74b1404e9e4fbf8f0",
+      "units": [
+        {
+          "id": "ccExtraOption19Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "自我介绍关系，不把任意描述项固定为世界唯一角色。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:5nha35toto7T1705126257649/option",
+      "kind": "player_option",
+      "sha256": "1c592a6b7b38c700d8e4c501943d54e81eef3d19b31b0d3264b15a350fb717ff",
+      "units": [
+        {
+          "id": "ccExtraOption20Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "此分支尚未敲门，不能与随后另一事件敲门合为同一时点。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption20"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:3vhlw5grdokT1705126290213/option",
+      "kind": "player_option",
+      "sha256": "870577e926b88083bdb1a5539efa13c42d2d2fb6e1b20a5686fd3da00cdb97f1",
+      "units": [
+        {
+          "id": "ccExtraOption21Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "对当前目的的自述。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:ulw5hhqdjvjT1705126497346/option",
+      "kind": "player_option",
+      "sha256": "dd639875da9584ff60ac65bfb94b80126aeca2d510dd038caac56ab98beba001",
+      "units": [
+        {
+          "id": "ccExtraOption22Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "参观选项为意图，不预先断言具体观察。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption22"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:r8bzz1pm5lqT1705126506773/option",
+      "kind": "player_option",
+      "sha256": "f4b3345534847f9480390f468dbe3b2fba40596378b78c7398ed844ed55aa2e4",
+      "units": [
+        {
+          "id": "ccExtraOption23Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "与进入选项互斥的放弃意图。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption23"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:y9u954fpdvT1705126753430/option",
+      "kind": "player_option",
+      "sha256": "bad0ed745f0652f56feaf836a10dec9c72fb5aaa9c46fada358d60de3cc02652",
+      "units": [
+        {
+          "id": "ccExtraOption24Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "询问丹恒位置，支持下一回答的指称。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption24"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:2565xnp31ahjT1705126763164/option",
+      "kind": "player_option",
+      "sha256": "57730aea4467a0d1cbba6e02269cc781d19d5fa69791422bb152ca15d0250483",
+      "units": [
+        {
+          "id": "ccExtraOption25Unit",
+          "start": 0,
+          "end": 3,
+          "status": "formalized",
+          "note": "询问递来物品的类别，未虚构具体奖励。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption25"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:6vy3be7jpalT1705131495238/option",
+      "kind": "player_option",
+      "sha256": "d996d37f196c853c66d76e7d86bdd2dc4f7fc8fd36b44a97103914746ee61c03",
+      "units": [
+        {
+          "id": "ccExtraOption26Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "下一站询问，不提前填雅利洛位置。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption26"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:jj4xpg7wdcrT1705131500139/option",
+      "kind": "player_option",
+      "sha256": "2ffc0c1cebf6145e208916dff9ac634d1c363e3800709e998a27a440db1e2fa5",
+      "units": [
+        {
+          "id": "ccExtraOption27Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "暂等请求。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption27"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0002/node:2z8wymg45ycT1715651146982/option",
+      "kind": "player_option",
+      "sha256": "535d967a94a6228f2d175099a349f8540b5c5ea473d0ab83140b546cc6fcc542",
+      "units": [
+        {
+          "id": "ccExtraOption28Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "结束该轮提问，不代表从此无任何未知。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraOption28"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0000/data/text",
+      "kind": "template_prose",
+      "sha256": "edaa701fdb5b8c72609f2d45b1d4de710b1b1c0516fe147fa0efe5d6a61addcf",
+      "units": [
+        {
+          "id": "ccExtraProse0P00Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P01Unit",
+          "start": 4,
+          "end": 10,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P02Unit",
+          "start": 11,
+          "end": 15,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P03Unit",
+          "start": 16,
+          "end": 28,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P04Unit",
+          "start": 29,
+          "end": 33,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P05Unit",
+          "start": 34,
+          "end": 38,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P06Unit",
+          "start": 39,
+          "end": 43,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P07Unit",
+          "start": 44,
+          "end": 45,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P08Unit",
+          "start": 46,
+          "end": 50,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P09Unit",
+          "start": 51,
+          "end": 86,
+          "status": "formalized",
+          "note": "多个人偶表现与去办公室的转述请求；重复前一任务内容，不能当额外独立佐证。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraProse0P09"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "ccExtraProse0P10Unit",
+          "start": 87,
+          "end": 126,
+          "status": "formalized",
+          "note": "黑塔联合会员开发模拟宇宙；几位保留定性数量，目的不当作已解明宇宙真理。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraProse0P10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "ccExtraProse0P11Unit",
+          "start": 127,
+          "end": 135,
+          "status": "formalized",
+          "note": "任务说明邀请体验，不在任务开始前断言测试已完成。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "ccExtraProse0P11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "ccExtraProse0P12Unit",
+          "start": 136,
+          "end": 138,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse0P13Unit",
+          "start": 139,
+          "end": 162,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "locator": "tab:0000/part:0001/data/content/0000/content",
+      "kind": "template_prose",
+      "sha256": "e80879c7146a815572fe3ec3b09fac1cc46c54c36c336aa6f95bdba7df13036e",
+      "units": [
+        {
+          "id": "ccExtraProse1P00Unit",
+          "start": 0,
+          "end": 10,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P01Unit",
+          "start": 11,
+          "end": 19,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P02Unit",
+          "start": 20,
+          "end": 35,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P03Unit",
+          "start": 36,
+          "end": 45,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P04Unit",
+          "start": 46,
+          "end": 55,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P05Unit",
+          "start": 56,
+          "end": 62,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P06Unit",
+          "start": 63,
+          "end": 70,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P07Unit",
+          "start": 71,
+          "end": 76,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P08Unit",
+          "start": 77,
+          "end": 83,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P09Unit",
+          "start": 84,
+          "end": 91,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P10Unit",
+          "start": 92,
+          "end": 100,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P11Unit",
+          "start": 101,
+          "end": 107,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P12Unit",
+          "start": 108,
+          "end": 116,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        },
+        {
+          "id": "ccExtraProse1P13Unit",
+          "start": 117,
+          "end": 121,
+          "status": "nontruth",
+          "note": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务名称/地区/类型/等级/奖励等元数据或任务步骤导航；属于游戏呈现层，不作为世界事件事实。"
+          }
+        }
+      ]
+    }
+  ]
+}
