@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "signing_triggers_both_promised_benefits",
+      "lean_definition": "StarRail.Market3Checks.signing_triggers_both_promised_benefits",
+      "source_refs": [
+        "q1902L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "签约才承诺勾销当前债务与专项重建支援",
+      "assumptions": [
+        "信件转述和内嵌承诺分别提取；不从信收到推出已签约 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "warming_requires_rate_and_no_accident",
+      "lean_definition": "StarRail.Market3Checks.warming_requires_rate_and_no_accident",
+      "source_refs": [
+        "q1902L70Ref0",
+        "q1902L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "速率不变且无意外才得至少约三四代下界",
+      "assumptions": [
+        "不是最多四代，未将代际长度伪精确为年 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "some_accepted_world_was_not_saved",
+      "lean_definition": "StarRail.Market3Checks.some_accepted_world_was_not_saved",
+      "source_refs": [
+        "q1902L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不是全部接受者获救意味着存在未获救世界",
+      "assumptions": [
+        "明确采用命题内容；实际见证不靠空世界sort 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_scoped_ecology_project_has_risk",
+      "lean_definition": "StarRail.Market3Checks.every_scoped_ecology_project_has_risk",
+      "source_refs": [
+        "q1902L256Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "生态重建各项目伴风险",
+      "assumptions": [
+        "不是每个项目必失败 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reported_statistic_is_aggregate",
+      "lean_definition": "StarRail.Market3Checks.reported_statistic_is_aggregate",
+      "source_refs": [
+        "q1902L257Ref0",
+        "q1902L259Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "63%是公司技术扶持项目总体统计",
+      "assumptions": [
+        "托帕高于八成为另外总体，不擅写整数至少81或个体概率 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "aggregate_does_not_fix_this_world_probability",
+      "lean_definition": "StarRail.Market3Checks.aggregate_does_not_fix_this_world_probability",
+      "source_refs": [
+        "q1902L257Ref0",
+        "q1902L259Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "总体成功率不决定雅利洛个体概率",
+      "assumptions": [
+        "非空String实体/Unit状态且全sort非空反例；需要另加可交换性和概率解释 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fair_decision_requires_all_information",
+      "lean_definition": "StarRail.Market3Checks.fair_decision_requires_all_information",
+      "source_refs": [
+        "q1902L260Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公平决定需要公开全部信息",
+      "assumptions": [
+        "必要条件不反推信息公开就充分公平 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "departure_report_excludes_any_known_startup_method",
+      "lean_definition": "StarRail.Market3Checks.departure_report_excludes_any_known_startup_method",
+      "source_refs": [
+        "q1902L301Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "撤离后无人知道启动方法",
+      "assumptions": [
+        "按人和方法双量词否定已知，非方法不存在，时点不与当前混同 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ability_and_nonexercise_are_both_reported",
+      "lean_definition": "StarRail.Market3Checks.ability_and_nonexercise_are_both_reported",
+      "source_refs": [
+        "q1901L261Ref0",
+        "q1902L369Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "具强制能力但未对史瓦罗使用",
+      "assumptions": [
+        "早先964‰只在拒绝前件成立时，不是已强迫事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "engine_conflict_requires_scope_and_technology_bridges",
+      "lean_definition": "StarRail.Market3Checks.engine_conflict_requires_scope_and_technology_bridges",
+      "source_refs": [
+        "q1901L247Ref0",
+        "q1902L448Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "源代码全称能力与引擎纯本地技术的候选冲突",
+      "assumptions": [
+        "显式添加引擎属于机械范围、可控必须公司底层系统、无外来技术排除该系统；不默认能力等于实际控制 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "war_function_is_not_exclusive_function",
+      "lean_definition": "StarRail.Market3Checks.war_function_is_not_exclusive_function",
+      "source_refs": [
+        "q1902L451Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有战争用途与不只战争用途相容",
+      "assumptions": [
+        "非仅战争不是否认战争功能 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "engine_mission_requires_enemies_driven_off",
+      "lean_definition": "StarRail.Market3Checks.engine_mission_requires_enemies_driven_off",
+      "source_refs": [
+        "q1902L454Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "驱逐敌人后引擎有重建使命",
+      "assumptions": [
+        "采用义务内容前提，未证明使命已经完成 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sanction_rank_change_is_one",
+      "lean_definition": "StarRail.Market3Checks.sanction_rank_change_is_one",
+      "source_refs": [
+        "q1902L518Ref0",
+        "q1902L526Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "处分前45至处分后44相差一级",
+      "assumptions": [
+        "前后状态显式分开，不把同状态两个等级报矛盾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cancellation_is_one_reward_cycle",
+      "lean_definition": "StarRail.Market3Checks.cancellation_is_one_reward_cycle",
+      "source_refs": [
+        "q1902L518Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "奖励取消仅写一个周期全部项目",
+      "assumptions": [
+        "不扩大永久无薪 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "objection_gives_appeal_permission",
+      "lean_definition": "StarRail.Market3Checks.objection_gives_appeal_permission",
+      "source_refs": [
+        "q1902L519Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有异议才允许书面申诉",
+      "assumptions": [
+        "申诉许可非实际提出或实际成功 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "project_representative_rank_is_normative",
+      "lean_definition": "StarRail.Market3Checks.project_representative_rank_is_normative",
+      "source_refs": [
+        "q1902L545Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "出面者应高于P45",
+      "assumptions": [
+        "托帕规范看法内容，不推定砂金实际职级 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
