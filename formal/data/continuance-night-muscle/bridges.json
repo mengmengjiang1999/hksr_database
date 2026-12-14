@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "fortune_parts_sum_to_stated_total",
+      "lean_definition": "StarRail.GrailNight2Checks.fortune_parts_sum_to_stated_total",
+      "source_refs": [
+        "bw100431L359Ref0",
+        "bw100431L360Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "运势签三人等于一已现加二待现",
+      "assumptions": [
+        "只采用签文内容，未认证预言或贵人身份"
+      ]
+    },
+    {
+      "id": "full_force_needs_critical_situation",
+      "lean_definition": "StarRail.GrailNight2Checks.full_force_needs_critical_situation",
+      "source_refs": [
+        "bw100431L234Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不危急不全力的必要条件",
+      "assumptions": [
+        "采用履约内容且实际全力才推危急，不反推危急必全力"
+      ]
+    },
+    {
+      "id": "caster_is_sufficient_but_not_required_for_current_magic",
+      "lean_definition": "StarRail.GrailNight2Checks.caster_is_sufficient_but_not_required_for_current_magic",
+      "source_refs": [
+        "bw100431L162Ref0",
+        "bw100431L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前也可神代魔术不反证Caster条件",
+      "assumptions": [
+        "充分条件无反向必要含义，保留宝未全追回"
+      ]
+    },
+    {
+      "id": "shared_softness_does_not_prove_cat_membership",
+      "lean_definition": "StarRail.GrailNight2Checks.shared_softness_does_not_prove_cat_membership",
+      "source_refs": [
+        "bw100431L310Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "柔软共同性质不能推出蛇是猫",
+      "assumptions": [
+        "只采用角色前提，结论发言存在而实际分类可假，String实体区分"
+      ]
+    },
+    {
+      "id": "six_estimates_total_7062000",
+      "lean_definition": "StarRail.GrailNight2Checks.six_estimates_total_7062000",
+      "source_refs": [
+        "bw100431L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "六项公司估价合计7062000信用点",
+      "assumptions": [
+        "采用所列估值同币同列，不推真实赔付或藏品完整总价值"
+      ]
+    },
+    {
+      "id": "insurance_estimates_are_not_completed_payment",
+      "lean_definition": "StarRail.GrailNight2Checks.insurance_estimates_are_not_completed_payment",
+      "source_refs": [
+        "bw100431L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一模型全部估价真而尚未赔付",
+      "assumptions": [
+        "物品String区别，保留预计保险与事实付款差别"
+      ]
+    },
+    {
+      "id": "awakening_makes_origin_domination_conditional",
+      "lean_definition": "StarRail.GrailNight2Checks.awakening_makes_origin_domination_conditional",
+      "source_refs": [
+        "bw100431L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唤醒起源才应用意识支配规则",
+      "assumptions": [
+        "教材断言采用、具体生物和实际唤醒前提"
+      ]
+    },
+    {
+      "id": "origin_direction_does_not_prove_everyone_awakened",
+      "lean_definition": "StarRail.GrailNight2Checks.origin_direction_does_not_prove_everyone_awakened",
+      "source_refs": [
+        "bw100431L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不可违方向与尚未唤醒相容",
+      "assumptions": [
+        "具体非空生物，源没有断言人人实际已唤醒"
+      ]
+    },
+    {
+      "id": "damaged_instrument_can_reverse_its_original_behavior",
+      "lean_definition": "StarRail.GrailNight2Checks.damaged_instrument_can_reverse_its_original_behavior",
+      "source_refs": [
+        "bw100431L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "损坏前静默与损坏后活跃可相容",
+      "assumptions": [
+        "原功能/定损时两个明确状态，同一个非空有噪环境"
+      ]
+    },
+    {
+      "id": "original_positive_sound_rule_conflicts_only_under_unchanged_function",
+      "lean_definition": "StarRail.GrailNight2Checks.original_positive_sound_rule_conflicts_only_under_unchanged_function",
+      "source_refs": [
+        "bw100431L147Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "把旧规则强移到同刻响起才冲突",
+      "assumptions": [
+        "须同状态、正分贝、响与沉默互斥；损坏本身不能删去"
+      ]
+    },
+    {
+      "id": "anonymous_traitor_claim_does_not_name_rin",
+      "lean_definition": "StarRail.GrailNight2Checks.anonymous_traitor_claim_does_not_name_rin",
+      "source_refs": [
+        "bw100431L400Ref0",
+        "bw100431L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "匿名叛徒存在不确认凛",
+      "assumptions": [
+        "身份需额外证据；没有把诱导说辞强指凛"
+      ]
+    },
+    {
+      "id": "trap_intention_only_suffices_if_victims_arrive",
+      "lean_definition": "StarRail.GrailNight2Checks.trap_intention_only_suffices_if_victims_arrive",
+      "source_refs": [
+        "bw100431L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "陷阱意图的目标条件",
+      "assumptions": [
+        "明确采用意图内容和已带入前件，不当已实施"
+      ]
+    },
+    {
+      "id": "prediction_and_trap_goal_not_actual_victory",
+      "lean_definition": "StarRail.GrailNight2Checks.prediction_and_trap_goal_not_actual_victory",
+      "source_refs": [
+        "bw100431L414Ref0",
+        "bw100431L418Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "计划和自信预言不等实际赢家",
+      "assumptions": [
+        "说话可存在、计划可条件成立而最终胜利仍假"
+      ]
+    }
+  ]
+}
