@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "scope": "opening_space_station_six_quests",
+  "review_author": "assistant_with_agent_cross_review_not_human_gold_annotations",
+  "source_snapshot": {
+    "main_story_pages": 263,
+    "semantic_model_pages": 6,
+    "other_pages_indexed_only": 257,
+    "source_grade": "miyoushe_wiki_transcription_not_independently_checked_game_script"
+  },
+  "constraints": 529,
+  "references": 562,
+  "deferred_records": 177,
+  "parameterized_rule_schemas": 4,
+  "paragraph_review": {
+    "paragraphs_reviewed": 1422,
+    "per_source": {
+      "mihoyo_wiki:2200": {
+        "presentation": 41,
+        "nonassertive": 80,
+        "encoded": 63,
+        "deferred": 59
+      },
+      "mihoyo_wiki:2199": {
+        "encoded": 62,
+        "deferred": 35,
+        "nonassertive": 54,
+        "presentation": 11
+      },
+      "mihoyo_wiki:2197": {
+        "encoded": 52,
+        "deferred": 75,
+        "nonassertive": 45,
+        "presentation": 11
+      },
+      "mihoyo_wiki:2198": {
+        "nonassertive": 66,
+        "deferred": 92,
+        "encoded": 54,
+        "presentation": 20
+      },
+      "mihoyo_wiki:2240": {
+        "presentation": 92,
+        "nonassertive": 108,
+        "deferred": 151,
+        "encoded": 149
+      },
+      "mihoyo_wiki:2241": {
+        "presentation": 16,
+        "nonassertive": 32,
+        "encoded": 44,
+        "deferred": 10
+      }
+    },
+    "semantic_completeness": "not_implied_by_paragraph_review"
+  },
+  "verification": {
+    "source_and_mapping": "passed",
+    "lean_version": "4.36.0",
+    "kernel_build": "passed",
+    "audited_declarations_including_generated": 179,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "python_tests_passed": 44,
+    "dynamic_negative_checks": [
+      "custom_axiom_rejected",
+      "sorry_dependency_rejected"
+    ],
+    "result": "selected_constraints_satisfiable",
+    "original_story_conflict_proved": false,
+    "complete_semantic_formalization": false
+  },
+  "per_quest": [
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "title": "混乱行至深处",
+      "constraints": 91,
+      "references": 85,
+      "deferred_records": 28,
+      "dialogue_paragraphs": 243,
+      "paragraph_dispositions": {
+        "presentation": 41,
+        "nonassertive": 80,
+        "encoded": 63,
+        "deferred": 59
+      },
+      "raw_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "title": "漩涡止于中心",
+      "constraints": 78,
+      "references": 74,
+      "deferred_records": 19,
+      "dialogue_paragraphs": 162,
+      "paragraph_dispositions": {
+        "encoded": 62,
+        "deferred": 35,
+        "nonassertive": 54,
+        "presentation": 11
+      },
+      "raw_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "title": "宇宙安宁片刻",
+      "constraints": 79,
+      "references": 75,
+      "deferred_records": 25,
+      "dialogue_paragraphs": 232,
+      "paragraph_dispositions": {
+        "nonassertive": 66,
+        "deferred": 92,
+        "encoded": 54,
+        "presentation": 20
+      },
+      "raw_sha256": "4dae23cb71bc21ba21b9b4554c3e892492ce25c40cf8363f846c7698c5cf3d53"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "title": "阴影从未离去",
+      "constraints": 71,
+      "references": 77,
+      "deferred_records": 28,
+      "dialogue_paragraphs": 183,
+      "paragraph_dispositions": {
+        "encoded": 52,
+        "deferred": 75,
+        "nonassertive": 45,
+        "presentation": 11
+      },
+      "raw_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "title": "模拟宇宙·始发测试",
+      "constraints": 59,
+      "references": 47,
+      "deferred_records": 7,
+      "dialogue_paragraphs": 102,
+      "paragraph_dispositions": {
+        "presentation": 16,
+        "nonassertive": 32,
+        "encoded": 44,
+        "deferred": 10
+      },
+      "raw_sha256": "24726b2eeb2d2595194906cc42ca4b790d564507fe5c534301f44d0fbb8604e1"
+    },
+    {
+      "source_key": "mihoyo_wiki:2240",
+      "title": "旅途正在继续",
+      "constraints": 151,
+      "references": 204,
+      "deferred_records": 70,
+      "dialogue_paragraphs": 500,
+      "paragraph_dispositions": {
+        "presentation": 92,
+        "nonassertive": 108,
+        "deferred": 151,
+        "encoded": 149
+      },
+      "raw_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e"
+    }
+  ]
+}

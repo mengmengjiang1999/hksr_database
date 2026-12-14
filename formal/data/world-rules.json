@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "explicit_interpretations_not_canon_axioms",
+  "rules": [
+    {
+      "id": "path-persistence",
+      "source_ref": "q2240Ref36P044",
+      "definition": "StarRail.WorldRules.PathPersists",
+      "interpretation": "任意命途、任意两个非逆序时点：先前已开启，则后时仍开启；死亡不作为关闭条件。",
+      "guarantee": "条件模型；不是对姬子证言真实性的证明。",
+      "limitations": "模型中的整数仅表达线性时间顺序，见证0和10不是原作日期。"
+    },
+    {
+      "id": "ascension-consequences",
+      "source_ref": "q2240Ref36P031",
+      "definition": "StarRail.WorldRules.AscensionRule",
+      "interpretation": "若某生物在某命途升格，则拥有执掌权、搬运能量能力且受原动力束缚。",
+      "guarantee": "任意实体与命途的条件规则，不补造升格条件或逆命题。",
+      "limitations": "原动力与搬运能力作为未解释的领域谓词；不声称完成物理机制建模。"
+    },
+    {
+      "id": "pathwalker-power",
+      "source_ref": "q2240Ref36P042",
+      "definition": "StarRail.WorldRules.PathwalkerRule",
+      "interpretation": "意志重叠足以视为行走命途；再加意念足够强这一前提，可汲取力量。",
+      "guarantee": "保留两个前提及充分条件方向。",
+      "limitations": "没有意念强弱数值阈值；不建立必要条件或现实能力测量。"
+    },
+    {
+      "id": "fragmentum-transformation",
+      "source_ref": "q2240Ref36P091",
+      "definition": "StarRail.WorldRules.FragmentumRule",
+      "interpretation": "任意事物/时空接触裂界，则会转变为裂界造物。",
+      "guarantee": "作为瓦尔特陈述的候选规则；条件成立时才推出转化。",
+      "limitations": "会转变不表示接触瞬间即完成；没有原文时限，暂未转变不能当作永不转变。"
+    }
+  ]
+}

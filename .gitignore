@@ -22,3 +22,6 @@ data/m6b/runs/
 # Downloaded research PDFs remain local; notes and source manifests are versioned.
 /papers_consistency/pdfs/
 /references/papers/
+
+# Local corpus mirrors, solver packages, and verification logs.
+/outputs/formal/

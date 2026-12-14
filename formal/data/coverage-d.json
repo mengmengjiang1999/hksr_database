@@ -1,0 +1,723 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2241"
+  ],
+  "review_metadata": "逐段复读全部dialogue节点。encoded表示段内至少一个选定主张，不表示整段语义已完备；deferred包括独立未决记录和未继续编码的语用/态度。",
+  "paragraphs": [
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0000",
+      "sha256": "81b7fe6d661231587c26ef36a69dbb16c863894ce4f394f61c1fc4b701d93798",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0001",
+      "sha256": "3e9057bbd2f0816bb7800c201195faaa0e35ac0dfedca44d300a8fec98a4a44e",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0002",
+      "sha256": "2f249a6cfe544b8dc51fa4240e95d64860abdee9a78241d9fd624a2ddb5d7297",
+      "status": "nonassertive",
+      "reason": "限定本轮答问主题，不建模会话礼仪。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0003",
+      "sha256": "770066c07a197393b8e42b349c3cee7e6636a2927610459b59087c5df10eff85",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0004",
+      "sha256": "8a2db5aef9fdc7074464c28e5543c65edf837f54ee73c916763e3f72cf83edaa",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0005",
+      "sha256": "308b809a0482df7fcdc9251853203957258716839d0c83bc8e935575651c8565",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0006",
+      "sha256": "9d684ecbb87afa67e487f573085cd3c4880de4daccf9d3c42b5000394b0121ae",
+      "status": "encoded",
+      "reason": "选择编码：q2241ProjectMethod。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0007",
+      "sha256": "6ba3d44842af3bbbaf69d7c1f0fa76a74e715f3cf4315673f2196d81b081ad6b",
+      "status": "encoded",
+      "reason": "选择编码：q2241OriginConnection, q2241NoOriginalPower。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0008",
+      "sha256": "4fb03b1eddbb6a592980e6831054bd1eed6fa40aa14bd9aefb79a062b06c8295",
+      "status": "encoded",
+      "reason": "选择编码：q2241ProjectProblems。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0009",
+      "sha256": "322f799701722526cea25ba709b0dbff016f7f4f0933e98980434514e4bfd359",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0010",
+      "sha256": "f4110f75140d26af92f734de477feb61fefa56fc74fbba9d49a32e3831dc6927",
+      "status": "encoded",
+      "reason": "选择编码：q2241FourFounders, q2241RuanMei, q2241Screwllum。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0011",
+      "sha256": "b86febb36fe9fe97ecb42683df26f0cb9655ef027ec35f4fc1a345e5a9e779e5",
+      "status": "encoded",
+      "reason": "选择编码：q2241Herta, q2241Stephen。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0012",
+      "sha256": "1e6328cd7c49cbecdb32cfad51aff402abb94fe9381f15cfd391b6090877001b",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0013",
+      "sha256": "c55ca1e14149b2f0e67ef1771f30093fa4e8c7629e2ff59a75b5e85253636226",
+      "status": "encoded",
+      "reason": "选择编码：q2241StellaronInside, q2241TrailblazePath, q2241NanookGlance。仅覆盖所列主张；同段其他修辞或含义不自动计入。 未决：“可能更容易被星神承认”是概率判断，未给出可比较概率，不形式化成必然识别规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0014",
+      "sha256": "7232e744aac9a44a0b99e2bddfd55d8e2be9acc95fd63e22507e5c5d3b976287",
+      "status": "encoded",
+      "reason": "选择编码：q2241NoReplies, q2241VirtualPersonality。仅覆盖所列主张；同段其他修辞或含义不自动计入。 未决：“星神毫无自由意志，除了命途之外别无所想”是全称解释；没有把它压成每个具体行动都不自由的布尔定律，需与命途约束的解释一起审核。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0015",
+      "sha256": "6f64d700a79f5d28e8a5f6c4dc6015a5dbef2deb034549b59ccb5d965dd0d7ba",
+      "status": "deferred",
+      "reason": "选择开拓者作为新研究方法的意向，与本段已有项目方法及参与测试对应，未细化“另辟蹊径”。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0016",
+      "sha256": "7bc5a9eec0128f23fa4773070a7520f400ec293ad1a46926c257de6e3adcc7a4",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0017",
+      "sha256": "8a2db5aef9fdc7074464c28e5543c65edf837f54ee73c916763e3f72cf83edaa",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0018",
+      "sha256": "273973f215cfad16c124e35ccb234fa19b2ec87f6b4965bfd2da66b0ccc70893",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0019",
+      "sha256": "2a4bb562729e2d72ed8bd59a0191fef6730c35253f5cb5a36641e4d10cb284b6",
+      "status": "encoded",
+      "reason": "选择编码：q2241UniverseTarget, q2241LimitedScenes, q2241Planet。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0020",
+      "sha256": "48cfd23f1d10a3035e0cd701ed08205b14f26149d94eefed829cd11ff9b58a1d",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0021",
+      "sha256": "2ffb600002ae203d9ddfbbabdda0bb291580ce3cc753744c55b8b227e5074b97",
+      "status": "encoded",
+      "reason": "选择编码：q2241SummonRequiresPath。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0022",
+      "sha256": "2e88e4f84f4d897c821b89fe5d8fe92df1a59d10694d5b6b310d9a400f8cbd5c",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0023",
+      "sha256": "cd2631b65ac948800bbf7dbb5db5630f30aeb9144bb22dff2be401fb92b24501",
+      "status": "encoded",
+      "reason": "选择编码：q2241ThoughtRead。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0024",
+      "sha256": "aec01946793b69562753f972c85f642a691bf2325407b36e12d7f49d04123995",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0025",
+      "sha256": "841be4085b106c3fdbebf598d3e9354c8fa5497344187874f34ce6855c64031b",
+      "status": "nonassertive",
+      "reason": "表示预料到询问并邀请继续；不建立心智预测规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0026",
+      "sha256": "8a4b658e06479e1e0a30887463cb3a0edb6f40bcc01fe0872e5bd2d42cb06b5d",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0027",
+      "sha256": "a760ae940d02301e40fd18a741c48b22c32c0e36fa2b023cb84797e5be39a5fd",
+      "status": "encoded",
+      "reason": "选择编码：q2241InformationReward。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0028",
+      "sha256": "d2bb663543a0b9b8057b7aa1c42ecac91fcebd1cd555a49ef9e2a6d1911917ec",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0029",
+      "sha256": "61346fd2acc66eb5922c5662f48e8ccee49b11422e3b852aaafc9bf195f2ab84",
+      "status": "deferred",
+      "reason": "信用点很多、可支付是报酬协商；无确定金额，不虚构资产或既成支付。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0030",
+      "sha256": "8063b857606094d848b99888f3cff708d7fd9b9e9f35c0d89403ebeb58b69c41",
+      "status": "deferred",
+      "reason": "更务实的奖励意愿，未给出可核对物品与数量。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0031",
+      "sha256": "6f8a9990c4888d6a556ae7474e89b4a3200a3478b995d6dd20bdaaba8a12858f",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0032",
+      "sha256": "f8b557ad2fe1724ac46557a82e3a3212c429029c1412727932df395fa3f2aa05",
+      "status": "nonassertive",
+      "reason": "提醒测试的指令，不断言测试已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0033",
+      "sha256": "473d694a9b44e8373ff1cea734375715eb07f0e58295b8d91521711bb949c604",
+      "status": "encoded",
+      "reason": "选择编码：q2241BrainwaveRead。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0034",
+      "sha256": "83693c0adf3c5a97af2b2439d43a31ee8ad01c0f23d8a53ce19841770b7f6440",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0035",
+      "sha256": "deb1b4a75a03c96fd547b4f9aee7606d85abbb63c12a94479b087d7c41829114",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0036",
+      "sha256": "71c5ae78743115241c37369edbe9405b1d89f114c8f7abb9fcd6763bbb111e98",
+      "status": "encoded",
+      "reason": "选择编码：q2241PhysicalBodyOffice, q2241MemoryScenes。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0037",
+      "sha256": "c7f2ab93b2ace5a8a560ef2a112c319e7d87a2cbd7e6440aad86e470ac8b9555",
+      "status": "encoded",
+      "reason": "选择编码：q2241Alpha。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0038",
+      "sha256": "76cb18e581247cf39119662541b45f2572f3de6b4ac075213f541fafcff4865a",
+      "status": "encoded",
+      "reason": "选择编码：q2241SimulatedRole。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0039",
+      "sha256": "d1c2e05d19bff8ce772695375b14fb74f760a75508ff1ac142b583246d4a65d2",
+      "status": "encoded",
+      "reason": "选择编码：q2241TwoPreloaded。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0040",
+      "sha256": "9ff5dc06848c2431d85dcc3202ca76205429b0675c17f8b7f8f69d30b032d91c",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0041",
+      "sha256": "c93655085ed4c80950affc058f6a10d51794ffbe89f64751b8d11e24f23f4c8b",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0042",
+      "sha256": "63c68e62ee5a2147d4ed711feaed4764a754cb3676b244b37e1c5c5f9003a965",
+      "status": "encoded",
+      "reason": "选择编码：q2241SimulatedQlipoth。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0043",
+      "sha256": "8e6f6b5e70fc0cb38f379a1576bb51b256447559d5e2e568b45660684331ae78",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0044",
+      "sha256": "71bac2f7d9aa2ce21ce2472cc9e6e3e8daefa4d0e24b6f15ecb8d7914b40160a",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0045",
+      "sha256": "ad779738882b2bdf77d1ec74823df0ee23b332b3de551701cfd449302522e49c",
+      "status": "encoded",
+      "reason": "选择编码：q2241QlipothDisappears。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0046",
+      "sha256": "90521c437a9b27c5d2f244a952473b42256f6817e15610e1aa12f49e7e30512a",
+      "status": "encoded",
+      "reason": "选择编码：q2241AppearanceReport。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0047",
+      "sha256": "417637dcf0cef96d64aa8efd63fcfcf2e60e006e13c1f79dc387b5743dfb0d4a",
+      "status": "deferred",
+      "reason": "可选回应复述克里珀现身后退场；已有q2241QlipothDisappears，未另断言所有选项被选择。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0048",
+      "sha256": "23fe08e0777acc363c84e1cfa6efd9f8f408d5beb6130ff1a83a3a496d3a2ec0",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0049",
+      "sha256": "645a4413fd3b58509b4aa3c264bc8a05b53c965b0a59806e2abd8cae20669181",
+      "status": "encoded",
+      "reason": "选择编码：q2241IdentityConfigured, q2241SimCreators。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0050",
+      "sha256": "76b47af424ab97122ed51401ee384fed696b577f071fa74495f1c4df17fbd01f",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0051",
+      "sha256": "c3e50bc0476fd01c0f5b7e3df0623966609bcee99da2b980bc4b0884f95f3694",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:4cph2qux8qzT1704366895419/dialogue/p:0052",
+      "sha256": "9f3a2b675a220b8704a61073ae90d3d88e0f090d400b6cc9af594ea567e1520d",
+      "status": "encoded",
+      "reason": "选择编码：q2241ResearchGoal。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0000",
+      "sha256": "e24ce37c186b1d234b486da1713cd2a767c1bb4a7bf1ec947a6754b817b7857a",
+      "status": "encoded",
+      "reason": "选择编码：q2241BlessingIntervention。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0001",
+      "sha256": "4a1cd33e2d99aba230a964a1f4c914ade642d3f9a6e98f0aa81e981948acd58a",
+      "status": "nonassertive",
+      "reason": "评价体验并催促选择，不是已发生的选择。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0002",
+      "sha256": "fca329a7e5708e6438cef0db4cc5049514dc21e6f780d2237ac412ccf96f8bfa",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0003",
+      "sha256": "cfb96f96ae476451be37ede94e4a46f464caa800134e9f5ba7d72c07f8d1956a",
+      "status": "encoded",
+      "reason": "选择编码：q2241PreservationBlessingPurpose。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0004",
+      "sha256": "9ff5dc06848c2431d85dcc3202ca76205429b0675c17f8b7f8f69d30b032d91c",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0005",
+      "sha256": "adc471934864ff840c2eb520258c25f47aa586a5b22cb35422a8c9181f620ce9",
+      "status": "encoded",
+      "reason": "选择编码：q2241QlipothNotReturned, q2241ShieldDamageBlessing。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0006",
+      "sha256": "0936c343d1617ca3846b129f56d8e0b354cbb5b6965b13cb21fb928d69cb44fc",
+      "status": "encoded",
+      "reason": "选择编码：q2241PlannedThreeBattles。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0007",
+      "sha256": "7fde84a6973a0a57b53ce22724170f1aef0e3aec8ab43e2a4add104837100780",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0008",
+      "sha256": "e45ff22b7a18d528b0efaab9c91b20e01852f413b7ca50300233c55f4f231d7f",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0009",
+      "sha256": "ac874a88c25aabfe626b6c7259caa23c95f68f5e6e548dec941fd4fa5b3d5e1f",
+      "status": "nonassertive",
+      "reason": "期待再次出现的呼语，不断言事件发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0010",
+      "sha256": "b0a5fbf5ceb28d4cdaa4663e9393a815ffe453cf59ecc4f4a15fcdf9f702de49",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0011",
+      "sha256": "874510b58e482674712b7d408431b9bc6771ffe327989709bc64311f7e1b20c6",
+      "status": "nonassertive",
+      "reason": "表达不满的感叹，没有独立事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0012",
+      "sha256": "b0a5fbf5ceb28d4cdaa4663e9393a815ffe453cf59ecc4f4a15fcdf9f702de49",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0013",
+      "sha256": "a46f8a40b2da5a6911ab0d8997913a10aa2c6b287c7c95c94c127e76560a9c24",
+      "status": "deferred",
+      "reason": "推测克里珀大概不会来，不当作未来必然不出现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0014",
+      "sha256": "0a17801f3ad5cb1da6e921e6af01738fa76057cafd12d74fbaca0244f3304d77",
+      "status": "encoded",
+      "reason": "选择编码：q2241MovementLocked。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0015",
+      "sha256": "8736a3622457a7128d7c7b0c0776f794717d1a368312ca39d32f5b5c4491d0f4",
+      "status": "encoded",
+      "reason": "选择编码：q2241NoninterventionPromise。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue/p:0016",
+      "sha256": "8deeaa19530a424df8b4a10ffd7455eb6e6011b9ece1fd08071567d236c554c6",
+      "status": "deferred",
+      "reason": "“大概只是个巧合”是对触发机制的猜测，不能判为随机性的证明。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0000",
+      "sha256": "06b3384554065f18eeeb6e6a32b9b2dc1a515e9c5b7749af0095822e8f4e17a5",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0001",
+      "sha256": "c93655085ed4c80950affc058f6a10d51794ffbe89f64751b8d11e24f23f4c8b",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0002",
+      "sha256": "dc1842e4be56aa5fc8efb231efc1d38e7c998eecae000a6f1adff58ce820ced9",
+      "status": "encoded",
+      "reason": "选择编码：q2241NoImmediateEvent。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0003",
+      "sha256": "c3caf9fa1a79ca0a62ea7bff7b995397591456537a69b31f0b56d1253bf0c6c8",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0004",
+      "sha256": "343f6e4d80a373cec80d608efc3a2d5e417095014083b566779ca539dd02ddbf",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0005",
+      "sha256": "3ed12dd2831076c1fc8a29d497d9181e7f84639ab4cd6a67933823f6c4b16c35",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0006",
+      "sha256": "7f3a3f1686d20f42700c164bc344fbeb80a16bb10db9aa2b85df8d8fb57aea21",
+      "status": "encoded",
+      "reason": "选择编码：q2241ClosingPlan。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0007",
+      "sha256": "6023a496247cdcc29cc7e53e0f6f4cc69a196f93fd8c0a6fad5eebced932a2ba",
+      "status": "nonassertive",
+      "reason": "省略号表示等待，不提供可判定时长。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0008",
+      "sha256": "c3caf9fa1a79ca0a62ea7bff7b995397591456537a69b31f0b56d1253bf0c6c8",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0009",
+      "sha256": "8355af3e690018552c64bfb10a38c2a5bf608af4656cbb84ece82e6a8f727478",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0010",
+      "sha256": "263a48adb9c0b36b6fd987050a334e81e69eb06bf5161bde7041629ebc26ff05",
+      "status": "encoded",
+      "reason": "选择编码：q2241OtherAppearance。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0011",
+      "sha256": "3cf7f15083701d355df25d88b6634df9bc4732b3d75da5c6dc4f3fe13580a42c",
+      "status": "encoded",
+      "reason": "选择编码：q2241FuliAppearance。仅覆盖所列主张；同段其他修辞或含义不自动计入。 未决：会面发生于模拟体验中，不足以证明浮黎形象必为程序模拟体；真实来源与身份保留未决，也不反向认定为真实星神。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0012",
+      "sha256": "6d5b65cfafecb6921512d071f0e1048fce4836c11cd9d54928ea958f3c60b00a",
+      "status": "encoded",
+      "reason": "选择编码：q2241KafkaVision。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0013",
+      "sha256": "8f5b03c688f9b6efed76eee4fd661344a2f8804f5de6756a992652b44653a31f",
+      "status": "deferred",
+      "reason": "多个第一人称身份的记忆涌现不能直接确认为开拓者现实身份或真实前世；保留为未解释的体验。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0014",
+      "sha256": "f5a310fe58d74b087d4143e242d1db1d8f1a27e5751c42c3387f7e2b1cc5cc7b",
+      "status": "encoded",
+      "reason": "选择编码：q2241FuliDisappears。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0015",
+      "sha256": "ae8faf756027d7e2467f92ec8d9ea8d7484d28906041498e32c8c5fdf9832a0c",
+      "status": "nonassertive",
+      "reason": "问句、互动选择、请求或告别；不把询问内容或候选选项自动当作既成世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0016",
+      "sha256": "a89168c633ccbbb7570903a6ad78e5627e76c544adc3cb56924f018da0820618",
+      "status": "deferred",
+      "reason": "玩家可选主张“控制脑子”，不直接升级为实际精神控制事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0017",
+      "sha256": "18cf2a96189643693edc0ac5a5cdb0754612308bf03533bd75db3b781a66ba1e",
+      "status": "encoded",
+      "reason": "选择编码：q2241FuliMisidentifies。仅覆盖所列主张；同段其他修辞或含义不自动计入。 未决：“拥有所有人的记忆、知道得仅次于博识尊”含全称与知识排序，当前有限主张模型不能完整表达认识逻辑。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0018",
+      "sha256": "48c94ca6b3752591a04e1d29cf2551df5d0f9e0457adc59c7d73a65784383fbe",
+      "status": "deferred",
+      "reason": "玩家可选引用先前承诺，已有q2241NoninterventionPromise；未由选项推定发生违约。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue/p:0019",
+      "sha256": "42c1f4d9f26365233b14b9c7aba91f943dd873ddccabd88de9c0c64397b0468f",
+      "status": "encoded",
+      "reason": "选择编码：q2241ReturnOffice, q2241FirstRunEnded。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:6w4actqcho5T1704376569884/dialogue/p:0000",
+      "sha256": "2735c3c219802a2e772573f4eb5e2f7f3d61495b9ea3218469f60157e23f7a0d",
+      "status": "presentation",
+      "reason": "任务目标、话题标题或操作导航，保留源结构；不当作已经发生的世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:6w4actqcho5T1704376569884/dialogue/p:0001",
+      "sha256": "36445976c47df98afdc2e7edc8f9a133ec18d5d6927761bbabcd749514d09bea",
+      "status": "encoded",
+      "reason": "选择编码：q2241TellStephenPlan。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:1jvmicebvkmT1704376577928/dialogue/p:0000",
+      "sha256": "bfe891c41096f08e6615b6524af305afb9d0951df56a516712a22a64025130fd",
+      "status": "encoded",
+      "reason": "选择编码：q2241RespectResponse。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:2iocdm9bn8iT1704376582988/dialogue/p:0000",
+      "sha256": "f7db8d25307f7b27996974a701a4f1b7abed404e8ebe46e00a217bbf2c25c97a",
+      "status": "encoded",
+      "reason": "选择编码：q2241RequestAgain。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:0w3ug7kdow5oT1704376626314/dialogue/p:0000",
+      "sha256": "b698f2ca567cbb1b719a6943c7dbcc9a35fb9eafa0bc0bf83b0c788bb3909244",
+      "status": "encoded",
+      "reason": "选择编码：q2241UpgradeDone, q2241MoreMemory, q2241LongerRun。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:0w3ug7kdow5oT1704376626314/dialogue/p:0001",
+      "sha256": "1682edf13d6b5e33025c89896fecf855a4a9b2277824f549d832475053a1afd1",
+      "status": "nonassertive",
+      "reason": "希望体验愉快的祝愿，不是体验效果保证。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:tyxssdg95ddT1704376642125/dialogue/p:0000",
+      "sha256": "155ab4cd4e7e32edadf250068c77887f6b73dfe80379d7a4a6b833c766bf83a4",
+      "status": "encoded",
+      "reason": "选择编码：q2241RewardPromiseA。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:juyr5q2wwnT1704376648686/dialogue/p:0000",
+      "sha256": "ee65fcdee429ef94872d2e6ff450751d7d0a7043a182c40b7da441f7bdd78239",
+      "status": "encoded",
+      "reason": "选择编码：q2241RewardPromiseB。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:e58rmfm15boT1704376655636/dialogue/p:0000",
+      "sha256": "b0de5d15f9348118a3b37bca706a29fb617aa337a2fc3aea1c7a4dd3b9f1828d",
+      "status": "deferred",
+      "reason": "黑塔不信任“有趣”说法及垃圾比喻是态度，未建模信任程度或幻觉。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:e58rmfm15boT1704376655636/dialogue/p:0001",
+      "sha256": "4146fb636084343657b461ac05c8e781570630a77fae8549897258cf746704c1",
+      "status": "encoded",
+      "reason": "选择编码：q2241RewardDiscussion。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:vcltrbpqwwnT1704376694221/dialogue/p:0000",
+      "sha256": "8464ec7d8b8b095c1b462bf02c72f03364e73813bb712a1843657949cc4e829e",
+      "status": "encoded",
+      "reason": "选择编码：q2241Beta。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2241",
+      "locator": "tab:0000/part:0002/node:vcltrbpqwwnT1704376694221/dialogue/p:0001",
+      "sha256": "60764202c4f5e5af77554146494165abc0eba0e0ce838bac14eaefb852e2d195",
+      "status": "encoded",
+      "reason": "选择编码：q2241HelpPromise。仅覆盖所列主张；同段其他修辞或含义不自动计入。"
+    }
+  ]
+}

@@ -1,0 +1,2921 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2197",
+    "mihoyo_wiki:2198"
+  ],
+  "paragraphs": [
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0000",
+      "sha256": "d5bb38355492746a92596a5ef90f74c7b7824c1cfef95d84600e2a304b2ab236",
+      "status": "encoded",
+      "reason": "已编码：q2197a001, q2197a002。明确完成离开；不把导航顺序作为绝对时间。 叙述中的通信受扰。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0001",
+      "sha256": "8720d6ef7b173524758735044d009ac2a3932e4ba35ac3ab6a690d59c0b514f9",
+      "status": "deferred",
+      "reason": "艾丝妲预测部分防护罩撑不了多久；尚未给剩余时间或实际失效事件，不按已崩溃编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0002",
+      "sha256": "3725f0524d9984a9b18c60f8b27e840015182f11cb417f5834c630be2c64171e",
+      "status": "nonassertive",
+      "reason": "通信中断前的残缺嘱托，没有完整事件或规则结论。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0003",
+      "sha256": "6cbfc6d6fd05cf8e096825488d5835b9444de30e42f7e4165ec18604406674e1",
+      "status": "nonassertive",
+      "reason": "通信中断前的残缺嘱托，没有完整事件或规则结论。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0004",
+      "sha256": "2b472d60a084a3014125100ed9ec34a28f5e344f526eb8c007d5f177fdde1c2e",
+      "status": "encoded",
+      "reason": "已编码：q2197a003。姬子判断通信已中断。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0005",
+      "sha256": "c8327c90614ef0cdbc1e7f929b98f1a8292cb12f0f72221f3d0514e5464079b3",
+      "status": "encoded",
+      "reason": "已编码：q2197a004, q2197a005。保留丹恒证言；军团在相邻上下文明确为反物质军团。 分类不推导攻击强度或必胜结果。 局部边界：前半是否回去的问句未形成已行动事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0006",
+      "sha256": "645faccf1c2d78234f5621d6ac5dba373cb09c8958f24b90198c20e05f189c28",
+      "status": "encoded",
+      "reason": "已编码：q2197a006, q2197a007。姬子关于空间站建造者的证言。 条件句仅表示姬子预测：绝灭大君不出手则不会有大碍；不断言前提或结果已成立。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0007",
+      "sha256": "a02f773759566bceac153c9749464dec0da00eb265e087739385365c63b169f7",
+      "status": "nonassertive",
+      "reason": "对撤离方案的反问和担忧，不断言撤离已发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0008",
+      "sha256": "d54042371c996769150a94628dc42410d48333869d42209bd92f5a4f7522c9a2",
+      "status": "encoded",
+      "reason": "已编码：q2197a008, q2197a009。丹恒在当时认为黑塔不在；不能与后续人偶出现不加时间区分地比较。 能力评价保留在丹恒视角，不转成防护罩已经完全失效。 局部边界：撕开防护罩易如反掌的能力程度未量化；当前编码黑塔不在及防御脆弱。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0009",
+      "sha256": "fdd60ba003673a783c2ddcbf5761f86664f86a2f7341c515530523496fd26043",
+      "status": "encoded",
+      "reason": "已编码：q2197a010。保留被陈述的赐福关系。 局部边界：有备而来和当地守不住的军事判断未另建动机/未来结果约束。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0010",
+      "sha256": "c420c474aef67b09c99e0443e84cd1719b77fedecbcc96f45e4b69e3631ae96e",
+      "status": "nonassertive",
+      "reason": "要求离开并带上开拓者的行动方案，不当作已完成的撤离。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0011",
+      "sha256": "5e69057197d738967784a836689133eeb952b24e7b3ee527df677d4e8f57e813",
+      "status": "nonassertive",
+      "reason": "询问开拓者作用或下一步做法，没有提供新的肯定事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0012",
+      "sha256": "9a2285d83858937fb7c1b30d3cd94063a860bfcd2eebf9692fa62e43e0f36bcf",
+      "status": "nonassertive",
+      "reason": "询问开拓者作用或下一步做法，没有提供新的肯定事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0013",
+      "sha256": "8d19956f7ac6b1b8e944062663e34b7ea61c8d7f6582a33309228aefea51b4aa",
+      "status": "deferred",
+      "reason": "现有未决：姬子明确说可能弄错；破局之人缺少可判定标准，保留为假设。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0014",
+      "sha256": "9faa085a199051e8a19e852b23c896694e6ccf1515e2aea7066cc719644a8bf3",
+      "status": "nonassertive",
+      "reason": "询问开拓者作用或下一步做法，没有提供新的肯定事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0015",
+      "sha256": "f518688c832beaa8613996fdde0d936b4e09c9fec40144fefcc199ab9cda08a3",
+      "status": "encoded",
+      "reason": "已编码：q2197a011, q2197a012。地理功能陈述。 可达关系不等于已经抵达。 局部边界：前往月台与瓦尔特会合仍是计划，未当已会合。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0016",
+      "sha256": "48d0d28aefed8b114c527eaaf4018fc8ea31a303490dc9bd4364a2600175810e",
+      "status": "deferred",
+      "reason": "关于杨叔到场与留车的疑问，含过去位置预设；未将问句预设独立采纳为确定历史。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0017",
+      "sha256": "e12a67db967141286d182e23c31713165761347a4f26909003ef57ea731c1c23",
+      "status": "encoded",
+      "reason": "已编码：q2197a013。记录功能；不顺带采纳瓦尔特必然知悉的推测。 局部边界：瓦尔特不可能未注意到的推断未直接提升为观察事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0018",
+      "sha256": "82e0794b4ffe090fb363dac5b2601bccfb9d89273e8b36a7ce1911c2582e0a15",
+      "status": "encoded",
+      "reason": "已编码：q2197a014。在同节点姬子明确与瓦尔特会合，杨叔据此解析；只是姬子保证的证言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qcqajytqfb8T1704291424948/dialogue/p:0019",
+      "sha256": "52e5ffd30e58aca67c1a7ac264ca5077c45f5febd5e30cda43d86eff9f6ccfc0",
+      "status": "deferred",
+      "reason": "现有未决：后半条件句未给结论；不补写令使来临必败。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:65x7pnwgvrT1704291477225/dialogue/p:0000",
+      "sha256": "599ba994d10f4b4ccd50288a7419a43474de27c92aad2fe952bf360dc355fc7a",
+      "status": "deferred",
+      "reason": "现有未决：行动请求及未来解释承诺；不记录为离开或解释已经完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:vu20npn36yeT1704291524013/dialogue/p:0000",
+      "sha256": "599ba994d10f4b4ccd50288a7419a43474de27c92aad2fe952bf360dc355fc7a",
+      "status": "deferred",
+      "reason": "现有未决：行动请求及未来解释承诺；不记录为离开或解释已经完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:kpzgwcxwi3bT1704291530129/dialogue/p:0000",
+      "sha256": "599ba994d10f4b4ccd50288a7419a43474de27c92aad2fe952bf360dc355fc7a",
+      "status": "deferred",
+      "reason": "现有未决：行动请求及未来解释承诺；不记录为离开或解释已经完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0000",
+      "sha256": "b836decb6527c6d5973b5cbe5e6b08aa42157673371fdbafef125d65b935eede",
+      "status": "presentation",
+      "reason": "任务步骤标题或目标导航；不是角色已完成该步骤的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0001",
+      "sha256": "de53573f17eaa252eed21f15deb91b920fee4d800f3d18d5e4252036200a383e",
+      "status": "deferred",
+      "reason": "任务摘要重述末日兽来袭；来袭相关事件见q2198a075与q2197a016；开拓者似乎关键仍属不确定判断，本段未单列引用。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0002",
+      "sha256": "46de3eebb263117f218356a25246b2162198055bc04f8f5c3f4bc96abe9d56e3",
+      "status": "deferred",
+      "reason": "或许只有会合才有解法的策略猜想；不是经确认的必要条件，也未发生会合。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0003",
+      "sha256": "9e8f5c2e5c9098155abd2e28fe026d6351a22be827b1cc08c2d497ceb8da92b8",
+      "status": "deferred",
+      "reason": "出口方向观察夹在询问如何过去中；那边缺少可比对的方向坐标，未编码路线。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0004",
+      "sha256": "2f07c928c940b98f7fbcbfd6e9966df541f80ae9f8b8438cf2065941bdfa0cc8",
+      "status": "presentation",
+      "reason": "任务步骤标题或目标导航；不是角色已完成该步骤的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0005",
+      "sha256": "dd953f5b0c9d10f1b56e26d267cb3f84c5105d821bfeceeb8b85a26ed34f6ead",
+      "status": "presentation",
+      "reason": "任务步骤标题或目标导航；不是角色已完成该步骤的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0006",
+      "sha256": "de53573f17eaa252eed21f15deb91b920fee4d800f3d18d5e4252036200a383e",
+      "status": "deferred",
+      "reason": "任务摘要重述末日兽来袭；来袭相关事件见q2198a075与q2197a016；开拓者似乎关键仍属不确定判断，本段未单列引用。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0007",
+      "sha256": "46de3eebb263117f218356a25246b2162198055bc04f8f5c3f4bc96abe9d56e3",
+      "status": "deferred",
+      "reason": "或许只有会合才有解法的策略猜想；不是经确认的必要条件，也未发生会合。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0008",
+      "sha256": "be59c3ea80796c726a1478887acb0246cbd23924c179ecdbbc20d96a1587a0d5",
+      "status": "deferred",
+      "reason": "接近月台的相对距离叙述与加速指令；没有距离基准，未另设位置变化约束。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0009",
+      "sha256": "9f07d3701c49cf351310e36ed9e764ac3f67a49351f3977721cdc355147fdd1a",
+      "status": "deferred",
+      "reason": "三月七报告看见月台；感知事件可补编码，现有q2197a016仅记录之后末日兽降落月台。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0010",
+      "sha256": "0df7897844eb3a376c6ed764a9344bd7ad9b813922759ab1c216cac13de25b4e",
+      "status": "encoded",
+      "reason": "已编码：q2197a015。丹恒抵达前观察；与后续列车停在月台使用不同阶段。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0011",
+      "sha256": "c411944c7ed2ac5ea987ca1a1da4bdece8a2f7b8e27251516e2daec618df69c7",
+      "status": "deferred",
+      "reason": "列车可能在附近的推测、视力自评和前去查看意图；均不推出列车实际位置或已查看。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0012",
+      "sha256": "8eedf88732e6931ad48af1a3bdf67bd2ebaae7f8086c65a04eb1bd07fa3e0c45",
+      "status": "presentation",
+      "reason": "过场动画的展示标记。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0013",
+      "sha256": "0c0d6c9c781eaa75f905bef68913a7099d8524a6f1c87733da4f047290a30f9b",
+      "status": "deferred",
+      "reason": "丹恒喊住前方三月七是可编码的局部动作，本轮未单列；即将到达不等同已抵达。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0014",
+      "sha256": "fab1ebbf994cef22ca328aacec06dbbbdc40302a14ce60aafa22a59b85d2ee80",
+      "status": "deferred",
+      "reason": "巨兽飞来的叙述未单列；与后文末日兽的同一性需相邻上下文解释，q2197a016只编码明确命名后的降落。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0015",
+      "sha256": "4ae486ded97e1ec5c17a2a774789c0edfbd19811aa01c771ec59e57b1a49d24b",
+      "status": "nonassertive",
+      "reason": "等待、挑衅或小心的现场指令，不是结果陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0016",
+      "sha256": "3e9281a2292ac25fbd03239f53a052ff890d0d1e98679c9151b0e1db4daa86d5",
+      "status": "deferred",
+      "reason": "姬子指认末日兽；与巨兽绑定可另建解释，目前命名后的实体事件见q2197a016。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0017",
+      "sha256": "8124f55bd570c17696a778a2a0cfe1428aee71d8fd2ac98f08e63b99dd582928",
+      "status": "deferred",
+      "reason": "姬子确认末日兽追来；可补追逐关系，当前仅编码其月台位置与攻击事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0018",
+      "sha256": "8052f9b97b1e7cb881efeadf2574c587ac08d2fc02f8ce158a32f16abf20d355",
+      "status": "nonassertive",
+      "reason": "等待、挑衅或小心的现场指令，不是结果陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0019",
+      "sha256": "a34929996e91e289bf73309c52681af5a41c93fe789143f18b35afd68089335f",
+      "status": "nonassertive",
+      "reason": "等待、挑衅或小心的现场指令，不是结果陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0020",
+      "sha256": "95889c368f44aef40ae0c3506832e9980a4bd9fe907e2fa9f4b0a0ca409f4ff7",
+      "status": "encoded",
+      "reason": "已编码：q2197a016。直接叙述落到月台。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0021",
+      "sha256": "9f263d9273fed55e3dabb624b695e4e2ebdbbcdc164d1d2cc3263dc4515ded86",
+      "status": "encoded",
+      "reason": "已编码：q2197a017。该行以进入战斗并击败表述流程目标；只编码任务要求，真实战果另由丹恒/三月七证言说明。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0022",
+      "sha256": "8eedf88732e6931ad48af1a3bdf67bd2ebaae7f8086c65a04eb1bd07fa3e0c45",
+      "status": "presentation",
+      "reason": "过场动画的展示标记。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0023",
+      "sha256": "8a9b6965f2e75f8d86e4ad32858729cb1ef6a93c6d751994ba8d28f650f1e202",
+      "status": "encoded",
+      "reason": "已编码：q2197a018。战斗胜利后的攻击保留，不把胜利等同攻击能力已归零。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0024",
+      "sha256": "3626c8b98c7ab10a3a928c56578b015440afeb163d6b14dda7add0ccb97c8343",
+      "status": "deferred",
+      "reason": "三月七即将被击中而未及时躲闪的险情；不是已经被击中的事实，随后挡击由q2197a019/q2197a020编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0025",
+      "sha256": "599768e63e1dbc45727111a2cacabcc4a32b5d7125186c823f064aaf1436ed30",
+      "status": "nonassertive",
+      "reason": "呼喊同伴姓名和未尽惊呼，不另造状态命题。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0026",
+      "sha256": "2718a67d5b2eb893cb329594a4e4f961b8ce0ad73da887355ac3ac2021945a3b",
+      "status": "encoded",
+      "reason": "已编码：q2197a019, q2197a020。叙述明确挡在三月七前。 承受攻击不自动表示死亡或重伤程度。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0027",
+      "sha256": "4d4d55c04effdbaf52985b99176ccf54aaa9c38efce7a2d49d9993bc0c79bfe6",
+      "status": "encoded",
+      "reason": "已编码：q2197a021, q2197a022。阶段限于挡击后片段。 显式“之后”与上一句组成相对事件约束；不是对白显示顺序推定。 局部边界：似乎看见画面的感知内容未确定。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0028",
+      "sha256": "700a4b03457b4a890e91119cc04b03e95003e5dd36c665f9f7d15b3d571c6b43",
+      "status": "deferred",
+      "reason": "现有未决：似乎及过去/未来来源未明；不能给幻象分配确定事件年代。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0029",
+      "sha256": "56cece9924395d0d678861519730a24845ef88742e59f5ca3cfeb5ad2123c1f5",
+      "status": "nonassertive",
+      "reason": "未知声音发出的启程、抵达、观看指令；不补终点、结局内容或指令已履行。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0030",
+      "sha256": "f665a433839c74dc8269ea20fa844d9e26b0f6286e6e44765c0dd7f9def0acd7",
+      "status": "nonassertive",
+      "reason": "主角询问对象或地点的疑问，不能把疑问直接转为已知身份或地点事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0031",
+      "sha256": "93e2b3401266d57142ae965a3b7922931ec587b6009cf4ce24a5544d5eb45d65",
+      "status": "nonassertive",
+      "reason": "未知声音发出的启程、抵达、观看指令；不补终点、结局内容或指令已履行。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0032",
+      "sha256": "8de103488a3f14454106692ca2ee0ae825d95f6859c6e227c558d18125b95e40",
+      "status": "nonassertive",
+      "reason": "主角询问对象或地点的疑问，不能把疑问直接转为已知身份或地点事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0033",
+      "sha256": "330169392f362c2b5c94b9c0ef55e195143ae32ad84fff55687aa40bb57aa40a",
+      "status": "nonassertive",
+      "reason": "未知声音发出的启程、抵达、观看指令；不补终点、结局内容或指令已履行。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0034",
+      "sha256": "3be0cd7c4e93b404175ff3dbf6eda4a9dc0ae8a6de764e967c0c8ea7e80a4a5b",
+      "status": "nonassertive",
+      "reason": "未知声音发出的启程、抵达、观看指令；不补终点、结局内容或指令已履行。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0035",
+      "sha256": "cec7d5ca5d5429006aef87b0d04f16c9f6bd2d1187244d9f8660bb50442aa5cc",
+      "status": "deferred",
+      "reason": "现有未决：未知说话者与祂的实体未在本段明确，不能根据游戏常识直接补成纳努克。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0036",
+      "sha256": "f90876e9d9fc9ed7d22de213a173b9a366aafeed620bbc4c80426f1c23fbc02c",
+      "status": "encoded",
+      "reason": "已编码：q2197a023。即将爆发不等于已经爆发；只取明确的体内包含关系。 局部边界：星核即将爆发及痛苦未编码为实际爆发；只取体内包含。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0037",
+      "sha256": "20997b8ac5bcea6c02a5334fe09ce93a6d5deb19d80163e5ae22d98cca90e7e1",
+      "status": "encoded",
+      "reason": "已编码：q2197a024。叙述给出作用结果；主体保留现场未署名，不自动认定其本体身份。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0038",
+      "sha256": "eb62c09d596982156b07c1de4c9c045fbc3266bc8d9f1bd2c4548f78259b3770",
+      "status": "nonassertive",
+      "reason": "呼喊同伴姓名和未尽惊呼，不另造状态命题。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0039",
+      "sha256": "ef7bf44a753760d87fac6294218c832fd709529761953413a5675326f9de61c4",
+      "status": "deferred",
+      "reason": "现有未决：没事的医学/星核状态范围未定；保留安抚说法，不作全面安全定理。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0040",
+      "sha256": "e9d3f5419bb993fce046472f7aa5a094092427efabaf9bf9c0e3f4dcebaaeda5",
+      "status": "nonassertive",
+      "reason": "换地点交谈的请求，未表示已完成移动。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0041",
+      "sha256": "859d6ae0e1c716d17ed89a1a44ea2aa7bf3353a54cb1fed6577c19340a0cdcde",
+      "status": "encoded",
+      "reason": "已编码：q2197a025。只记睁眼事件，不把此前片段和苏醒阶段的状态同时化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qirlrqfls5oT1704291537546/dialogue/p:0042",
+      "sha256": "39868ce8f0454183313f84013428253977dd7a9fe39a5f9820e224cbb35a60c5",
+      "status": "nonassertive",
+      "reason": "主角询问对象或地点的疑问，不能把疑问直接转为已知身份或地点事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qbcuat608kcT1704293219009/dialogue/p:0000",
+      "sha256": "9037df71aa17175448d7cca7b63b82932840c182887fe08f69cd1020be6b7398",
+      "status": "nonassertive",
+      "reason": "现场问候，无新增世界状态断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:qbcuat608kcT1704293219009/dialogue/p:0001",
+      "sha256": "84ac4da86cabf668eff45b6ba7d324581531564ca990c24cab0389472b5742f9",
+      "status": "encoded",
+      "reason": "已编码：q2197a026。女开拓者分支的丹恒证言；不推断未来不再入侵。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:07e6fa4xt68pT1704293259166/dialogue/p:0000",
+      "sha256": "e4ba9fb0e55d5e48d9384ae3133363e4e508374f3b6a503854b3e9640ddaad6d",
+      "status": "encoded",
+      "reason": "已编码：q2197a027, q2197a028。仅该次战斗后的撤退。 丹恒明确使用“后”；表明严格相对先后而非日期。 局部边界：零星不成气候为评价，未转攻击总数。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:07e6fa4xt68pT1704293259166/dialogue/p:0001",
+      "sha256": "53748fbd76e91d1b50b9cdec8f7b6cbce4f330694ccb2cf75ed466b47f6ef6f0",
+      "status": "nonassertive",
+      "reason": "休息建议、索要信标及联系目的；交换结果已由相邻q2197a029至q2197a031明确编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:07e6fa4xt68pT1704293259166/dialogue/p:0002",
+      "sha256": "9eb40d75fc0552f5bc661d564b2c88ac0e6fe08301820ce0e6b844767004262a",
+      "status": "encoded",
+      "reason": "已编码：q2197a029。星分支中本选项后的实际叙述，不与穹分支合并为单次经历。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:07e6fa4xt68pT1704293259166/dialogue/p:0003",
+      "sha256": "c03dc77a93245cf82f67977daf800622e5eb437328f8dd9b3da2c6ca18610a05",
+      "status": "deferred",
+      "reason": "丹恒转述姬子有事找开拓者，并请求会面；转述意图未单列，也不当作会面已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:5153wepi5xlT1704293281185/dialogue/p:0000",
+      "sha256": "1aecd6dd4094236232b511c9092a8c8c3ed6dc796a9c3d024c76f2d1564740cc",
+      "status": "deferred",
+      "reason": "对前一自夸选项的宽泛认可与勿张扬建议；未指定可量化战力，实际战果另见q2197a027与q2197a036。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:5153wepi5xlT1704293281185/dialogue/p:0001",
+      "sha256": "53748fbd76e91d1b50b9cdec8f7b6cbce4f330694ccb2cf75ed466b47f6ef6f0",
+      "status": "nonassertive",
+      "reason": "休息建议、索要信标及联系目的；交换结果已由相邻q2197a029至q2197a031明确编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:5153wepi5xlT1704293281185/dialogue/p:0002",
+      "sha256": "9eb40d75fc0552f5bc661d564b2c88ac0e6fe08301820ce0e6b844767004262a",
+      "status": "encoded",
+      "reason": "已编码：q2197a030。星分支中本选项后的实际叙述，不与穹分支合并为单次经历。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:5153wepi5xlT1704293281185/dialogue/p:0003",
+      "sha256": "c03dc77a93245cf82f67977daf800622e5eb437328f8dd9b3da2c6ca18610a05",
+      "status": "deferred",
+      "reason": "丹恒转述姬子有事找开拓者，并请求会面；转述意图未单列，也不当作会面已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:4vn8y2l6pdrT1704293289227/dialogue/p:0000",
+      "sha256": "6f8e7d24f1c94396659456925dcc41c0c7c19e28b5a9adf66ee1baa5254329f4",
+      "status": "encoded",
+      "reason": "已编码：q2197a032。丹恒回答地点；不把你是开拓者解释为此前身份历史。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:4vn8y2l6pdrT1704293289227/dialogue/p:0001",
+      "sha256": "53748fbd76e91d1b50b9cdec8f7b6cbce4f330694ccb2cf75ed466b47f6ef6f0",
+      "status": "nonassertive",
+      "reason": "休息建议、索要信标及联系目的；交换结果已由相邻q2197a029至q2197a031明确编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:4vn8y2l6pdrT1704293289227/dialogue/p:0002",
+      "sha256": "9eb40d75fc0552f5bc661d564b2c88ac0e6fe08301820ce0e6b844767004262a",
+      "status": "encoded",
+      "reason": "已编码：q2197a031。星分支中本选项后的实际叙述，不与穹分支合并为单次经历。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:4vn8y2l6pdrT1704293289227/dialogue/p:0003",
+      "sha256": "c03dc77a93245cf82f67977daf800622e5eb437328f8dd9b3da2c6ca18610a05",
+      "status": "deferred",
+      "reason": "丹恒转述姬子有事找开拓者，并请求会面；转述意图未单列，也不当作会面已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:xlm1ifaoz9nT1704293372708/dialogue/p:0000",
+      "sha256": "326ef68add221ef79bfd3967ebe4da01ea31c6e68d073d0820ff3666a170653e",
+      "status": "presentation",
+      "reason": "接收指定联系人短信的界面标题；正文逐段另审。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:xlm1ifaoz9nT1704293372708/dialogue/p:0001",
+      "sha256": "2dd91b14d2454e06dc081c989cd70560af4dca2717ab97e13f619cea3686d30b",
+      "status": "deferred",
+      "reason": "短信自我介绍可建身份陈述，但本轮沿原说话者标签识别，未另设人物同一性断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:xlm1ifaoz9nT1704293372708/dialogue/p:0002",
+      "sha256": "36b9e1d75c0966e86f7860567ab769ec24bae76f039d5c9c9a6d4475ac2b0c05",
+      "status": "deferred",
+      "reason": "现有未决：短信提醒属于请求/意图；联系方式交换已由相邻叙述编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:chgc6myutwqT1704293429368/dialogue/p:0000",
+      "sha256": "a128cf9a83709ab4516b09f024c666a2a61ab73eadacec1ef469c57450983b93",
+      "status": "nonassertive",
+      "reason": "现场问候，无新增世界状态断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:chgc6myutwqT1704293429368/dialogue/p:0001",
+      "sha256": "6ab53f5f68e3077edfbb7a3c28b20f26877138872ac59801ab10c1bb3836c419",
+      "status": "encoded",
+      "reason": "已编码：q2197a036。三月七的战果赞许，只保留参与击败，不把没了形式化为存在性消灭。 局部边界：帅和一声不吭没了为评价/夸张，未推实体湮灭。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/dialogue/p:0000",
+      "sha256": "e4cbdbcab2540378000aa1916913125f379c92f22d4a3c8b9ae643723b5570bf",
+      "status": "deferred",
+      "reason": "最大功臣的赞誉和调侃，未给比较集合或贡献评价标准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/dialogue/p:0001",
+      "sha256": "84391aab0708486b2f9aa874e5fb550bc1420e72078d69d471e01e8d451e48f2",
+      "status": "deferred",
+      "reason": "转述姬子醒后会面的要求及三月七另有事务的安排；不当作实际探访或离开已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/dialogue/p:0002",
+      "sha256": "10f6d74f41ebf55b1c78629a7fd7c3de83ac7734bba3be9609ae4063cca3e3ff",
+      "status": "nonassertive",
+      "reason": "交换信标请求和联系邀请；实际交换由相邻叙述q2197a033至q2197a035编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/dialogue/p:0003",
+      "sha256": "1834991291543e4b7d977ebbd7117c77cede9c2b939e10e340c6b2518f7e6254",
+      "status": "encoded",
+      "reason": "已编码：q2197a033。穹分支中本选项后的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:igu0agdc6ceT1704293451645/dialogue/p:0004",
+      "sha256": "2cd81fe4a9f2897ebce441281494e450faa0b10dbc18f2cc0c4606f075f8ae86",
+      "status": "nonassertive",
+      "reason": "准备去忙的告别话语，没有给出完成的行动。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/dialogue/p:0000",
+      "sha256": "78e21f1197d3fe356cd01dc4a965964fdc69f876c60acbd038f540f361376afa",
+      "status": "deferred",
+      "reason": "最大功臣的赞誉和调侃，未给比较集合或贡献评价标准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/dialogue/p:0001",
+      "sha256": "84391aab0708486b2f9aa874e5fb550bc1420e72078d69d471e01e8d451e48f2",
+      "status": "deferred",
+      "reason": "转述姬子醒后会面的要求及三月七另有事务的安排；不当作实际探访或离开已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/dialogue/p:0002",
+      "sha256": "10f6d74f41ebf55b1c78629a7fd7c3de83ac7734bba3be9609ae4063cca3e3ff",
+      "status": "nonassertive",
+      "reason": "交换信标请求和联系邀请；实际交换由相邻叙述q2197a033至q2197a035编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/dialogue/p:0003",
+      "sha256": "1834991291543e4b7d977ebbd7117c77cede9c2b939e10e340c6b2518f7e6254",
+      "status": "encoded",
+      "reason": "已编码：q2197a034。穹分支中本选项后的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:mw6w1e89uoT1704293474892/dialogue/p:0004",
+      "sha256": "2cd81fe4a9f2897ebce441281494e450faa0b10dbc18f2cc0c4606f075f8ae86",
+      "status": "nonassertive",
+      "reason": "准备去忙的告别话语，没有给出完成的行动。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:s9axsydjioT1704293485298/dialogue/p:0000",
+      "sha256": "11d807bb650e07cc893599456dc045c08558511cde7837528b21d4424d6b10fa",
+      "status": "nonassertive",
+      "reason": "询问主角是否开玩笑，不推断失忆状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:s9axsydjioT1704293485298/dialogue/p:0001",
+      "sha256": "84391aab0708486b2f9aa874e5fb550bc1420e72078d69d471e01e8d451e48f2",
+      "status": "deferred",
+      "reason": "转述姬子醒后会面的要求及三月七另有事务的安排；不当作实际探访或离开已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:s9axsydjioT1704293485298/dialogue/p:0002",
+      "sha256": "10f6d74f41ebf55b1c78629a7fd7c3de83ac7734bba3be9609ae4063cca3e3ff",
+      "status": "nonassertive",
+      "reason": "交换信标请求和联系邀请；实际交换由相邻叙述q2197a033至q2197a035编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:s9axsydjioT1704293485298/dialogue/p:0003",
+      "sha256": "1834991291543e4b7d977ebbd7117c77cede9c2b939e10e340c6b2518f7e6254",
+      "status": "encoded",
+      "reason": "已编码：q2197a035。穹分支中本选项后的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:s9axsydjioT1704293485298/dialogue/p:0004",
+      "sha256": "2cd81fe4a9f2897ebce441281494e450faa0b10dbc18f2cc0c4606f075f8ae86",
+      "status": "nonassertive",
+      "reason": "准备去忙的告别话语，没有给出完成的行动。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:0quz5e2xg0scT1704293503204/dialogue/p:0000",
+      "sha256": "424b79eef9a668d521757b8a4791cdfe63b5fd34f468f80fa5d1351482b83135",
+      "status": "presentation",
+      "reason": "接收指定联系人短信的界面标题；正文逐段另审。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:0quz5e2xg0scT1704293503204/dialogue/p:0001",
+      "sha256": "a1d158969d486202fdfb0f9901ec0bfe049c3a2d14e4bc055c0fc563065d4257",
+      "status": "deferred",
+      "reason": "短信自我介绍可建身份陈述，但本轮沿原说话者标签识别，未另设人物同一性断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:0quz5e2xg0scT1704293503204/dialogue/p:0002",
+      "sha256": "dcf08ff353f92b83f6df2fa0237d210e2e2dfeca8d956f583d3b8dbc1f0005be",
+      "status": "deferred",
+      "reason": "现有未决：短信提醒属于请求/意图；联系方式交换已由相邻叙述编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0000",
+      "sha256": "219e6416852122985a06aff9480b994f25d110412ee899f022d049c26398f3ec",
+      "status": "encoded",
+      "reason": "已编码：q2197a071。正文明确获得事件，仅计本次获得数量；不和页面奖励表重复相加，不推角色能力提升。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0001",
+      "sha256": "190c896c0cc5b7b738c0a0eaf196874de78a2c4ffaa7a59457eb3d3020026aa0",
+      "status": "presentation",
+      "reason": "任务步骤标题或目标导航；不是角色已完成该步骤的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0002",
+      "sha256": "f914752b8343b30194ab8bf0dcfdcc03bd6856ca29dcb502c1c75c5030f2fdf0",
+      "status": "encoded",
+      "reason": "已编码：q2197a037。叙述明确战后仍在空间站。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0003",
+      "sha256": "7e16dd31e283c3f60824df38c64304b837895195cf7ea4b178a58c19b7ed913d",
+      "status": "deferred",
+      "reason": "回顾经历及希望姬子在附近的内心愿望；不推出姬子实际位置或经历真伪。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0004",
+      "sha256": "490fa3c47c32da8be621be17e6930a73358f21bd7ae799cccd3c9bf18660e9be",
+      "status": "deferred",
+      "reason": "主角尚有疑问的内心状态，未建立心理/知识状态模型。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0005",
+      "sha256": "1fbc3a8abbe63204f3d30c82a3e3bc9597ef9f6e3ddf4eef147ce8de91e6ac4b",
+      "status": "deferred",
+      "reason": "姬子曾让同伴留在列车附近照看的指示可形式化；当前未把发出指示当作同伴已经执行。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0006",
+      "sha256": "0c55f13bf9eb84e1a8c7d9386b464cf8d5e956a0ba723205eb07597c0e9eb150",
+      "status": "deferred",
+      "reason": "所等之人应该快到的预测，未当作已到达或给出精确时间。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0007",
+      "sha256": "cd97094e555b7d011602dbb5cfec5180c29ab89401d2416d828386d91e7afc55",
+      "status": "encoded",
+      "reason": "已编码：q2197a070。反问中保留离开几个月的自述；后接姬子招呼黑塔作最小指代消解，来源标签仍为？？？。几个月不赋精确值；离开不等同系统登录间隔。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0008",
+      "sha256": "d2c459cbc614a06111b574821d18a08b7d525dc4f1f26917e94f69c4935333c4",
+      "status": "deferred",
+      "reason": "招呼黑塔返回，同时为q2197a070的匿名说话者提供相邻指代依据；本句返回事件未单独引用编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0009",
+      "sha256": "d7975f224c31232adcfffb5fc5f7ada60257cb2e820eacf5de968e674f6cd01d",
+      "status": "encoded",
+      "reason": "已编码：q2197a038, q2197a039, q2197a040。姬子介绍，不把主人误解释为当前肉身所在地。 #83是编号，不是俱乐部总人数。 姬子介绍的成员关系。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:gi5z965gynmT1704293542368/dialogue/p:0010",
+      "sha256": "6e22b73ea9250b269a5b8b1c0b2a19c7007cfa587d99988540e12eac9424a32f",
+      "status": "deferred",
+      "reason": "黑塔对俱乐部编号和非凡成就的自我评价；不从修辞数量推出具体成就清单。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:7ra7nqbtod4T1704293681600/dialogue/p:0000",
+      "sha256": "c19583c55a15447d24f4801abe16be011e0bf78d140f8e4cd74994749ec3495f",
+      "status": "encoded",
+      "reason": "已编码：q2197a041。黑塔自述所有权，与姬子/艾丝妲用同一谓词但保留来源视角。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:nu2es5k897cT1704293692650/dialogue/p:0000",
+      "sha256": "0c2cc27fe31888962fb254a32cfbc6e32b3e3a53c361969625b81fa76b028338",
+      "status": "encoded",
+      "reason": "已编码：q2197a042, q2197a043。将可见身体与黑塔操作者分成两个对象。 操纵关系，不宣告多具人偶是多个独立黑塔本人。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:x1s8u0be7pjT1704293699839/dialogue/p:0000",
+      "sha256": "6e03f59249db6cf582621b1e94c82c6f2d502947516bfd99ca1ad9dad4a2d85e",
+      "status": "encoded",
+      "reason": "已编码：q2197a044。原句名称指代来自当前选项天才俱乐部。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:za2z9daqvzfT1704293718862/dialogue/p:0000",
+      "sha256": "b0009a4647211c18f201ca61b216d96642f23b7343a8ff3846ab26e076c7852e",
+      "status": "nonassertive",
+      "reason": "确认、求许可或反问，没有已获得许可/后续事件的断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:za2z9daqvzfT1704293718862/dialogue/p:0001",
+      "sha256": "9e35b1acecfb3a53f525ffad28e7e52d55254931fe2b6a157122300c5654566b",
+      "status": "nonassertive",
+      "reason": "表示要观察的当下意向，不作为检查已经完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:za2z9daqvzfT1704293718862/dialogue/p:0002",
+      "sha256": "ebd1c0e4a3e86b14cbe9e66925f009cb5142cde940cee98048a0a1fb0fe02a3f",
+      "status": "encoded",
+      "reason": "已编码：q2197a045, q2197a046。建造完成与目的分开；不推出其他建造目的不存在。 目的关系不等于永远保证湛蓝星无灾祸。 局部边界：未启动状态未单独编码；本条只取建造及拘束保护目的。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:za2z9daqvzfT1704293718862/dialogue/p:0003",
+      "sha256": "ab2b6c4037a9da2629874969174391b559e631e4107d30a8515e1ce005c3291a",
+      "status": "deferred",
+      "reason": "身体容纳星核的重述与机制疑问；已编码包含关系q2197a047，不补未知容纳机制。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:za2z9daqvzfT1704293718862/dialogue/p:0004",
+      "sha256": "f10552538664ddf2acdc326d35631655f91010dc40b8f676cfaed0c21bafcdda",
+      "status": "encoded",
+      "reason": "已编码：q2197a047, q2197a048。姬子关于宿主的证言。 局部时点稳定，不外推永久安全。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:za2z9daqvzfT1704293718862/dialogue/p:0005",
+      "sha256": "2e9402111ce3dab0ebf2f02a52f24ee8b821154e9be12f740ddad5348556d8de",
+      "status": "deferred",
+      "reason": "体质奇怪的评价，缺少可判定生理标准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:cb2faro1v68T1704293744412/dialogue/p:0000",
+      "sha256": "719005669c4ecded982b29a069d74766bcfbbec5506325b4f29323d2cf39688f",
+      "status": "deferred",
+      "reason": "大小家伙及年龄的反问；不据外貌或口气推精确年龄。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:cb2faro1v68T1704293744412/dialogue/p:0001",
+      "sha256": "530e35ba65b46e3f27c44f452952bfeb5269552f83c627baee4f542e3f9c4546",
+      "status": "deferred",
+      "reason": "姬子比较可见身体外貌年龄；可另建外观关系，不推真实出生时间或本体年龄。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:cb2faro1v68T1704293744412/dialogue/p:0002",
+      "sha256": "73aef00cf1d3ffddab8f45a1c0194f6dd1ecb02b1534c619441c6cef1ac8f314",
+      "status": "deferred",
+      "reason": "现有未决：疑问和类比，没有确定相同性判准；不推导同源/同能力。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:oloama3b29tT1704293750679/dialogue/p:0000",
+      "sha256": "b8ee5434ff30212928aa05f4135f96d66c45e2ca15b82295d3efcfbf8bd7239e",
+      "status": "deferred",
+      "reason": "黑塔称呼习惯和记名意愿；不将夸张的大脑价值断言为科学量值。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:oloama3b29tT1704293750679/dialogue/p:0001",
+      "sha256": "df2e1e37090316875ae30891031481c74d9712f449a89fb488b00018342428aa",
+      "status": "nonassertive",
+      "reason": "感谢或劝阻话语，没有新的可判定世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:oloama3b29tT1704293750679/dialogue/p:0002",
+      "sha256": "ad79342d9fa2f34fb5925b66d22db77eca09da39842b1711d6b1813d4205c09a",
+      "status": "encoded",
+      "reason": "已编码：q2197a049。黑塔对姬子的直接关系陈述，忘名玩笑不建模。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:oloama3b29tT1704293750679/dialogue/p:0003",
+      "sha256": "4f74b9388152535e5847009ddab4f65fd7bc1ed658686f447d724a41b7037f9f",
+      "status": "deferred",
+      "reason": "体内存星核的重述，当前段未单列引用；明确包含关系见q2197a047/q2197a050。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6vi54rot8r4T1704293758858/dialogue/p:0000",
+      "sha256": "e8e9c217643ca77caf3e94b7c55f6eb0702b78cd5d87daecd2a81a7d1b595285",
+      "status": "deferred",
+      "reason": "离开许可、谈论科学及客观性议论；未建立许可规则或科学哲学命题。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6vi54rot8r4T1704293758858/dialogue/p:0001",
+      "sha256": "c29cede7cc7991ffd05cbe1575e8ccfef1d269bd29e9ea4f4f22f4bea9f7d151",
+      "status": "deferred",
+      "reason": "现有未决：计划内容未展开，不变成已执行的研究事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:540ss0vz4tpT1704293796671/dialogue/p:0000",
+      "sha256": "4313b77251d31e3c4b72ecd2dba0ae9d6be7b50809067d0aa1187c8911c79adb",
+      "status": "nonassertive",
+      "reason": "确认、求许可或反问，没有已获得许可/后续事件的断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:540ss0vz4tpT1704293796671/dialogue/p:0001",
+      "sha256": "b7aabe94c3e18da340a62ccbdf44009c79d40fedabc4c2316e7445f935f06e1c",
+      "status": "deferred",
+      "reason": "现有未决：征求研究同意的程序性话语；不表示已经获得同意。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:kjkqrj4hi9nT1704293880977/dialogue/p:0000",
+      "sha256": "bbc8483a38ca17b6977f2b1950a930f092783c2ceea9bf68e18c534486e53887",
+      "status": "deferred",
+      "reason": "现有未决：未来承诺，无法作为所有研究必然安全的无条件规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:kjkqrj4hi9nT1704293880977/dialogue/p:0001",
+      "sha256": "9d50030565632dc08a043694ac90f2a47c892e2768066bf0c19bc82714ed0fdf",
+      "status": "deferred",
+      "reason": "当前研究兴趣和失去热情后不再研究的条件性意愿，尚未编码为兴趣/研究决策规则；不当作已停止研究。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:r6zpb9umajaT1704293897100/dialogue/p:0000",
+      "sha256": "ffdd3e6d95da2cce29791713771c91fbac378037452f9073500c45dadd189a4d",
+      "status": "encoded",
+      "reason": "已编码：q2197a050。保留黑塔明示包含关系；炸弹是比喻，未来爆发是疑问。 局部边界：炸弹比喻及未来危害问题不推已爆炸或必然爆炸。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:r6zpb9umajaT1704293897100/dialogue/p:0001",
+      "sha256": "db1fa06cbcab1f84f298601bcd100d897b03f3d74ba9b82d4ed6d95b76ce0beb",
+      "status": "deferred",
+      "reason": "当前研究兴趣和失去热情后不再研究的条件性意愿，尚未编码为兴趣/研究决策规则；不当作已停止研究。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:yr3sayfkzweT1704293934113/dialogue/p:0000",
+      "sha256": "a6aa4ee430cf8bd9e685ddb2952178b02ac016e4e15a62747927b9d375038271",
+      "status": "deferred",
+      "reason": "现有未决：经济/性格评价、建议或考虑回应，没有确认最终选择或新的可核验世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:yr3sayfkzweT1704293934113/dialogue/p:0001",
+      "sha256": "28b2619699b6c36895d29c5ce8cc3f1ea60078e6cb384711f890f96afa83316a",
+      "status": "nonassertive",
+      "reason": "感谢或劝阻话语，没有新的可判定世界事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0000",
+      "sha256": "c0111b22035c32d8e9828aa3679a479fe7312be6d135003b5d7048cd25987e28",
+      "status": "encoded",
+      "reason": "已编码：q2197a051。共享节点的黑塔陈述，不依赖研究选项。 局部边界：什么都愿迁就、公司花钱请不着是兴趣/服务价值表态，未量化为无限承诺。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0001",
+      "sha256": "0f78bf0d5df81fc1e7b4efdf1f0a395f8f07110e5a79d87f8e4e0d10e74fb7bc",
+      "status": "deferred",
+      "reason": "姬子转述黑塔希望开拓者留站的意图；黑塔随后的暂留期限在q2197a052/q2197a053编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0002",
+      "sha256": "00d2d16dd2af92b459aa3b7fa3f24126077fd742bac35797e3e9a26c10aa3720",
+      "status": "encoded",
+      "reason": "已编码：q2197a052, q2197a053。黑塔提出未来离站条件之一；不断言研究完成或开拓者已离站。 析取条件拆成两个充分条件；不把失去兴趣当作已经发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0003",
+      "sha256": "26f49bf963419a2a22341d94a459408eeaafb324abb72cabd98f9eedfb14abf6",
+      "status": "nonassertive",
+      "reason": "确认、求许可或反问，没有已获得许可/后续事件的断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0004",
+      "sha256": "cac2c441d50d9be82cb5f6600d83e90463700b6f95d5f5082570702dc846d830",
+      "status": "nonassertive",
+      "reason": "确认、求许可或反问，没有已获得许可/后续事件的断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0005",
+      "sha256": "490a2dc8ee7ea45e0e0c76a4b8b40ba846228697bb077cb81549066d058a62d6",
+      "status": "encoded",
+      "reason": "已编码：q2197a054, q2197a055。此为战后邀约阶段，区别于战斗前“还没到”。 邀请的条件与许可，不是决定或登车事实。 局部边界：此处许可为有意愿可同行，未断言主角已经作决定。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0006",
+      "sha256": "04d5ec279680af0850efed04b62bdcae7a003990c9346b874374c2228d8e464e",
+      "status": "encoded",
+      "reason": "已编码：q2197a056。既往经验的定性陈述，不补数量。 局部边界：寻求答案的目标不等于已知道全部星核机制。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0007",
+      "sha256": "5e454fdc4509e06ff4d2206d980ea6d9922dfb58a7edc55f56e78bfcf848471e",
+      "status": "deferred",
+      "reason": "提出随时回来研究的安排及兴趣评价；不推出已回访或每次都可无条件开展研究。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:6eo8sxkdgrT1704293940213/dialogue/p:0008",
+      "sha256": "4d231baf2ac14e40895946a3d68d3843bde0dba16d8759be499d558899285ad6",
+      "status": "deferred",
+      "reason": "黑塔对往返研究方案的评价和意愿，未单列研究安排规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9p5fhjlrfanT1704293971797/dialogue/p:0000",
+      "sha256": "d01a88ce47b7689050a5500ff6cfa2435a143017e3e01453b233c124f71f089f",
+      "status": "deferred",
+      "reason": "现有未决：经济/性格评价、建议或考虑回应，没有确认最终选择或新的可核验世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:go85e586akgT1704293986023/dialogue/p:0000",
+      "sha256": "58bd987c33742b16134227f0f472056de5343a1831b3e26fb10d40474ac82af6",
+      "status": "deferred",
+      "reason": "现有未决：经济/性格评价、建议或考虑回应，没有确认最终选择或新的可核验世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:rgtkdk1wy1eT1704293995682/dialogue/p:0000",
+      "sha256": "5c7f454639d3a2a1988077965e3df97446f075b67d83772eda52b9102e1cb098",
+      "status": "deferred",
+      "reason": "现有未决：经济/性格评价、建议或考虑回应，没有确认最终选择或新的可核验世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0000",
+      "sha256": "8110fe81fd77276c8ea870bb3b667e27676ea71079a4898a874d63d54b8c914f",
+      "status": "deferred",
+      "reason": "回访须预先找艾丝妲或阿兰预约的流程和留时间研究的计划，可后续补许可/日程模型；未记为预约已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0001",
+      "sha256": "9e50ca276294511b010ea11ee623e2766dedd5ee65bb0ae9551d8e609a1c80cc",
+      "status": "encoded",
+      "reason": "已编码：q2197a057。姬子在邀请阶段的所在地陈述。 局部边界：让主角聊聊考虑为建议，不作已交谈。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0002",
+      "sha256": "56b3f62ffcc92cb5c95a5ed1fd1b29c437b4b51bdb44dfe089377d861d61ec29",
+      "status": "deferred",
+      "reason": "姬子承诺在月台等待并允许先办其他事；不将未来等待承诺写成当前已经在月台。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0003",
+      "sha256": "41d398c5bdeac1b59d4ded16c19b0af38ff5d68a86f25ec366b3466c7dd74346",
+      "status": "nonassertive",
+      "reason": "决定后会面、速来办公室等行动请求，不作为行动结果。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0004",
+      "sha256": "de79e8b85024fe31aec69726fcc7bfd7a0ac6cc4884ffce0ee8b8fbc27a963f2",
+      "status": "encoded",
+      "reason": "已编码：q2197a058。游戏页面叙述的组队变化，不等于离开空间站。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0005",
+      "sha256": "1cae6f287494eff838b37306707bf5b5c43b7f14aee6e7eb6bbe7c42c56058b8",
+      "status": "presentation",
+      "reason": "接收指定联系人短信的界面标题；正文逐段另审。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0006",
+      "sha256": "957b78598fd74e907ca71002f4358680fb7bf51b9903f3cbc213a2e80e220ffa",
+      "status": "deferred",
+      "reason": "短信自我介绍及有事找主角的意图；实际邀请和后续互动已在其他段保留，本句未单列。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0007",
+      "sha256": "76bbc01a6ede5b79052a70724fc2faa3c56c4f5450d13bb7a4e455ba1696bd72",
+      "status": "nonassertive",
+      "reason": "决定后会面、速来办公室等行动请求，不作为行动结果。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:9kq2ok5j1inT1704294003728/dialogue/p:0008",
+      "sha256": "fa0d491589477dcaa3446f50effbedbeeda5a06c5b27f18d45413e46ed2bcf39",
+      "status": "nonassertive",
+      "reason": "问号或关于星神起源的疑问，不包含可直接判定的回答。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:tqh5oji5kucT1704294322340/dialogue/p:0000",
+      "sha256": "cfbc78a896e88f716c70b2e30cb33cda762ba184b044480596148637536170ce",
+      "status": "encoded",
+      "reason": "已编码：q2197a059, q2197a060。办公室身体与初见身体保留不同对象，不根据同名自动断言同一具。 多得是只作复数存在陈述，不捏造数量。 局部边界：未动过与转接任意地点的概括尚未形式化；本条编码远程人偶及多具人偶。 未决部分：转接概括需要对地点/可用人偶的参数化规则；不以某处/该处两个字符串冒充全称量化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:66zjwgogj3kT1704294331697/dialogue/p:0000",
+      "sha256": "7c918f6435ef48dc1ae91721799c35bec06831d8cf6ec422ec82f711a712cd07",
+      "status": "encoded",
+      "reason": "已编码：q2197a061, q2197a062。办公室身体与初见身体保留不同对象，不根据同名自动断言同一具。 多得是只作复数存在陈述，不捏造数量。 局部边界：忙碌表态和转接任意地点的规则未形式化。 未决部分：转接概括需要对地点/可用人偶的参数化规则；不以某处/该处两个字符串冒充全称量化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:3grvyua137gT1704294347210/dialogue/p:0000",
+      "sha256": "20ba937eeba417860b054f200b8ce42765224ba82c3004fdef459b686cdbe01b",
+      "status": "encoded",
+      "reason": "已编码：q2197a063。项目进行中；成功揭密仍是条件性预期。 局部边界：若成功则攻克奥秘是项目目标；几千琥珀纪无精确值，不编码已成功。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:3grvyua137gT1704294347210/dialogue/p:0001",
+      "sha256": "8055c60254cab3b20c03baa6594b5021da364580a2a1afd2d004f2e7abf7c641",
+      "status": "encoded",
+      "reason": "已编码：q2197a064。编码原句存在性概括，不指定哪个星神，也不推成所有星神。 局部边界：仅以群体性质记录部分星神原为人类，尚无存在个体见证或升格机制；力量程度为评价。 未决部分：部分成员原先为人类目前保留群体性质陈述；尚未给出存在量词、个体见证或同一性跨阶段模型，不声称完成星神起源量化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:3grvyua137gT1704294347210/dialogue/p:0002",
+      "sha256": "062c512971e87cb6524f62610b527f2e7a59e5ef3caed299c093295143ec85e0",
+      "status": "nonassertive",
+      "reason": "问号或关于星神起源的疑问，不包含可直接判定的回答。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:fxt8etyk5l9T1704294356990/dialogue/p:0000",
+      "sha256": "b4c3ae4cceb69673a8d6e234022af5dfc05e8a520c9598514924d1659ad9b82b",
+      "status": "deferred",
+      "reason": "现有未决：项目邀请/求知态度/报酬意愿；尚未完成参与或支付。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:yg41moo04hT1704294363821/dialogue/p:0000",
+      "sha256": "4b88a971d5cfc8926508a14faf4c5bf3b03cdcb8e0762c78d6e9af9b587eb80a",
+      "status": "deferred",
+      "reason": "现有未决：项目邀请/求知态度/报酬意愿；尚未完成参与或支付。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:hzl7zu5qhh6T1704294392740/dialogue/p:0000",
+      "sha256": "187f4e2113c8264fc5bfad087cfe53cdf950e1f25a4be2b8cb7167c777b2367f",
+      "status": "deferred",
+      "reason": "现有未决：项目邀请/求知态度/报酬意愿；尚未完成参与或支付。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:5hsj94krc7bT1704294408288/dialogue/p:0000",
+      "sha256": "652032a8cdb1bcc5d31997dcb83d193f3841f8effc92400dc733bd3e84bc2ceb",
+      "status": "encoded",
+      "reason": "已编码：q2197a065, q2197a066, q2197a067。精确参与者数量；未提供全部姓名，不据记忆补齐。 元宇宙是同段程序的初拟名，后续明确改名模拟宇宙；reading保留这一跨句解释。 模拟物与真实世界分离，不由像真实宇宙推出完全同构。 局部边界：与现实像的类比不表示完全同构。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:5hsj94krc7bT1704294408288/dialogue/p:0001",
+      "sha256": "a057999e053e6b5555648bb3135e8249cdbb5df18c784e99fea98ef1b73f18d8",
+      "status": "deferred",
+      "reason": "元宇宙是初拟名称；q2197a068编码后续确定名称模拟宇宙，本段名称阶段事实未独立引用。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:ld3g20tj0mT1704294438817/dialogue/p:0000",
+      "sha256": "0d5b5a514e505babf110badcbe0f312c8cc0c2e483ec61bca923c83ff90b7a39",
+      "status": "encoded",
+      "reason": "已编码：q2197a068。最终命名事件；初拟元宇宙不是同时存在两个不同项目。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:ld3g20tj0mT1704294438817/dialogue/p:0001",
+      "sha256": "e81589db2b4014c6a52cb7ed3d3560510d5591eb71c1562b4f192460a527c8db",
+      "status": "deferred",
+      "reason": "体验邀请、指导、安全和报酬承诺；不是已经体验、绝对安全或已经支付的事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:ld3g20tj0mT1704294438817/dialogue/p:0002",
+      "sha256": "21553b0144d7200140bda94d58a6165fa0855556bd5c6f691a7f11e071a940e4",
+      "status": "encoded",
+      "reason": "已编码：q2197a069。页面明确道具获取，不取酬劳承诺为已到账。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:kiwfh0bubucT1715658207233/dialogue/p:0000",
+      "sha256": "14b1b941b1dc3d13b8f6f500c4d8580fbfe5b3a98e18a9e919da76fba08d7729",
+      "status": "deferred",
+      "reason": "现有未决：选项回应或现场质疑；人偶与本体身份需依黑塔的遥控说明，不直接以你就在旁边推论同一具身体。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:0fwcd8ggvqflT1715658205970/dialogue/p:0000",
+      "sha256": "f7c3cac966a8817ace3942328f7ad0c8484d3db91902a17050044bfe72ba367c",
+      "status": "deferred",
+      "reason": "现有未决：选项回应或现场质疑；人偶与本体身份需依黑塔的遥控说明，不直接以你就在旁边推论同一具身体。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:shaikfl45kcT1715658244607/dialogue/p:0000",
+      "sha256": "e6dcfdf775ad23546671213d05f8b9f4d16ad7ef4af827bb43d187822d8bf84f",
+      "status": "deferred",
+      "reason": "现有未决：自动回复模板不表示黑塔在任何地点都不在线，不能与现场交谈直接组成矛盾。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:shaikfl45kcT1715658244607/dialogue/p:0001",
+      "sha256": "92076e7af22c57fee7f2d3f88a56f0f825638c8ae4481ffe5193f9f235c6ec40",
+      "status": "nonassertive",
+      "reason": "问号或关于星神起源的疑问，不包含可直接判定的回答。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:shaikfl45kcT1715658244607/dialogue/p:0002",
+      "sha256": "9a0d0c6f38bedfe39854b4f694284053be8c15485948259201d556cae545da4f",
+      "status": "presentation",
+      "reason": "任务步骤标题或目标导航；不是角色已完成该步骤的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:shaikfl45kcT1715658244607/dialogue/p:0003",
+      "sha256": "c994170d76115419afecfb1633d9099c86302576a78adff65d8adbb1aa5fc5ba",
+      "status": "deferred",
+      "reason": "现有未决：页面主观措辞；按人偶解释保留多具身体，不推导多个黑塔本体。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:shaikfl45kcT1715658244607/dialogue/p:0004",
+      "sha256": "65ed1b5ca66dccd85e64a28e9a147e3b06813cfb982ad99ea1ce2ebb4150a8d5",
+      "status": "deferred",
+      "reason": "委托可能令人头疼的主观预期及不得不去的态度，不作确定事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:shaikfl45kcT1715658244607/dialogue/p:0005",
+      "sha256": "2735c3c219802a2e772573f4eb5e2f7f3d61495b9ea3218469f60157e23f7a0d",
+      "status": "presentation",
+      "reason": "任务步骤标题或目标导航；不是角色已完成该步骤的叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2197",
+      "locator": "tab:0000/part:0002/node:shaikfl45kcT1715658244607/dialogue/p:0006",
+      "sha256": "78918e01882ab0ce7d51dbf9bc819788c1b5692e878a3dc3dc20f2d12dee4bb1",
+      "status": "nonassertive",
+      "reason": "现场问候，无新增世界状态断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0000",
+      "sha256": "dd0793072c5c76071e936438ab9d4d8a8d6b595497e196014e75172fa89f752d",
+      "status": "nonassertive",
+      "reason": "对同伴的感谢和慰劳，没有新的事件细节。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0001",
+      "sha256": "9d61ec666eebfc806f91e989d4ad33f1160a18f62abe6c38bfc22f24d63dc80b",
+      "status": "deferred",
+      "reason": "三月七自述用箭及对战群敌吃力；武器/战斗感受可补编码，蝗虫是比喻不作种属同一。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0002",
+      "sha256": "92ff63dd1fed02f3109f17c229b78de353f6c0fa12ba37967b88e01a02495c73",
+      "status": "deferred",
+      "reason": "轨道炮攻击能力和可能损伤空间站的反事实权衡；未编码实际开炮或已造成伤害。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0003",
+      "sha256": "1af4079b37140f417e75c277f90f1ed9f11a7c681567c218d6d0b02e6e58b0ff",
+      "status": "deferred",
+      "reason": "问阿兰伤情并转述艾丝妲担心；伤情提问不是诊断，情绪转述未建模。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0004",
+      "sha256": "3e56755de90be447dcd3e0fdbd34d427a7c8e8cb65480b56d271bc2e5c187d2f",
+      "status": "encoded",
+      "reason": "已编码：q2198a003。阿兰明确提到伤口；轻重判断不作医学保证。 局部边界：无大碍自评不代表无伤；汇报是离场前计划，真正汇报另见q2198a008。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0005",
+      "sha256": "860162567e35131c2969b3497d0aaaf57da630935628e9946f3c1c41ca2e407d",
+      "status": "encoded",
+      "reason": "已编码：q2198a004。叙述离开，不从其汇报意图直接断言已完成汇报。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0006",
+      "sha256": "a056eefa62ea10d33970d254e09716a8fd419d7cce9356671e3d889ab25f51cd",
+      "status": "encoded",
+      "reason": "已编码：q2198a001。自我介绍的角色职务。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0007",
+      "sha256": "2076de64653a0ce1a03acd49ba66e5254213663209ccf7a1c6fbf638788afd7e",
+      "status": "encoded",
+      "reason": "已编码：q2198a002。三月七对职权的说明，保留证言而不扩展为任何情形无条件服从。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0008",
+      "sha256": "69020345a40182fe118bdda1ed4f08e5591d541bd62dfa1fa9f80bdaee566814",
+      "status": "nonassertive",
+      "reason": "询问旅途是否添乱及让主角谨慎回答的提示。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qvcgj4cltyT1704288976092/dialogue/p:0009",
+      "sha256": "c40f42d2a2e3330456490f936f68b4933189d8c659da427f8ba4a97a7d5d122d",
+      "status": "nonassertive",
+      "reason": "询问旅途是否添乱及让主角谨慎回答的提示。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:jiu5gzxgxgT1704289000440/dialogue/p:0000",
+      "sha256": "b38cb5209d7f486239e074245947c6f55a7df5a91d72fd879f7a55058b792280",
+      "status": "deferred",
+      "reason": "现有未决：性格评价、玩笑与保持沉默；不据两个丹恒比喻增加实体数量。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:jiu5gzxgxgT1704289000440/dialogue/p:0001",
+      "sha256": "9a8c47ef698f1d146a0d88dafbe34d56b70bac55bd49081c6dfed74e568f55a3",
+      "status": "nonassertive",
+      "reason": "拒绝参与评价/调侃的回应，不据保持沉默推隐瞒事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:jiu5gzxgxgT1704289000440/dialogue/p:0002",
+      "sha256": "8d67b841053f690b1d5f51d2d072f1ae9875a85c37eb318b30888f30782342e3",
+      "status": "deferred",
+      "reason": "姬子评价同伴已熟络，属于关系程度判断，未给可判定标准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:jiu5gzxgxgT1704289000440/dialogue/p:0003",
+      "sha256": "e965b27f275eebe952b0cb8a5fdcdc746e77e76199461f747f4e7341a8c2fa6f",
+      "status": "deferred",
+      "reason": "出发邀请并转述艾丝妲担忧；不据此断言已移动或具体危险。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:7qg8yiab8b6T1704289036876/dialogue/p:0000",
+      "sha256": "1d6d562eb72f51b371f4ebba2f37b6519cfc435c665c70e7af2d7508f75290bb",
+      "status": "deferred",
+      "reason": "现有未决：性格评价、玩笑与保持沉默；不据两个丹恒比喻增加实体数量。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:7qg8yiab8b6T1704289036876/dialogue/p:0001",
+      "sha256": "9a8c47ef698f1d146a0d88dafbe34d56b70bac55bd49081c6dfed74e568f55a3",
+      "status": "nonassertive",
+      "reason": "拒绝参与评价/调侃的回应，不据保持沉默推隐瞒事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:7qg8yiab8b6T1704289036876/dialogue/p:0002",
+      "sha256": "8d67b841053f690b1d5f51d2d072f1ae9875a85c37eb318b30888f30782342e3",
+      "status": "deferred",
+      "reason": "姬子评价同伴已熟络，属于关系程度判断，未给可判定标准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:7qg8yiab8b6T1704289036876/dialogue/p:0003",
+      "sha256": "e965b27f275eebe952b0cb8a5fdcdc746e77e76199461f747f4e7341a8c2fa6f",
+      "status": "deferred",
+      "reason": "出发邀请并转述艾丝妲担忧；不据此断言已移动或具体危险。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:vznnomdgwbT1704289043971/dialogue/p:0000",
+      "sha256": "7657ccba59bb00fc78576bc57ed75beb89dfecb0c8346e465e394daf32c9f4ed",
+      "status": "deferred",
+      "reason": "现有未决：性格评价、玩笑与保持沉默；不据两个丹恒比喻增加实体数量。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:vznnomdgwbT1704289043971/dialogue/p:0001",
+      "sha256": "9ab562825c9216694ada8a3ff0a710f7ef61c17062b506494b04c80414bdaf14",
+      "status": "nonassertive",
+      "reason": "拒绝参与评价/调侃的回应，不据保持沉默推隐瞒事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:vznnomdgwbT1704289043971/dialogue/p:0002",
+      "sha256": "8d67b841053f690b1d5f51d2d072f1ae9875a85c37eb318b30888f30782342e3",
+      "status": "deferred",
+      "reason": "姬子评价同伴已熟络，属于关系程度判断，未给可判定标准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:vznnomdgwbT1704289043971/dialogue/p:0003",
+      "sha256": "e965b27f275eebe952b0cb8a5fdcdc746e77e76199461f747f4e7341a8c2fa6f",
+      "status": "deferred",
+      "reason": "出发邀请并转述艾丝妲担忧；不据此断言已移动或具体危险。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0000",
+      "sha256": "e31a81c0dcd365be6f3b88ff6d856413fa70405d56798d7402e1f1b91e05fdc3",
+      "status": "encoded",
+      "reason": "已编码：q2198a005。本任务组队状态，与2197后续离队分时点。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0001",
+      "sha256": "6861e9f47f10b16b2ed8c885366f581b5a2ef72276c1917e6327d3da99c333f7",
+      "status": "presentation",
+      "reason": "任务目标标题，用于导航，不表示该步骤已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0002",
+      "sha256": "f40aead07d1ef2a1ab6da3e3f261ad247ebdd7caec16b81c433d81576cedf022",
+      "status": "deferred",
+      "reason": "任务摘要称姬子救援且列车组为外来者；情绪化从容描写不编码，本段事实未另立引用。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0003",
+      "sha256": "fc749c7bc4325fb54be07f0bba0e65cd86a7147f5169310beb377b4bb8d43261",
+      "status": "deferred",
+      "reason": "任务摘要宣称只有艾丝妲知道危机缓解情况；涉及知识独占与未明危机状态，未当作全知事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0004",
+      "sha256": "d357b0a95c2c0d55342183a7f3e472f03a91a29892e8ea1df229f59d5f41c217",
+      "status": "encoded",
+      "reason": "已编码：q2198a006, q2198a007。艾丝妲系统状态报告。 数值未给，不创造精确频率。 局部边界：维持平均信号水平为操作要求，未当已经执行。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0005",
+      "sha256": "8750b7b677e45fb2203638a472af8e12deaf5a4666ed19c492b7552717e76a77",
+      "status": "deferred",
+      "reason": "现有未决：超过十波是预测，不记录为已发生袭击波数或战斗时间表。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0006",
+      "sha256": "e9e4d5e1ca9df44e953a6e90102b57c8a8b336eb9db88814a63661b8e58eec89",
+      "status": "deferred",
+      "reason": "返回时的招呼包含已经回来的陈述；可补移动完成证言，本段未单独引用，当前仅在交谈阶段中保留现场。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0007",
+      "sha256": "e06ada8093163e9aeb0515f5ec4ae2f0a6bcb4be5e504997c8d66eba14bc5510",
+      "status": "encoded",
+      "reason": "已编码：q2198a008。明确已汇报；区别于先前离开时的计划。 局部边界：只编码阿兰已汇报收容舱段情况；感谢和宽泛平安评价未扩为无伤保证。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0008",
+      "sha256": "574a7ab73161858c5c89010edeb009b0c4d7520c0d2696f8e4a1272d23d54cf6",
+      "status": "deferred",
+      "reason": "艾丝妲评价应急准备不足、忽略安保建设；可建立机构准备状况证言，当前未指定评价阈值。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0009",
+      "sha256": "9accde77144a6442ce533edd3f9ad1bc402705f84888eff571766a2d3e41111e",
+      "status": "deferred",
+      "reason": "对列车成员个个身手不凡的概括赞誉，没有战力阈值。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0010",
+      "sha256": "68a5efee9451b5cb308e0afe711caefb24319d62eca4bf15009a273bda162a34",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0011",
+      "sha256": "59a2958579c39e7c8ea8e5f98688d37fc4a930df9fdb6280183221076b070f60",
+      "status": "encoded",
+      "reason": "已编码：q2198a009, q2198a010。少数是定性范围，不补数量。 当时报告，不据此否定后续末日兽攻破外部屏障。 局部边界：只编码改写少量核心数据和轻微损坏；受控及易修复的程度判断未定量。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0012",
+      "sha256": "e030b80983dcfaec29c8bb745e815b927cf1e7d6bea40786877f9b43ba3540dc",
+      "status": "deferred",
+      "reason": "科员信任黑塔、未预计被攻破及恐慌的概括；涉及群体知识/情绪，暂未量化覆盖范围。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0013",
+      "sha256": "d3a09b0cd21787706244de0187750d3cf8c7008ec313f7be61d101c3aaf92ec9",
+      "status": "nonassertive",
+      "reason": "提议安抚科员并询问是否联系黑塔；不当作安抚或发信已经完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0014",
+      "sha256": "1412f482f163607130605134ca19e8915085d326bf9f996f074770454373f9a5",
+      "status": "encoded",
+      "reason": "已编码：q2198a011, q2198a012。多封信件已发出。 此处惯用语按这些信尚未获回复解释，不外推永远无法联系。 局部边界：未放在心上是艾丝妲评价，不直接证明黑塔心理。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0015",
+      "sha256": "13cbcc71bd5c153b8bb36328d7453247f807b7ee656e6323dc59b30eb234b094",
+      "status": "deferred",
+      "reason": "现有未决：姬子的未来发信计划，尚无本句执行事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0016",
+      "sha256": "1d1d786c1f2077dda3d6d26be0e0a1463c1ff1920fa606fcc24bcf355ecba5c9",
+      "status": "nonassertive",
+      "reason": "致谢、问候、邀请再问或安抚请求；没有实际执行结果。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0017",
+      "sha256": "9052072c34ef0d1e04be7966fb335614ce9ae4f9f895b476460a26a9b9a37272",
+      "status": "presentation",
+      "reason": "跃迁教学解锁角色是游戏系统说明，不推现实艾丝妲加入列车同行。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0018",
+      "sha256": "923d14547e35093956d8c03e52dd1f3c4df0b14b636aebf23d8a0f24e0887915",
+      "status": "presentation",
+      "reason": "任务目标标题，用于导航，不表示该步骤已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0019",
+      "sha256": "df5ed653f4762c9b282533f58af18d77470f3e6405aa4543393b2b14785f4523",
+      "status": "deferred",
+      "reason": "外部危机似乎受控的任务提示；保留不确定程度，不宣布全部危险已解除。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0020",
+      "sha256": "e8df475bbef4afc2cdeb4c72fee6b99758ad6c54f364a1944947e70d4709efd0",
+      "status": "nonassertive",
+      "reason": "查看阿兰、稍后解释或汇报的建议/指令，未记录为已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0021",
+      "sha256": "a0c7a5313ebbd31f7b10eb06f66749d7c8a0921cb1c10e7d33e34db823156301",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0022",
+      "sha256": "4f3ddccd4aa51faa4a289266eb548444a6b000aaf455bcecbd9fa987d89fd352",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0023",
+      "sha256": "ce2fd36461b60754ebbab80c328716848735b55b73ec85d870aa6f50b0a979e5",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0024",
+      "sha256": "5205968ae40bae7a57e81c5d55b69c84babb23f0719c69015b851190faec08c8",
+      "status": "encoded",
+      "reason": "已编码：q2198a013, q2198a014。姬子对列车类型的介绍。 曾搭乘不等于当前在车上。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0025",
+      "sha256": "b2cc5e6bfa2fd0e972e1ce0512eba6e8da6e3f1fc665f4a8c828c63d4917c162",
+      "status": "nonassertive",
+      "reason": "查看阿兰、稍后解释或汇报的建议/指令，未记录为已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0026",
+      "sha256": "b4d0bc80d301a802619a316b584115bbeb9be5461a0f9b022fc138e2affdd573",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0027",
+      "sha256": "099e944dc71255c32647a5961e3590368bd0c6406ac9dfb858ca519458ab3530",
+      "status": "encoded",
+      "reason": "已编码：q2198a015, q2198a016, q2198a017。光锥发明关系。 同段明确浮黎追随者。 工艺关系不代表任意记忆必可制成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0028",
+      "sha256": "546e72a0b0c451f9f8cde62c256476283ad9808311b5a81a2353cfd4efc3d884",
+      "status": "encoded",
+      "reason": "已编码：q2198a018, q2198a019, q2198a020。保存能力与具体物件内容区分。 保留姬子所说因果/蕴含方向，前提另有明确陈述；不视为普遍认知定理。 等级编号2，不当作数量。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0029",
+      "sha256": "a35478178166bd9c31d4cd4da8ec28296d39e7f133d2d05251a9fd3f8f04e6f0",
+      "status": "encoded",
+      "reason": "已编码：q2198a021。据我所知限定在姬子视角；唯一性量化未展开。 局部边界：只编码公司获授权；唯一性和黑塔多半未走正规途径不作无模态世界事实。 未决部分：只编码已获授权关系；排他授权需明确主体论域，黑塔不正规途径只是猜测。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0030",
+      "sha256": "85d9d49fc2b481a0cdc43401c8b9a064bb6658cc25e4257a6e423631bceb1247",
+      "status": "deferred",
+      "reason": "要求珍惜光锥并评价其承载原主重要记忆；重要程度和全称范围尚未建模。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0031",
+      "sha256": "dd2084f805eedac491bf723abb4718c2f05fcce8fff0acf762d2d79bd23d477c",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0032",
+      "sha256": "a3b34a189029c2ea8d321c2246b2a68a958fec18412a5f1d03205ea952557b38",
+      "status": "encoded",
+      "reason": "已编码：q2198a022。只陈述姬子的知识边界；不否认开拓者存在身份。 局部边界：熟悉气息未进一步推现实身份或来源。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0033",
+      "sha256": "7f9f68c086f59f2d9118ba90691ec2fdcc43f47af93a58b6dab087ee25be0a46",
+      "status": "deferred",
+      "reason": "现有未决：没有给出猜想内容和佐证，保留未知，不反推出开拓者身份。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0034",
+      "sha256": "7fcc3aa590b433fd291dd882fc5f96b960e3533b04ffb8a6b8604c68ba2aca49",
+      "status": "deferred",
+      "reason": "姬子对主角更重未来的猜测及自身态度，不推出主角确定心理。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0035",
+      "sha256": "13642b97ee8e9e6a74a1b54ce9b2866325aa38d8e0b63f970a5a35570b299912",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0036",
+      "sha256": "1bd3272fcb089c7397692f6562e1bbe2161c211d2a3c8cccf80a5323553c6236",
+      "status": "nonassertive",
+      "reason": "致谢、问候、邀请再问或安抚请求；没有实际执行结果。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0037",
+      "sha256": "60bf75514ec65b80d0edc73cad2779ebb9996d99309fd7836db20060240b5972",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0038",
+      "sha256": "4623f6f462740dfaf5a21c052fea1d375396a047dd8ffe954bcf668fd697940e",
+      "status": "nonassertive",
+      "reason": "致谢、问候、邀请再问或安抚请求；没有实际执行结果。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0039",
+      "sha256": "61beaa1371ea2e438fac4badb5adbe9a25d4751a84056bd12f61ce246f2a16ab",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0040",
+      "sha256": "d1fcd53299a17ccdd05578dec6f853cf8fb7deaccd1266c90907adb4c90d5a0b",
+      "status": "encoded",
+      "reason": "已编码：q2198a023。与2197所有者复用谓词，保留艾丝妲视角。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0041",
+      "sha256": "7733097b65c79adfb279e8c5b4152774dd9af9cdf48be9e4445ef8b7af473960",
+      "status": "encoded",
+      "reason": "已编码：q2198a024, q2198a025。初始用途不等于唯一建造动机；不能与黑塔拘束星核目的机械判冲突。 原本/逐渐表达功能演化，不将两阶段用途断言为互斥。 局部边界：演化为科研基地已编码；追随者获允许的具体制度尚未建模。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0042",
+      "sha256": "109a42acaf18eee647abc580f099426c7e8ba2fa81333f9e3994506657068c77",
+      "status": "encoded",
+      "reason": "已编码：q2198a026。收容位置。 局部边界：最核心是比较评价，未单列排序。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0043",
+      "sha256": "52843d0f282e9210b0154104cab7bbd8fb4c4b06736cb2780e3285ad91477aa5",
+      "status": "encoded",
+      "reason": "已编码：q2198a027。功能而非全站控制系统所有权。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0044",
+      "sha256": "947d66808e03fdb279078c3e058bf3ceb20a3eaf3e97c1928dfedd964da0ba79",
+      "status": "deferred",
+      "reason": "现有未决：传闻私人密室及其藏品未获直接确认，需独立模态/证据。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0045",
+      "sha256": "ca7ab5796854cbad8792965224ff37fd91538fdbdeb4c3c55db61223baca0c8c",
+      "status": "deferred",
+      "reason": "艾丝妲自述很多事未获黑塔告知；未枚举未知知识内容，也不推全部信息缺失。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0046",
+      "sha256": "7bc47d3c11d2657da81163ae1468d084ece18c575e9d606451a629f27995d940",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0047",
+      "sha256": "4735821046029cc4b1322a6538f882b737981fd1535597cf2e8db9ad80148701",
+      "status": "encoded",
+      "reason": "已编码：q2198a028, q2198a029。站长不等于所有权人。 保留管理关系，与所有者不同谓词。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0048",
+      "sha256": "ad1b9f61cb371928261d75a706c8b196362c1c2c94f9caa862f928c8566d463e",
+      "status": "deferred",
+      "reason": "艾丝妲自述能管理科员并应对博识学会、评价黑塔不擅管理；可补角色能力证言，未定义量化判准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0049",
+      "sha256": "82e223d03e06a005189b178d016188c82f9820e0160e9f962b6480b19f2beaa2",
+      "status": "deferred",
+      "reason": "对家族长辈与学者的比较及转述天文学价值论；夸张和转述不升级为事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0050",
+      "sha256": "e5667e6ee7010598c72ed0a148f7698c4d06e051773267a9a659fcdf7b744d75",
+      "status": "deferred",
+      "reason": "对家族长辈与学者的比较及转述天文学价值论；夸张和转述不升级为事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0051",
+      "sha256": "362e6902dd638e74cd8f33b6e063737b27a53b1d9d341b62950e2266ac5fb374",
+      "status": "deferred",
+      "reason": "借黑塔名义解决难题的夸张概括；未编码所有难题均能解决的规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0052",
+      "sha256": "cb0a991de0dc2acaff9d3ce59f36d43b89b4cc8646bbd01a99c9608e8ad05321",
+      "status": "deferred",
+      "reason": "若不留在此处便继承家业的反事实/未来选择及情绪；不推继承已发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0053",
+      "sha256": "2f77bd1b47aac96c10a0aadd26b5c0f76af6a243d50006b2fd7ff77482daaa34",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0054",
+      "sha256": "a712265d8a5395e9f54eebeb8eb6c6019cf74620ddd202620017c2f443069f44",
+      "status": "encoded",
+      "reason": "已编码：q2198a030。明确已去包扎，不推病情完全恢复。 局部边界：若仍硬撑则会斥责是条件意向，未编码已斥责。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0055",
+      "sha256": "268106eb38daf615f40a0f549c3fe3262402f0307211aa7d91976fcb4f82ce11",
+      "status": "encoded",
+      "reason": "已编码：q2198a031, q2198a032。艾丝妲的量化概括作为群体陈述；未给具名人员完整集合。 坚持/意愿层，而非额外完成一次搜查。 局部边界：不服从命令的程序责任未单独形式化；记录避难完成和再次搜查。 未决部分：群体状态保留艾丝妲证言；科员论域未列全，未建立对任意具名人物的避难推导。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0056",
+      "sha256": "9f1bdf8e55c590bcfe70091a8ce8fcf0394bd5512183cec172c944c01a6c94b2",
+      "status": "deferred",
+      "reason": "艾丝妲解释阿兰救援动机和认可需求；未建心理因果规则，不证明阿兰唯一动机。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0057",
+      "sha256": "eea23eef7e272867a8b7de67a32e212118382bcda8859bd674b5786d0d033d67",
+      "status": "deferred",
+      "reason": "艾丝妲解释阿兰救援动机和认可需求；未建心理因果规则，不证明阿兰唯一动机。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0058",
+      "sha256": "a0f252a729b190eb597201a4848cc6937accb5383a466ce6cf18b9fabf31e077",
+      "status": "nonassertive",
+      "reason": "希望阿兰重视自己的劝告和愿望，不是实际行为改变。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0059",
+      "sha256": "347567dd1b85a8d8a2c2ec08157e586d5c23699e9bae9f980fbe20063c9975d5",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0060",
+      "sha256": "82cc1f73abbd8222c266c142da9744876fb081d2ba1c8fe74f4b0a7d1e2b5f65",
+      "status": "encoded",
+      "reason": "已编码：q2198a033, q2198a034, q2198a035。成员关系。 同句以博识尊解释智识星神。 当前谈话的成员总数陈述；和黑塔#83编号不同key。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0061",
+      "sha256": "c2699354241e520e3c834ad3aa48bf89daf4fef1d470168b0b210d3de5be8f13",
+      "status": "deferred",
+      "reason": "黑塔只做感兴趣之事的泛化性格描述；涉及全称决策规则和历史归因，尚未形式化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0062",
+      "sha256": "482d030465569f4b8af55cd4ca837ce3a070e973b08c143eaf978a8e68fb720a",
+      "status": "encoded",
+      "reason": "已编码：q2198a036。已经借出，应该还在主控为不确定位置，不编码。 局部边界：手稿应该仍在主控舱段是推测，未当确定现存位置。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0063",
+      "sha256": "13642b97ee8e9e6a74a1b54ce9b2866325aa38d8e0b63f970a5a35570b299912",
+      "status": "nonassertive",
+      "reason": "提问、话题选择或结束提问；不把询问主题当作肯定陈述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:wahtovnwd98T1704289072367/dialogue/p:0064",
+      "sha256": "0691f2ff308f86030f1afc9f6fef32b1d49c61ffd7eb00d270ec271e6c3599dc",
+      "status": "deferred",
+      "reason": "艾丝妲心情似乎平复及交流改善心情的概括；未把它推广为普遍心理因果规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:r1bjrhd5oqgT1704289647088/dialogue/p:0000",
+      "sha256": "d643a36e3e631fd6a0e68604311d5c2beb99a3b597bbf82ac5542bf022418ff1",
+      "status": "nonassertive",
+      "reason": "致谢、问候、邀请再问或安抚请求；没有实际执行结果。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:r1bjrhd5oqgT1704289647088/dialogue/p:0001",
+      "sha256": "e4212c4aa118ff0ac20b7becaa9ea41ce742b4454cc24e999220059c7b0fea3b",
+      "status": "nonassertive",
+      "reason": "致谢、问候、邀请再问或安抚请求；没有实际执行结果。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:r1bjrhd5oqgT1704289647088/dialogue/p:0002",
+      "sha256": "fa7997dd91db5b42e17b36d1ec949f6d7ba52097855cc6401e4b318d80cc2184",
+      "status": "deferred",
+      "reason": "现有未决：未完成的反事实句，不能补成早发现则必无伤亡。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:o6zrv62bpwrT1704289670553/dialogue/p:0000",
+      "sha256": "bd2b9b5d4c61cdedc71a2cf9ed705bd1161c99db9a2b6f36ad54c3bd131b39a7",
+      "status": "encoded",
+      "reason": "已编码：q2198a037。阿兰的自述因果，不把痛感轻视当无伤。 局部边界：习惯疼痛和保护他人值得自豪是感受/价值表述，不推无伤。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:o6zrv62bpwrT1704289670553/dialogue/p:0001",
+      "sha256": "6305e0df48cf3751c8fc454e25b3e198944e806e466ad0ab82ab8cffb3536087",
+      "status": "nonassertive",
+      "reason": "请求保密，不构成已经隐瞒或实际违规的新断言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:cb8xcrtzncuT1704289676827/dialogue/p:0000",
+      "sha256": "a77fef4828a344df955248dce37dd86c116cd3fbfc30f3e5bed9da32771bb59d",
+      "status": "encoded",
+      "reason": "已编码：q2198a076。阿兰说个别科员遭遇不幸，保留其模糊措辞；不把不幸自动等同死亡，不猜人数或名单。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:cb8xcrtzncuT1704289676827/dialogue/p:0001",
+      "sha256": "4857717d8e84a0bb76fa93d9a956a7fc7ef93e0bb491b276a7b9a1bda1f5438a",
+      "status": "encoded",
+      "reason": "已编码：q2198a038。保留大部分范围，不推全部科员轻伤。 局部边界：对精神状态的担忧未转成确诊。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:cb8xcrtzncuT1704289676827/dialogue/p:0002",
+      "sha256": "8ae381fe7efbdbbf1f8446f6d92ea8d4b745b8de58cb208102d9b6e641bbb7df",
+      "status": "encoded",
+      "reason": "已编码：q2198a039。当时可联系性陈述，不与后来黑塔返回混为同阶段。 局部边界：多数仰慕者、不能联系家人的概括尚未完整量化；只编码联系不上黑塔。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:31azrdycwptT1704289688027/dialogue/p:0000",
+      "sha256": "51e0a8265f50805304beb81b028501752165d0e47a7730aabeda75ecbfb296d7",
+      "status": "encoded",
+      "reason": "已编码：q2198a040。历史阶段属性，不指定集团名。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:31azrdycwptT1704289688027/dialogue/p:0001",
+      "sha256": "038a5b9cebbf14481be945658f94d39e0d521c08b07eb284982b21fb404f98a2",
+      "status": "encoded",
+      "reason": "已编码：q2198a041, q2198a042。人际关系。 跟来不等于所有移动事件同一时间点。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:31azrdycwptT1704289688027/dialogue/p:0002",
+      "sha256": "ea9dc7cb99f93c864b80766a2bb92b5db3e52412778bedd7241c4d62ce646a72",
+      "status": "encoded",
+      "reason": "已编码：q2198a043。阿兰自述能力边界，不表示不能做任何研究。 局部边界：目标保护研究者未当所有研究都成功完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:1etfjcx868eT1704289705449/dialogue/p:0000",
+      "sha256": "7bd6a987129c11afb120a215b72d4215db4b98b3a717a4d93aa8d6c3b1881a71",
+      "status": "deferred",
+      "reason": "现有未决：愿望及奖励列表不等于危机已结束。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:1etfjcx868eT1704289705449/dialogue/p:0001",
+      "sha256": "ca3adcd07e9c8263ff031d922795c208afbfc86b0c30f40379f9e423462e6df3",
+      "status": "encoded",
+      "reason": "已编码：q2198a077, q2198a078, q2198a079。正文明确获得事件，只计本次这一种光锥的数量，不与页面奖励表相加。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0iy0iidxvqp6T1704289716412/dialogue/p:0000",
+      "sha256": "de93d7a01ae85865e3f60673ca878869728886e8a6bba9915a7ea69eacec9bab",
+      "status": "presentation",
+      "reason": "任务目标标题，用于导航，不表示该步骤已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0iy0iidxvqp6T1704289716412/dialogue/p:0001",
+      "sha256": "ba4b50674c0f68311cfd635c976da18643f2b009dae41bb84eed8c2eee8d3d06",
+      "status": "deferred",
+      "reason": "现有未决：似乎是任务提示的有限认知；不能作为所有外部威胁已消灭的确定事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0iy0iidxvqp6T1704289716412/dialogue/p:0002",
+      "sha256": "5e8505d2361d664b4749881fe3400cc851df692585db0ba7a441cf998b9aaf80",
+      "status": "deferred",
+      "reason": "许多科员独自来到空间站的背景与关切对象疑问；群体数量和关切内容未明确编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0iy0iidxvqp6T1704289716412/dialogue/p:0003",
+      "sha256": "257930ddb995c55ebcac3a49908327874b36bab89f704b93fa3363f9ae3871b6",
+      "status": "deferred",
+      "reason": "各人答案不同是任务提示推想，不作为已调查的个体偏好清单。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0iy0iidxvqp6T1704289716412/dialogue/p:0004",
+      "sha256": "38c75abf2691c40265afbbeb4c608be4680618247681a1d93634758ae4c4f24c",
+      "status": "deferred",
+      "reason": "辛克尔自认把开拓者错认阿尔弗瑞德；可补短暂误认认知事件，未采纳人物同一性。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:d4dayant7boT1704289759638/dialogue/p:0000",
+      "sha256": "dabc81d8bc4bd134c3e7bc8c513f49bd07c4531339ceabd94299ee04323d30ec",
+      "status": "encoded",
+      "reason": "已编码：q2198a044。明确正在预调试。 局部边界：按钮分工和请求步骤未建立完整设备操作语义。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:d4dayant7boT1704289759638/dialogue/p:0001",
+      "sha256": "0d49ab1d67963e9d88412ec0bde5d67789465e10427837001b1b92b1e1acc55d",
+      "status": "encoded",
+      "reason": "已编码：q2198a045, q2198a046, q2198a047, q2198a048。设备输入映射；不把方向选项本身当已经操作。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:d4dayant7boT1704289759638/dialogue/p:0002",
+      "sha256": "dcfe06ff05dbe26c97d9371fc27359eb57187b788fdd32a034752b3cf7e12918",
+      "status": "encoded",
+      "reason": "已编码：q2198a049, q2198a050, q2198a051。明确步骤数量，不是世界事件数量。 明确操作先后，数字仅解释为程序序位。 最后输出，程序顺序与对话呈现顺序区分。 未决部分：由方向映射与程序先后推导完整操作判定，需要序列参数化语义；本页只编码明确映射/次序及三个选项的成功失败证言。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:d4dayant7boT1704289759638/dialogue/p:0003",
+      "sha256": "057de15c3c4ab0073e35d100c3d9f9917d9be8df2a8ba8fb6e0fda73adde22e2",
+      "status": "nonassertive",
+      "reason": "确认记忆、准备情况与口头倒数，不当作精确世界秒数。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:qsz9co7th4T1704289768218/dialogue/p:0000",
+      "sha256": "d911bcf36a2e53ab27ce972dcd347974ef642bfd3461c104da05a8f001edca19",
+      "status": "deferred",
+      "reason": "现有未决：准备提问与倒数，不作精确世界秒数。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:277ys90eeleT1704289774750/dialogue/p:0000",
+      "sha256": "91b3247c21084e04485ae49eafe62a463c82c0d58c2084cddd3e575f091b3db2",
+      "status": "deferred",
+      "reason": "现有未决：方向和步骤是节点11同规则的重述；不重复计为独立世界观事实，review保留路径。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:277ys90eeleT1704289774750/dialogue/p:0001",
+      "sha256": "0aff552ca776adfe51d88c55d00a667014465385ba810a8d710def0fc7452a5b",
+      "status": "deferred",
+      "reason": "摇杆方向对应是q2198a045至q2198a048的同义重述；保留本段定位，但未重复建独立引用约束。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:277ys90eeleT1704289774750/dialogue/p:0002",
+      "sha256": "629abd6108e961cd0671846007165555d773c77ad84a6e9385c47203df558c92",
+      "status": "deferred",
+      "reason": "三步骤及先后是q2198a049至q2198a051的同义重述；保留本段定位，未重复编排。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:277ys90eeleT1704289774750/dialogue/p:0003",
+      "sha256": "d911bcf36a2e53ab27ce972dcd347974ef642bfd3461c104da05a8f001edca19",
+      "status": "nonassertive",
+      "reason": "确认记忆、准备情况与口头倒数，不当作精确世界秒数。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:3g5dekz3oinT1704289789200/dialogue/p:0000",
+      "sha256": "0fbb489324a13b38e94fd0fd6acc0da4dec55307594ef6c841e95655086e4c1e",
+      "status": "encoded",
+      "reason": "已编码：q2198a052。各错误选项分支明确判错，不从graph后继忽略重新选择标记。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:3g5dekz3oinT1704289789200/dialogue/p:0001",
+      "sha256": "094402538a6650bd3428412305e7b7d0a242bae27c768bfdb4d5a0f28920ea70",
+      "status": "deferred",
+      "reason": "将方向映射与步骤次序合并演示；内容对应q2198a045至q2198a051，未重复计入约束，也未宣称已完成通用序列规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:3g5dekz3oinT1704289789200/dialogue/p:0002",
+      "sha256": "e359b81e30909e28cdc9b4a7be515fd870fe329dedd03389815fbbfdc39fcb00",
+      "status": "presentation",
+      "reason": "重新选择的界面/导航标记，说明可重选而非世界时钟倒流。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0bkxy25b94cT1704289802853/dialogue/p:0000",
+      "sha256": "0fbb489324a13b38e94fd0fd6acc0da4dec55307594ef6c841e95655086e4c1e",
+      "status": "encoded",
+      "reason": "已编码：q2198a053。各错误选项分支明确判错，不从graph后继忽略重新选择标记。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0bkxy25b94cT1704289802853/dialogue/p:0001",
+      "sha256": "094402538a6650bd3428412305e7b7d0a242bae27c768bfdb4d5a0f28920ea70",
+      "status": "deferred",
+      "reason": "将方向映射与步骤次序合并演示；内容对应q2198a045至q2198a051，未重复计入约束，也未宣称已完成通用序列规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:0bkxy25b94cT1704289802853/dialogue/p:0002",
+      "sha256": "e359b81e30909e28cdc9b4a7be515fd870fe329dedd03389815fbbfdc39fcb00",
+      "status": "presentation",
+      "reason": "重新选择的界面/导航标记，说明可重选而非世界时钟倒流。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:u3v1vf0o2aT1704289818480/dialogue/p:0000",
+      "sha256": "97913441835f8da8535e71aab6e729e86cdda10f40c85f7e4c9ab88b5a226dd8",
+      "status": "encoded",
+      "reason": "已编码：q2198a054。本选项为上右下，辛克尔确认正确。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:u3v1vf0o2aT1704289818480/dialogue/p:0001",
+      "sha256": "86e8f553408ee4f2e8b7b615bd1ae768137a711bb619ee5dea653d3004a54662",
+      "status": "encoded",
+      "reason": "已编码：q2198a055, q2198a056。原负责者不等于当前仍在岗。 没有回来不能严格推出死亡。 局部边界：没有回来不能推断已死亡。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:u3v1vf0o2aT1704289818480/dialogue/p:0002",
+      "sha256": "83f55f53f3ce7323520e462b606d35328c59744cd40abfa56ee36ee60e0e7823",
+      "status": "encoded",
+      "reason": "已编码：q2198a057。他指相邻上一句阿尔弗瑞德。 局部边界：不知道如何告知为认知/意图，未编码已告知。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:u3v1vf0o2aT1704289818480/dialogue/p:0003",
+      "sha256": "1ba088a21f241c2cffe89f889118526c63a56bfcdb232c2bb5c0f87a7c7b2780",
+      "status": "nonassertive",
+      "reason": "保卫空间站、专注工作的建议，不能当作危机已结束。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:f2ay63du1nrT1704289879600/dialogue/p:0000",
+      "sha256": "898ab13ba31ecd88d28fcc863d917be90ad844f9e41028d757a06847a60069ac",
+      "status": "deferred",
+      "reason": "亚伯拉罕逃离意愿及无法逃过明天的绝望判断；没有客观撤离可达性证据。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:f2ay63du1nrT1704289879600/dialogue/p:0001",
+      "sha256": "4e1f43f360f8bb8253ac99d7283b452837844225811e9dfec8b5be8f0d3c09b2",
+      "status": "deferred",
+      "reason": "亚伯拉罕逃离意愿及无法逃过明天的绝望判断；没有客观撤离可达性证据。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:f2ay63du1nrT1704289879600/dialogue/p:0002",
+      "sha256": "1e4d5a072aaca5df396c950517f8314d3e22a2a61c77833b8fccc893102eafad",
+      "status": "encoded",
+      "reason": "已编码：q2198a058, q2198a059。亚伯拉罕对终端读数的证言，非独立系统测量。 下一数字是数学后继，不表示第142857次攻击已经发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:f2ay63du1nrT1704289879600/dialogue/p:0003",
+      "sha256": "026abdc98566b25c6836c4471f3a31909871107d012cd56cd38c2c5a8314f19f",
+      "status": "deferred",
+      "reason": "现有未决：迷信式死亡预测不能作为计数触发死亡的世界规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:3i0ifprs283T1704289920478/dialogue/p:0000",
+      "sha256": "794c7f554052e95b5757acb00fa7b7898667f188e9ffd62edc96cb8095ae8eda",
+      "status": "deferred",
+      "reason": "关于生死的哲学感慨，不作为死亡时间或生命状态判定。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:3i0ifprs283T1704289920478/dialogue/p:0001",
+      "sha256": "627ecf0818862ff73a051ae9834837a7bf710d5929c2620e6b5b1c142ee3cd52",
+      "status": "deferred",
+      "reason": "现有未决：心态决心，不表示外界危险已解除。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:9h7gpdzs1n7T1704289918496/dialogue/p:0000",
+      "sha256": "59722cfcd405829ef47b16fa611d84363d6a268beb0bf1900a207cea0285bc7b",
+      "status": "deferred",
+      "reason": "亚伯拉罕转述他人的安慰话语；不证明未来一定好转。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:9h7gpdzs1n7T1704289918496/dialogue/p:0001",
+      "sha256": "9fb9ab70b7250f8f84593bbf2b9eb4b46294e5c1b1cea9a9a67de880bc81f1ae",
+      "status": "deferred",
+      "reason": "现有未决：情绪化/哲学式应答，不作为世界事件真值翻转规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:9h7gpdzs1n7T1704289918496/dialogue/p:0002",
+      "sha256": "05c5b7c6f31d7776af57b8c0e3f42a8cf24ab2b2695f4cd19777d98b22e444f7",
+      "status": "nonassertive",
+      "reason": "劝人善良、说实话的要求，没有新的历史事件。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0000",
+      "sha256": "b3d85eefd6bfd9d8543fa2e3b222413d9ec7049f573d7b787e9c77dc01cbb19a",
+      "status": "presentation",
+      "reason": "任务目标标题，用于导航，不表示该步骤已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0001",
+      "sha256": "9c6ea985c565fd81e9d59c59b9d144966f1cf0509c649eb5e5249fd60a861b7a",
+      "status": "deferred",
+      "reason": "外部危机似乎受控的任务提示；保留不确定程度，不宣布全部危险已解除。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0002",
+      "sha256": "9e952130f95057444ed2f0dd9d026ab722519484f50761969bcb8a3a9780af98",
+      "status": "nonassertive",
+      "reason": "查看阿兰、稍后解释或汇报的建议/指令，未记录为已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0003",
+      "sha256": "a32475b90efc764e7202063a35ab1fdc27e033eb45c43ebda1f06fbc91ba497c",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0004",
+      "sha256": "e52919c153957f3e33d841656084800a68e4b755f0aece2a5fcb61e08ba861ba",
+      "status": "deferred",
+      "reason": "科员恐惧、思念和不想死的愿望；不推出死亡即将发生或亲人所在。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0005",
+      "sha256": "4f525767443dd218e9b6d790c427b6a3955a1958dd43173c4492801840194c76",
+      "status": "deferred",
+      "reason": "科员恐惧、思念和不想死的愿望；不推出死亡即将发生或亲人所在。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0006",
+      "sha256": "ee61d2b26e6acbf920e5fb49da86eb7fc9117ed15ab30138e706e63682742eaa",
+      "status": "deferred",
+      "reason": "科员恐惧、思念和不想死的愿望；不推出死亡即将发生或亲人所在。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0007",
+      "sha256": "d06d2408b9529b490332efe35e7dd840d5efefe5a781bec110167bef1f1a5bf3",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0008",
+      "sha256": "1a45a9601b8f9577e82c4c9984f5f0d45528d9fa7a01f37696561661a04c02ad",
+      "status": "presentation",
+      "reason": "待机文本展示标签。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0009",
+      "sha256": "35410dc9fe5f32d42100ba8785c8b41f07bbc04ccca609c652d7daddbb4ec277",
+      "status": "nonassertive",
+      "reason": "询问报告、劝阻逞强或留在安全处的对话选项；伤情/危险等选项表述未独立采纳为权威叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0010",
+      "sha256": "59c0af1dcedc09ba4d9846c2066479ba1755b4ecb0f8cc3e1e411b72d4915fba",
+      "status": "nonassertive",
+      "reason": "说来话长的回应，没有给出报告状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0011",
+      "sha256": "ddd7d02d349ec4d9edd3ceda3b3c471bc68d199d01c4c9a097cbe3e88ffe0673",
+      "status": "nonassertive",
+      "reason": "询问报告、劝阻逞强或留在安全处的对话选项；伤情/危险等选项表述未独立采纳为权威叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0012",
+      "sha256": "3580705bdd2515550dff7f177bfa02b468fad27af19a83580caef36b0f3504eb",
+      "status": "encoded",
+      "reason": "已编码：q2198a060。明确前天，单位日；报告完成日相对当前两天前，不虚构历法日期。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0013",
+      "sha256": "bd2e73cd83bebcaf49150ecede253a340bfde8a6f2bcc28fa68ecf5b26607f09",
+      "status": "nonassertive",
+      "reason": "询问报告、劝阻逞强或留在安全处的对话选项；伤情/危险等选项表述未独立采纳为权威叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0014",
+      "sha256": "6e4f3a4239a5badc6a2cdfc23e8c41cf999fcc2d7d27140f937eecdadb13883f",
+      "status": "encoded",
+      "reason": "已编码：q2198a061, q2198a062。同时段不强行转换成时间点精确相等。 不推断具体身份或伤势等级。 局部边界：惊吓感受未建立心理状态模型。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0015",
+      "sha256": "53167cb0c4a298de19cd64a4d7a3534f44535d244274dc05356cec02458d05b4",
+      "status": "nonassertive",
+      "reason": "安慰与祝愿，不作为所有人无伤的确证。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0016",
+      "sha256": "6b70b595a93ccdb6461a131f526c04c587214117aa89dcbf3fbeb4b909a25eb1",
+      "status": "deferred",
+      "reason": "科员称还需重写报告，是后续任务判断；不反推原报告具体毁坏原因，也不当作已重写。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0017",
+      "sha256": "27a764cb0eb56b52eba7ca7e4bdc30bbb67a0384d3ccefbe26b2c5f24805485a",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0018",
+      "sha256": "c53a00878ba2fa617cbbdbe202b9f31c8f4f6ed9c41a20d7fd0084310b257ae8",
+      "status": "encoded",
+      "reason": "已编码：q2198a063。荣仓终陈述，当时第一道系统受破坏。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0019",
+      "sha256": "a8683584907de9f6c3132aca358e1154e46b9b9bc0d2c529cc4afd428fb34ba2",
+      "status": "deferred",
+      "reason": "玩家选项明确声称荣仓终受伤；这是可编码的角色说法，尚未增加精确引用，不能由无说话者标签当作全知叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0020",
+      "sha256": "dc71ae0056f59aa0b24e5c1c95a6d2fd8f50ad0da42c2e271c574923ac8c5842",
+      "status": "deferred",
+      "reason": "荣仓终否认关心伤情的态度；不把无人关心的夸张说法作全称事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0021",
+      "sha256": "48e95cc02bd216cb8c08e3aa3fcad991cf73b5feeffc9b2b24cf847cc961c578",
+      "status": "deferred",
+      "reason": "玩家选项声称外面危险；危险范围和判断标准未定义，尚未独立采纳。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0022",
+      "sha256": "91b41d91cb69cebd1bf89546ee8138170cd6ac233fa25dfc3b69707b04b31fd8",
+      "status": "encoded",
+      "reason": "已编码：q2198a064。完成返回，不与离开避难区的后续决定同时化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0023",
+      "sha256": "3a435d21b863c2b149578832b4f41b931245d87c020e268418dfb47a2869911d",
+      "status": "nonassertive",
+      "reason": "询问报告、劝阻逞强或留在安全处的对话选项；伤情/危险等选项表述未独立采纳为权威叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0024",
+      "sha256": "57f0ab2f8c3e345099d1807b5b87be425b34e14f264690516ccf6dc84daafcbd",
+      "status": "deferred",
+      "reason": "荣仓终自述行动为己的动机；未将其当作排除所有其他动机的事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0025",
+      "sha256": "1e640cfbb103079b1bb515be390a7e075bbd00b549362ad09907ac504838fffd",
+      "status": "encoded",
+      "reason": "已编码：q2198a065, q2198a066。系统组件命名。 职责不等于事故必然全责。 局部边界：反问不能心安留此不等于已经离开；离开另见q2198a068。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0026",
+      "sha256": "0bcdd68a09207f9d80f43c88add35c2f1396ecd8211af895550a67d4aa6a6642",
+      "status": "deferred",
+      "reason": "玩家安慰称不是荣仓终的错；责任判断未形式化，不能当作客观免责结论。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0027",
+      "sha256": "7e242095698cc8166cb0577f198bfe6de17e3fd6800156a40d4770e32dd07c42",
+      "status": "deferred",
+      "reason": "现有未决：荣仓终对未来问责的担忧，并非已裁定责任。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0028",
+      "sha256": "0da42c61fb0d048fcfa816d2cd11b36eab21d686d673f55180754a1e3f12ca49",
+      "status": "deferred",
+      "reason": "玩家称现在已晚；具体错过的行动时限未指明，尚未转成时间不等式。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0029",
+      "sha256": "6156698be1c802f87fafcbdbab4bf91af85b7605e42576fc9bd22fd9657c49df",
+      "status": "deferred",
+      "reason": "荣仓终不愿袖手旁观、坚持外出的态度；实际离开在q2198a068编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0030",
+      "sha256": "c430dfe873ed49cf1c09394fcf69df1961ca673d76413864cb95520955068f14",
+      "status": "nonassertive",
+      "reason": "询问报告、劝阻逞强或留在安全处的对话选项；伤情/危险等选项表述未独立采纳为权威叙述。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0031",
+      "sha256": "bf1bb0336cf055d884872d938792b602fb097b3c4bf123b0ed5c725520e55136",
+      "status": "deferred",
+      "reason": "荣仓终不愿袖手旁观、坚持外出的态度；实际离开在q2198a068编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0032",
+      "sha256": "4dc7f3af378ed5124ba8b219477488c6f9e9e745962712f6f3a4c94e61926a23",
+      "status": "encoded",
+      "reason": "已编码：q2198a067。对象未具名，保留原文集合；与所有科员避难不直接矛盾，尚未证明对象是科员。 局部边界：外出照看的决定不当作所有受照看对象已获救。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:529uc0najriT1704289951767/dialogue/p:0033",
+      "sha256": "8bb1933a11da2218b0f072cd5a9c18376db26d4a5093a13174e741a7b8bfb1e9",
+      "status": "encoded",
+      "reason": "已编码：q2198a068。叙述离开不推实际完成救援。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0000",
+      "sha256": "bbfd53a8b420e97e6262d67299037699a963100380214c09ba1f02aa95075ee6",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0001",
+      "sha256": "f2e189d22cc4cf4e6760095ef913f86df86999abe24ee7436bd3e1a3463ca86c",
+      "status": "deferred",
+      "reason": "现有未决：洛奇计划尚未完成；伯纳德阻止/威胁不等于已发生战斗。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0002",
+      "sha256": "62ed9181a499863898603d59f46d717925e770abc081362cc8f1350b7dde0bec",
+      "status": "deferred",
+      "reason": "伯纳德以阻拦和揍人相威胁；没有已发生殴打或跨过尸体的事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0003",
+      "sha256": "398df3ac5de48619f15e4fd6791ff1bcacdfc7f785b6ea1b7346821cb7ae666e",
+      "status": "deferred",
+      "reason": "伯纳德以阻拦和揍人相威胁；没有已发生殴打或跨过尸体的事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0004",
+      "sha256": "b14424f7fe1a8e53cb89c97374360daf945abb5e72ef06416525e27cb324fa88",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0005",
+      "sha256": "69ab107fa13cd363442d379e16027ee74e92532a4ba0aa6e4bf853057f768bf9",
+      "status": "deferred",
+      "reason": "埃美丽设想姐姐遇灾会如何应对；咖啡、药片、密卷房间均是假设选项，非已发生行为。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0006",
+      "sha256": "b1b4c42c7d264337309a0e370f66363fd481864f24176e89b96f4f298c09fd06",
+      "status": "nonassertive",
+      "reason": "沉默/省略号，不独立携带确定世界事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0007",
+      "sha256": "3bb1dcd6c36d53c091c62570b2a5ac60849937c23025b9648807aaa808a1a871",
+      "status": "deferred",
+      "reason": "咖啡很苦的感受及苦死了的夸张；未编码死亡或客观毒性。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0008",
+      "sha256": "dea6774b8e60ee36c3728087db81c5ad71b2576d9185e26715d529fe3e171afd",
+      "status": "deferred",
+      "reason": "咖啡很苦的感受及苦死了的夸张；未编码死亡或客观毒性。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0009",
+      "sha256": "377bd78184fada4decf7988d7edffacb9b88e99863ad05ecf7df0cc5049b5ac2",
+      "status": "deferred",
+      "reason": "现有未决：人物求助及恐惧不提供姐姐位置；咖啡苦死是夸张，不能推死亡。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0010",
+      "sha256": "0f7937a4072294018d66b0c84cdcc6ce3f0278c8f2da2445b1bcacb2d50b3925",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0011",
+      "sha256": "45f96e96eb59c627dd52d59d3763bc92911e2f4160d702e3b95a3d268a6c1062",
+      "status": "encoded",
+      "reason": "已编码：q2198a069。卢卡奇说法不覆盖未说明的非人生物。 局部边界：目前科员避难范围的证言已编码，反问非人生物是否受考虑不构成具体安置事实。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0012",
+      "sha256": "5c8151c37cc2a2458f7dac138d9736bea28ca764f549bc5444f7b89a0a57e572",
+      "status": "deferred",
+      "reason": "卢卡奇重申藏品也属生命并质问权益；生命群体概括见q2198a070，全称权益规范尚未形式化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0013",
+      "sha256": "ef40f91618b9aed29847fd9eaa8f9cdae568aeeefda7f608928f8bb547e19e8a",
+      "status": "nonassertive",
+      "reason": "非人生物、藏品、权益的问询话题，不自行回答其定义或范围。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0014",
+      "sha256": "9ed39d382be715a876feaced7db2e60838c87437d36743a49cdd60db8bf332d8",
+      "status": "deferred",
+      "reason": "非人生物与人类种族不同的定义性说法；尚无物种论域或类型系统承载该分类规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0015",
+      "sha256": "ce650340b6f608464bb363b9bc053420c437ed06cef94c378be552c29a3a2294",
+      "status": "encoded",
+      "reason": "已编码：q2198a070。部分存在性概括，不给出生命名单。 局部边界：几乎所有科员漠视权益未作全称规则；仅编码藏品含非人生物。 未决部分：只记录藏品包含非人生物的群体概括；未给出对象见证、物种论域或权益规则。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0016",
+      "sha256": "9ba6bb1b305d76c9b43238a99358967373a55ec1eb2e4b1e262bc6992577c030",
+      "status": "deferred",
+      "reason": "对其他科员眼界狭隘的评价，缺乏可检验标准。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0017",
+      "sha256": "7c702fb17194059ae85950fc9398415b0ce189d7bd184d5ca3acdaca2476c8a8",
+      "status": "encoded",
+      "reason": "已编码：q2198a071。仅部门关系；优秀和权益评价不进入世界事实。 局部边界：优秀及有责任是自评/规范性立场，仅职务已编码。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0018",
+      "sha256": "eff1c58ac2184851f2bcc9e20f0bb11e080a99e2847710a21f54378aa136d3c7",
+      "status": "nonassertive",
+      "reason": "邀请加入权益活动，不表明开拓者已经承诺加入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0019",
+      "sha256": "c5c657df341a262676c0391d5fa173f215474fd7aeb9cdb9ad390862c0a8de7d",
+      "status": "nonassertive",
+      "reason": "非人生物、藏品、权益的问询话题，不自行回答其定义或范围。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0020",
+      "sha256": "bd7405424152fcc9db983ed3bf804ad192bba7e98a27bede5e36bc35471da0a4",
+      "status": "deferred",
+      "reason": "藏品含生命的另一话题重述对应q2198a070；数不胜数不作精确计数，本段未另建约束。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0021",
+      "sha256": "59c8ecf51167068f0a0b913a2432d858ea4ae34a64c5373024180f44fe14fdaa",
+      "status": "deferred",
+      "reason": "重复卢卡奇职务（q2198a071）并宣示生命权益规范/活动立场；未重复身份引用，未建权利义务体系。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0022",
+      "sha256": "eff1c58ac2184851f2bcc9e20f0bb11e080a99e2847710a21f54378aa136d3c7",
+      "status": "nonassertive",
+      "reason": "邀请加入权益活动，不表明开拓者已经承诺加入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0023",
+      "sha256": "9ca6fc87a9db7ca9bf67f28d2f391f757ef9d4a322777de9708b6af17bfda4c9",
+      "status": "nonassertive",
+      "reason": "非人生物、藏品、权益的问询话题，不自行回答其定义或范围。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0024",
+      "sha256": "d299888f40c9255b90e02c53b18e4e9e6f3c533de80d1dd1cc2782e3e35ec304",
+      "status": "deferred",
+      "reason": "重复卢卡奇职务（q2198a071）并宣示生命权益规范/活动立场；未重复身份引用，未建权利义务体系。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0025",
+      "sha256": "eff1c58ac2184851f2bcc9e20f0bb11e080a99e2847710a21f54378aa136d3c7",
+      "status": "nonassertive",
+      "reason": "邀请加入权益活动，不表明开拓者已经承诺加入。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0026",
+      "sha256": "bdbb87515b66cad4343519d92cf8870bce745852b5642ab954632e7de8cdb5f1",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0027",
+      "sha256": "2c7d34acd64f65524acae649c74674bd048a844ef0cede0c013c8b876ecf62f4",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0028",
+      "sha256": "19dd6aa1da623ceddd0eaa9d4e7669300b74cab6bfa4aa481821b321bd1847f8",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0029",
+      "sha256": "b3fcf6ce37ad3711d5187b0092f489369787fad3e2898f9ab111db95e76f31fd",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0030",
+      "sha256": "bdbb87515b66cad4343519d92cf8870bce745852b5642ab954632e7de8cdb5f1",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0031",
+      "sha256": "ab504b26a6c4cefcfd5ae2823154fa3d6a1964f3481bd6abeb494cc0345ba103",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0032",
+      "sha256": "0a1f97cd9ad33ca228294a131172c8feaebb7262b394356d2bb8a35f0367e606",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0033",
+      "sha256": "bdbb87515b66cad4343519d92cf8870bce745852b5642ab954632e7de8cdb5f1",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0034",
+      "sha256": "e803ea656669674283dad7b6634ab0b0dc9efd57e0765bd90d2b2e6fb64d3c4b",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0035",
+      "sha256": "fd1793329c26643dd33a965d023992fa61ce8e335d3dc9a59f5e9199f6325329",
+      "status": "deferred",
+      "reason": "利己主义/人类中心主义的指责，未定义评价标准或人物稳定属性。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0036",
+      "sha256": "407b597ab4c8278ef408eadc61d4011d3e149186c36140946e0a66d4dd2afb21",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:402hsetjqglT1704290153997/dialogue/p:0037",
+      "sha256": "bdbb87515b66cad4343519d92cf8870bce745852b5642ab954632e7de8cdb5f1",
+      "status": "nonassertive",
+      "reason": "口号、领喊、回应、鼓励、邀请或离场招呼；不当作权益保障已经实现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0000",
+      "sha256": "2a64c06395be437426acc538d7afe67ae420de38e45ad132dca0b5436249bad3",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0001",
+      "sha256": "042ef2895143817b5cddcba08542685c5a9e877bb70a648fb1843c810c77e007",
+      "status": "deferred",
+      "reason": "古恩称历史重演的暗示；未明确对应历史事件，不能自动匹配另一剧情。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0002",
+      "sha256": "1b609111eef02dcde8873cb0802c55a95e4448710af11fcfafc3a7a2a483b43c",
+      "status": "deferred",
+      "reason": "希拉称首次见如此动荡的个人经历/知识主张；未编码为全站此前从未动荡。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0003",
+      "sha256": "3ce140419a9034a18212e1d1c7b7a8e68c8ce36b27e71501c34879c3bb61e7c6",
+      "status": "deferred",
+      "reason": "现有未决：古恩反事实与希拉困惑缺少可靠身份/事件对应，保留不确定，不补回忆剧情。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0004",
+      "sha256": "391ed010d890c2294e9ca3fc7b9fec0c3e8ae1b2a952ae2b92030148f8301ac6",
+      "status": "deferred",
+      "reason": "希拉表示不理解母星指代，包含认知状态；当前未建知识模型，也不推断母星不存在或身份被证伪。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0005",
+      "sha256": "af5604e4a62f464f3bf9b4047217559aa77ef29cea565f82598105cca26737a0",
+      "status": "deferred",
+      "reason": "古恩假设希拉听见便理解；所指希拉与面前希拉的同一性未明，不建立身份桥接。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0006",
+      "sha256": "fa2346b11870eca53635d1d77039ad545c9584d2ce2c8aaadc8b7b7bddbcc9c7",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0007",
+      "sha256": "e8594891854ac86e3ed30afd0cb40adf5fbd0fffcdf1b21e6f21617a1cb18b53",
+      "status": "deferred",
+      "reason": "引述星神密卷的隐喻性文字，未把怨灵、手与尾直接认作现实体征。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0008",
+      "sha256": "4a46d3dfda6628f00e603bbaf9bac066543ac384ab07e5c2582e38750c87fbd9",
+      "status": "deferred",
+      "reason": "现有未决：梅厄指示对象“那”未能仅凭文本精确绑定；不自动把全部怪物/末日兽赋同一指代。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0009",
+      "sha256": "a2d73703b7d78a123a3c8f2482b9ec0c64949702d796157389f3fb365c6eeb95",
+      "status": "deferred",
+      "reason": "梅厄称有幸见证的态度；未补所指事件对象及观察可靠性。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0010",
+      "sha256": "ce11b81454824e7257450b73536afe3b8991bd1f986ab9aafc9028240be7d251",
+      "status": "nonassertive",
+      "reason": "瞻仰询问及让出位置的指令，不作为星神亲自显现的证据。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0011",
+      "sha256": "bc21322ef7473b3d98bcec99349e3b76fe7c61182054b2260185af75d35405ad",
+      "status": "deferred",
+      "reason": "肉身观测交叉干扰的告诫及捕捉细节的要求；未获独立机制说明，不设客观观测定律。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0012",
+      "sha256": "420deae58cfef2cfe79b1e88938bcf0a14e42d3a4e2185abd323b3dec39d6c55",
+      "status": "presentation",
+      "reason": "可选调查对象的界面标签，不独立推人物状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0013",
+      "sha256": "ddd4d676652ebe49f8e49af5666b6ebb5ee76e8a528f2667490eff0a5b17a611",
+      "status": "encoded",
+      "reason": "已编码：q2198a072。直接关于物品地点的自述。 局部边界：怪物在收容舱段是听闻，未升为独立直观事实；当前只编码礼物位置。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0014",
+      "sha256": "a37d2a115b5118b855a1f0b05d4a3cff2767e1b6854215eec4a6c4bb45b8acc2",
+      "status": "encoded",
+      "reason": "已编码：q2198a073。存在未收录成员；数十种不转换成精确数量。 局部边界：数十种及新型未收录为阿德勒概括，不虚构精确种数或完整名录。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0015",
+      "sha256": "92d8be73aeade36066efff049bf65af7a94e35641235fda8a758051e4d0a5be2",
+      "status": "nonassertive",
+      "reason": "拒绝听讲、调侃、哄劝、扮怪物和哭喊；不把拟声当作新怪物出现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0016",
+      "sha256": "7f8f3bbe92108a330820f280167517a0b6406c9bcbd5035a4565c97a4bf5fb04",
+      "status": "nonassertive",
+      "reason": "拒绝听讲、调侃、哄劝、扮怪物和哭喊；不把拟声当作新怪物出现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0017",
+      "sha256": "3b84b1bdcfaea07920d50d0a53576bcc4652a1cd6a1951ee7d5b963468244648",
+      "status": "nonassertive",
+      "reason": "拒绝听讲、调侃、哄劝、扮怪物和哭喊；不把拟声当作新怪物出现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0018",
+      "sha256": "ccb2712c5969a69d37ee8012b85f739559624af9cd4060e0cd0bfe5e2950b299",
+      "status": "nonassertive",
+      "reason": "拒绝听讲、调侃、哄劝、扮怪物和哭喊；不把拟声当作新怪物出现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:22ea56milkoT1704290455218/dialogue/p:0019",
+      "sha256": "9686793bc6b5b4d68fb9ed11b67fbc939ce4ded262fbd69a1de48f009c72b380",
+      "status": "nonassertive",
+      "reason": "拒绝听讲、调侃、哄劝、扮怪物和哭喊；不把拟声当作新怪物出现。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:y05hd2v7c9T1704290536853/dialogue/p:0000",
+      "sha256": "8eedf88732e6931ad48af1a3bdf67bd2ebaae7f8086c65a04eb1bd07fa3e0c45",
+      "status": "presentation",
+      "reason": "过场动画展示标记。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:y05hd2v7c9T1704290536853/dialogue/p:0001",
+      "sha256": "4fafbd85c9642467ffa80ca278887545919f1ea2d4591b1db50ac1108ad77feb",
+      "status": "encoded",
+      "reason": "已编码：q2198a074。实际过场叙述，不据即将汇报断言汇报已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:y05hd2v7c9T1704290536853/dialogue/p:0002",
+      "sha256": "8862a2601b0f4380196eac30ff01c8fa015e974d6f778d9b05bf7848706fb284",
+      "status": "encoded",
+      "reason": "已编码：q2198a075。确定破盾事件；不从列表顺序自动定全主线事件轴。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:y05hd2v7c9T1704290536853/dialogue/p:0003",
+      "sha256": "a80c52c47bd437942081cdd1cc8c4a33ac82b1cb85680c4c0c4f1797f6c2df84",
+      "status": "nonassertive",
+      "reason": "乘列车撤离的命令、未尽异议和离开号令；不表示已完成登车。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:y05hd2v7c9T1704290536853/dialogue/p:0004",
+      "sha256": "ddb0745a02d2b52cf5ee24c136c662db82fd11dab34a6720e6fd2863a24c51b6",
+      "status": "deferred",
+      "reason": "现有未决：艾丝妲宣布留下的选择，不能据此证明此后永久留站或此时已经完成撤离。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:y05hd2v7c9T1704290536853/dialogue/p:0005",
+      "sha256": "087708e8e2120fa8a38e7a5ad7f8cd56885915f67b50267e50c474dcec25bf0b",
+      "status": "nonassertive",
+      "reason": "乘列车撤离的命令、未尽异议和离开号令；不表示已完成登车。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2198",
+      "locator": "tab:0000/part:0002/node:y05hd2v7c9T1704290536853/dialogue/p:0006",
+      "sha256": "4ab083005f64d19b0c62231f6e9f236248da30d12975252b27ab231ed0baf215",
+      "status": "nonassertive",
+      "reason": "乘列车撤离的命令、未尽异议和离开号令；不表示已完成登车。"
+    }
+  ],
+  "review_metadata": {
+    "reviewed_at": "2026-12-14",
+    "coverage_scope": "仅两篇来源的 dialogue 节点段落；2197全部183段，2198全部232段。其余blocks不在此逐段清单中。",
+    "method": "逐段核读正文与相邻上下文；encoded须有精确段落引用，未引用段逐项人工分类，不以缺少引用自动判为非命题。",
+    "semantic_completeness": "覆盖表示每段有可审计的处置，不表示每个子句已形式化。encoded可能局部；deferred包含尚未编码的事实/规则、模态边界及同义重述。",
+    "source_grade": "Wiki转录快照；未独立逐字比对游戏原始脚本。"
+  }
+}
