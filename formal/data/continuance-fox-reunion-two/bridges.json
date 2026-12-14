@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "no_flexible_hours_were_promised",
+      "lean_definition": "StarRail.Fox4Checks.no_flexible_hours_were_promised",
+      "source_refs": [
+        "q2192L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无招工启事且未承诺弹性时间",
+      "assumptions": [
+        "玩笑打卡不证正式雇佣或工时承诺 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "observed_mahjong_is_only_at_witnessed_visits",
+      "lean_definition": "StarRail.Fox4Checks.observed_mahjong_is_only_at_witnessed_visits",
+      "source_refs": [
+        "q2192L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "藿藿执行任务经过时见青雀打牌",
+      "assumptions": [
+        "不全称青雀一生所有时刻 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "forwarded_post_preserves_authors_conjecture",
+      "lean_definition": "StarRail.Fox4Checks.forwarded_post_preserves_authors_conjecture",
+      "source_refs": [
+        "q2192L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "帖子内部仍是作者猜测",
+      "assumptions": [
+        "转述不解除猜测模态，不能据转发次数增独立证据 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "suspected_takeover_only_yields_conditional_evaluation",
+      "lean_definition": "StarRail.Fox4Checks.suspected_takeover_only_yields_conditional_evaluation",
+      "source_refs": [
+        "q2192L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "机要机构若被占则评为麻烦",
+      "assumptions": [
+        "当前似寄生猜测不证明已发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "qingque_had_already_left_when_posting",
+      "lean_definition": "StarRail.Fox4Checks.qingque_had_already_left_when_posting",
+      "source_refs": [
+        "q2192L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "异常后已离开并发帖",
+      "assumptions": [
+        "提醒勿进不误判她仍在其中 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "gatekeeping_acceptance_is_not_formal_leadership",
+      "lean_definition": "StarRail.Fox4Checks.gatekeeping_acceptance_is_not_formal_leadership",
+      "source_refs": [
+        "q2192L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接受守门任务是真正承诺内容",
+      "assumptions": [
+        "掌门人仅双关，不新增宗门首领身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
