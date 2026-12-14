@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "dreamcraft_rule_keeps_three_prerequisites",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.dreamcraft_rule_keeps_three_prerequisites",
+      "source_refs": [
+        "q4334L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "筑梦三条件共同前提",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "claimed_drawing_duration_keeps_submicrosecond_precision",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.claimed_drawing_duration_keeps_submicrosecond_precision",
+      "source_refs": [
+        "q4334L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十分之一微秒整数单位保留0.1精度",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_club_member_has_a_number_unique_among_club_members",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.each_club_member_has_a_number_unique_among_club_members",
+      "source_refs": [
+        "q4334L232Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "编号仅社员域跨人唯一",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_named_knower_of_primitives_real_name",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.no_named_knower_of_primitives_real_name",
+      "source_refs": [
+        "q4334L524Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人知真名保持双存在范围",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dozens_of_worlds_remains_a_bounded_interval",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.dozens_of_worlds_remains_a_bounded_interval",
+      "source_refs": [
+        "q4334L525Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "数十仅10到99范围",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "remaining_degraded_intelligence_is_after_departure",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.remaining_degraded_intelligence_is_after_departure",
+      "source_refs": [
+        "q4334L525Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离去后状态不倒推此前",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "human_victim_ape_count_is_collective_lower_bound",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.human_victim_ape_count_is_collective_lower_bound",
+      "source_refs": [
+        "q4334L526Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一亿下界仅全受害人类文明集合",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "primitive_involvement_triggers_notification_duty",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.primitive_involvement_triggers_notification_duty",
+      "source_refs": [
+        "q4334L527Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "涉事属实才需援助",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "memetic_media_include_speech_music_and_video",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.memetic_media_include_speech_music_and_video",
+      "source_refs": [
+        "q4334L758Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "病毒三媒介不限制仅音乐",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "curiosity_is_susceptibility_not_confirmed_infection",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.curiosity_is_susceptibility_not_confirmed_infection",
+      "source_refs": [
+        "q4334L758Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "好奇易受感染不推必感染",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "waking_thought_change_and_dream_ape_nightmare_are_distinct_effects",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.waking_thought_change_and_dream_ape_nightmare_are_distinct_effects",
+      "source_refs": [
+        "q4334L759Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "现实改思想与梦中猿化分开",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_spread_and_abuse_condition_assimilation_prediction",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.repeated_spread_and_abuse_condition_assimilation_prediction",
+      "source_refs": [
+        "q4334L762Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同化为循环传播凌虐的预测",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_teachers_were_appointed_by_acting_principal_in_reca_account",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.current_teachers_were_appointed_by_acting_principal_in_reca_account",
+      "source_refs": [
+        "q4334L767Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前蕉师任命关系",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "adopted_virus_identity_transfers_current_infection_claim",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.adopted_virus_identity_transfers_current_infection_claim",
+      "source_refs": [
+        "q4334L777Ref0",
+        "q4334L776Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "病毒与小猴身份采用双条来源",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "completion_dispute_needs_explicit_same_requirement_bridge",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.completion_dispute_needs_explicit_same_requirement_bridge",
+      "source_refs": [
+        "q4334L823Ref0",
+        "q4334L824Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "要求完成争议仅明确同要求桥接后冲突",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "handover_is_principal_necessary_condition_not_recas_admission",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.handover_is_principal_necessary_condition_not_recas_admission",
+      "source_refs": [
+        "q4334L824Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "交出抗蕉化者为蕉授必要条件",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "threatened_transformation_time_is_at_most_three_system_hours",
+      "lean_definition": "StarRail.PenaconyBanana4Checks.threatened_transformation_time_is_at_most_three_system_hours",
+      "source_refs": [
+        "q4334L828Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不出3系统时为威胁上界未实际发生",
+      "assumptions": [
+        "角色内容显式采纳；被测冲突附加同对象/同要求桥接，不将证言自动合取。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

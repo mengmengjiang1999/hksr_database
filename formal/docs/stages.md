@@ -225,7 +225,8 @@
 | 明霄竞武试锋芒•下·玉阙黄钟，天外归鸿 | 1 篇，148 条组合记录，19 条剧情定理 | `972937f` | [#219](https://github.com/mengmengjiang1999/hksr_database/pull/219)，基于 #218 | [132 项测试、91203 条声明审计通过](wardance-second-home-acceptance.md) |
 | 蕉恶非道•无忍义之战·一只安达鲁猴 | 1 篇，300 条组合记录，14 条剧情定理 | `01f185e` | [#220](https://github.com/mengmengjiang1999/hksr_database/pull/220)，基于 #219 | [132 项测试、91538 条声明审计通过](continuance-banana-andalusian-acceptance.md) |
 | 蕉恶非道•无忍义之战·四百蕉 | 1 篇，566 条组合记录，14 条剧情定理 | `76501d6` | [#221](https://github.com/mengmengjiang1999/hksr_database/pull/221)，基于 #220 | [132 项测试、92139 条声明审计通过](continuance-banana-blows-acceptance.md) |
-| 蕉恶非道•无忍义之战·落水猴 | 1 篇，279 条组合记录，15 条剧情定理 | `lean/06-06-03-drowning` | 基于 #221 单独交付 | [132 项测试、92456 条声明审计通过](continuance-banana-drowning-acceptance.md) |
+| 蕉恶非道•无忍义之战·落水猴 | 1 篇，279 条组合记录，15 条剧情定理 | `653e4cf` | [#222](https://github.com/mengmengjiang1999/hksr_database/pull/222)，基于 #221 | [132 项测试、92456 条声明审计通过](continuance-banana-drowning-acceptance.md) |
+| 蕉恶非道•无忍义之战·发条香蕉 | 1 篇，868 条组合记录，17 条剧情定理 | `lean/06-06-04-clockwork` | 基于 #222 单独交付 | [132 项测试、93371 条声明审计通过](continuance-banana-clockwork-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
