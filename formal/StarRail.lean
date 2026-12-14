@@ -348,3 +348,7 @@ import StarRail.AmphoreusSlumber5163
 import StarRail.AmphoreusSlumber5163Extra
 import StarRail.AmphoreusSlumberGraph
 import StarRail.AmphoreusSlumberChecks
+import StarRail.AmphoreusVoyage5184
+import StarRail.AmphoreusVoyage5184Extra
+import StarRail.AmphoreusVoyageGraph
+import StarRail.AmphoreusVoyageChecks
