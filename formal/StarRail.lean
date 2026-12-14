@@ -468,3 +468,7 @@ import StarRail.AmphoreusLongNight6029
 import StarRail.AmphoreusLongNight6029Extra
 import StarRail.AmphoreusLongNightGraph
 import StarRail.AmphoreusLongNightChecks
+import StarRail.AmphoreusWayHome5934
+import StarRail.AmphoreusWayHome5934Extra
+import StarRail.AmphoreusWayHomeGraph
+import StarRail.AmphoreusWayHomeChecks

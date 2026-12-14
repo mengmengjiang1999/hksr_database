@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-way-home",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5934",
+      "title": "归途啊，近在咫尺难抵达",
+      "raw_sha256": "21d723d69beec8e2951c5ad7e303272c0dde2f5e949ad9ef52456b6fba0643fd",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "c4362658d858c0a8225d23003a61719871116f0ddaaf6bc52a4037ffd5d2903a",
+      "roots": [
+        "hqz2cewf3teT1742389664845"
+      ],
+      "nodes": [
+        {
+          "id": "hqz2cewf3teT1742389664845",
+          "successors": [
+            "ftop544hwcT1758726960186",
+            "kzo1kvaf6qkT1758726960500"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "ftop544hwcT1758726960186",
+          "successors": [
+            "1c0a1svv3ejT1758726974771"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "kzo1kvaf6qkT1758726960500",
+          "successors": [
+            "ftop544hwcT1758726960186"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "1c0a1svv3ejT1758726974771",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 4,
+        "edge_count": 4,
+        "roots": [
+          "hqz2cewf3teT1742389664845"
+        ],
+        "terminals": [
+          "1c0a1svv3ejT1758726974771"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "hqz2cewf3teT1742389664845": [
+            "hqz2cewf3teT1742389664845"
+          ],
+          "ftop544hwcT1758726960186": [
+            "hqz2cewf3teT1742389664845",
+            "ftop544hwcT1758726960186"
+          ],
+          "kzo1kvaf6qkT1758726960500": [
+            "hqz2cewf3teT1742389664845",
+            "kzo1kvaf6qkT1758726960500"
+          ],
+          "1c0a1svv3ejT1758726974771": [
+            "hqz2cewf3teT1742389664845",
+            "ftop544hwcT1758726960186",
+            "1c0a1svv3ejT1758726974771"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 4,
+    "edges": 4
+  }
+}

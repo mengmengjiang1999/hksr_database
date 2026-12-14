@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "options",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.options",
+      "source_refs": [
+        "q5934LO1Ref0",
+        "q5934LO2Ref0",
+        "q5934LO3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三种开门操作不署名开拓者",
+      "assumptions": [
+        "按原段丹恒视角复核，操控角色有别于固定主角"
+      ]
+    },
+    {
+      "id": "joint_case",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.joint_case",
+      "source_refs": [
+        "q5934L57Ref0",
+        "q5934L58Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已回车并遇陷阱的可能性蕴含已回车的可能性",
+      "assumptions": [
+        "在同一可达状态下投影，不使推测成为事实"
+      ]
+    },
+    {
+      "id": "exit_condition",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.exit_condition",
+      "source_refs": [
+        "q5934L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若足够清醒则按指引找到出口",
+      "assumptions": [
+        "采纳黑天鹅的条件预测"
+      ]
+    },
+    {
+      "id": "return_kind",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.return_kind",
+      "source_refs": [
+        "q5934L73Ref0",
+        "q5934L74Ref0",
+        "q5934L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒所说回车限定为精神折跃且获第四面镜帮助",
+      "assumptions": [
+        "不据此推断身体所在"
+      ]
+    },
+    {
+      "id": "correction_scope",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.correction_scope",
+      "source_refs": [
+        "q5934L87Ref0",
+        "q5934L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姬子的外貌说法和黑天鹅的气息依据分开",
+      "assumptions": [
+        "分别采纳两人说法，后者没有亲眼见到"
+      ]
+    },
+    {
+      "id": "conditional_risk",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.conditional_risk",
+      "source_refs": [
+        "q5934L89Ref0",
+        "q5934L91Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳条件预测且未受预言伤害则未陷得过深",
+      "assumptions": [
+        "未受伤害为假设"
+      ]
+    },
+    {
+      "id": "mirror_scope",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.mirror_scope",
+      "source_refs": [
+        "q5934L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被关押规则只适用于所述空间站窃忆者",
+      "assumptions": [
+        "明确人物范围，不推广整个忆庭"
+      ]
+    },
+    {
+      "id": "no_exact_census",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.no_exact_census",
+      "source_refs": [
+        "q5934L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四十二只是未详数后的估值",
+      "assumptions": [
+        "没有推导实际人数或上限"
+      ]
+    },
+    {
+      "id": "attributed_belief",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.attributed_belief",
+      "source_refs": [
+        "q5934L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重塑银河说仅在持该信念者的信念情境内成立",
+      "assumptions": [
+        "要求群体成员且给定熵增末路，不将多数等作全体"
+      ]
+    },
+    {
+      "id": "motive_is_extra",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.motive_is_extra",
+      "source_refs": [
+        "q5934L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记录行为的计划与两种推测动机分开",
+      "assumptions": [
+        "需额外采纳猜测，不断言结局已发生"
+      ]
+    },
+    {
+      "id": "still_to_retrieve",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.still_to_retrieve",
+      "source_refs": [
+        "q5934L74Ref0",
+        "q5934L147Ref0",
+        "q5934L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "精神返车且肉身找到时仍须运回",
+      "assumptions": [
+        "区分三种进展"
+      ]
+    },
+    {
+      "id": "both_alive",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.both_alive",
+      "source_refs": [
+        "q5934L148Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被找到的两人均有生命体征、受保护且机能完整",
+      "assumptions": [
+        "仅限丹恒与固定形象的开拓者"
+      ]
+    },
+    {
+      "id": "blocked_again",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.blocked_again",
+      "source_refs": [
+        "q5934L154Ref0",
+        "q5934L155Ref0",
+        "q5934L156Ref0",
+        "q5934L157Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "过去突破与当前阻断不是同一阶段",
+      "assumptions": [
+        "外界分钟与内部年只用作数量级描述"
+      ]
+    },
+    {
+      "id": "two_passes",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.two_passes",
+      "source_refs": [
+        "q5934L159Ref0",
+        "q5934L160Ref0",
+        "q5934L161Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳通行证问题所含推理且加护成立，则除丹恒外只能是开拓者",
+      "assumptions": [
+        "评价推理合逻辑不能代替其前提"
+      ]
+    },
+    {
+      "id": "inferred_help",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.inferred_help",
+      "source_refs": [
+        "q5934L130Ref0",
+        "q5934L159Ref0",
+        "q5934L160Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若忆质中和等同所问加护，才可从黑天鹅猜测接到通行资格",
+      "assumptions": [
+        "猜测和疑问内容均显式采纳"
+      ]
+    },
+    {
+      "id": "capacity",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.capacity",
+      "source_refs": [
+        "q5934L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使身心同归，丹恒自评也只能做有限的事",
+      "assumptions": [
+        "身心都已回车仅是假设"
+      ]
+    },
+    {
+      "id": "companions",
+      "lean_definition": "StarRail.AmphoreusWayHomeChecks.companions",
+      "source_refs": [
+        "q5934L171Ref0",
+        "q5934L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "团聚承诺涉及每位同伴",
+      "assumptions": [
+        "限丹恒承诺尽力，不保证结果"
+      ]
+    }
+  ]
+}
