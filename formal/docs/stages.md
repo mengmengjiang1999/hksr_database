@@ -156,7 +156,8 @@
 | 沉于生者的忘川·告别世界的最佳方法 | 1 篇，553 条组合记录，14 条剧情定理 | `43debeb` | [#150](https://github.com/mengmengjiang1999/hksr_database/pull/150)，基于 #149 | [117 项测试、70766 条声明审计通过](planarcadia-river-farewell-acceptance.md) |
 | 沉于生者的忘川·太古和其他的时间 | 1 篇，330 条组合记录，17 条剧情定理 | `e7b2880` | [#151](https://github.com/mengmengjiang1999/hksr_database/pull/151)，基于 #150 | [132 项测试、71141 条声明审计通过](planarcadia-river-ancient-acceptance.md) |
 | 沉于生者的忘川·昨日的世界 | 1 篇，381 条组合记录，14 条剧情定理 | `1c59ed1` | [#152](https://github.com/mengmengjiang1999/hksr_database/pull/152)，基于 #151 | [132 项测试、71559 条声明审计通过](planarcadia-river-yesterday-acceptance.md) |
-| 沉于生者的忘川·不存在的国度 | 1 篇，158 条组合记录，14 条剧情定理 | `lean/05-04-07-nation` | 基于 #152 单独交付 | [132 项测试、71753 条声明审计通过](planarcadia-river-nation-acceptance.md) |
+| 沉于生者的忘川·不存在的国度 | 1 篇，158 条组合记录，14 条剧情定理 | `e270cc0` | [#153](https://github.com/mengmengjiang1999/hksr_database/pull/153)，基于 #152 | [132 项测试、71753 条声明审计通过](planarcadia-river-nation-acceptance.md) |
+| 鸣笛于归寂之时·我如何遇到你的父亲 | 1 篇，326 条组合记录，14 条剧情定理 | `lean/05-05-01-father` | 基于 #153 单独交付 | [132 项测试、72132 条声明审计通过](planarcadia-show-father-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
