@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "repeated_reflections",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.repeated_reflections",
+      "source_refs": [
+        "q5186L377Ref0",
+        "q5186L379Ref0",
+        "q5186L381Ref0",
+        "q5186L382Ref0",
+        "q5175L93Ref0",
+        "q5175L96Ref0",
+        "q5175L99Ref0",
+        "q5175L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四组复现的丹恒思考逐条具有相同公式",
+      "assumptions": [
+        "核对文字后统一谓词，原出处与场景不合并"
+      ]
+    },
+    {
+      "id": "failure",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.failure",
+      "source_refs": [
+        "q5175L35Ref0",
+        "q5175L37Ref0",
+        "q5175L70Ref0",
+        "q5175L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "天舟方案错误不等于失败无意义，也不足以否定所有方案",
+      "assumptions": [
+        "沿用风堇对两卷前后相接的推测，保留辩论双方说法"
+      ]
+    },
+    {
+      "id": "records",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.records",
+      "source_refs": [
+        "q5175L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "登记状况与长寿名声仅为待查关联，课题未获批准",
+      "assumptions": [
+        "不推登记有误或奇兽寿命失实"
+      ]
+    },
+    {
+      "id": "reports",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.reports",
+      "source_refs": [
+        "q5186L118Ref0",
+        "q5175L170Ref0",
+        "q5175L172Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "代价的回忆、传闻与证据不足可分属三层",
+      "assumptions": [
+        "即使传闻为真也不自动给控诉方提供证据"
+      ]
+    },
+    {
+      "id": "no_demigod",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.no_demigod",
+      "source_refs": [
+        "q5175L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能赐死亡不能推出当时遐蝶是半神",
+      "assumptions": [
+        "按第一手记记录时点"
+      ]
+    },
+    {
+      "id": "rejected_hypothesis",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.rejected_hypothesis",
+      "source_refs": [
+        "q5175L211Ref0",
+        "q5175L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采信第二手记全称结论，第一手记所问的实验不存在",
+      "assumptions": [
+        "按相同融合方式和纯度标准，原提问未断言存在"
+      ]
+    },
+    {
+      "id": "limited_results",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.limited_results",
+      "source_refs": [
+        "q5175L224Ref0",
+        "q5175L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "纯粹造物相对于黄金裔仍是杂质，可达结果若非修补便是牵萦",
+      "assumptions": [
+        "不保证每次实验都达到结果"
+      ]
+    },
+    {
+      "id": "different_states",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.different_states",
+      "source_refs": [
+        "q5175L233Ref0",
+        "q5175L234Ref0",
+        "q5175L235Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完整活着、早已死亡、正在死去对应三个条件判断",
+      "assumptions": [
+        "仅按那刻夏的研究评判，不添加三者穷尽假设"
+      ]
+    },
+    {
+      "id": "target_inference",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.target_inference",
+      "source_refs": [
+        "q5186L21Ref0",
+        "q5175L235Ref0",
+        "q5175L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "联读逐渐走向终结与正在死去，可解释刻法勒为何成为候选",
+      "assumptions": [
+        "另设刻法勒属于泰坦，两种措辞在此可桥接，采用二人的目标推断"
+      ]
+    },
+    {
+      "id": "research_inference",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.research_inference",
+      "source_refs": [
+        "q5175L230Ref0",
+        "q5175L252Ref0",
+        "q5175L254Ref0",
+        "q5175L255Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "手记转向泰坦，风堇推测结合并非预期且研究仍继续",
+      "assumptions": [
+        "结论为意向与推测，不指认手稿由谁带走"
+      ]
+    },
+    {
+      "id": "artificial_sky",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.artificial_sky",
+      "source_refs": [
+        "q5175L263Ref0",
+        "q5175L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "师生旧事中星空是教学装置，另有黎明机器点亮天空",
+      "assumptions": [
+        "未等同两套装置"
+      ]
+    },
+    {
+      "id": "equivalence",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.equivalence",
+      "source_refs": [
+        "q5175L306Ref0",
+        "q5175L308Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个解明命题在那刻夏主张下互推",
+      "assumptions": [
+        "两条蕴含均来自角色，不声称已找到塞纳托斯"
+      ]
+    },
+    {
+      "id": "testimony",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.testimony",
+      "source_refs": [
+        "q5175L315Ref0",
+        "q5175L317Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "依那刻夏所信，卡吕普索不同于当前瑟希斯",
+      "assumptions": [
+        "在其信念可达情形取身份，未将假名反问作等式"
+      ]
+    },
+    {
+      "id": "recognition",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.recognition",
+      "source_refs": [
+        "q5175L318Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若卡吕普索为树庭七贤人，瑟希斯自认应有察觉",
+      "assumptions": [
+        "应能察觉不推出当前记得"
+      ]
+    },
+    {
+      "id": "past_souls",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.past_souls",
+      "source_refs": [
+        "q5175L320Ref0",
+        "q5175L321Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若所见发生于死者领域，所见人物各对应过去灵魂样貌，生者不能进入",
+      "assumptions": [
+        "未从外貌直接推出本体进入"
+      ]
+    },
+    {
+      "id": "mortal_origin",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.mortal_origin",
+      "source_refs": [
+        "q5175L323Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "那刻夏认为每位泰坦都有人的演化来源",
+      "assumptions": [
+        "仅在信念可达情形，未指定具体配对"
+      ]
+    },
+    {
+      "id": "revival_tension",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.revival_tension",
+      "source_refs": [
+        "q5186LT1Ref11",
+        "q5186LT1Ref12",
+        "q5175L331Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若因火种死而复生属于同一种复生，前篇概述与那刻夏的断言矛盾",
+      "assumptions": [
+        "另设那刻夏属于人的论域，采信两处说法且按同一复生含义"
+      ]
+    },
+    {
+      "id": "replacement_scope",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.replacement_scope",
+      "source_refs": [
+        "q5175L331Ref0",
+        "q5175L333Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能令原神复生与那刻夏打算作为刻法勒重新诞生分开",
+      "assumptions": [
+        "假设刻法勒是神，不把计划视为实现或原个体复活"
+      ]
+    },
+    {
+      "id": "notebook_routes",
+      "lean_definition": "StarRail.AmphoreusPapyrusChecks.notebook_routes",
+      "source_refs": [
+        "q5175L214Ref0",
+        "q5175LO11Ref0",
+        "q5175LO12Ref0",
+        "q5175LO13Ref0",
+        "q5175L333Ref0",
+        "q5175L334Ref0",
+        "q5175L336Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后列两组选项是调查手记的同级分支，未接在那刻夏结语后",
+      "assumptions": [
+        "按原始导航节点检查"
+      ]
+    }
+  ]
+}
