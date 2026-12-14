@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-steam",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5008",
+      "title": "旧忆啊，热雾中显隐扑朔",
+      "raw_sha256": "f6f1db4ecd73d6341ff0c8b858fc3a9fb8880b36fa2c62079e23e3b92ba524a7",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "2c1515af849186c6888a1f97833fbc19925921a7800a5311f8cf0c3feec9043e",
+      "roots": [
+        "zuky11am2fT1740989340090"
+      ],
+      "nodes": [
+        {
+          "id": "zuky11am2fT1740989340090",
+          "successors": [
+            "6sjpmn6chkqT1740989452171"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "6sjpmn6chkqT1740989452171",
+          "successors": [
+            "h13ec4au3wpT1740989613096"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "h13ec4au3wpT1740989613096",
+          "successors": [
+            "f224b1p98y5T1740989848673",
+            "d5mhz1a13gT1740989848895",
+            "tgkwgmol7zT1740989849120"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "f224b1p98y5T1740989848673",
+          "successors": [
+            "th1o8g7wzzeT1740989864752"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "d5mhz1a13gT1740989848895",
+          "successors": [
+            "th1o8g7wzzeT1740989864752"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "tgkwgmol7zT1740989849120",
+          "successors": [
+            "th1o8g7wzzeT1740989864752"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "th1o8g7wzzeT1740989864752",
+          "successors": [
+            "docyrtz1axqT1740989883152",
+            "85vjh4clzkiT1740989883319",
+            "zn0s5q68iiT1740989883496"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "docyrtz1axqT1740989883152",
+          "successors": [
+            "ofqxfp0zd7fT1740989905911"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "85vjh4clzkiT1740989883319",
+          "successors": [
+            "ofqxfp0zd7fT1740989905911"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "zn0s5q68iiT1740989883496",
+          "successors": [
+            "ofqxfp0zd7fT1740989905911"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "ofqxfp0zd7fT1740989905911",
+          "successors": [
+            "bd2w5xgtcc5T1740989921303"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "bd2w5xgtcc5T1740989921303",
+          "successors": [
+            "evco1zlnl3wT1740989990303"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "evco1zlnl3wT1740989990303",
+          "successors": [
+            "6ox8dr6atjaT1740990086159"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "6ox8dr6atjaT1740990086159",
+          "successors": [
+            "xvj1k9l89s9T1740990139864"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "xvj1k9l89s9T1740990139864",
+          "successors": [
+            "7uicqfv8kooT1740990367975"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "7uicqfv8kooT1740990367975",
+          "successors": [
+            "rawhb6gychpT1740990560855"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "rawhb6gychpT1740990560855",
+          "successors": [
+            "lndzu8ru1wjT1740990694830"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "lndzu8ru1wjT1740990694830",
+          "successors": [
+            "jgwkhux04wjT1740990761165"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "jgwkhux04wjT1740990761165",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 19,
+        "edge_count": 22,
+        "roots": [
+          "zuky11am2fT1740989340090"
+        ],
+        "terminals": [
+          "jgwkhux04wjT1740990761165"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "zuky11am2fT1740989340090": [
+            "zuky11am2fT1740989340090"
+          ],
+          "6sjpmn6chkqT1740989452171": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171"
+          ],
+          "h13ec4au3wpT1740989613096": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096"
+          ],
+          "f224b1p98y5T1740989848673": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673"
+          ],
+          "d5mhz1a13gT1740989848895": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "d5mhz1a13gT1740989848895"
+          ],
+          "tgkwgmol7zT1740989849120": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "tgkwgmol7zT1740989849120"
+          ],
+          "th1o8g7wzzeT1740989864752": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752"
+          ],
+          "docyrtz1axqT1740989883152": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152"
+          ],
+          "85vjh4clzkiT1740989883319": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "85vjh4clzkiT1740989883319"
+          ],
+          "zn0s5q68iiT1740989883496": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "zn0s5q68iiT1740989883496"
+          ],
+          "ofqxfp0zd7fT1740989905911": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911"
+          ],
+          "bd2w5xgtcc5T1740989921303": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303"
+          ],
+          "evco1zlnl3wT1740989990303": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303",
+            "evco1zlnl3wT1740989990303"
+          ],
+          "6ox8dr6atjaT1740990086159": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303",
+            "evco1zlnl3wT1740989990303",
+            "6ox8dr6atjaT1740990086159"
+          ],
+          "xvj1k9l89s9T1740990139864": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303",
+            "evco1zlnl3wT1740989990303",
+            "6ox8dr6atjaT1740990086159",
+            "xvj1k9l89s9T1740990139864"
+          ],
+          "7uicqfv8kooT1740990367975": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303",
+            "evco1zlnl3wT1740989990303",
+            "6ox8dr6atjaT1740990086159",
+            "xvj1k9l89s9T1740990139864",
+            "7uicqfv8kooT1740990367975"
+          ],
+          "rawhb6gychpT1740990560855": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303",
+            "evco1zlnl3wT1740989990303",
+            "6ox8dr6atjaT1740990086159",
+            "xvj1k9l89s9T1740990139864",
+            "7uicqfv8kooT1740990367975",
+            "rawhb6gychpT1740990560855"
+          ],
+          "lndzu8ru1wjT1740990694830": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303",
+            "evco1zlnl3wT1740989990303",
+            "6ox8dr6atjaT1740990086159",
+            "xvj1k9l89s9T1740990139864",
+            "7uicqfv8kooT1740990367975",
+            "rawhb6gychpT1740990560855",
+            "lndzu8ru1wjT1740990694830"
+          ],
+          "jgwkhux04wjT1740990761165": [
+            "zuky11am2fT1740989340090",
+            "6sjpmn6chkqT1740989452171",
+            "h13ec4au3wpT1740989613096",
+            "f224b1p98y5T1740989848673",
+            "th1o8g7wzzeT1740989864752",
+            "docyrtz1axqT1740989883152",
+            "ofqxfp0zd7fT1740989905911",
+            "bd2w5xgtcc5T1740989921303",
+            "evco1zlnl3wT1740989990303",
+            "6ox8dr6atjaT1740990086159",
+            "xvj1k9l89s9T1740990139864",
+            "7uicqfv8kooT1740990367975",
+            "rawhb6gychpT1740990560855",
+            "lndzu8ru1wjT1740990694830",
+            "jgwkhux04wjT1740990761165"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 19,
+    "edges": 22
+  }
+}
