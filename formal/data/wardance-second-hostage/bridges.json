@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "jiaoqius_medical_effectiveness_requires_food_pairing",
+      "lean_definition": "StarRail.WardanceB3Checks.jiaoqius_medical_effectiveness_requires_food_pairing",
+      "source_refs": [
+        "q4247L3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "药膳配合为医术效果必要条件",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "jingliu_return_and_later_transfer_are_not_same_time_claims",
+      "lean_definition": "StarRail.WardanceB3Checks.jingliu_return_and_later_transfer_are_not_same_time_claims",
+      "source_refs": [
+        "q4247L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "镜流返回然后转押不矛盾",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "returning_hoolay_is_necessary_in_reported_unification_prophecy",
+      "lean_definition": "StarRail.WardanceB3Checks.returning_hoolay_is_necessary_in_reported_unification_prophecy",
+      "source_refs": [
+        "q4247L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预言必要方向不逆推统一",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blockade_prediction_requires_news_spreading",
+      "lean_definition": "StarRail.WardanceB3Checks.blockade_prediction_requires_news_spreading",
+      "source_refs": [
+        "q4247L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "封港预测前提为消息传开",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "partial_prophecy_success_only_reports_warleaders_presence",
+      "lean_definition": "StarRail.WardanceB3Checks.partial_prophecy_success_only_reports_warleaders_presence",
+      "source_refs": [
+        "q4247L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救出局部成真不认证所有预言",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "larger_shuttle_arrival_is_conditional_promise_with_original_time_unit",
+      "lean_definition": "StarRail.WardanceB3Checks.larger_shuttle_arrival_is_conditional_promise_with_original_time_unit",
+      "source_refs": [
+        "q4247L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大槎到港承诺不转换为整数分钟",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "taxi_starting_fare_is_six_xundi",
+      "lean_definition": "StarRail.WardanceB3Checks.taxi_starting_fare_is_six_xundi",
+      "source_refs": [
+        "q4247L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "起步价6巡镝",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prioritized_tournament_traffic_is_not_port_blockade",
+      "lean_definition": "StarRail.WardanceB3Checks.prioritized_tournament_traffic_is_not_port_blockade",
+      "source_refs": [
+        "q4247L156Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "清航路给赛船不是封港",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "chance_to_break_jade_gate_requires_harbor_ship",
+      "lean_definition": "StarRail.WardanceB3Checks.chance_to_break_jade_gate_requires_harbor_ship",
+      "source_refs": [
+        "q4247L157Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "破关机会需要港内舰船非充分",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "small_shuttle_cannot_leave_and_contact_has_not_replied",
+      "lean_definition": "StarRail.WardanceB3Checks.small_shuttle_cannot_leave_and_contact_has_not_replied",
+      "source_refs": [
+        "q4247L157Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "小船能力与失联接应不同约束",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "observed_absence_of_blockade_does_not_prove_prediction_condition_occurred",
+      "lean_definition": "StarRail.WardanceB3Checks.observed_absence_of_blockade_does_not_prove_prediction_condition_occurred",
+      "source_refs": [
+        "q4247L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未封港观察不补已满足预言条件",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hostage_threat_includes_civilians_beyond_jiaoqiu",
+      "lean_definition": "StarRail.WardanceB3Checks.hostage_threat_includes_civilians_beyond_jiaoqiu",
+      "source_refs": [
+        "q4247L184Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "人质威胁包含无辜市民",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "early_captivity_experiments_do_not_reassign_custodial_authority",
+      "lean_definition": "StarRail.WardanceB3Checks.early_captivity_experiments_do_not_reassign_custodial_authority",
+      "source_refs": [
+        "q4247L196Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "探视抽髓不等实际管辖移交曜青",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hoolays_only_knower_claim_is_explicitly_exclusive",
+      "lean_definition": "StarRail.WardanceB3Checks.hoolays_only_knower_claim_is_explicitly_exclusive",
+      "source_refs": [
+        "q4247L222Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯呼雷知的排他性限其主张",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "heart_succession_claim_keeps_same_heart_and_ritual",
+      "lean_definition": "StarRail.WardanceB3Checks.heart_succession_claim_keeps_same_heart_and_ritual",
+      "source_refs": [
+        "q4247L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一心月转移和剖胸吞食仪式为主张",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "renewed_heartbeat_is_reported_after_hopeless_captivity",
+      "lean_definition": "StarRail.WardanceB3Checks.renewed_heartbeat_is_reported_after_hopeless_captivity",
+      "source_refs": [
+        "q4247L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "今再跳动与过去绝望区分",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_help_path_has_no_witnessed_killing_scene",
+      "lean_definition": "StarRail.WardanceB3Checks.no_help_path_has_no_witnessed_killing_scene",
+      "source_refs": [
+        "q4247L164Ref0",
+        "q4247L177Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "零求援不会触发已见杀害分支",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_and_multiple_help_outcomes_are_exclusive",
+      "lean_definition": "StarRail.WardanceB3Checks.one_and_multiple_help_outcomes_are_exclusive",
+      "source_refs": [
+        "q4247L174Ref0",
+        "q4247L177Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一次多次后果同回访互斥",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "appearing_driver_requires_corresponding_help_attempt",
+      "lean_definition": "StarRail.WardanceB3Checks.appearing_driver_requires_corresponding_help_attempt",
+      "source_refs": [
+        "q4247L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "司机只在求援对应分支出现",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "appearing_guard_and_official_require_their_own_help_paths",
+      "lean_definition": "StarRail.WardanceB3Checks.appearing_guard_and_official_require_their_own_help_paths",
+      "source_refs": [
+        "q4247L169Ref0",
+        "q4247L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "士兵和勤务各保独立求援条件",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_legend_and_hoolays_certification_do_not_make_independent_history",
+      "lean_definition": "StarRail.WardanceB3Checks.old_legend_and_hoolays_certification_do_not_make_independent_history",
+      "source_refs": [
+        "q4247L201Ref0",
+        "q4247L222Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "传说加呼雷认证仍非独立史实",
+      "assumptions": [
+        "Context只记录本轮回访前求援次数，不令次数等于不同人头数；传闻与加害者归责不晋升客观事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
