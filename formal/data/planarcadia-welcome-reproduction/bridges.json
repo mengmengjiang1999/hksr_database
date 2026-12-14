@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "color_accuracy_exceeds_brush_accuracy",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.color_accuracy_exceeds_brush_accuracy",
+      "source_refs": [
+        "q6996L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两临摹指标精度分开比较",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "management_requires_art_in_pearl_account",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.management_requires_art_in_pearl_account",
+      "source_refs": [
+        "q6996L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "管理者艺术性必要条件",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tenure_correction_preserves_month_and_day_parts",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.tenure_correction_preserves_month_and_day_parts",
+      "source_refs": [
+        "q6996L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五整月又十五天不强换成一百六十五天",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "changing_painting_requires_art_understanding",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.changing_painting_requires_art_understanding",
+      "source_refs": [
+        "q6996L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "改画能力需艺术理解",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "stonehearts_count_is_ten",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.stonehearts_count_is_ten",
+      "source_refs": [
+        "q6996L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十人各为独立决策者不抹计数",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "market_worlds_follow_welt_claim",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.market_worlds_follow_welt_claim",
+      "source_refs": [
+        "q6996L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "贸易世界未来基石的瓦尔特概括",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "trade_statistics_keep_distinct_report_measures",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.trade_statistics_keep_distinct_report_measures",
+      "source_refs": [
+        "q6996L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "1263和63%为独立报告值，不据此造整数保留数",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "participants_can_hesitate_without_actual_retreat",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.participants_can_hesitate_without_actual_retreat",
+      "source_refs": [
+        "q6996L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个参与者可能犹豫非人人实际退缩",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "adopting_both_probability_readings_conflicts",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.adopting_both_probability_readings_conflicts",
+      "source_refs": [
+        "q6996L45Ref0",
+        "q6996L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真珠猜测100与姬子答0不能同时采为世界测量",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cooperative_intent_enables_bounded_information",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.cooperative_intent_enables_bounded_information",
+      "source_refs": [
+        "q6996L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "合作信息仍合理范围",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "flowering_is_only_before_game",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.flowering_is_only_before_game",
+      "source_refs": [
+        "q6996L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开花只在赛前不反向",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "round_mask_and_final_seeker_counts_agree",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.round_mask_and_final_seeker_counts_agree",
+      "source_refs": [
+        "q6996L76Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本轮八面具八名额",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_three_masks_do_not_fill_all_eight",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.current_three_masks_do_not_fill_all_eight",
+      "source_refs": [
+        "q6996L82Ref0",
+        "q6996L76Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前三小于本轮八，不推拥有对象集合包含关系",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "more_time_only_yields_possible_more_masks",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.more_time_only_yields_possible_more_masks",
+      "source_refs": [
+        "q6996L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "时间充分只保证可能更多",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reported_no_prior_control_excludes_success_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome3Checks.reported_no_prior_control_excludes_success_witness",
+      "source_refs": [
+        "q6996L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有历史实现者的角色证言",
+      "assumptions": [
+        "保留时点、说话者及预测/猜测来源；候选内容须显式同时采纳 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
