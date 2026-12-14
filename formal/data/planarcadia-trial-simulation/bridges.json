@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "begun_challenge_stops_only_after_defeat",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.begun_challenge_stops_only_after_defeat",
+      "source_refs": [
+        "q7476L365Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "挑战停止必要败者条件",
+      "assumptions": [
+        "必须挑战已开始，未推落败即自动停止 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_defeat_means_started_challenge_not_stopped",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.no_defeat_means_started_challenge_not_stopped",
+      "source_refs": [
+        "q7476L365Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开始且未落败不能停",
+      "assumptions": [
+        "同一挑战实例 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "infinite_joy_requires_infinite_life",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.infinite_joy_requires_infinite_life",
+      "source_refs": [
+        "q7476L384Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "绯英哲理的必要生命条件",
+      "assumptions": [
+        "不反推永生自然快乐 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "finite_life_blocks_stated_infinite_pursuit",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.finite_life_blocks_stated_infinite_pursuit",
+      "source_refs": [
+        "q7476L384Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "必要条件逆否",
+      "assumptions": [
+        "采用角色哲理而非自然定律 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "bleeding_triggers_claimed_fear_fuel",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.bleeding_triggers_claimed_fear_fuel",
+      "source_refs": [
+        "q7476L505Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战斗流血到透屏恐惧愿力",
+      "assumptions": [
+        "不填具体接受者身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pain_contradiction_needs_same_pain_scope",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.pain_contradiction_needs_same_pain_scope",
+      "source_refs": [
+        "q7476L545Ref0",
+        "q7476L546Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "抹痛与痛苦一直在的候选矛盾",
+      "assumptions": [
+        "同一受术者/痛苦种类/时段的否定桥显式给出 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fear_tears_are_reported_even_with_erasure",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.fear_tears_are_reported_even_with_erasure",
+      "source_refs": [
+        "q7476L545Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保留术后害怕流泪证言",
+      "assumptions": [
+        "不私改为无任何情绪 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "corpse_school_survivor_not_citywide_quantifier",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.corpse_school_survivor_not_citywide_quantifier",
+      "source_refs": [
+        "q7476L497Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一生还限定学院现场学生",
+      "assumptions": [
+        "没有全城唯一的量词升级 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mask_already_imprinted",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.mask_already_imprinted",
+      "source_refs": [
+        "q7476L152Ref0",
+        "q7476L156Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "面具魂形已印与临时票有效分别保留",
+      "assumptions": [
+        "不把临时门票等同永久完整权能 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pain_statements_jointly_satisfiable_without_bridge",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.pain_statements_jointly_satisfiable_without_bridge",
+      "source_refs": [
+        "q7476L545Ref0",
+        "q7476L546Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无同义痛苦桥的相容模型",
+      "assumptions": [
+        "不同命题可共存，不宣称医学解释确定 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "edited_video_not_trailblazer_commitment",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.edited_video_not_trailblazer_commitment",
+      "source_refs": [
+        "q7476L484Ref0",
+        "q7476L485Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "承认恶剪仍不使视频话语成为真实立场",
+      "assumptions": [
+        "双源模型，视频嵌套角色不当本尊承诺 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "four_component_intentions_not_completed_activation",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.four_component_intentions_not_completed_activation",
+      "source_refs": [
+        "q7476L555Ref0",
+        "q7476L556Ref0",
+        "q7476L557Ref0",
+        "q7476L558Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四个自我部件意图尚不是雕像活化",
+      "assumptions": [
+        "所有计划仍为intentions，不把将来当完成 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "xing_only_wording_does_not_spawn_second_character",
+      "lean_definition": "StarRail.PlanarcadiaTrial5Checks.xing_only_wording_does_not_spawn_second_character",
+      "source_refs": [
+        "q7476L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星形象的女性复数台词分支守卫",
+      "assumptions": [
+        "穹形象未触发该分支，不新建另一个开拓者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
