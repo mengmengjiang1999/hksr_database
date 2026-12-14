@@ -3,3 +3,11 @@ import StarRail.Regression
 import StarRail.WorldRules
 import StarRail.Witness
 import StarRail.StoryChecks
+import StarRail.RichCore
+import StarRail.RichRecords
+import StarRail.RichRegression
+import StarRail.SemanticCases
+import StarRail.StationA
+import StarRail.StationB
+import StarRail.StationC
+import StarRail.RichInstances

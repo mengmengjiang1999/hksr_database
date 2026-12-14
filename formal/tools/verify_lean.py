@@ -62,6 +62,8 @@ def main():
     if not re.search(r"Lean \(version " + re.escape(expected) + r"(?:,|\))", version):
         raise RuntimeError("compiler version does not match lean-toolchain: " + expected)
     run([lake, "build"], env)
+    if (FORMAL / "BridgeAudit.lean").exists():
+        run([lake, "env", "lean", "BridgeAudit.lean"], env)
     audit_output = run([lake, "env", "lean", "Audit.lean"], env)
     audited = check_audit(audit_output)
     summary = re.search(r"^Audited (\d+) StarRail theorem declarations$", audit_output, re.MULTILINE)

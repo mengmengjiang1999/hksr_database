@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "q2240-path-birth-persistence",
+      "source_refs": [
+        "q2240Ref36P018",
+        "q2240Ref36P030",
+        "q2240Ref36P041",
+        "q2240Ref36P044"
+      ],
+      "lean_definition": "StarRail.StationC.PathReading",
+      "reading": "将阿基维利/开拓命途的出生开启、已陨落与目前开放放进同一PathHistory解释；由出生开启及持续规则推出观察时仍开放。",
+      "assumptions": [
+        "采纳姬子关于星神来历、命途开启和持续的说法作为候选规则，不是全局公理。",
+        "明确将开拓命途的此处执掌者绑定阿基维利，并将已陨落解释为观察时该执掌者不再存活。",
+        "出生在观察之前；仅给严格先后，不给原作日期、寿命、间隔或全部星神与命途的一一对应。",
+        "PathReading的两个等价桥连接真实q2240源约束与同一语义历史；开放结论的推理不以已报道的当前开放为前提。",
+        "每个规则对任意名称及整数时点量化；具体见证只选择相对坐标，不声称只有一条命途。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "q2240-current-stability-and-uncertain-suppression",
+      "source_refs": [
+        "q2240Ref36P092",
+        "q2240Ref14P039"
+      ],
+      "lean_definition": "StarRail.StationC.ForecastReading",
+      "reading": "当前稳定且不造成外部畸变，与未来压制不能保证在全部认知备选历史成功并存；实际未来可以始终无畸变，也可以稍后有畸变。",
+      "assumptions": [
+        "采纳瓦尔特当前状态说明，并把登车后风险说明与跃迁前状态说明对齐为同一预报问题。",
+        "considered表示认知上保留的历史，不是已证实可实现的物理世界；没有把没有把握直接推出客观必然失败。",
+        "备选历史共享当前观测；实际历史属于该集合，因而不会利用空集合证明知道或保证。",
+        "无法保证只否定所有备选历史上每次所需压制都成功，不推出实际历史会失败。",
+        "见证在一个备选未来同时放置压制失败与外部畸变，但不增加压制失败必定导致畸变的普遍因果规则。",
+        "一般语义允许任意History类型；Bool仅作两个见证历史的编号，不是真实时间线数量，也不赋概率。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "q2240-containment-with-unknown-cause",
+      "source_refs": [
+        "q2240Ref12P004",
+        "q2240Ref00P079",
+        "q2240Ref00P080",
+        "q2240Ref00P096"
+      ],
+      "lean_definition": "StarRail.StationC.ContainmentReading",
+      "reading": "将主角体内星核作为各认知备选情形的共同事实，黑塔不知道原因表示没有一种解释在所有备选情形都成立。",
+      "assumptions": [
+        "将姬子所说体内星核与黑塔谈论的主角容纳星核绑定为同一待解释事实；仍是显式采纳，不自动合并所有人物说法。",
+        "unknownWhy否定黑塔已识别出某个具体解释；它不否定体内星核，也不表示没有原因。",
+        "一般语义对任意Situation与Cause类型定义，不使用有限姓名表封闭原因域。",
+        "Nat见证只是匿名解释索引；每情形存在解释但没有跨全部情形不变的解释，并未为星核机制补写物理原因。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "q2240-hidden-ending-contact-and-fate",
+      "source_refs": [
+        "q2240Ref06P003"
+      ],
+      "lean_definition": "StarRail.StationC.ContactReading",
+      "reading": "隐藏留站结局中至少两次回访后列车直接联系中断，同时存在旅行者间接转述；消息记录不能决定列车是否毁灭。",
+      "assumptions": [
+        "只适用于留站隐藏结局，不把它与正常登车的未来合并。",
+        "对再也没有消息采用列车直接或持续联系中断的渠道解读，以区别同段后续旅行者的转述；这是候选语用解释。",
+        "数次只给至少两次不同回访；见证恰取两次，不声称原作准确次数。",
+        "旅行者转述的结局内容未披露；不能补成死亡、失败或幸存。",
+        "销毁与未销毁两种见证保留相同联系记录和全部已选源约束；destroyed不等同所有乘客死亡。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "q2240-destruction-nanook-coreference",
+      "source_refs": [
+        "q2240Ref36P032",
+        "q2240Ref36P085"
+      ],
+      "lean_definition": "StarRail.StationC.DestructionAlias",
+      "reading": "36.032的毁灭星神与36.085明确命名的纳努克采用同一所指，允许在该采用解释下转移谓词；两个字面名字并不相等。",
+      "assumptions": [
+        "36.032单句不含纳努克名字，必须同时保留36.085的别名支持。",
+        "此共指不把神秘/智识等其他星神标签自动补成原文未给的真名。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "q2240-joint-selected-interpretation",
+      "source_refs": [
+        "q2240Ref36P018",
+        "q2240Ref36P030",
+        "q2240Ref36P041",
+        "q2240Ref36P044",
+        "q2240Ref36P092",
+        "q2240Ref14P039",
+        "q2240Ref12P004",
+        "q2240Ref00P079",
+        "q2240Ref00P080",
+        "q2240Ref00P096",
+        "q2240Ref06P003"
+      ],
+      "lean_definition": "StarRail.StationC.joint_station_c_nonempty",
+      "reading": "四组共享解释可以同时成立，并与完整MainStory.constraints的同一个source世界共同满足；不是四个相互独立的空前提定理。",
+      "assumptions": [
+        "组合各bridge声明的采纳和范围限制，没有自动升级为原作全局真理。",
+        "见证固定源语境世界，显式连接所选事实与扩展解释；不声称已补全任务2240所有子句。",
+        "具体0/1和加减1只是构造有序模型点，所有主要存在定理允许任意符合顺序的坐标。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "rich-path-formula-equivalence",
+      "source_refs": [
+        "q2240Ref36P044"
+      ],
+      "lean_definition": "StarRail.RichInstances.path_formula_iff_persistence",
+      "reading": "生成命途持续公式在String⊕Int解释中等价于WorldRules.PathPersists；通用定理通过这条等价桥使用相同规则。",
+      "assumptions": [
+        "命途域覆盖任意字符串名称、时间域覆盖全部整数，不是有限名字/时点样本。",
+        "notBefore(later,earlier)解释为earlier≤later；pathOpenAt使用同一个PathHistory.isOpen。",
+        "整数只给相对顺序坐标，不赋原作日期。"
+      ],
+      "status": "candidate_interpretation"
+    }
+  ]
+}

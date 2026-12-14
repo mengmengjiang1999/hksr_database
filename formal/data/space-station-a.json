@@ -4018,13 +4018,13 @@
       "source_ref": "q2199Ref123",
       "scope": "q2199Scope69",
       "kind": "testimony",
-      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "reading": "阿兰只声称本次由他开启了最上层电梯口；不排除其他出口先前已由别的操作开启。量化的动作唯一性候选解释见 StationA.OnlyTopExit，当前开放状态唯一性需要另外的历史桥接前提。",
       "formula": {
         "op": "and",
         "left": {
           "op": "atom",
-          "subject": "中央电梯",
-          "predicate": "已开启出口范围",
+          "subject": "阿兰",
+          "predicate": "本次开启动作的出口范围",
           "object": "仅最上层"
         },
         "right": {

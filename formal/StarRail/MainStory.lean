@@ -854,7 +854,7 @@ def q2199ElevatorAtTop : Constraint :=
 
 def q2199OnlyTopExit : Constraint :=
   { id := "q2199OnlyTopExit", scope := q2199Scope69,
-    formula := .conj (.atom ⟨"中央电梯", "已开启出口范围", "仅最上层"⟩) (.atom ⟨"阿兰", "开启", "最上层电梯口"⟩),
+    formula := .conj (.atom ⟨"阿兰", "本次开启动作的出口范围", "仅最上层"⟩) (.atom ⟨"阿兰", "开启", "最上层电梯口"⟩),
     sourceRef := "q2199Ref123" }
 
 def q2199ArlanMobility17 : Constraint :=

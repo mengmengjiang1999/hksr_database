@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "hinkel-procedure",
+      "source_refs": [
+        "q2198ref035",
+        "q2198ref036"
+      ],
+      "lean_definition": "StarRail.StationB.CorrectInput",
+      "reading": "从方向到设备的完整映射和按顺序给出的三步程序确定正确方向序列。",
+      "assumptions": [
+        "设备名指同一套仪器；方向映射在当前调试阶段不变。",
+        "正确性指程序匹配，不证明已经执行或物理调试成功。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "light-cone-license",
+      "source_refs": [
+        "q2198ref013"
+      ],
+      "lean_definition": "StarRail.StationB.SoleTechnologyLicense",
+      "reading": "据姬子所知，公司获得且唯一获得流光忆庭的光锥化技术授权。",
+      "assumptions": [
+        "采用姬子限定语境中的陈述；不自动当作全知世界事实。",
+        "持有光锥不等于持有光锥化技术授权。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "rich-ipc-formula-equivalence",
+      "source_refs": [
+        "q2198ref013"
+      ],
+      "lean_definition": "StarRail.RichInstances.ipc_formula_iff_sole_technology_license",
+      "reading": "生成JSON公式在明确解释模型中的满足关系等价于实际参与授权推理的SoleTechnologyLicense，防止语法样例与证明模块脱节。",
+      "assumptions": [
+        "Entity为任意类型，所有Entity都在此量化域；公司、忆庭与技术名称由显式denote解释。",
+        "授权关系解释同时核对授权方与技术对象，并使用相同licensed谓词；不添加持有即授权规则。"
+      ],
+      "status": "candidate_interpretation"
+    },
+    {
+      "id": "rich-evacuation-formula-equivalence",
+      "source_refs": [
+        "q2198ref023"
+      ],
+      "lean_definition": "StarRail.RichInstances.evacuation_formula_iff_all_researchers",
+      "reading": "生成避难全称公式等价于任意对象域上的researcher→evacuated，未把非科员生命并入量化前件。",
+      "assumptions": [
+        "科员和完成避难由各自参数谓词给定；科员域不限于具名角色列表。",
+        "采用艾丝妲当前避难陈述的限定语境，不自动合并其他时刻。"
+      ],
+      "status": "candidate_interpretation"
+    }
+  ]
+}
