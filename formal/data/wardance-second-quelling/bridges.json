@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "eyewitness_death_report_is_within_feixiaos_inner_confrontation",
+      "lean_definition": "StarRail.WardanceB12Checks.eyewitness_death_report_is_within_feixiaos_inner_confrontation",
+      "source_refs": [
+        "q4197L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死亡目击声称在内心场景",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fear_scene_is_identified_as_internal_fear_representation",
+      "lean_definition": "StarRail.WardanceB12Checks.fear_scene_is_identified_as_internal_fear_representation",
+      "source_refs": [
+        "q4197L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "恐惧场景不是联盟现实指控",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "accepting_offer_triggers_promised_cure_only_inside_inner_scene",
+      "lean_definition": "StarRail.WardanceB12Checks.accepting_offer_triggers_promised_cure_only_inside_inner_scene",
+      "source_refs": [
+        "q4197L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "点头治愈的条件诱诺在内景不外推",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feixiao_states_refusal_of_hoolays_path",
+      "lean_definition": "StarRail.WardanceB12Checks.feixiao_states_refusal_of_hoolays_path",
+      "source_refs": [
+        "q4197L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝继续呼雷道路",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_bloody_hands_memory_does_not_name_a_victim",
+      "lean_definition": "StarRail.WardanceB12Checks.first_bloody_hands_memory_does_not_name_a_victim",
+      "source_refs": [
+        "q4197L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "童年沾血未指伤者或死亡",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "childhood_separation_does_not_state_companions_death",
+      "lean_definition": "StarRail.WardanceB12Checks.childhood_separation_does_not_state_companions_death",
+      "source_refs": [
+        "q4197L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失散未知去向不等凝梨死",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "escaped_child_meets_unnamed_flying_cloud_knight_woman",
+      "lean_definition": "StarRail.WardanceB12Checks.escaped_child_meets_unnamed_flying_cloud_knight_woman",
+      "source_refs": [
+        "q4197L68Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遇飞行云骑女人不填姓名",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "returning_to_homeland_finds_chasm_not_reported_rescue_success",
+      "lean_definition": "StarRail.WardanceB12Checks.returning_to_homeland_finds_chasm_not_reported_rescue_success",
+      "source_refs": [
+        "q4197L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "返乡深壑不等已经救出伙伴",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "childhood_wishing_star_interpretation_is_later_corrected",
+      "lean_definition": "StarRail.WardanceB12Checks.childhood_wishing_star_interpretation_is_later_corrected",
+      "source_refs": [
+        "q4197L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "童年流星理解后来修正",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lack_of_answer_is_scoped_to_feixiaos_petition",
+      "lean_definition": "StarRail.WardanceB12Checks.lack_of_answer_is_scoped_to_feixiaos_petition",
+      "source_refs": [
+        "q4197L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未回应限飞霄此祈求",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feixiaos_goal_is_more_survivors_not_world_domination",
+      "lean_definition": "StarRail.WardanceB12Checks.feixiaos_goal_is_more_survivors_not_world_domination",
+      "source_refs": [
+        "q4197L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "多一人生还目标不等族群统治",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "identity_takeover_is_apparitions_intent_not_identity_equality",
+      "lean_definition": "StarRail.WardanceB12Checks.identity_takeover_is_apparitions_intent_not_identity_equality",
+      "source_refs": [
+        "q4197L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "取代飞霄只是敌影意图",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "oath_is_lifelong_not_promise_of_eternal_life",
+      "lean_definition": "StarRail.WardanceB12Checks.oath_is_lifelong_not_promise_of_eternal_life",
+      "source_refs": [
+        "q4197L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "终生誓言不保证不死",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "external_narrative_independently_reports_hoolays_fall",
+      "lean_definition": "StarRail.WardanceB12Checks.external_narrative_independently_reports_hoolays_fall",
+      "source_refs": [
+        "q4197L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "外部叙述独立给呼雷败亡",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_remaining_local_wolf_soldiers_are_subdued_after_leaders_fall",
+      "lean_definition": "StarRail.WardanceB12Checks.all_remaining_local_wolf_soldiers_are_subdued_after_leaders_fall",
+      "source_refs": [
+        "q4197L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次残兵无力且全被镇压",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "jiaoqiu_found_critically_ill_is_not_narrated_as_corpse",
+      "lean_definition": "StarRail.WardanceB12Checks.jiaoqiu_found_critically_ill_is_not_narrated_as_corpse",
+      "source_refs": [
+        "q4197L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "找到椒丘垂危不等尸体",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "apparition_swallowing_claim_does_not_establish_external_swallowing",
+      "lean_definition": "StarRail.WardanceB12Checks.apparition_swallowing_claim_does_not_establish_external_swallowing",
+      "source_refs": [
+        "q4197L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幻影声称吞月不自动外部采信",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fear_projection_accusation_does_not_establish_actual_friendly_fire",
+      "lean_definition": "StarRail.WardanceB12Checks.fear_projection_accusation_does_not_establish_actual_friendly_fire",
+      "source_refs": [
+        "q4197L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幻景友军屠杀指控不成真实战损",
+      "assumptions": [
+        "内心战场、恐惧幻景、嵌套童年记忆与外部叙述分开；不得借幻影填现实事实。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
