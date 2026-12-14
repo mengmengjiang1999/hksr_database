@@ -869,3 +869,7 @@ import StarRail.Crown12531
 import StarRail.Crown12531Extra
 import StarRail.Crown1Graph
 import StarRail.Crown1Checks
+import StarRail.Crown22532
+import StarRail.Crown22532Extra
+import StarRail.Crown2Graph
+import StarRail.Crown2Checks
