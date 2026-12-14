@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "fate",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.fate",
+      "source_refs": [
+        "q5665L55Ref0",
+        "q5665L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "常解读不准与命运确定",
+      "assumptions": [
+        "神谕解释和命运本身分开"
+      ]
+    },
+    {
+      "id": "ownership",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.ownership",
+      "source_refs": [
+        "q5665L89Ref0",
+        "q5665L90Ref0",
+        "q5665L91Ref0",
+        "q5665L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个孩子的归属争议",
+      "assumptions": [
+        "仅在同一物、不同人且所有权排他时冲突"
+      ]
+    },
+    {
+      "id": "empty_box",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.empty_box",
+      "source_refs": [
+        "q5665L139Ref0",
+        "q5665L143Ref0",
+        "q5665L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先称找到牌后只见盒子",
+      "assumptions": [
+        "除非找到两者蕴含牌必在盒里，否则不构成直接冲突"
+      ]
+    },
+    {
+      "id": "savior",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.savior",
+      "source_refs": [
+        "q5665L239Ref0",
+        "q5665L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救世主是唯一无负面意象的牌",
+      "assumptions": [
+        "范围限于神谕牌，所抽牌面不当作实际身份"
+      ]
+    },
+    {
+      "id": "refuge",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.refuge",
+      "source_refs": [
+        "q5665L405Ref0",
+        "q5665L406Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "生命扭曲与避难地点",
+      "assumptions": [
+        "生命和地点分别量化，幸免的必要条件不是所有人实际获救"
+      ]
+    },
+    {
+      "id": "two_entrants",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.two_entrants",
+      "source_refs": [
+        "q5665L408Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两位能进迷境的人",
+      "assumptions": [
+        "按村长当时的说法限定人域"
+      ]
+    },
+    {
+      "id": "third_entrant",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.third_entrant",
+      "source_refs": [
+        "q5665L22Ref0",
+        "q5665L408Ref0",
+        "q5665L643Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若开拓者也是实际进入者",
+      "assumptions": [
+        "须把观演算作本人可进入且开拓者不同于两人，才冲突"
+      ]
+    },
+    {
+      "id": "acting",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.acting",
+      "source_refs": [
+        "q5665L22Ref0",
+        "q5665L643Ref0",
+        "q5665L644Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "扮演请求与其他英雄的视角",
+      "assumptions": [
+        "可能并无对应真人只是一种猜测"
+      ]
+    },
+    {
+      "id": "alternative_explanations",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.alternative_explanations",
+      "source_refs": [
+        "q5665L643Ref0",
+        "q5665L644Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不同分支同一演出解释",
+      "assumptions": [
+        "相同主张不叠加证据"
+      ]
+    },
+    {
+      "id": "scales",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.scales",
+      "source_refs": [
+        "q5665L531Ref0",
+        "q5665L599Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "天平仍称量与万敌的称呼承诺",
+      "assumptions": [
+        "须以纸牌获胜才触发承诺"
+      ]
+    },
+    {
+      "id": "units",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.units",
+      "source_refs": [
+        "q5665L649Ref0",
+        "q5665L658Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十三次心跳与末日三小时",
+      "assumptions": [
+        "分属不同幕，不换算为同一时段"
+      ]
+    },
+    {
+      "id": "year_alignment",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.year_alignment",
+      "source_refs": [
+        "q5665L493Ref0",
+        "q5665L694Ref0",
+        "q5665L999Ref0",
+        "q5058L400Ref0",
+        "q5055L273Ref0",
+        "q5486L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回溯、角斗、记忆终点和此前纪事的年号",
+      "assumptions": [
+        "同一光历的数字对照，不同记忆或月份不合成同一事件"
+      ]
+    },
+    {
+      "id": "oracle_echo",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.oracle_echo",
+      "source_refs": [
+        "q5665L717Ref0",
+        "q5665L775Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次转述的神谕同文",
+      "assumptions": [
+        "来古士和阿格莱雅各自转述"
+      ]
+    },
+    {
+      "id": "cycles",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.cycles",
+      "source_refs": [
+        "q5665L718Ref0",
+        "q5665L817Ref0",
+        "q5665L994Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相似结局数加一等于本轮序数，字幕初始倒计数与之等值",
+      "assumptions": [
+        "三处时间与计数对象各自保留"
+      ]
+    },
+    {
+      "id": "flashbacks",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.flashbacks",
+      "source_refs": [
+        "q5665L725Ref0",
+        "q5665L731Ref0",
+        "q5665L739Ref0",
+        "q5665L750Ref0",
+        "q5665L761Ref0",
+        "q5665L774Ref0",
+        "q5665L783Ref0",
+        "q5665L790Ref0",
+        "q5665L718Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "八个编号不同且属于已述范围，播放顺序并非递增",
+      "assumptions": [
+        "按正整数轮次与前述次数比较，不将展示顺序补为时间线"
+      ]
+    },
+    {
+      "id": "distinct_options",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.distinct_options",
+      "source_refs": [
+        "q5665L75Ref0",
+        "q5665L76Ref0",
+        "q5665L77Ref0",
+        "q5665L79Ref0",
+        "q5665L80Ref0",
+        "q5665L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三种木头人选择分开，即使后两项末句相同",
+      "assumptions": [
+        "按正文内嵌话轮范围核对"
+      ]
+    },
+    {
+      "id": "memory_owner",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.memory_owner",
+      "source_refs": [
+        "q5665L818Ref0",
+        "q5665L830Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来古士所称记忆主人和涌入记忆的标识",
+      "assumptions": [
+        "不由此直接推出当前身体同一"
+      ]
+    },
+    {
+      "id": "calculation",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.calculation",
+      "source_refs": [
+        "q5643L191Ref0",
+        "q5665L837Ref0",
+        "q5665L838Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被弃权杖持续求解与翁法罗斯身份说明",
+      "assumptions": [
+        "联系来古士两处说明，不据此认定所有权杖同一"
+      ]
+    },
+    {
+      "id": "original_cycle",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.original_cycle",
+      "source_refs": [
+        "q5665L876Ref0",
+        "q5665L878Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最初再创世已归还十二枚",
+      "assumptions": [
+        "推演基本属实不自动证明每一细节"
+      ]
+    },
+    {
+      "id": "different_models",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.different_models",
+      "source_refs": [
+        "q5665L892Ref0",
+        "q5665L893Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个模型标识区分人物",
+      "assumptions": [
+        "须模型名为单值且两个标识指称不同"
+      ]
+    },
+    {
+      "id": "destruction",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.destruction",
+      "source_refs": [
+        "q5665L895Ref0",
+        "q5665L896Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "升格与铁墓结局预告",
+      "assumptions": [
+        "局限于最初再创世的预测，不外推为所有轮回已发生"
+      ]
+    },
+    {
+      "id": "reset_intent",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.reset_intent",
+      "source_refs": [
+        "q5665L917Ref0",
+        "q5665L918Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "今后昔涟的重置能力与阻止再创世意图",
+      "assumptions": [
+        "区分昔涟预测及意图，不推已经永久成功"
+      ]
+    },
+    {
+      "id": "resolve",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.resolve",
+      "source_refs": [
+        "q5665L932Ref0",
+        "q5665L939Ref0",
+        "q5665L941Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回到起点与坚守分别有前件",
+      "assumptions": [
+        "离去、未能破局、白厄未熄灭各自作为条件"
+      ]
+    },
+    {
+      "id": "each_future",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.each_future",
+      "source_refs": [
+        "q5665L927Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每个未来的她做出同一选择",
+      "assumptions": [
+        "只在昔涟信念可及世界内量化"
+      ]
+    },
+    {
+      "id": "separation",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.separation",
+      "source_refs": [
+        "q5665L975Ref0",
+        "q5665L977Ref0",
+        "q5665L979Ref0",
+        "q5665L983Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "心中英雄的象征和独行决定",
+      "assumptions": [
+        "模拟生命与有陪伴的条件分别保留"
+      ]
+    },
+    {
+      "id": "starting_point",
+      "lean_definition": "StarRail.AmphoreusHomelandChecks.starting_point",
+      "source_refs": [
+        "q5665L999Ref0",
+        "q5665L1001Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回到逐火起始年号与阳雷骑士未取火",
+      "assumptions": [
+        "按卡厄斯兰那此时叙述，不把证明凡人弑神等同于取火"
+      ]
+    }
+  ]
+}
