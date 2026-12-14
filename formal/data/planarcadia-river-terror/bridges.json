@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "fable_reward_requires_single_filling_object",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.fable_reward_requires_single_filling_object",
+      "source_refs": [
+        "q7804L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寓言中一物填口才给奖励",
+      "assumptions": [
+        "双层转述和承诺内容分别采用；每人存在其填口物不强为共同物 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "corrected_gaze_distinguishes_named_gods",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.corrected_gaze_distinguishes_named_gods",
+      "source_refs": [
+        "q7804L29Ref0",
+        "q7804L30Ref0",
+        "q7804L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自述注视者为阿哈且非奥博洛斯",
+      "assumptions": [
+        "名字不预设不同，由同场正反谓词和内容采纳导出 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "offense_rule_keeps_admissible_scope",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.offense_rule_keeps_admissible_scope",
+      "source_refs": [
+        "q7804L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前辈可冒犯范围内曾冒犯并逃生",
+      "assumptions": [
+        "未推出每位星神都可冒犯 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wearing_device_yields_claimed_effect",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.wearing_device_yields_claimed_effect",
+      "source_refs": [
+        "q7804L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "戴上道具是所称变聪明条件",
+      "assumptions": [
+        "修正名称种类未知原理被误并入前件；此效果仍火花说法，94另说只合理化猜测 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "eating_rule_is_only_forward",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.eating_rule_is_only_forward",
+      "source_refs": [
+        "q7804L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被吃则消失",
+      "assumptions": [
+        "不得反推凡消失都被吃或贪饕即归寂 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "recovery_promise_has_upper_bound",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.recovery_promise_has_upper_bound",
+      "source_refs": [
+        "q7804L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "追回承诺时限不出半日",
+      "assumptions": [
+        "上界不是恰半日，不推现在已追回 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "researcher_reports_death_and_concealment",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.researcher_reports_death_and_concealment",
+      "source_refs": [
+        "q7804L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阮梅直接断言已死且被掩盖",
+      "assumptions": [
+        "并非所有后续研究推测都由此证实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "another_life_researcher_exists",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.another_life_researcher_exists",
+      "source_refs": [
+        "q7804L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有不同于阮梅的天才研究生命",
+      "assumptions": [
+        "由明示不等号，不靠名称不同；不在该句擅补名字 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_creation_taste_loss_is_scoped",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.old_creation_taste_loss_is_scoped",
+      "source_refs": [
+        "q7804L197Ref0",
+        "q7804L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "古时点全部贪饕造物失去味蕾",
+      "assumptions": [
+        "采用研究者外推内容，不自动跨到当前及所有世界 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "named_species_loses_taste_factor",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.named_species_loses_taste_factor",
+      "source_refs": [
+        "q7804L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三类中的渊兽遗传无味觉器官因子",
+      "assumptions": [
+        "显式种类sort，不把命名列表当全部物种 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "simulation_limit_is_explicit",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.simulation_limit_is_explicit",
+      "source_refs": [
+        "q7804L201Ref0",
+        "q7804L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "模拟宇宙找到分歧仍不能证明上述历史理论",
+      "assumptions": [
+        "不能将研究启发当已证明 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "known_secret_count_increases_by_three",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.known_secret_count_increases_by_three",
+      "source_refs": [
+        "q7804L210Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知情者2到5的差为3",
+      "assumptions": [
+        "只计数比较，不补三人身份或未来人数 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "visited_place_is_unwelcoming",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.visited_place_is_unwelcoming",
+      "source_refs": [
+        "q7804L234Ref0",
+        "q7804L235Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前往者所在地点不欢迎未抵",
+      "assumptions": [
+        "单向关系，未推所有不欢迎处都去过；下一步去列车仅猜测 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "death_assertion_does_not_automatically_settle_world_truth",
+      "lean_definition": "StarRail.PlanarcadiaRiver3Checks.death_assertion_does_not_automatically_settle_world_truth",
+      "source_refs": [
+        "q7804L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "研究者断言本身不作为事实公理",
+      "assumptions": [
+        "非空sort全真反例，仅否定自动推论，不宣告奥博洛斯实际活着 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

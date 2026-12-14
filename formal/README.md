@@ -282,6 +282,8 @@
 
 [《沉于生者的忘川·神人共食的生贽》](docs/planarcadia-river-feast-acceptance.md)覆盖 1 篇、101 段对白、0 个选项和 2 个模板块。新增 12 条剧情定理。
 
+[《沉于生者的忘川·谜与恐怖的乐园》](docs/planarcadia-river-terror-acceptance.md)覆盖 1 篇、240 段对白、5 个选项和 2 个模板块。新增 14 条剧情定理。
+
 ## 空间站基础范围
 
 用户确认先处理开篇空间站的六个任务：
@@ -297,7 +299,7 @@
 
 六任务文本已由助手通读并交叉复核，保存审核记录；尚未经用户或领域专家逐条复核，不能当作人工标注金标准。对白账本的open_work已为0，旧coverage/deferred文件保留前阶段状态，不应再用作当前工作缺口计数。**覆盖检查和AST编译不等于自然语言忠实性的证明。** 当前基础相容见证只针对上述529条所选约束，不证明新增解释可同时采用，更不证明整个崩铁世界观没有冲突。
 
-来源层另外索引、导出了既有下载中的 **263 篇主线：214 篇开拓任务、49 篇开拓续闻**。原归档已验收 199/263 篇，[新增米游社来源](data/additional-wiki.json)已验收 3/9 篇。共验收 202 份来源。未验收的材料仍属来源整理或边界盘点，未计入语义完成度。原归档中的游戏版本标签范围为 1.0～4.4；它不是对当前最新版本完整性的承诺。数量、地区、缺口和原始指纹见[来源审计](docs/corpus-audit.md)与[脱敏清单](data/corpus-inventory.json)。
+来源层另外索引、导出了既有下载中的 **263 篇主线：214 篇开拓任务、49 篇开拓续闻**。原归档已验收 200/263 篇，[新增米游社来源](data/additional-wiki.json)已验收 3/9 篇。共验收 203 份来源。未验收的材料仍属来源整理或边界盘点，未计入语义完成度。原归档中的游戏版本标签范围为 1.0～4.4；它不是对当前最新版本完整性的承诺。数量、地区、缺口和原始指纹见[来源审计](docs/corpus-audit.md)与[脱敏清单](data/corpus-inventory.json)。
 
 这些来源是**米游社 Wiki 转录快照**，未经本项目独立逐字核对游戏原始脚本。采集数据库中的 `wiki/verified` 是来源处理状态，`verified` 不表示说话者说的都是真的，也不表示翻译成 Lean 的解释已经得到官方确认。
 
@@ -368,7 +370,7 @@ python3 formal/tools/semantic_bridges.py --check
 python3 formal/tools/clauses.py --check --require-complete
 python3 formal/tools/supplement.py --check
 python3 formal/tools/chapter_graph.py --check
-python3 formal/tools/extension.py --config formal/data/planarcadia-river-feast/stage.json --check --chain
+python3 formal/tools/extension.py --config formal/data/planarcadia-river-terror/stage.json --check --chain
 python3 -m unittest discover -s formal/tests -v
 ```
 

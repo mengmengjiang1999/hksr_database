@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-river-terror",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7804",
+      "title": "谜与恐怖的乐园",
+      "raw_sha256": "5930a88a57412f357ee3db124e5619618460a83575fcca4861ab019b0f4bb54f",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "59a3c74d8689e1b77af28030c7080be67d92d8f6b406279c6cfc1c5d655e2100",
+      "roots": [
+        "wwb7hgjf4gT1783999105812"
+      ],
+      "nodes": [
+        {
+          "id": "wwb7hgjf4gT1783999105812",
+          "successors": [
+            "88wxcq575kvT1783999134952",
+            "9kolwh8w14T1783999144223",
+            "saa2n7g8gxT1783999162143",
+            "3zjbaddkd69T1783999172683",
+            "cm1552km4g7T1783999184176"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "88wxcq575kvT1783999134952",
+          "successors": [
+            "cm1552km4g7T1783999184176"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "9kolwh8w14T1783999144223",
+          "successors": [
+            "cm1552km4g7T1783999184176"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "saa2n7g8gxT1783999162143",
+          "successors": [
+            "cm1552km4g7T1783999184176"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "3zjbaddkd69T1783999172683",
+          "successors": [
+            "cm1552km4g7T1783999184176"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "cm1552km4g7T1783999184176",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 6,
+        "edge_count": 9,
+        "roots": [
+          "wwb7hgjf4gT1783999105812"
+        ],
+        "terminals": [
+          "cm1552km4g7T1783999184176"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "wwb7hgjf4gT1783999105812": [
+            "wwb7hgjf4gT1783999105812"
+          ],
+          "88wxcq575kvT1783999134952": [
+            "wwb7hgjf4gT1783999105812",
+            "88wxcq575kvT1783999134952"
+          ],
+          "9kolwh8w14T1783999144223": [
+            "wwb7hgjf4gT1783999105812",
+            "9kolwh8w14T1783999144223"
+          ],
+          "saa2n7g8gxT1783999162143": [
+            "wwb7hgjf4gT1783999105812",
+            "saa2n7g8gxT1783999162143"
+          ],
+          "3zjbaddkd69T1783999172683": [
+            "wwb7hgjf4gT1783999105812",
+            "3zjbaddkd69T1783999172683"
+          ],
+          "cm1552km4g7T1783999184176": [
+            "wwb7hgjf4gT1783999105812",
+            "cm1552km4g7T1783999184176"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 6,
+    "edges": 9
+  }
+}
