@@ -17,6 +17,25 @@ def fixture():
 
 
 class ReadingTests(unittest.TestCase):
+    def test_state_labels_cannot_silently_capture_variables(self):
+        for bad in ("F时刻,t:@$t:在 甲 酒店", "@$t:在 甲 酒店",
+                    "@第$t日:在 甲 酒店", "@%当天:在 甲 酒店", "@:在 甲 酒店"):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "fixed state label"):
+                readings.parse(bad, "甲", readings.empty_pack())
+        f = readings.parse("@回忆:F时刻,t:留在 甲 酒店 $t", "甲", readings.empty_pack())
+        self.assertEqual(f["label"], "回忆")
+        self.assertEqual(f["body"]["body"]["args"][-1], {"var": "t"})
+
+    def test_topaz_obligation_depends_on_each_instant_of_the_stay(self):
+        path = Path(__file__).resolve().parents[1] / "data/penacony-doors/2737.txt"
+        line = readings.annotations(path.read_text())["54"][0]
+        duty = readings.parse(line, "沉稳的猎犬家系成员", readings.empty_pack())["left"]["right"]
+        self.assertEqual(duty["force"], "obligation")
+        quant = duty["body"]
+        self.assertEqual((quant["op"], quant["sort"]), ("forall", "托帕匹诺康尼停留时刻"))
+        self.assertEqual(quant["body"]["args"], [
+            {"const": "托帕"}, {"const": "白日梦酒店"}, {"var": quant["var"]}])
+
     def test_reported_conditional_has_no_fabricated_consequent(self):
         snap = fixture()
         txt = "1 Q:出发 甲\n2 ?!>找到 甲 出口\n3 !想去 甲\nT1 实验 此行&D甲:!迟到 甲"
