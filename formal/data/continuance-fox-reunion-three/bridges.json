@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "suspicious_events_trigger_questions_not_identifications",
+      "lean_definition": "StarRail.Fox6Checks.suspicious_events_trigger_questions_not_identifications",
+      "source_refs": [
+        "q2190L9Ref0",
+        "q2190L10Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每件可疑事都问尾巴所为",
+      "assumptions": [
+        "问句存在不构成所有事都归尾巴 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "competence_assessment_survives_tail_absence",
+      "lean_definition": "StarRail.Fox6Checks.competence_assessment_survives_tail_absence",
+      "source_refs": [
+        "q2190L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无尾巴仍可评为厉害判官",
+      "assumptions": [
+        "他人鼓励评估，不用失陪伴直接推出失去全部能力 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "confidence_and_missing_tail_coexist",
+      "lean_definition": "StarRail.Fox6Checks.confidence_and_missing_tail_coexist",
+      "source_refs": [
+        "q2190L17Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "行动增信心与想念尾巴可共存",
+      "assumptions": [
+        "情感不归约成能力缺失 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "arriving_late_is_the_worsening_condition",
+      "lean_definition": "StarRail.Fox6Checks.arriving_late_is_the_worsening_condition",
+      "source_refs": [
+        "q2190L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迟到才担心事态更麻烦",
+      "assumptions": [
+        "不把迟到当已发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "asking_fuyan_first_is_rejected_for_time",
+      "lean_definition": "StarRail.Fox6Checks.asking_fuyan_first_is_rejected_for_time",
+      "source_refs": [
+        "q2190L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先绕去询问会错过救援",
+      "assumptions": [
+        "未先问由时间限制，不否定其潜在线索 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

@@ -849,3 +849,7 @@ import StarRail.Fox52191
 import StarRail.Fox52191Extra
 import StarRail.Fox5Graph
 import StarRail.Fox5Checks
+import StarRail.Fox62190
+import StarRail.Fox62190Extra
+import StarRail.Fox6Graph
+import StarRail.Fox6Checks
