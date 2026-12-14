@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "gathering_triggers_shared_information_review",
+      "lean_definition": "StarRail.Fox8Checks.gathering_triggers_shared_information_review",
+      "source_refs": [
+        "q2188L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "等同伴到场共同确认寻人信息",
+      "assumptions": [
+        "计划非已获藿藿下落 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "arrival_report_is_limited_to_expected_attendees",
+      "lean_definition": "StarRail.Fox8Checks.arrival_report_is_limited_to_expected_attendees",
+      "source_refs": [
+        "q2188L18Ref0",
+        "q2188L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "到齐范围仅约定与会人员",
+      "assumptions": [
+        "藿藿仍失踪，不硬加到全体队员 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_destination_is_not_no_destination",
+      "lean_definition": "StarRail.Fox8Checks.unknown_destination_is_not_no_destination",
+      "source_refs": [
+        "q2188L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "寒鸦不知道藿藿具体去向",
+      "assumptions": [
+        "¬∃已知地点，而非没有实际地点 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_contact_names_two_separate_recipients",
+      "lean_definition": "StarRail.Fox8Checks.no_contact_names_two_separate_recipients",
+      "source_refs": [
+        "q2188L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "既未联系小队也未联系寒鸦",
+      "assumptions": [
+        "两个接受者不可混为同一实体 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "solitary_action_inference_remains_hanyas_belief",
+      "lean_definition": "StarRail.Fox8Checks.solitary_action_inference_remains_hanyas_belief",
+      "source_refs": [
+        "q2188L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "独行则受蒙骗是寒鸦信念",
+      "assumptions": [
+        "仅在beliefReach状态推断，不生成人类独行普遍规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "uniqueness_claim_only_identifies_any_capable_knower",
+      "lean_definition": "StarRail.Fox8Checks.uniqueness_claim_only_identifies_any_capable_knower",
+      "source_refs": [
+        "q2188L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能知下落者只有浮烟的来源断言",
+      "assumptions": [
+        "唯一性条件不证明浮烟实际上知道；后篇寒鸦藏尾巴尚未引用 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
