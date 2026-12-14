@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "amphoreus-night",
+  "scope": "落木逐火英雄纪·夜帷啊，轻遮那静默过往",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:5060",
+      "raw_sha256": "47c2c03021119605b78e4dde34818a0b6800fd37aa83390d0c5387f25bda2581",
+      "readings": "amphoreus-night/5060.txt",
+      "namespace": "StarRail.AmphoreusNight5060",
+      "extra_namespace": "StarRail.AmphoreusNight5060Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json",
+    "penacony-stage/stage.json",
+    "penacony-watchmaker/stage.json",
+    "penacony-ascent/stage.json",
+    "penacony-eighth/stage.json",
+    "penacony-settlement/stage.json",
+    "penacony-bells/stage.json",
+    "penacony-stranger/stage.json",
+    "penacony-awakening/stage.json",
+    "penacony-echo/stage.json",
+    "penacony-departure/stage.json",
+    "amphoreus-descent/stage.json",
+    "amphoreus-prayers/stage.json",
+    "amphoreus-evening/stage.json",
+    "amphoreus-ruins/stage.json"
+  ],
+  "graph_data": "amphoreus-night/graphs.json",
+  "graph_namespace": "StarRail.AmphoreusNightGraph",
+  "bridge_data": "amphoreus-night/bridges.json"
+}
