@@ -556,3 +556,7 @@ import StarRail.PenaconyFinale67118
 import StarRail.PenaconyFinale67118Extra
 import StarRail.PenaconyFinale6Graph
 import StarRail.PenaconyFinale6Checks
+import StarRail.PenaconyFinale77119
+import StarRail.PenaconyFinale77119Extra
+import StarRail.PenaconyFinale7Graph
+import StarRail.PenaconyFinale7Checks
