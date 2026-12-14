@@ -865,3 +865,7 @@ import StarRail.Fox92194
 import StarRail.Fox92194Extra
 import StarRail.Fox9Graph
 import StarRail.Fox9Checks
+import StarRail.Crown12531
+import StarRail.Crown12531Extra
+import StarRail.Crown1Graph
+import StarRail.Crown1Checks

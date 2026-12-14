@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "erroneous_research_data_creates_risk",
+      "lean_definition": "StarRail.Crown1Checks.erroneous_research_data_creates_risk",
+      "source_refs": [
+        "q2531L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "错误研究数据会带来问题",
+      "assumptions": [
+        "量词限制数据及研究对象，不由问题反推任何数据错误 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "speech_effect_is_topic_restricted",
+      "lean_definition": "StarRail.Crown1Checks.speech_effect_is_topic_restricted",
+      "source_refs": [
+        "q2531L107Ref0",
+        "q2531L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "反吐真剂声称限制阮梅话题真实表达",
+      "assumptions": [
+        "非所有话均必假；玩家选项意图与实际发言分开 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "antidote_promise_requires_problems_solved",
+      "lean_definition": "StarRail.Crown1Checks.antidote_promise_requires_problems_solved",
+      "source_refs": [
+        "q2531L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "解决麻烦后给解药",
+      "assumptions": [
+        "承诺非当前已给或必然药效 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "original_rescue_promise_requires_danger_and_signal",
+      "lean_definition": "StarRail.Crown1Checks.original_rescue_promise_requires_danger_and_signal",
+      "source_refs": [
+        "q2531L340Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最初救援承诺须无法自行解决及发信号",
+      "assumptions": [
+        "副本将复合条件拆为两原子，未造已发信号事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "later_retelling_omits_signal_condition",
+      "lean_definition": "StarRail.Crown1Checks.later_retelling_omits_signal_condition",
+      "source_refs": [
+        "q2531L536Ref0",
+        "q2531L340Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回述只提遇险就出手",
+      "assumptions": [
+        "两个不同文本内容分别保留，不用后述暗改最初范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "noninterference_is_conditional",
+      "lean_definition": "StarRail.Crown1Checks.noninterference_is_conditional",
+      "source_refs": [
+        "q2531L500Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已到且未失败才不干涉",
+      "assumptions": [
+        "并非永久承诺，失败例外下一条明给 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failure_activates_intervention_exception",
+      "lean_definition": "StarRail.Crown1Checks.failure_activates_intervention_exception",
+      "source_refs": [
+        "q2531L500Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失败时强行介入承诺",
+      "assumptions": [
+        "既有话语不推出实际已介入 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_speakers_agree_on_this_copy_duration",
+      "lean_definition": "StarRail.Crown1Checks.two_speakers_agree_on_this_copy_duration",
+      "source_refs": [
+        "q2531L520Ref0",
+        "q2531L529Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前复制体两处计时均56秒",
+      "assumptions": [
+        "限定同一复制体对应度量，不是全部令使寿命或玩家战斗实时 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "disappearance_is_part_of_timing_report",
+      "lean_definition": "StarRail.Crown1Checks.disappearance_is_part_of_timing_report",
+      "source_refs": [
+        "q2531L519Ref0",
+        "q2531L520Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "计时报告带随后湮灭",
+      "assumptions": [
+        "仿佛未诞生是评价，不否认先前确出现 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "forgetting_remains_adopted_prediction",
+      "lean_definition": "StarRail.Crown1Checks.forgetting_remains_adopted_prediction",
+      "source_refs": [
+        "q2531L550Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忘共同经历只是预测内容",
+      "assumptions": [
+        "不默认下一篇实际全部忘光或药理保证 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "leaving_placement_tension_needs_interval_and_persistence",
+      "lean_definition": "StarRail.Crown1Checks.leaving_placement_tension_needs_interval_and_persistence",
+      "source_refs": [
+        "q2531L566Ref0",
+        "q2531L573Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "离站与后续安置空间站存在候选张力",
+      "assumptions": [
+        "两个桥须明确同两生命、无返回、安置说时点与结果持续；来源本身未给这些桥，不宣布已证矛盾 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "harmlessness_is_not_automatically_world_truth",
+      "lean_definition": "StarRail.Crown1Checks.harmlessness_is_not_automatically_world_truth",
+      "source_refs": [
+        "q2531L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "人物说无害不自动验证无害",
+      "assumptions": [
+        "非空全sort模型，反例不是现实药理结论 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "original_rescue_does_not_entail_retelling",
+      "lean_definition": "StarRail.Crown1Checks.original_rescue_does_not_entail_retelling",
+      "source_refs": [
+        "q2531L340Ref0",
+        "q2531L536Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未发信号的遇险解释区分两版承诺",
+      "assumptions": [
+        "非空全sort反例；两遇险谓词在模型共同真、两救援谓词共同假，无需假造已发生危险 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revisit_promise_is_not_completed_visit",
+      "lean_definition": "StarRail.Crown1Checks.revisit_promise_is_not_completed_visit",
+      "source_refs": [
+        "q2531L561Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "答应再看造物并非已履行",
+      "assumptions": [
+        "非空全sort反例，不否认后来可能重逢 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
