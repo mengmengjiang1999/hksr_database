@@ -1260,7 +1260,7 @@ def q397L105Record : SourceReading :=
 theorem q397L105_contents_closed : q397L105Record.ContentsClosed := by decide
 
 def q397L106 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.ascription .evaluation (.const "三月七") (none) (.pred "很可信/1" [(.const "丹恒猜测")])) (.pred "已预知圈套/1" [(.const "开拓小队")])) (.neg (.pred "有办法回头/1" [(.const "开拓小队")]))
+  .conj (.ascription .evaluation (.const "三月七") (none) (.pred "很可信/1" [(.const "丹恒猜测")])) (.counterfactual (.pred "已预知圈套/1" [(.const "开拓小队")]) (.neg (.pred "有办法回头/1" [(.const "开拓小队")])))
 
 def q397L106Record : SourceReading :=
   { id := "q397L106",
@@ -1273,15 +1273,15 @@ def q397L106Record : SourceReading :=
 theorem q397L106_contents_closed : q397L106Record.ContentsClosed := by decide
 
 def q397L107 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.conj (.conj (.neg (.pred "有退路/1" [(.const "开拓小队")])) (.pred "已作准备/1" [(.const "开拓小队")])) (.ascription .prediction (.const "希儿") (none) (.neg (.pred "被唬住/2" [(.const "开拓小队"), (.const "可可利亚")])))) (.ascription .promise (.const "希儿") (none) (.pred "有埋伏/1" [(.const "当前路线")]))) (.neg (.pred "输/1" [(.const "开拓小队")]))
+  .conj (.conj (.conj (.neg (.pred "有退路/1" [(.const "开拓小队")])) (.pred "已作准备/1" [(.const "开拓小队")])) (.ascription .prediction (.const "希儿") (none) (.neg (.pred "被唬住/2" [(.const "开拓小队"), (.const "可可利亚")])))) (.ascription .promise (.const "希儿") (none) (.counterfactual (.pred "有埋伏/1" [(.const "当前路线")]) (.neg (.pred "输/1" [(.const "开拓小队")]))))
 
 def q397L107Record : SourceReading :=
   { id := "q397L107",
     sourceRefs := ["q397L107Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q397L:node:14kfe493zfT1705041970024", "reported:希儿", "node:14kfe493zfT1705041970024"⟩,
-    reading := "!有退路 开拓小队&已作准备 开拓小队&P:!被唬住 开拓小队 可可利亚&M:有埋伏 当前路线~!输 开拓小队", status := .formalized,
+    reading := "!有退路 开拓小队&已作准备 开拓小队&P:!被唬住 开拓小队 可可利亚&M:(有埋伏 当前路线~!输 开拓小队)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "!有退路 开拓小队&已作准备 开拓小队&P:!被唬住 开拓小队 可可利亚&M:有埋伏 当前路线~!输 开拓小队", content := q397L107 }] }
+    alternatives := [{ id := "selected", reason := "!有退路 开拓小队&已作准备 开拓小队&P:!被唬住 开拓小队 可可利亚&M:(有埋伏 当前路线~!输 开拓小队)", content := q397L107 }] }
 
 theorem q397L107_contents_closed : q397L107Record.ContentsClosed := by decide
 
@@ -1702,15 +1702,15 @@ def q397L142Record : SourceReading :=
 theorem q397L142_contents_closed : q397L142Record.ContentsClosed := by decide
 
 def q397L143 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.pred "裂界产物/1" [(.const "当前敌人")]) (.neg (.knows (.const "三月七") (.pred "裂界产物/1" [(.const "当前敌人")])))) (.believes (.const "三月七") (.pred "正在与人类战斗/1" [(.const "开拓小队")]))
+  .conj (.pred "裂界产物/1" [(.const "当前敌人")]) (.counterfactual (.neg (.knows (.const "三月七") (.pred "裂界产物/1" [(.const "当前敌人")]))) (.believes (.const "三月七") (.pred "正在与人类战斗/1" [(.const "开拓小队")])))
 
 def q397L143Record : SourceReading :=
   { id := "q397L143",
     sourceRefs := ["q397L143Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q397L:node:14kfe493zfT1705041970024", "reported:三月七", "node:14kfe493zfT1705041970024"⟩,
-    reading := "裂界产物 当前敌人&!K三月七:裂界产物 当前敌人~B三月七:正在与人类战斗 开拓小队", status := .formalized,
+    reading := "裂界产物 当前敌人&(!K三月七:裂界产物 当前敌人~B三月七:正在与人类战斗 开拓小队)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "裂界产物 当前敌人&!K三月七:裂界产物 当前敌人~B三月七:正在与人类战斗 开拓小队", content := q397L143 }] }
+    alternatives := [{ id := "selected", reason := "裂界产物 当前敌人&(!K三月七:裂界产物 当前敌人~B三月七:正在与人类战斗 开拓小队)", content := q397L143 }] }
 
 theorem q397L143_contents_closed : q397L143Record.ContentsClosed := by decide
 

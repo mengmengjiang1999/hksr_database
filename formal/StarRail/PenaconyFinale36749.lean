@@ -282,15 +282,15 @@ def q6749L22Record : SourceReading :=
 theorem q6749L22_contents_closed : q6749L22Record.ContentsClosed := by decide
 
 def q6749L23 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.at "知更鸟跟踪往事" (.ascription .intention (.const "流萤") (none) (.pred "感谢加拉赫/0" []))) (.at "知更鸟跟踪往事" (.believes (.const "流萤") (.pred "加拉赫未出手/0" [])))) (.pred "自己不知如何应对/0" [])
+  .conj (.at "知更鸟跟踪往事" (.ascription .intention (.const "流萤") (none) (.pred "感谢加拉赫/0" []))) (.at "知更鸟跟踪往事" (.believes (.const "流萤") (.counterfactual (.pred "加拉赫未出手/0" []) (.pred "自己不知如何应对/0" []))))
 
 def q6749L23Record : SourceReading :=
   { id := "q6749L23",
     sourceRefs := ["q6749L23Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6749L:node:9xxxok1h5cuT1722431822236", "reported:流萤", "node:9xxxok1h5cuT1722431822236"⟩,
-    reading := "@知更鸟跟踪往事:I流萤:感谢加拉赫&@知更鸟跟踪往事:B流萤:加拉赫未出手~自己不知如何应对", status := .formalized,
+    reading := "@知更鸟跟踪往事:I流萤:感谢加拉赫&@知更鸟跟踪往事:B流萤:(加拉赫未出手~自己不知如何应对)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@知更鸟跟踪往事:I流萤:感谢加拉赫&@知更鸟跟踪往事:B流萤:加拉赫未出手~自己不知如何应对", content := q6749L23 }] }
+    alternatives := [{ id := "selected", reason := "@知更鸟跟踪往事:I流萤:感谢加拉赫&@知更鸟跟踪往事:B流萤:(加拉赫未出手~自己不知如何应对)", content := q6749L23 }] }
 
 theorem q6749L23_contents_closed : q6749L23Record.ContentsClosed := by decide
 
@@ -971,15 +971,15 @@ def q6749L80Record : SourceReading :=
 theorem q6749L80_contents_closed : q6749L80Record.ContentsClosed := by decide
 
 def q6749L81 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.at "知更鸟跟踪往事" (.ascription .intention (.const "知更鸟") (none) (.pred "抱歉/0" []))) (.at "知更鸟跟踪往事" (.believes (.const "知更鸟") (.pred "有空闲/0" [])))) (.pred "应与舒翁好好聊/0" [])
+  .conj (.at "知更鸟跟踪往事" (.ascription .intention (.const "知更鸟") (none) (.pred "抱歉/0" []))) (.at "知更鸟跟踪往事" (.believes (.const "知更鸟") (.counterfactual (.pred "有空闲/0" []) (.pred "应与舒翁好好聊/0" []))))
 
 def q6749L81Record : SourceReading :=
   { id := "q6749L81",
     sourceRefs := ["q6749L81Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6749L:node:9xxxok1h5cuT1722431822236", "reported:知更鸟", "node:9xxxok1h5cuT1722431822236"⟩,
-    reading := "@知更鸟跟踪往事:I知更鸟:抱歉&@知更鸟跟踪往事:B知更鸟:有空闲~应与舒翁好好聊", status := .formalized,
+    reading := "@知更鸟跟踪往事:I知更鸟:抱歉&@知更鸟跟踪往事:B知更鸟:(有空闲~应与舒翁好好聊)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@知更鸟跟踪往事:I知更鸟:抱歉&@知更鸟跟踪往事:B知更鸟:有空闲~应与舒翁好好聊", content := q6749L81 }] }
+    alternatives := [{ id := "selected", reason := "@知更鸟跟踪往事:I知更鸟:抱歉&@知更鸟跟踪往事:B知更鸟:(有空闲~应与舒翁好好聊)", content := q6749L81 }] }
 
 theorem q6749L81_contents_closed : q6749L81Record.ContentsClosed := by decide
 
@@ -1543,7 +1543,7 @@ def q6749L133Record : SourceReading :=
 theorem q6749L133_contents_closed : q6749L133Record.ContentsClosed := by decide
 
 def q6749L134 : StarRail.Rich.Formula :=
-  .counterfactual (.at "知更鸟跟踪往事" (.believes (.const "知更鸟") (.pred "非为问真相/0" []))) (.pred "不会容忍伪装/0" [])
+  .at "知更鸟跟踪往事" (.believes (.const "知更鸟") (.counterfactual (.pred "非为问真相/0" []) (.pred "不会容忍伪装/0" [])))
 
 def q6749L134Record : SourceReading :=
   { id := "q6749L134",
@@ -1556,15 +1556,15 @@ def q6749L134Record : SourceReading :=
 theorem q6749L134_contents_closed : q6749L134Record.ContentsClosed := by decide
 
 def q6749L135 : StarRail.Rich.Formula :=
-  .counterfactual (.at "知更鸟跟踪往事" (.believes (.const "知更鸟") (.pred "非为问真相/0" []))) (.pred "不会容忍傲慢无礼伪装/0" [])
+  .at "知更鸟跟踪往事" (.believes (.const "知更鸟") (.counterfactual (.pred "非为问真相/0" []) (.pred "不会容忍傲慢无礼伪装/0" [])))
 
 def q6749L135Record : SourceReading :=
   { id := "q6749L135",
     sourceRefs := ["q6749L135Ref0", "q6749L134Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6749L:node:9xxxok1h5cuT1722431822236", "reported:知更鸟", "node:9xxxok1h5cuT1722431822236"⟩,
-    reading := "@知更鸟跟踪往事:B知更鸟:非为问真相~不会容忍傲慢无礼伪装", status := .formalized,
+    reading := "@知更鸟跟踪往事:B知更鸟:(非为问真相~不会容忍傲慢无礼伪装)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@知更鸟跟踪往事:B知更鸟:非为问真相~不会容忍傲慢无礼伪装", content := q6749L135 }] }
+    alternatives := [{ id := "selected", reason := "@知更鸟跟踪往事:B知更鸟:(非为问真相~不会容忍傲慢无礼伪装)", content := q6749L135 }] }
 
 theorem q6749L135_contents_closed : q6749L135Record.ContentsClosed := by decide
 
@@ -2430,15 +2430,15 @@ def q6749L207Record : SourceReading :=
 theorem q6749L207_contents_closed : q6749L207Record.ContentsClosed := by decide
 
 def q6749L208 : StarRail.Rich.Formula :=
-  .counterfactual (.conj (.at "流萤失散后" (.ascription .evaluation (.const "流萤") (none) (.pred "此次失散也不算坏/0" []))) (.at "流萤失散后" (.believes (.const "流萤") (.pred "自己真的迎死/0" [])))) (.conj (.pred "没机会再告真相给主角/0" []) (.at "流萤失散后" (.ascription .question (.const "流萤") (none) (.pred "主角等仍在附近/0" []))))
+  .conj (.conj (.at "流萤失散后" (.ascription .evaluation (.const "流萤") (none) (.pred "此次失散也不算坏/0" []))) (.at "流萤失散后" (.believes (.const "流萤") (.counterfactual (.pred "自己真的迎死/0" []) (.pred "没机会再告真相给主角/0" []))))) (.at "流萤失散后" (.ascription .question (.const "流萤") (none) (.pred "主角等仍在附近/0" [])))
 
 def q6749L208Record : SourceReading :=
   { id := "q6749L208",
     sourceRefs := ["q6749L208Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6749L:node:eky7t19ud7T1767350566900", "reported:流萤", "node:eky7t19ud7T1767350566900"⟩,
-    reading := "@流萤失散后:V流萤:此次失散也不算坏&@流萤失散后:B流萤:自己真的迎死~没机会再告真相给主角&@流萤失散后:Q流萤:主角等仍在附近", status := .formalized,
+    reading := "@流萤失散后:V流萤:此次失散也不算坏&@流萤失散后:B流萤:(自己真的迎死~没机会再告真相给主角)&@流萤失散后:Q流萤:主角等仍在附近", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@流萤失散后:V流萤:此次失散也不算坏&@流萤失散后:B流萤:自己真的迎死~没机会再告真相给主角&@流萤失散后:Q流萤:主角等仍在附近", content := q6749L208 }] }
+    alternatives := [{ id := "selected", reason := "@流萤失散后:V流萤:此次失散也不算坏&@流萤失散后:B流萤:(自己真的迎死~没机会再告真相给主角)&@流萤失散后:Q流萤:主角等仍在附近", content := q6749L208 }] }
 
 theorem q6749L208_contents_closed : q6749L208Record.ContentsClosed := by decide
 
