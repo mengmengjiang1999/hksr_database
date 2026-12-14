@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "shared_route_description",
+      "lean_definition": "StarRail.LuofuTowerChecks.shared_route_description",
+      "source_refs": [
+        "q1904L22Ref0",
+        "q1905L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个任务对丹恒分开古海、露出道路的公式一致。",
+      "assumptions": [
+        "只比较两处叙述内容，保留不同的来源。"
+      ]
+    },
+    {
+      "id": "scope_of_the_vidyadhara_claim",
+      "lean_definition": "StarRail.LuofuTowerChecks.scope_of_the_vidyadhara_claim",
+      "source_refs": [
+        "q1906L61Ref0",
+        "q1904L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若由后来分海开路回推此前的能力，景元所说无人能办的范围必须排除丹恒。",
+      "assumptions": [
+        "采纳旁白，以行动回推此前能力，保持所说道路一致。罗浮持明的成员范围有待解释。"
+      ]
+    },
+    {
+      "id": "mural_is_a_lower_bound",
+      "lean_definition": "StarRail.LuofuTowerChecks.mural_is_a_lower_bound",
+      "source_refs": [
+        "q1904L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "七百余载给出整数年数至少 701 的下界。",
+      "assumptions": [
+        "采纳丹恒对壁画的解读，量限该壁画描写的一世且按整数年记述。"
+      ]
+    },
+    {
+      "id": "ritual_opens_the_route",
+      "lean_definition": "StarRail.LuofuTowerChecks.ritual_opens_the_route",
+      "source_refs": [
+        "q1904L33Ref0",
+        "q1904L128Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完成三爪叩拜后道路开放。",
+      "assumptions": [
+        "采纳丹恒给出的规则、完成报告及两处仪式名称的同指。"
+      ]
+    },
+    {
+      "id": "permanent_barrier_overreach",
+      "lean_definition": "StarRail.LuofuTowerChecks.permanent_barrier_overreach",
+      "source_refs": [
+        "q1917L201Ref0",
+        "q1904L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若把建木封锁下的不可抵达无条件沿用到抵达玄根时，将产生冲突。",
+      "assumptions": [
+        "将两个状态压成一个，假定旅客朝建木前进，且同行者到达玄根足以反驳该旅客无法抵达。"
+      ]
+    },
+    {
+      "id": "restricted_barrier_and_later_arrival",
+      "lean_definition": "StarRail.LuofuTowerChecks.restricted_barrier_and_later_arrival",
+      "source_refs": [
+        "q1917L201Ref0",
+        "q1904L127Ref0",
+        "q1904L128Ref0",
+        "q1904L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "道路重新连通提供新的通行条件，原先不可抵达与后来抵达相容。",
+      "assumptions": [
+        "把永远无法抵达限制于封锁保持不变的行程，群体中仍有实际靠近建木的人。"
+      ]
+    },
+    {
+      "id": "two_links_conflict_only_with_extra_uniqueness",
+      "lean_definition": "StarRail.LuofuTowerChecks.two_links_conflict_only_with_extra_uniqueness",
+      "source_refs": [
+        "q1905L67Ref0",
+        "q1905L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若同一次行动只能切断一条连接，旁白和景元的叙述会冲突。",
+      "assumptions": [
+        "两条连接有别，且对施事与事件描述施加同一次仅一条的额外假设。"
+      ]
+    },
+    {
+      "id": "simultaneous_links_and_undetermined_deaths",
+      "lean_definition": "StarRail.LuofuTowerChecks.simultaneous_links_and_undetermined_deaths",
+      "source_refs": [
+        "q1905L67Ref0",
+        "q1905L70Ref0",
+        "q1905L79Ref0",
+        "q1905L85Ref0",
+        "q1905L88Ref0",
+        "q1905L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种连接可同时被切断，失去肉身、虚影消散与景元闭眼不确定角色是否死亡。",
+      "assumptions": [
+        "只采纳所列观察，不添加必然死亡规则。死亡谓词可独立变化。"
+      ]
+    },
+    {
+      "id": "related_does_not_require_direct_causation",
+      "lean_definition": "StarRail.LuofuTowerChecks.related_does_not_require_direct_causation",
+      "source_refs": [
+        "q1908L256Ref0",
+        "q1908L260Ref0",
+        "q1908L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "医士认为相关、符玄否认直接病因、另指情感阈值三者可共存。",
+      "assumptions": [
+        "区分提到相关性与确认直接原因，医士的信念域非空。"
+      ]
+    },
+    {
+      "id": "speculation_leaves_identity_and_fate_open",
+      "lean_definition": "StarRail.LuofuTowerChecks.speculation_leaves_identity_and_fate_open",
+      "source_refs": [
+        "q1908L353Ref0",
+        "q1908L355Ref0",
+        "q1908L356Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "瓦尔特的保留、猜测和期望不足以确定身份或生死。",
+      "assumptions": [
+        "相同话语事件下改变同行者指称和原本停云的生存状态，未预设猜测必真。"
+      ]
+    },
+    {
+      "id": "accepting_the_marked_lie_creates_a_conflict",
+      "lean_definition": "StarRail.LuofuTowerChecks.accepting_the_marked_lie_creates_a_conflict",
+      "source_refs": [
+        "q1912L43Ref0",
+        "q1907L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若把标记为说谎的分支内容也采纳为真，会和丹恒的故土描述冲突。",
+      "assumptions": [
+        "故土与故乡同义且指同一人和地点，故意错误采纳谎言用于检查误报。"
+      ]
+    },
+    {
+      "id": "valid_and_honored_promise_yields_revocation",
+      "lean_definition": "StarRail.LuofuTowerChecks.valid_and_honored_promise_yields_revocation",
+      "source_refs": [
+        "q1907L196Ref0",
+        "q1907L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在承诺有效且兑现的条件下可推出撤销放逐。",
+      "assumptions": [
+        "将两段所求之事对齐，额外要求有效和兑现。仅有承诺不能据此证明已撤销。"
+      ]
+    }
+  ]
+}
