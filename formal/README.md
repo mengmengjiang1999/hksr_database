@@ -1,0 +1,131 @@
+# 崩铁主线世界观的 Lean 模型
+
+本目录把选定主线文本中的主张、语境和规则写成可追溯的约束，再用 Lean 检查这些**明确选择的形式化表达**。每条约束关联原文、来源指纹、说话者和解读说明。原文主张是待检查的数据，不是全局逻辑公理。
+
+当前章节统计为 **529 条约束、562 个来源引用、177 个未决记录**，另有 **4 条参数化世界规则的候选解读**。统计对应 `data/space-station-{a,b,c,d}.json` 与 `data/world-rules.json`；最终构建、证明审计和测试结果以[验证记录](docs/validation.md)为准。本页不以文件存在、生成器成功或候选模型搜索成功代替 Lean 验证结果。
+
+## 本轮范围
+
+用户确认先处理开篇空间站的六个任务：
+
+| 任务 ID | 任务名 | 审核映射 |
+| --- | --- | --- |
+| 2197 | 阴影从未离去 | [B](data/space-station-b.json) |
+| 2198 | 宇宙安宁片刻 | [B](data/space-station-b.json) |
+| 2199 | 漩涡止于中心 | [A](data/space-station-a.json) |
+| 2200 | 混乱行至深处 | [A](data/space-station-a.json) |
+| 2240 | 旅途正在继续 | [C](data/space-station-c.json) |
+| 2241 | 模拟宇宙·始发测试 | [D](data/space-station-d.json) |
+
+六任务文本已由助手通读并交叉复核，保存审核记录；尚未经用户或领域专家逐条复核，不能当作人工标注金标准。当前仍有明确标出的未决和未编码段落。**通读、归档和引用覆盖不等于完成全部自然语言语义的形式化。** 当前相容见证只针对上述 529 条所选约束，不证明六篇原文全部相容，更不证明整个崩铁世界观没有冲突。
+
+来源层另外索引、导出了既有下载中的 **263 篇主线：214 篇开拓任务、49 篇开拓续闻**。除本轮六任务外，其余 **257 篇仅完成来源整理**，未计入语义建模。快照中的游戏版本标签范围为 1.0～4.4；它不是对当前最新版本完整性的承诺。数量、地区、缺口和原始指纹见[来源审计](docs/corpus-audit.md)与[脱敏清单](data/corpus-inventory.json)。
+
+这些来源是**米游社 Wiki 归档文本**，未经本项目独立逐字核对游戏原始脚本。采集数据库中的 `wiki/verified` 是来源处理状态，`verified` 不表示说话者说的都是真的，也不表示翻译成 Lean 的解释已经得到官方确认。
+
+## 模型怎样保留语境
+
+一个约束包含主张以及四个范围字段：时间线、阶段、视角、分支。同一原子在同一范围内同时为真和为假才构成直接矛盾。范围区别必须有文本依据，不能为了消除冲突随意增加标签。
+
+- **说法与事实分开。** `reported:姬子` 表示姬子在相应语境中的说法；它不会自动成为所有视角共享的世界事实。采纳解释另用 `interpretation:...`，并要求记录采用依据。无显式说话者标签也不能自动说明是全知叙述。
+- **时间与状态分开。** 黑塔先拒绝留站、后在继续询问时让步，分别属于不同交谈阶段。星核目前稳定不意味着未来永远安全。页面顺序和对话图导航边不自动成为事件时间关系。
+- **分支保留。** 正常登车与留在空间站的隐藏结局分别建模。随机调查文案、可选答复、模拟宇宙中的角色身份也保留各自范围，不能平铺成同一现实历史。
+- **模态保留。** 计划、邀请、可能、传闻、未知、规则要求与已发生事件不同。可以忠实表达的内容写入限定主张；需要新逻辑、缺乏依据或仍有歧义的内容留在 `deferred` 或未编码审核记录中。
+- **未知不是否定。** 没有找到某条事实的依据，不足以推出它为假。相容见证中为未约束原子选择的真值，只是构造一个可能模型的选择，不是对原作采用封闭世界假设。
+
+`Core.lean` 的基础公式支持原子、否定、合取、析取、蕴含及整数等式/大小/相对间隔约束；字符串名称尚不是完整实体本体，原子的关系含义依赖审核映射。来源 hash 和出处不能替代语义证明，语义证明也不能替代原文忠实性审核。
+
+## 当前检查内容与结论边界
+
+| 文件 | 检查对象 |
+| --- | --- |
+| [Core.lean](StarRail/Core.lean) | 语境、约束、相容性与蕴含定义；同域矛盾、时间约束、未知等基础性质 |
+| [MainStory.lean](StarRail/MainStory.lean) | 审核 JSON 的精确生成结果；不直接手改 |
+| [Witness.lean](StarRail/Witness.lean) | 所选 529 条约束的候选世界及需要内核检查的相容性证明 |
+| [StoryChecks.lean](StarRail/StoryChecks.lean) | 真实文本所支持的局部推理、未知案例，以及显式标记的人工变异 |
+| [WorldRules.lean](StarRail/WorldRules.lean) | 4 条参数化候选规则及单独的条件定理 |
+| [Regression.lean](StarRail/Regression.lean) | 人工构造的时间、视角、分支、缺失证据等回归 |
+| [Audit.lean](Audit.lean) | 动态枚举本项目定理并检查公理依赖 |
+
+实际推理示例包括：在姬子的相应解释下，由“光锥保存记忆”和显式规则推出保存经验与能力；保留分支后，登车与留站两种结局可分别成立；模拟宇宙扮演阿基维利不能单独决定主角的现实身份。`StoryChecks.lean` 同时保留单条身份主张与全部 529 条约束下的两种现实身份见证，已通过内核验证，见验证记录。内存升级的数值模型也明确限制原容量非负，避免出现满足差值关系但物理上无意义的负容量。前提相容性与结论推导分别检查，避免从矛盾前提任意推出结论。
+
+人工冲突示例故意删除结局的分支差异、破坏必需事实，或加入与命途持续开放规则相反的关闭结论。它们用于检查检测器能否拒绝坏模型，**不是已经发现原作吃书的证据**。
+
+4 条世界规则分别讨论：命途开启后的持续开放、星神升格后的权能与束缚、命途行者汲取力量的条件、接触裂界后的转变。规则的原文与解释位于 [world-rules.json](data/world-rules.json)。它们是**如果采用这个解读，则可以推出什么**的条件模型，不是原作公理；并未自动作为全球规则施加到 529 条剧情约束的相容见证中。没有补造升格条件、意念强度阈值、裂界转化时限或原作绝对日期。
+
+可报告的结果只有明确范围内的相容证明、冲突证明，或未决。编译失败、超时、找不到证明、Z3 返回 `unknown/unsat`，都不能直接改写为原文一致性结论。
+
+## 从本地快照复核
+
+以下命令均从仓库根目录 `/Users/mmj/Projects/mihoyo/hksr_database` 执行。Python 来源与映射工具只用标准库；Lean 固定为 [lean-toolchain](lean-toolchain) 中的 **4.36.0**。
+
+先确认本地有：
+
+```text
+outputs/formal/cloud/sources.json
+outputs/formal/cloud/sources.sqlite3
+outputs/formal/cloud/raw/mihoyo_wiki/*.json
+```
+
+这些完整原文和运行快照被 Git 忽略。新 clone 不会自动带有它们；只有模型和证明文件时可以检查 Lean，但不能宣称完成来源复核。若已有 `sources.json` 和 raw 镜像、缺元数据 SQLite，可按[来源审计中的重建步骤](docs/corpus-audit.md#从来源-json-重建元数据数据库)创建新的本地数据库。
+
+**1. 重新盘点、导出并核对原始来源。**
+
+```bash
+python3 formal/tools/corpus.py inventory --database outputs/formal/cloud/sources.sqlite3 --raw-dir outputs/formal/cloud/raw --output outputs/formal/corpus-inventory-check.json
+python3 formal/tools/corpus.py export-all --database outputs/formal/cloud/sources.sqlite3 --raw-dir outputs/formal/cloud/raw --output-dir outputs/formal/quests --report outputs/formal/corpus-export-report.json
+```
+
+`export-all` 逐篇导出、重新读取和校验，任何来源失败都会返回非零状态。工具核对原始字节 hash、来源 ID、页面 revision、URL 和结构；保留对话分支及已识别的内嵌链接，不联网跟随链接。
+
+**2. 核对审核映射、逐条引用和已保存的 Lean 编码。**
+
+```bash
+python3 formal/tools/assemble.py --check
+python3 formal/tools/coverage.py
+python3 -m unittest discover -s formal/tests -v
+```
+
+`assemble.py` 合并 A～D，检查标识冲突、公式 schema、来源范围、规则引用和六任务全部引文；引用必须固定原始 hash、源说话者、段落定位及 Unicode 偏移。同时核对 `coverage-{a,b,c,d}.json` 的全段覆盖、段落指纹与编码标记，结果另保存到 `outputs/formal/main-story-model.json` 和 `outputs/formal/coverage-report.json`。覆盖标记仅证明审核记录齐全，不证明每段全部语义已经编码。原句不变但周围语境变化，旧映射也会因原始指纹变化而失效。
+
+审核 JSON 有意更新后，运行不带 `--check` 的命令重新生成 `MainStory.lean`，并检查生成差异：
+
+```bash
+python3 formal/tools/assemble.py
+```
+
+**3. 如需重新寻找相容见证，再使用可选的 Z3。**
+
+```bash
+python3 formal/tools/synthesize.py
+```
+
+可选搜索依赖固定于 `requirements-search.txt`（`z3-solver==4.13.0.0`）；本次已有安装可用 `python3 formal/tools/synthesize.py --z3-path outputs/formal/python`。此步骤需要当前 Python 环境可导入 `z3`，也可以用 `--z3-path /absolute/path/to/package-directory` 指定已有安装。只复核已保存的 `Witness.lean` 时不需要 Z3；Z3 是候选搜索工具，不属于信任基础。它输出成功后仍必须进行下一步 Lean 内核验证。
+
+**4. 固定版本构建与证明依赖审计。**
+
+```bash
+python3 formal/tools/verify_lean.py
+```
+
+若 `lean/lake` 不在当前 PATH，可指定含这两个可执行文件的 4.36.0 工具链目录：
+
+```bash
+python3 formal/tools/verify_lean.py --lean-bin /absolute/path/to/lean-4.36.0/bin
+```
+
+检查器核对编译器版本，运行 Lake 构建，再执行动态公理审计；拒绝未证明占位符、未允许的公理依赖，以及缺失或不完整的审计输出。允许的依赖仅为 Lean 标准逻辑公理 `propext`、`Classical.choice`、`Quot.sound`，不是剧情事实公理。实际运行结果和局限统一记录在[验证记录](docs/validation.md)。
+
+## 审核与扩展下一章
+
+本章解读记录见 [A](docs/space-station-a-review.md)、[B](docs/space-station-b-review.md)、[C](docs/space-station-c-review.md)、[D](docs/space-station-d-review.md)。复核时沿“原文段落 → 解读说明 → 公式 → 范围 → 证明”检查，尤其注意否定、量词、条件、说话者和选项是否保留。
+
+下一章可以从已经归档的 257 篇中明确选择任务集合，按以下顺序扩展：
+
+1. 固定主线类型、版本与原始指纹，通读所选任务及必要上下文，记录源图、未决和未编码内容。
+2. 新建带独立 ID 前缀的审核映射，复用已有实体与谓词时明确同一性依据；新增阶段、视角或分支必须说明文本理由。
+3. 明确哪些说法被采纳到共同世界解释中。需要跨人物、跨任务推导时增加有依据的桥接关系，不只依赖相似名称，也不把互相独立的报道自动合并。
+4. 更新章节装配范围和规则来源映射；新增真实文本推理及相应人工误报/漏报反例，检查未知是否仍保持开放。
+5. 重新校验来源、生成编码与见证、执行 Lean 审计，更新覆盖和验证报告。只有实际被审核与证明的部分才增加语义完成度。
+
+`assemble.py` 当前有意固定 A～D 和这六个任务，扩展时需明确修改装配范围；把更多原文放入目录不会自动产生可信的世界观模型。

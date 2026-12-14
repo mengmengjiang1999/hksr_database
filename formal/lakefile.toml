@@ -1,0 +1,6 @@
+name = "starrail_formal"
+version = "0.1.0"
+defaultTargets = ["StarRail"]
+
+[[lean_lib]]
+name = "StarRail"

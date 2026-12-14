@@ -1,0 +1,5328 @@
+{
+  "schema_version": 1,
+  "scopes": {
+    "q2200Scope1": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:arrival",
+      "perspective": "reported:？？？",
+      "branch": "shared"
+    },
+    "q2200Scope2": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-arrival",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "2u8f9pcag31T1702468033043:optional:elevator"
+    },
+    "q2200Scope3": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception",
+      "perspective": "narrator",
+      "branch": "2u8f9pcag31T1702468033043:optional:desk"
+    },
+    "q2200Scope4": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception",
+      "perspective": "reported:？？？",
+      "branch": "2u8f9pcag31T1702468033043:optional:herta-portrait"
+    },
+    "q2200Scope5": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:corridor",
+      "perspective": "reported:？？？",
+      "branch": "shared"
+    },
+    "q2200Scope6": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:corridor",
+      "perspective": "reported:卡芙卡",
+      "branch": "uok4gekaxxT1702468589866:optional:zandar-portrait"
+    },
+    "q2200Scope7": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:corridor",
+      "perspective": "reported:卡芙卡",
+      "branch": "uok4gekaxxT1702468589866:optional:polka-portrait"
+    },
+    "q2200Scope8": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:corridor",
+      "perspective": "reported:卡芙卡",
+      "branch": "uok4gekaxxT1702468589866:optional:screwllum-portrait"
+    },
+    "q2200Scope9": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception-combat",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2200Scope10": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception-combat",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2200Scope11": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception-after-combat",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope12": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception-after-combat",
+      "perspective": "narrator",
+      "branch": "41wy5d2u3r4T1702469449961:optional:terminal"
+    },
+    "q2200Scope13": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception-after-combat",
+      "perspective": "narrator",
+      "branch": "41wy5d2u3r4T1702469449961:optional:stairs"
+    },
+    "q2200Scope14": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:reception-after-combat",
+      "perspective": "reported:银狼",
+      "branch": "41wy5d2u3r4T1702469449961:optional:station-sign"
+    },
+    "q2200Scope15": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:core-area-combat",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2200Scope16": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:core-area-after-combat",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2200Scope17": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:monitor-room-arrival",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope18": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:monitor-room-arrival",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2200Scope19": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:monitor-before-hack",
+      "perspective": "reported:卡芙卡",
+      "branch": "shared"
+    },
+    "q2200Scope20": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:monitor-before-hack",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope21": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:monitor-after-hack",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2200Scope22": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:monitor-after-hack",
+      "perspective": "reported:卡芙卡",
+      "branch": "shared"
+    },
+    "q2200Scope23": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:monitor-after-hack",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope24": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:curio-terminal",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2200Scope25": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:curio-terminal",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope26": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:stellaron-chamber",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope27": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-unsealing",
+      "perspective": "narrator",
+      "branch": "sti3q8o39oT1702470282923:optional:stellaron-inspection"
+    },
+    "q2200Scope28": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-unsealing",
+      "perspective": "narrator",
+      "branch": "sti3q8o39oT1702470282923:optional:stellaron-second-inspection"
+    },
+    "q2200Scope29": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-unsealing",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope30": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-vessel-activation",
+      "perspective": "reported:银狼",
+      "branch": "shared"
+    },
+    "q2200Scope31": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:vessel-activation",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2200Scope32": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:after-stellaron-insertion",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2200Scope33": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:vessel-selection-wait",
+      "perspective": "reported:卡芙卡",
+      "branch": "sti3q8o39oT1702470282923:optional:wait-once"
+    },
+    "q2200Scope34": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:awakening",
+      "perspective": "reported:卡芙卡",
+      "branch": "ccovyeqrd2jT1702470734356"
+    },
+    "q2200Scope35": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:awakening",
+      "perspective": "reported:卡芙卡",
+      "branch": "90kfhcq3i1kT1702470755557"
+    },
+    "q2200Scope36": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:awakening",
+      "perspective": "reported:卡芙卡",
+      "branch": "4ifna1izy7fT1702470772740"
+    },
+    "q2200Scope37": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-kafka-departure",
+      "perspective": "reported:卡芙卡",
+      "branch": "gqm7a2thua8T1702470843842"
+    },
+    "q2200Scope38": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-kafka-departure",
+      "perspective": "reported:卡芙卡",
+      "branch": "n6r8z865czT1702470876393"
+    },
+    "q2200Scope39": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-kafka-departure",
+      "perspective": "reported:卡芙卡",
+      "branch": "esqjnvobnj6T1702470893687"
+    },
+    "q2199Scope40": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:before-rescue-awakening",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope41": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:before-rescue-awakening",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2199Scope42": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-before-awakening",
+      "perspective": "reported:男声",
+      "branch": "shared"
+    },
+    "q2199Scope43": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2199Scope44": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:丹恒",
+      "branch": "shared"
+    },
+    "q2199Scope45": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:三月七",
+      "branch": "x4trvhvjwnT1703254237840"
+    },
+    "q2199Scope46": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:三月七",
+      "branch": "lfbf4zjn15T1703254250287"
+    },
+    "q2199Scope47": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:三月七",
+      "branch": "shared"
+    },
+    "q2199Scope48": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:三月七",
+      "branch": "krjyaj42nqjT1703254299467"
+    },
+    "q2199Scope49": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:丹恒",
+      "branch": "krjyaj42nqjT1703254299467"
+    },
+    "q2199Scope50": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:丹恒",
+      "branch": "uelu4zzwbs8T1703254314660"
+    },
+    "q2199Scope51": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:dan-heng-search",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope52": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:before-corridor",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope53": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:before-corridor",
+      "perspective": "reported:三月七",
+      "branch": "shared"
+    },
+    "q2199Scope54": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:corridor",
+      "perspective": "reported:三月七",
+      "branch": "shared"
+    },
+    "q2199Scope55": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:corridor",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2199Scope56": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:corridor-after-battle",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2199Scope57": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:corridor-after-battle",
+      "perspective": "reported:三月七",
+      "branch": "shared"
+    },
+    "q2199Scope58": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:central-elevator",
+      "perspective": "reported:丹恒",
+      "branch": "gnzrlcidbe5T1703255418837"
+    },
+    "q2199Scope59": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:central-elevator",
+      "perspective": "reported:三月七",
+      "branch": "gnzrlcidbe5T1703255418837"
+    },
+    "q2199Scope60": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:central-elevator",
+      "perspective": "reported:丹恒",
+      "branch": "altn23eytgpT1703255425649"
+    },
+    "q2199Scope61": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:before-elevator-unlock",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope62": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:monitor-meeting",
+      "perspective": "reported:三月七",
+      "branch": "shared"
+    },
+    "q2199Scope63": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:monitor-meeting",
+      "perspective": "reported:丹恒",
+      "branch": "shared"
+    },
+    "q2199Scope64": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:recalled-invasion-start",
+      "perspective": "reported:阿兰",
+      "branch": "shared"
+    },
+    "q2199Scope65": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:before-elevator-unlock",
+      "perspective": "reported:阿兰",
+      "branch": "shared"
+    },
+    "q2199Scope66": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:key-found",
+      "perspective": "reported:三月七",
+      "branch": "shared"
+    },
+    "q2199Scope67": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:key-found",
+      "perspective": "reported:阿兰",
+      "branch": "shared"
+    },
+    "q2199Scope68": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:after-elevator-unlock",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope69": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:after-elevator-unlock",
+      "perspective": "reported:阿兰",
+      "branch": "shared"
+    },
+    "q2199Scope70": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:after-elevator-unlock",
+      "perspective": "reported:阿兰",
+      "branch": "rlf822her2T1703255507057"
+    },
+    "q2199Scope71": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:after-elevator-unlock",
+      "perspective": "reported:阿兰",
+      "branch": "gw568sn5t98T1703255516603"
+    },
+    "q2199Scope72": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:route-to-upper-level",
+      "perspective": "reported:阿兰",
+      "branch": "3kmw4xjnl9mT1703255591297:optional:reverse-route"
+    },
+    "q2199Scope73": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:route-to-upper-level",
+      "perspective": "reported:丹恒",
+      "branch": "shared"
+    },
+    "q2199Scope74": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:route-to-upper-level",
+      "perspective": "reported:阿兰",
+      "branch": "shared"
+    },
+    "q2199Scope75": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:route-to-upper-level",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope76": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:light-cone-acquired",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope77": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:elevator-ambush",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope78": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:elevator-ambush-after-counterattack",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope79": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:elevator-ambush-drone-aid",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2199Scope80": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:monitor-meeting",
+      "perspective": "narrator",
+      "branch": "shared"
+    },
+    "q2200SupplementScope81": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:arrival",
+      "perspective": "reported:卡芙卡",
+      "branch": "shared"
+    },
+    "q2200SupplementScope82": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:past-screwllum-encounter",
+      "perspective": "reported:？？？",
+      "branch": "uok4gekaxxT1702468589866:optional:screwllum-portrait"
+    },
+    "q2200SupplementScope83": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:before-unsealing",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "sti3q8o39oT1702470282923:optional:stellaron-inspection"
+    },
+    "q2200SupplementScope84": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:vessel-selection-wait",
+      "perspective": "reported:卡芙卡",
+      "branch": "sti3q8o39oT1702470282923:optional:wait-third"
+    },
+    "q2200SupplementScope85": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2200:post-insertion-first-awakening",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2199SupplementScope86": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:before-key-found",
+      "perspective": "reported:三月七",
+      "branch": "shared"
+    },
+    "q2199SupplementScope87": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:elevator-arrival-before-ambush",
+      "perspective": "interpretation:reviewed-narrative",
+      "branch": "shared"
+    },
+    "q2199SupplementScope88": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-awakening",
+      "perspective": "reported:三月七",
+      "branch": "uelu4zzwbs8T1703254314660"
+    },
+    "q2199SupplementScope89": {
+      "timeline": "hsr-mainline-1.0",
+      "phase": "q2199:rescue-before-awakening",
+      "perspective": "reported:女声",
+      "branch": "shared"
+    }
+  },
+  "references": [
+    {
+      "id": "q2200Ref1",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0008",
+      "quote": "？？？：系统时间23时47分15秒，你很准时，卡芙卡。",
+      "start": 0,
+      "end": 27,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200Ref2",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0010",
+      "quote": "？？？：在，「系统时间23时44分59秒，爆炸产生的脉冲造成了主控系统的大面积瘫痪。」",
+      "start": 0,
+      "end": 43,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200Ref3",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0012",
+      "quote": "？？？：「反物质军团」干的，它们在两个系统时前全面入侵了空间站。",
+      "start": 0,
+      "end": 32,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200Ref4",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0030",
+      "quote": "这是太空电梯，你乘坐它来到空间站。至于你如何用言灵术控制电梯保安的故事，这里不再赘述。",
+      "start": 0,
+      "end": 43,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref5",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0034",
+      "quote": "桌子上散落着写满算式的纸，它的主人离开得很匆忙。",
+      "start": 0,
+      "end": 24,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref6",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0041",
+      "quote": "？？？：她可是「天才俱乐部」的人。「智识」博识尊的令使。长生不老返老还童都不在话下吧。",
+      "start": 0,
+      "end": 43,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200Ref7",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0040",
+      "quote": "卡芙卡：这么年轻吗？我记得上一个琥珀纪她就很有名了，至少一百多岁吧？",
+      "start": 0,
+      "end": 34,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref8",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0042",
+      "quote": "卡芙卡：呵，我记得俱乐部历史上八十多号人，大约一半都是寿终正寝的啊。不是还有个只活了十几天的…叫什么来着？",
+      "start": 0,
+      "end": 53,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref9",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0009",
+      "quote": "卡芙卡：艾利欧星核猎手看见的未来是不会出错的。刚刚的爆炸是怎么回事，这也在他的「剧本」里吗？",
+      "start": 0,
+      "end": 46,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref10",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0017",
+      "quote": "卡芙卡：抱歉，今天的任务非常枯燥：仅仅是把目标「放进去」而已。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref11",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0002",
+      "quote": "？？？：我能诱来的兵力就这么多了，你也不想这里被军团的主力盯上吧？",
+      "start": 0,
+      "end": 33,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200Ref12",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0004",
+      "quote": "？？？：放心，一只末日兽也来了。",
+      "start": 0,
+      "end": 16,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200Ref13",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0006",
+      "quote": "卡芙卡：这是赞达尔。赞达尔·壹·桑原，历史上第一位天才。",
+      "start": 0,
+      "end": 28,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref14",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0008",
+      "quote": "卡芙卡：是他…如果传说属实，那么他就是创造了星神的男人。",
+      "start": 0,
+      "end": 28,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref15",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0011",
+      "quote": "卡芙卡：…我知道这个人，她是「寂静领主」，波尔卡·卡卡目。你看，她的面部是空的，这人曾经在全宇宙范围内销毁了自己的画像和雕塑……",
+      "start": 0,
+      "end": 64,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref16",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0022",
+      "quote": "卡芙卡：就是那一战让艾利欧看上了你：宇宙里居然有人能破解螺丝咕姆的程序！…先是螺丝咕姆，再是黑塔，宇宙中怕是没有人在这么短的时间里连续招惹两个天才了，命运使然呢。",
+      "start": 0,
+      "end": 81,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref17",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0002",
+      "quote": "卡芙卡收拾了一只落单的虚卒，但另一只从卡芙卡的背后准备发动偷袭…",
+      "start": 0,
+      "end": 32,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref18",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0003",
+      "quote": "…一名少女操作着屏幕，将虚卒传送到了其他空间…",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref19",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0009",
+      "quote": "银狼：修改现实数据而已，不值一提的小把戏。",
+      "start": 0,
+      "end": 21,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref20",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0011",
+      "quote": "银狼：黑塔的玩具，空间站收藏的「奇物」目录。里边有很多有趣的东西。",
+      "start": 0,
+      "end": 33,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref21",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0013",
+      "quote": "银狼：有一把枪，能给它准星里出现的生物打分，从0到100不等。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref22",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0017",
+      "quote": "银狼：沿着左边门后的回廊继续深入，有个放置了某种「奇物」的房间。",
+      "start": 0,
+      "end": 32,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref23",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0019",
+      "quote": "银狼：它能告诉我们「星核」在哪里。",
+      "start": 0,
+      "end": 17,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref24",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0026",
+      "quote": "终端上显示「紧急避难」，负责接待的前台服从了指示。",
+      "start": 0,
+      "end": 25,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref25",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0028",
+      "quote": "光栅拦住了你的去路。",
+      "start": 0,
+      "end": 10,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref26",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0037",
+      "quote": "银狼：没见过真人，画像倒是见了不少次。",
+      "start": 0,
+      "end": 19,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref27",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0006",
+      "quote": "一群虚卒出现在你们面前…",
+      "start": 0,
+      "end": 12,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref28",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0009",
+      "quote": "击败拦路的敌人后…",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref29",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0011",
+      "quote": "银狼：看访问记录，那女人都大半年没登录过这里了，避难工作是由代理站长——一个叫艾丝妲的人指挥的。",
+      "start": 0,
+      "end": 48,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref30",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0014",
+      "quote": "银狼：艾利欧的剧本没有提到「星核」的具体位置，也就是说在他看到的未来里……",
+      "start": 0,
+      "end": 37,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref31",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0022",
+      "quote": "抵达监控室的二人面对的却是不在此处的空间站主人随手留下的迷阵。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref32",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0015",
+      "quote": "卡芙卡：——我们并不是通过物理移动手段找到「星核」的。",
+      "start": 0,
+      "end": 27,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref33",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0019",
+      "quote": "银狼：帮我调查下房间里的终端设备，「奇物」或许就在里边。",
+      "start": 0,
+      "end": 28,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref34",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0001",
+      "quote": "卡芙卡：整个空间站都在监控画面里了…但我没看见「星核」。",
+      "start": 0,
+      "end": 28,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref35",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0002",
+      "quote": "银狼：就算有也是陷阱，黑塔的收藏不可能对外展示。",
+      "start": 0,
+      "end": 24,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref36",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0004",
+      "quote": "卡芙卡：咦，这个终端的存储设备不见了……",
+      "start": 0,
+      "end": 20,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref37",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0012",
+      "quote": "银狼伫立在原地便黑入了所有监控系统，找到了唯一一台没有受影响的终端…",
+      "start": 0,
+      "end": 34,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref38",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0011",
+      "quote": "卡芙卡：啊，原来如此。黑塔的收藏一定独立于系统之外，所以不受影响的就是目标",
+      "start": 0,
+      "end": 37,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref39",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0016",
+      "quote": "银狼：奇物编号211「视野盲区」：一个简单的偏折光场，让区域里的事物不容易引起注意，但只要别的东西不再显眼，它就露馅了。",
+      "start": 0,
+      "end": 60,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref40",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0019",
+      "quote": "卡芙卡操作终端后一道光幕出现，对面似乎还有另外的空间…",
+      "start": 0,
+      "end": 27,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref41",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0022",
+      "quote": "银狼：数据上看只是普通的全息影像，但它加了层壳……",
+      "start": 0,
+      "end": 25,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref42",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0026",
+      "quote": "银狼：「星核」就在眼前，抓紧时间。",
+      "start": 0,
+      "end": 17,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref43",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0033",
+      "quote": "为此，这颗被黑塔捕获并封印的星核，将别有它用。当银狼解开封印时，你就要拿走它，把它放进早已为此刻准备多时的「容器」里……",
+      "start": 0,
+      "end": 60,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref44",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0035",
+      "quote": "这就是「星核」——某位星神把它散播到银河各处，制造混乱和灾祸。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref45",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0037",
+      "quote": "银狼：有套独立的防护系统…看来对黑塔而言，「星核」不是寻常的藏品呢。",
+      "start": 0,
+      "end": 34,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref46",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0042",
+      "quote": "银狼：载体准备好了",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref47",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0045",
+      "quote": "银狼：艾利欧也说过，做出这个选择的人必须是你。",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref48",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0050",
+      "quote": "银狼操作终端后出现了一位少女/少年…",
+      "start": 0,
+      "end": 18,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref49",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0053",
+      "quote": "卡芙卡将星核放进少女/少年的体内…",
+      "start": 0,
+      "end": 17,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref50",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0058",
+      "quote": "卡芙卡：是啊。一直都是我们从别人那抢星核，送出去还是头一回呢。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref51",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0052",
+      "quote": "银狼：至少会记得你。",
+      "start": 0,
+      "end": 10,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref52",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0039",
+      "quote": "银狼：当然，在骇客领域，就算天才黑塔也不是我的对手。",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref53",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0046",
+      "quote": "启用载体「星」或「穹」",
+      "start": 0,
+      "end": 11,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200Ref54",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356/dialogue/p:0001",
+      "quote": "卡芙卡：听我说：你的脑袋里现在一片混沌。你不清楚自己是谁，为什么在这儿，接下来要做什么；你觉得我很熟悉，却不清楚该不该信任我——",
+      "start": 0,
+      "end": 64,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref55",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356/dialogue/p:0003",
+      "quote": "卡芙卡：听我说：接下来你会遇到很多危险，身处可怕的困境；但你也会遇到许多美妙的事情。你会拥有像家人那样的同伴，开始做梦也想象不到的冒险……",
+      "start": 0,
+      "end": 69,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref56",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356/dialogue/p:0004",
+      "quote": "卡芙卡：而在旅途的尽头，所有困扰你的谜题都将会解开。",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref57",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356/dialogue/p:0000",
+      "quote": "卡芙卡：这儿？一个空间站，不重要。",
+      "start": 0,
+      "end": 17,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref58",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557/dialogue/p:0002",
+      "quote": "卡芙卡：听我说：你的脑袋里现在一片混沌。你不清楚自己是谁，为什么在这儿，接下来要做什么；你觉得我很熟悉，却不清楚该不该信任我——",
+      "start": 0,
+      "end": 64,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref59",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557/dialogue/p:0004",
+      "quote": "卡芙卡：听我说：接下来你会遇到很多危险，身处可怕的困境；但你也会遇到许多美妙的事情。你会拥有像家人那样的同伴，开始做梦也想象不到的冒险……",
+      "start": 0,
+      "end": 69,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref60",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557/dialogue/p:0005",
+      "quote": "卡芙卡：而在旅途的尽头，所有困扰你的谜题都将会解开。",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref61",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557/dialogue/p:0000",
+      "quote": "卡芙卡：太好了，你还记得我。",
+      "start": 0,
+      "end": 14,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref62",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740/dialogue/p:0002",
+      "quote": "卡芙卡：听我说：你的脑袋里现在一片混沌。你不清楚自己是谁，为什么在这儿，接下来要做什么；你觉得我很熟悉，却不清楚该不该信任我——",
+      "start": 0,
+      "end": 64,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref63",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740/dialogue/p:0004",
+      "quote": "卡芙卡：听我说：接下来你会遇到很多危险，身处可怕的困境；但你也会遇到许多美妙的事情。你会拥有像家人那样的同伴，开始做梦也想象不到的冒险……",
+      "start": 0,
+      "end": 69,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref64",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740/dialogue/p:0005",
+      "quote": "卡芙卡：而在旅途的尽头，所有困扰你的谜题都将会解开。",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref65",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740/dialogue/p:0000",
+      "quote": "卡芙卡：不是说会记得我么？",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref66",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:gqm7a2thua8T1702470843842/dialogue/p:0005",
+      "quote": "卡芙卡：时间快到了，我该走了…听我说：很快就会有人找到你，放心跟他们走吧。除我以外，你什么都不记得。",
+      "start": 0,
+      "end": 50,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref67",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:gqm7a2thua8T1702470843842/dialogue/p:0003",
+      "quote": "银狼：还要说多久？按照剧本，星穹列车「开拓」的旅行者的人就快到了，我们不该跟他们照上面。",
+      "start": 0,
+      "end": 44,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref68",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:gqm7a2thua8T1702470843842/dialogue/p:0001",
+      "quote": "卡芙卡：听我说：记住这一刻的感受。只要心中有方向，你就一定能抵达故事的结局。",
+      "start": 0,
+      "end": 38,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref69",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:n6r8z865czT1702470876393/dialogue/p:0005",
+      "quote": "卡芙卡：时间快到了，我该走了…听我说：很快就会有人找到你，放心跟他们走吧。除我以外，你什么都不记得。",
+      "start": 0,
+      "end": 50,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref70",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:n6r8z865czT1702470876393/dialogue/p:0003",
+      "quote": "银狼：还要说多久？按照剧本，星穹列车「开拓」的旅行者的人就快到了，我们不该跟他们照上面。",
+      "start": 0,
+      "end": 44,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref71",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:n6r8z865czT1702470876393/dialogue/p:0001",
+      "quote": "卡芙卡：听我说：艾利欧能窥见未来，却无法干涉你的选择。",
+      "start": 0,
+      "end": 27,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref72",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:esqjnvobnj6T1702470893687/dialogue/p:0004",
+      "quote": "卡芙卡：时间快到了，我该走了…听我说：很快就会有人找到你，放心跟他们走吧。除我以外，你什么都不记得。",
+      "start": 0,
+      "end": 50,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref73",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:esqjnvobnj6T1702470893687/dialogue/p:0002",
+      "quote": "银狼：还要说多久？按照剧本，星穹列车「开拓」的旅行者的人就快到了，我们不该跟他们照上面。",
+      "start": 0,
+      "end": 44,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200Ref74",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:esqjnvobnj6T1702470893687/dialogue/p:0000",
+      "quote": "卡芙卡：去下一个地方，为准备好的未来铺路。",
+      "start": 0,
+      "end": 21,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200Ref75",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ik6hvlo3gyT1703247116399/dialogue/p:0000",
+      "quote": "卡芙卡：当你有机会做出选择的时候，不要让自己后悔……",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2199Ref76",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gmlgtoy8e1bT1703250311438/dialogue/p:0000",
+      "quote": "你看见卡芙卡转身离开，你昏昏睡去…",
+      "start": 0,
+      "end": 17,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref77",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gmlgtoy8e1bT1703250311438/dialogue/p:0002",
+      "quote": "男声：这个人的坐标不是由空间站发出的……",
+      "start": 0,
+      "end": 20,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "男声"
+    },
+    {
+      "id": "q2199Ref78",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gmlgtoy8e1bT1703250311438/dialogue/p:0004",
+      "quote": "男声：…心跳和脉搏很微弱，三月，准备做人工呼吸。",
+      "start": 0,
+      "end": 24,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "男声"
+    },
+    {
+      "id": "q2199Ref79",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gmlgtoy8e1bT1703250311438/dialogue/p:0007",
+      "quote": "你睁开双眼，看到一名少年的脸庞正在离你很近的距离…",
+      "start": 0,
+      "end": 25,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref80",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gmlgtoy8e1bT1703250311438/dialogue/p:0001",
+      "quote": "…不知道过了多久，你耳边传来声音…",
+      "start": 0,
+      "end": 17,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref81",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:m168fd7lmtT1703250403183/dialogue/p:0000",
+      "quote": "？？？：…那可麻烦了，能努力回忆一下吗？你的名字是……",
+      "start": 0,
+      "end": 27,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2199Ref82",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3q8w30iht5qT1703254215009/dialogue/p:0001",
+      "quote": "丹恒：这座空间站遭到了反物质军团的袭击，我们是受艾丝妲站长的委托前来救援的。",
+      "start": 0,
+      "end": 38,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref83",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:x4trvhvjwnT1703254237840/dialogue/p:0000",
+      "quote": "三月七：「毁灭」纳努克的打手。你们运气很好，最危险的绝灭大君「毁灭」的令使不在附近，来的只是一群四处作恶的散兵游勇。",
+      "start": 0,
+      "end": 58,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref84",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:x4trvhvjwnT1703254237840/dialogue/p:0001",
+      "quote": "三月七：我们很快会把入侵者消灭掉的，不用担心。",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref85",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:lfbf4zjn15T1703254250287/dialogue/p:0000",
+      "quote": "三月七：对呀，粉色头发，个子小小的，很可爱的女孩子。黑塔女士亲自任命的代理站长。",
+      "start": 0,
+      "end": 40,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref86",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:tcysq48h6ecT1703254269670/dialogue/p:0000",
+      "quote": "丹恒：返回主控舱段。艾丝妲站长和及时疏散的研究员都在那里。",
+      "start": 0,
+      "end": 29,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref87",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:tcysq48h6ecT1703254269670/dialogue/p:0001",
+      "quote": "三月七：星穹列车也停在那附近！所以不必担心怪物的袭击，我们会解决这次危机",
+      "start": 0,
+      "end": 36,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref88",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:krjyaj42nqjT1703254299467/dialogue/p:0000",
+      "quote": "三月七：我和丹恒是星穹列车的乘员，请多关照啦！",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref89",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:krjyaj42nqjT1703254299467/dialogue/p:0001",
+      "quote": "丹恒：列车与黑塔女士有些来往，因此我们时不时会在这里稍作停留。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref90",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:uelu4zzwbs8T1703254314660/dialogue/p:0001",
+      "quote": "丹恒：那是一辆神奇的列车，拥有「开拓」星神的力量，能够在星海中穿行。",
+      "start": 0,
+      "end": 34,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref91",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720/dialogue/p:0001",
+      "quote": "丹恒：防卫科的阿兰在这附近失去了联系，我得把他带回去。",
+      "start": 0,
+      "end": 27,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref92",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720/dialogue/p:0003",
+      "quote": "丹恒离开了…",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref93",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720/dialogue/p:0005",
+      "quote": "三月七指向一旁的球棒…",
+      "start": 0,
+      "end": 11,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref94",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720/dialogue/p:0006",
+      "quote": "三月七：军团在太空站疯狗似地乱窜，返程的路也不安全，还是带点防身武器为好。",
+      "start": 0,
+      "end": 37,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref95",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:xlvlmiqm3h8T1703254397345/dialogue/p:0001",
+      "quote": "三月七：这里到处都是稀奇的玩意儿，也就是所谓的「奇物」。黑塔收集这些东西又不用，净搁这儿吃灰，也不知道图啥。",
+      "start": 0,
+      "end": 54,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref96",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:xlvlmiqm3h8T1703254397345/dialogue/p:0003",
+      "quote": "你们发现了反物质军团…",
+      "start": 0,
+      "end": 11,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref97",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:xlvlmiqm3h8T1703254397345/dialogue/p:0008",
+      "quote": "你又看了看手中的这根棒球棍，它同样散发着自信的光彩。",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref98",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:xlvlmiqm3h8T1703254397345/dialogue/p:0010",
+      "quote": "击败反物质军团",
+      "start": 0,
+      "end": 7,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref99",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:xlvlmiqm3h8T1703254397345/dialogue/p:0011",
+      "quote": "三月七：人不可貌相啊，你还挺习惯战斗的耶……",
+      "start": 0,
+      "end": 22,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref100",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:xlvlmiqm3h8T1703254397345/dialogue/p:0013",
+      "quote": "三月七：呃，说起来你穿的也不是空间站的制服，你真的是这儿的人吗？",
+      "start": 0,
+      "end": 32,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref101",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:5c85o2nu2siT1703254494736/dialogue/p:0000",
+      "quote": "三月七：…真的吗？总感觉你在骗我。",
+      "start": 0,
+      "end": 17,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref102",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:99jy9vd30ftT1703254499465/dialogue/p:0000",
+      "quote": "三月七：…失忆了吗？看来还是受了点伤。",
+      "start": 0,
+      "end": 19,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref103",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:krdu8pkrcvT1703254577852/dialogue/p:0001",
+      "quote": "看来，只有乘坐电梯才能前往空间站的主控舱段——看着还挺近的。",
+      "start": 0,
+      "end": 30,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref104",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837/dialogue/p:0002",
+      "quote": "丹恒：那个我不会。",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref105",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837/dialogue/p:0004",
+      "quote": "丹恒：我走另一条路，从上面一层绕过来的，正好在监控室看见你们。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref106",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837/dialogue/p:0005",
+      "quote": "丹恒：阿兰也在监控室。他受了点伤，但没生命危险。",
+      "start": 0,
+      "end": 24,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref107",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837/dialogue/p:0000",
+      "quote": "三月七：没，电梯好像损坏了，按键都没反应。",
+      "start": 0,
+      "end": 21,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref108",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:altn23eytgpT1703255425649/dialogue/p:0002",
+      "quote": "丹恒：那个我不会。",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref109",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:altn23eytgpT1703255425649/dialogue/p:0004",
+      "quote": "丹恒：我走另一条路，从上面一层绕过来的，正好在监控室看见你们。",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref110",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:altn23eytgpT1703255425649/dialogue/p:0005",
+      "quote": "丹恒：阿兰也在监控室。他受了点伤，但没生命危险。",
+      "start": 0,
+      "end": 24,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref111",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:altn23eytgpT1703255425649/dialogue/p:0000",
+      "quote": "三月七：——不是我干的！一定是反物质军团的错！",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref112",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0002",
+      "quote": "就像是每部电影都会发生的经典桥段再现——电梯无法正常启动。",
+      "start": 0,
+      "end": 29,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref113",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0007",
+      "quote": "三月七：对呀，我和他都是星穹列车的乘员~",
+      "start": 0,
+      "end": 20,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref114",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0009",
+      "quote": "丹恒：巧合而已。黑塔委托列车寻找的遗器到手了，我们按照协议返回交付…不想正好碰上了遇袭现场。",
+      "start": 0,
+      "end": 46,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref115",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0011",
+      "quote": "阿兰：我也…没什么头绪。军团来得十分蹊跷…站内的防卫系统突然失效，没过多久那些家伙就出现了。",
+      "start": 0,
+      "end": 46,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref116",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0012",
+      "quote": "阿兰：小姐…艾丝妲站长第一时间组织疏散科员，我本该负责掩护所有人撤离，但…没想到最后还是大意了。",
+      "start": 0,
+      "end": 48,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref117",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0013",
+      "quote": "丹恒：不要自责。你伤了腿和惯用手，藏身在这里避开与军团正面交锋，这个判断十分冷静。",
+      "start": 0,
+      "end": 41,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref118",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0014",
+      "quote": "三月七：对！大部分科员已经去避难了，当务之急是返回主控舱段，组织反击！所以…你知道电梯怎么用吗？它启动不了了……",
+      "start": 0,
+      "end": 56,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref119",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0015",
+      "quote": "阿兰：撤离完成后为了防止军团进攻主控舱段，电梯的权限暂时封锁了。",
+      "start": 0,
+      "end": 32,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref120",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0021",
+      "quote": "三月七：啊我找到了！",
+      "start": 0,
+      "end": 10,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199Ref121",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0026",
+      "quote": "阿兰：…既然密钥找到了就赶快开始吧，电梯的权限用那边的操作台就能解锁。",
+      "start": 0,
+      "end": 35,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref122",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0027",
+      "quote": "电梯运行至最上层",
+      "start": 0,
+      "end": 8,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref123",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0029",
+      "quote": "阿兰：等一下，我只开启了最上层的电梯口，从那里走。",
+      "start": 0,
+      "end": 25,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref124",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0024",
+      "quote": "从阿兰警觉的眼神中你隐约察觉到，密钥不仅可以用来解锁权限，也是你们身份的证明。",
+      "start": 0,
+      "end": 39,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref125",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:rlf822her2T1703255507057/dialogue/p:0003",
+      "quote": "阿兰：我行动不便…会拖累你们。我就留在这里，在你们成功抵达后再次封锁电梯权限。",
+      "start": 0,
+      "end": 39,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref126",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:rlf822her2T1703255507057/dialogue/p:0004",
+      "quote": "丹恒：你不必担心会拖后腿。封锁电梯权限一事，在主控舱段也可以进行操作吧？",
+      "start": 0,
+      "end": 36,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref127",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gw568sn5t98T1703255516603/dialogue/p:0003",
+      "quote": "阿兰：我行动不便…会拖累你们。我就留在这里，在你们成功抵达后再次封锁电梯权限。",
+      "start": 0,
+      "end": 39,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref128",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gw568sn5t98T1703255516603/dialogue/p:0004",
+      "quote": "丹恒：你不必担心会拖后腿。封锁电梯权限一事，在主控舱段也可以进行操作吧？",
+      "start": 0,
+      "end": 36,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref129",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gw568sn5t98T1703255516603/dialogue/p:0000",
+      "quote": "阿兰：抱歉…空间站是黑塔女士交给小姐的东西，我必须优先考虑主控舱段和科员们的安全。",
+      "start": 0,
+      "end": 41,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref130",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0004",
+      "quote": "阿兰：分拣分析室已经紧急封闭了，那条路走不通。",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref131",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0007",
+      "quote": "丹恒：我听闻黑塔女士的藏品中有一颗「星核」。",
+      "start": 0,
+      "end": 22,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref132",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0008",
+      "quote": "阿兰：…那不是我这种身份的人能够接触到的信息。",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref133",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0009",
+      "quote": "你们被关闭的斥力桥拦住去路…",
+      "start": 0,
+      "end": 14,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref134",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0011",
+      "quote": "阿兰：嗯，这样多多少少可以拖延敌人一会儿。",
+      "start": 0,
+      "end": 21,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref135",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0014",
+      "quote": "丹恒：不，「光锥」是流光忆庭的技术，由于它能将记忆随身携带，是非常厉害的强化类奇物。据说公司花了大价钱买下了使用权——但黑塔怎么弄到手，就不好说了。",
+      "start": 0,
+      "end": 74,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    },
+    {
+      "id": "q2199Ref136",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0015",
+      "quote": "阿兰：这几张光锥的来路是正当的，我只能说到这里。你们先带上吧，它对战斗很有帮助。",
+      "start": 0,
+      "end": 40,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref137",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0016",
+      "quote": "获得光锥 天倾×1",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref138",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0022",
+      "quote": "一只虚卒·践踏者突然出现…",
+      "start": 0,
+      "end": 13,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref139",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0023",
+      "quote": "…丹恒及时挡在你们几人前面…",
+      "start": 0,
+      "end": 14,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref140",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0024",
+      "quote": "…你们合力打残虚卒·践踏者，但它召唤出了更多援兵…",
+      "start": 0,
+      "end": 25,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref141",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0027",
+      "quote": "一架战斗无人机出现帮助你们赢得了逃跑的时机…",
+      "start": 0,
+      "end": 22,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199Ref142",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0006",
+      "quote": "阿兰：无非是冲着黑塔女士的藏品来的吧…但都这样了，为什么还……",
+      "start": 0,
+      "end": 31,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "阿兰"
+    },
+    {
+      "id": "q2199Ref143",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0029",
+      "quote": "？？？：每次都搞得这么惊险。",
+      "start": 0,
+      "end": 14,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200Ref144",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0014",
+      "quote": "？？？：不知道，艾利欧没有说，那这件事就不重要。",
+      "start": 0,
+      "end": 24,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2199Ref145",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0004",
+      "quote": "但他救助下来的防卫科负责人阿兰，应该知道答案——",
+      "start": 0,
+      "end": 24,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200SupplementRef1",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0015",
+      "quote": "卡芙卡：明白了~那么从现在开始，行动由我接手。",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200SupplementRef2",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0020",
+      "quote": "卡芙卡：嘿！银狼，看，是螺丝咕姆！你的老对手！",
+      "start": 0,
+      "end": 23,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200SupplementRef3",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866/dialogue/p:0021",
+      "quote": "？？？：哈…我说过了，那时我不知道是他……",
+      "start": 0,
+      "end": 21,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200SupplementRef4",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0032",
+      "quote": "这就是「星核」——你们星核猎手在宇宙中四处猎捕的东西。不过，它只是个幌子。艾利欧知道，刃知道，你也知道。星核猎手还有更重要的目标。",
+      "start": 0,
+      "end": 65,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200SupplementRef5",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0067",
+      "quote": "卡芙卡：银狼，你忘了吗，做出这个选择的人，必须是我。",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "卡芙卡"
+    },
+    {
+      "id": "q2200SupplementRef6",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923/dialogue/p:0068",
+      "quote": "你睁开双眼…",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "q2200SupplementRef7",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043/dialogue/p:0039",
+      "quote": "？？？：嗯。",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "？？？"
+    },
+    {
+      "id": "q2200SupplementRef8",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961/dialogue/p:0007",
+      "quote": "银狼：随手打的坐标，没什么讲究。你很关心那只虚卒的去向吗？",
+      "start": 0,
+      "end": 29,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2200SupplementRef9",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274/dialogue/p:0018",
+      "quote": "银狼：必要的线索都有了，接下来只需要一点小小的技巧。",
+      "start": 0,
+      "end": 26,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": "银狼"
+    },
+    {
+      "id": "q2199SupplementRef10",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980/dialogue/p:0019",
+      "quote": "三月七：我不记得放哪儿了……",
+      "start": 0,
+      "end": 14,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199SupplementRef11",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297/dialogue/p:0017",
+      "quote": "你们来到电梯口旁…",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "q2199SupplementRef12",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:uelu4zzwbs8T1703254314660/dialogue/p:0000",
+      "quote": "三月七：嗯，你没见过吗？列车时不时会来到太空站的。",
+      "start": 0,
+      "end": 25,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "三月七"
+    },
+    {
+      "id": "q2199SupplementRef13",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gmlgtoy8e1bT1703250311438/dialogue/p:0005",
+      "quote": "女声：啊？！我…我没什么经验！丹恒你来吧！",
+      "start": 0,
+      "end": 21,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "女声"
+    },
+    {
+      "id": "q2199SupplementRef14",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3q8w30iht5qT1703254215009/dialogue/p:0000",
+      "quote": "丹恒：开拓者吗？你好，我是丹恒，这是三月七。",
+      "start": 0,
+      "end": 22,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": "丹恒"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "q2200ArrivalClock",
+      "source_ref": "q2200Ref1",
+      "scope": "q2200Scope1",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "numeric_eq",
+        "key": "卡芙卡到场系统钟面秒",
+        "value": 85635
+      }
+    },
+    {
+      "id": "q2200ExplosionClock",
+      "source_ref": "q2200Ref2",
+      "scope": "q2200Scope1",
+      "kind": "testimony",
+      "reading": "匿名通讯者引用的系统钟面23:44:59换算为自该钟面日零点起的秒数85499；不指定日期，不据此自动推出跨日绝对间隔。",
+      "formula": {
+        "op": "numeric_eq",
+        "key": "爆炸系统钟面秒",
+        "value": 85499
+      }
+    },
+    {
+      "id": "q2200ExplosionEffect",
+      "source_ref": "q2200Ref2",
+      "scope": "q2200Scope1",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "爆炸脉冲",
+        "predicate": "造成",
+        "object": "主控系统大面积瘫痪"
+      }
+    },
+    {
+      "id": "q2200Invasion",
+      "source_ref": "q2200Ref3",
+      "scope": "q2200Scope1",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "反物质军团",
+          "predicate": "袭击",
+          "object": "空间站「黑塔」"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "反物质军团",
+          "predicate": "实施",
+          "object": "此次爆炸"
+        }
+      }
+    },
+    {
+      "id": "q2200InvasionOffset",
+      "source_ref": "q2200Ref3",
+      "scope": "q2200Scope1",
+      "kind": "testimony",
+      "reading": "只编码通话参考时刻与入侵相差两个系统时；不假定系统时等于地球小时，也不与钟面秒数混算。",
+      "formula": {
+        "op": "numeric_offset_eq",
+        "left": "到场通话时刻（系统时）",
+        "right": "反物质军团全面入侵时刻（系统时）",
+        "offset": 2
+      }
+    },
+    {
+      "id": "q2200KafkaElevator",
+      "source_ref": "q2200Ref4",
+      "scope": "q2200Scope2",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "卡芙卡",
+          "predicate": "使用",
+          "object": "太空电梯"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "卡芙卡",
+          "predicate": "使用言灵术控制",
+          "object": "电梯保安"
+        }
+      },
+      "adoption_basis": "本任务此时操控卡芙卡；同段明确写乘坐电梯入站并用言灵术控制电梯保安，将第二人称消歧为卡芙卡。"
+    },
+    {
+      "id": "q2200DeskState",
+      "source_ref": "q2200Ref5",
+      "scope": "q2200Scope3",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "接待区桌面",
+          "predicate": "放置",
+          "object": "写满算式的纸"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "桌面主人",
+          "predicate": "离开方式",
+          "object": "匆忙"
+        }
+      }
+    },
+    {
+      "id": "q2200HertaAffiliations",
+      "source_ref": "q2200Ref6",
+      "scope": "q2200Scope4",
+      "kind": "testimony",
+      "reading": "“她”依问句黑塔画像消歧为黑塔；只采用明确身份句，后半“长生不老返老还童…吧”不作为事实。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "黑塔",
+          "predicate": "成员属于",
+          "object": "天才俱乐部"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "黑塔",
+          "predicate": "令使属于",
+          "object": "博识尊"
+        }
+      }
+    },
+    {
+      "id": "q2200LuredForces",
+      "source_ref": "q2200Ref11",
+      "scope": "q2200Scope5",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "匿名通讯协助者",
+        "predicate": "引诱",
+        "object": "此次反物质军团兵力"
+      }
+    },
+    {
+      "id": "q2200DoomsdayArrival",
+      "source_ref": "q2200Ref12",
+      "scope": "q2200Scope5",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "末日兽",
+        "predicate": "到达",
+        "object": "空间站「黑塔」"
+      }
+    },
+    {
+      "id": "q2200DoomsdayCount",
+      "source_ref": "q2200Ref12",
+      "scope": "q2200Scope5",
+      "kind": "testimony",
+      "reading": "原句至少确证一个到来的个体，不把“一只”当成到来总数的穷尽统计。",
+      "formula": {
+        "op": "atom",
+        "subject": "本次报告中的末日兽",
+        "predicate": "已到达",
+        "object": "空间站"
+      }
+    },
+    {
+      "id": "q2200ZandarName",
+      "source_ref": "q2200Ref13",
+      "scope": "q2200Scope6",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "赞达尔",
+        "predicate": "全名",
+        "object": "赞达尔·壹·桑原"
+      }
+    },
+    {
+      "id": "q2200ZandarOrdinal",
+      "source_ref": "q2200Ref13",
+      "scope": "q2200Scope6",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "numeric_eq",
+        "key": "赞达尔的天才历史序位",
+        "value": 1
+      }
+    },
+    {
+      "id": "q2200ZandarConditional",
+      "source_ref": "q2200Ref14",
+      "scope": "q2200Scope6",
+      "kind": "rule_announcement",
+      "reading": "保持“如果传说属实”前提；未断言传说已证实，也未由此直接断言创造星神。",
+      "formula": {
+        "op": "implies",
+        "left": {
+          "op": "atom",
+          "subject": "赞达尔制造博识尊的传说",
+          "predicate": "真值",
+          "object": "属实"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "赞达尔",
+          "predicate": "创造",
+          "object": "星神"
+        }
+      }
+    },
+    {
+      "id": "q2200PolkaAlias",
+      "source_ref": "q2200Ref15",
+      "scope": "q2200Scope7",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "波尔卡·卡卡目",
+        "predicate": "称号",
+        "object": "寂静领主"
+      }
+    },
+    {
+      "id": "q2200PolkaPortraits",
+      "source_ref": "q2200Ref15",
+      "scope": "q2200Scope7",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "波尔卡·卡卡目",
+        "predicate": "销毁",
+        "object": "全宇宙范围内自己的画像和雕塑"
+      }
+    },
+    {
+      "id": "q2200SilverWolfHackHistory",
+      "source_ref": "q2200Ref16",
+      "scope": "q2200Scope8",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "银狼",
+          "predicate": "破解",
+          "object": "螺丝咕姆的程序"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "银狼与螺丝咕姆的交锋",
+          "predicate": "导致",
+          "object": "艾利欧看上银狼"
+        }
+      }
+    },
+    {
+      "id": "q2200VoidrangerDefeated",
+      "source_ref": "q2200Ref17",
+      "scope": "q2200Scope9",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "卡芙卡",
+        "predicate": "击败",
+        "object": "落单虚卒"
+      }
+    },
+    {
+      "id": "q2200AmbushIntent",
+      "source_ref": "q2200Ref17",
+      "scope": "q2200Scope9",
+      "kind": "narration",
+      "reading": "只编码准备偷袭，不声称偷袭已命中。",
+      "formula": {
+        "op": "atom",
+        "subject": "另一只虚卒",
+        "predicate": "准备偷袭",
+        "object": "卡芙卡"
+      }
+    },
+    {
+      "id": "q2200TransportedRanger",
+      "source_ref": "q2200Ref18",
+      "scope": "q2200Scope10",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "银狼",
+        "predicate": "传送",
+        "object": "偷袭虚卒至其他空间"
+      },
+      "adoption_basis": "叙述少女操作屏幕后卡芙卡紧接着问“你把它丢哪去了，银狼”，银狼回答坐标；据此最小消歧少女为银狼。"
+    },
+    {
+      "id": "q2200RealityData",
+      "source_ref": "q2200Ref19",
+      "scope": "q2200Scope11",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "银狼",
+        "predicate": "使用手段",
+        "object": "修改现实数据"
+      }
+    },
+    {
+      "id": "q2200CurioCatalogue",
+      "source_ref": "q2200Ref20",
+      "scope": "q2200Scope11",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "银狼",
+        "predicate": "查阅",
+        "object": "空间站奇物目录"
+      }
+    },
+    {
+      "id": "q2200RatingGun",
+      "source_ref": "q2200Ref21",
+      "scope": "q2200Scope11",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "评分枪",
+        "predicate": "可以评分",
+        "object": "准星内生物"
+      }
+    },
+    {
+      "id": "q2200RatingBounds",
+      "source_ref": "q2200Ref21",
+      "scope": "q2200Scope11",
+      "kind": "testimony",
+      "reading": "数字表示银狼所述评分范围的边界，不虚构某个角色已获得的分数。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "numeric_eq",
+          "key": "评分枪评分下界",
+          "value": 0
+        },
+        "right": {
+          "op": "numeric_eq",
+          "key": "评分枪评分上界",
+          "value": 100
+        }
+      }
+    },
+    {
+      "id": "q2200TargetRoom",
+      "source_ref": "q2200Ref22",
+      "scope": "q2200Scope11",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "目标房间",
+        "predicate": "位于",
+        "object": "左边门后回廊深处"
+      }
+    },
+    {
+      "id": "q2200CurioLocator",
+      "source_ref": "q2200Ref23",
+      "scope": "q2200Scope11",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "目标房间中的奇物",
+        "predicate": "可以指示位置",
+        "object": "星核"
+      }
+    },
+    {
+      "id": "q2200EvacuationTerminal",
+      "source_ref": "q2200Ref24",
+      "scope": "q2200Scope12",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "接待终端",
+          "predicate": "显示",
+          "object": "紧急避难"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "接待前台",
+          "predicate": "服从",
+          "object": "紧急避难指示"
+        }
+      }
+    },
+    {
+      "id": "q2200BlockedStairs",
+      "source_ref": "q2200Ref25",
+      "scope": "q2200Scope13",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "接待区楼梯",
+        "predicate": "通行状态",
+        "object": "被光栅阻拦"
+      }
+    },
+    {
+      "id": "q2200NoHertaMeeting",
+      "source_ref": "q2200Ref26",
+      "scope": "q2200Scope14",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "银狼",
+          "predicate": "见过真人",
+          "object": "黑塔"
+        }
+      }
+    },
+    {
+      "id": "q2200HertaPortraitSeen",
+      "source_ref": "q2200Ref26",
+      "scope": "q2200Scope14",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "银狼",
+        "predicate": "见过画像",
+        "object": "黑塔"
+      }
+    },
+    {
+      "id": "q2200RangerEncounter",
+      "source_ref": "q2200Ref27",
+      "scope": "q2200Scope15",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "虚卒群",
+        "predicate": "出现于",
+        "object": "卡芙卡与银狼面前"
+      }
+    },
+    {
+      "id": "q2200BlockingEnemiesDefeated",
+      "source_ref": "q2200Ref28",
+      "scope": "q2200Scope16",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "卡芙卡与银狼",
+        "predicate": "击败",
+        "object": "拦路敌人"
+      }
+    },
+    {
+      "id": "q2200AstaLeader",
+      "source_ref": "q2200Ref29",
+      "scope": "q2200Scope17",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "艾丝妲",
+          "predicate": "职务",
+          "object": "空间站代理站长"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "艾丝妲",
+          "predicate": "指挥",
+          "object": "空间站避难工作"
+        }
+      }
+    },
+    {
+      "id": "q2200HertaLogin",
+      "source_ref": "q2200Ref29",
+      "scope": "q2200Scope17",
+      "kind": "testimony",
+      "reading": "银狼报告的是被查系统的登录记录；不能推出黑塔本人半年未到空间站或没有通过其他系统访问。",
+      "formula": {
+        "op": "atom",
+        "subject": "黑塔",
+        "predicate": "访问记录状态",
+        "object": "被查访问记录显示大半年未登录此处"
+      }
+    },
+    {
+      "id": "q2200ScriptLocationMissing",
+      "source_ref": "q2200Ref30",
+      "scope": "q2200Scope17",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "艾利欧本次剧本",
+          "predicate": "载明具体位置",
+          "object": "星核"
+        }
+      }
+    },
+    {
+      "id": "q2200OwnerAbsent",
+      "source_ref": "q2200Ref31",
+      "scope": "q2200Scope18",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "黑塔",
+          "predicate": "位于",
+          "object": "本次监控室"
+        }
+      },
+      "adoption_basis": "叙述明确“抵达监控室…不在此处的空间站主人”，结合任务空间站「黑塔」及相邻对白将主人消歧为黑塔；不推广为永不在空间站。"
+    },
+    {
+      "id": "q2200NoStellaronOnScreen",
+      "source_ref": "q2200Ref34",
+      "scope": "q2200Scope19",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "卡芙卡",
+          "predicate": "在监控画面看见",
+          "object": "星核"
+        }
+      }
+    },
+    {
+      "id": "q2200ScreenTrapRule",
+      "source_ref": "q2200Ref35",
+      "scope": "q2200Scope20",
+      "kind": "rule_announcement",
+      "reading": "保留银狼“就算有也是陷阱”的条件，不推出画面实际存在星核或陷阱。",
+      "formula": {
+        "op": "implies",
+        "left": {
+          "op": "atom",
+          "subject": "监控画面",
+          "predicate": "展示",
+          "object": "星核"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "监控画面所展示的星核",
+          "predicate": "性质",
+          "object": "陷阱"
+        }
+      }
+    },
+    {
+      "id": "q2200StorageMissing",
+      "source_ref": "q2200Ref36",
+      "scope": "q2200Scope19",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "本次调查终端",
+          "predicate": "装有",
+          "object": "存储设备"
+        }
+      }
+    },
+    {
+      "id": "q2200MonitoringHacked",
+      "source_ref": "q2200Ref37",
+      "scope": "q2200Scope21",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "银狼",
+        "predicate": "黑入",
+        "object": "全部监控系统"
+      }
+    },
+    {
+      "id": "q2200UnaffectedTerminalCount",
+      "source_ref": "q2200Ref37",
+      "scope": "q2200Scope21",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "numeric_eq",
+        "key": "监控系统黑入后未受影响终端数",
+        "value": 1
+      }
+    },
+    {
+      "id": "q2200UnaffectedTerminal",
+      "source_ref": "q2200Ref37",
+      "scope": "q2200Scope21",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "被定位的奇物终端",
+          "predicate": "受到影响",
+          "object": "本次监控系统黑入"
+        }
+      }
+    },
+    {
+      "id": "q2200IdentifyTargetRule",
+      "source_ref": "q2200Ref38",
+      "scope": "q2200Scope22",
+      "kind": "rule_announcement",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "implies",
+        "left": {
+          "op": "not",
+          "arg": {
+            "op": "atom",
+            "subject": "被定位的奇物终端",
+            "predicate": "受到影响",
+            "object": "本次监控系统黑入"
+          }
+        },
+        "right": {
+          "op": "atom",
+          "subject": "被定位的奇物终端",
+          "predicate": "身份",
+          "object": "本次搜寻目标"
+        }
+      }
+    },
+    {
+      "id": "q2200BlindSpotID",
+      "source_ref": "q2200Ref39",
+      "scope": "q2200Scope23",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "numeric_eq",
+        "key": "视野盲区奇物编号",
+        "value": 211
+      }
+    },
+    {
+      "id": "q2200BlindSpotMechanism",
+      "source_ref": "q2200Ref39",
+      "scope": "q2200Scope23",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "视野盲区",
+        "predicate": "作用机制",
+        "object": "偏折光场降低区域事物显眼程度"
+      }
+    },
+    {
+      "id": "q2200BlindSpotRule",
+      "source_ref": "q2200Ref39",
+      "scope": "q2200Scope23",
+      "kind": "rule_announcement",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "implies",
+        "left": {
+          "op": "atom",
+          "subject": "周围其他事物",
+          "predicate": "显眼状态",
+          "object": "不再显眼"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "视野盲区隐藏物",
+          "predicate": "暴露状态",
+          "object": "显露"
+        }
+      }
+    },
+    {
+      "id": "q2200LightCurtain",
+      "source_ref": "q2200Ref40",
+      "scope": "q2200Scope24",
+      "kind": "narration",
+      "reading": "原文明确“操作后出现”，只采用事件先后，不从先后直接证明因果。",
+      "formula": {
+        "op": "numeric_lt",
+        "left": "卡芙卡操作终端.事件序",
+        "right": "光幕出现.事件序"
+      }
+    },
+    {
+      "id": "q2200HologramShell",
+      "source_ref": "q2200Ref41",
+      "scope": "q2200Scope25",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "光幕",
+          "predicate": "数据表现",
+          "object": "普通全息影像"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "光幕",
+          "predicate": "具有",
+          "object": "额外外壳"
+        }
+      }
+    },
+    {
+      "id": "q2200StellaronInSight",
+      "source_ref": "q2200Ref42",
+      "scope": "q2200Scope26",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "星核",
+        "predicate": "位于",
+        "object": "卡芙卡与银狼眼前"
+      }
+    },
+    {
+      "id": "q2200CapturedSealed",
+      "source_ref": "q2200Ref43",
+      "scope": "q2200Scope27",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "黑塔",
+          "predicate": "捕获",
+          "object": "本次星核"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "本次星核",
+          "predicate": "封印状态",
+          "object": "被黑塔封印"
+        }
+      }
+    },
+    {
+      "id": "q2200StellaronScattered",
+      "source_ref": "q2200Ref44",
+      "scope": "q2200Scope28",
+      "kind": "narration",
+      "reading": "本句仅称某位星神，保留未知身份，不自动消歧为纳努克。",
+      "formula": {
+        "op": "atom",
+        "subject": "未指明的星神",
+        "predicate": "散播",
+        "object": "星核至银河各处"
+      }
+    },
+    {
+      "id": "q2200IndependentProtection",
+      "source_ref": "q2200Ref45",
+      "scope": "q2200Scope29",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "本次星核",
+        "predicate": "防护系统",
+        "object": "独立防护系统"
+      }
+    },
+    {
+      "id": "q2200VesselPrepared",
+      "source_ref": "q2200Ref46",
+      "scope": "q2200Scope30",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者载体",
+        "predicate": "准备状态",
+        "object": "已准备好"
+      }
+    },
+    {
+      "id": "q2200VesselChooser",
+      "source_ref": "q2200Ref47",
+      "scope": "q2200Scope30",
+      "kind": "testimony",
+      "reading": "银狼转述艾利欧对决策者的指定，作为规则证言；不推出所有未来选择都受其控制。",
+      "formula": {
+        "op": "atom",
+        "subject": "载体选择",
+        "predicate": "被指定决策者",
+        "object": "卡芙卡"
+      }
+    },
+    {
+      "id": "q2200VesselActivated",
+      "source_ref": "q2200Ref48",
+      "scope": "q2200Scope31",
+      "kind": "interpretation",
+      "reading": "仅表达操作后载体出现的先后关系，不由先后直接证明因果。",
+      "formula": {
+        "op": "numeric_lt",
+        "left": "银狼操作终端.事件序",
+        "right": "开拓者载体出现.事件序"
+      },
+      "adoption_basis": "后续启用载体的星/穹分支支持将少女/少年指称为开拓者载体；保留互斥选项，不设定两人同时出现。"
+    },
+    {
+      "id": "q2200StellaronInserted",
+      "source_ref": "q2200Ref49",
+      "scope": "q2200Scope32",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "本次星核",
+        "predicate": "位于",
+        "object": "开拓者体内"
+      },
+      "adoption_basis": "叙述明确卡芙卡将星核放进所选少女/少年体内，按前段载体选择统一为开拓者。"
+    },
+    {
+      "id": "q2200KafkaInsertion",
+      "source_ref": "q2200Ref49",
+      "scope": "q2200Scope32",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "卡芙卡",
+        "predicate": "植入星核于",
+        "object": "开拓者"
+      },
+      "adoption_basis": "同段明确主语卡芙卡及动作植入；对象为此前激活的星/穹载体，统一角色名开拓者。"
+    },
+    {
+      "id": "q2200FirstStellaronGift",
+      "source_ref": "q2200Ref50",
+      "scope": "q2200Scope33",
+      "kind": "testimony",
+      "reading": "卡芙卡将本次赠送称为头一回，编码事件序次而非已完成赠送的累计次数；等待选项本身不证明载体已选定或植入已发生。",
+      "formula": {
+        "op": "numeric_eq",
+        "key": "本次赠送星核在星核猎手行动中的序次",
+        "value": 1
+      }
+    },
+    {
+      "id": "q2200IdentityUnknown5",
+      "source_ref": "q2200Ref54",
+      "scope": "q2200Scope34",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "开拓者",
+          "predicate": "知道",
+          "object": "自己的身份"
+        }
+      }
+    },
+    {
+      "id": "q2200FamiliarKafka5",
+      "source_ref": "q2200Ref54",
+      "scope": "q2200Scope34",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "感到熟悉",
+        "object": "卡芙卡"
+      }
+    },
+    {
+      "id": "q2200AwakeningLocation",
+      "source_ref": "q2200Ref57",
+      "scope": "q2200Scope34",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "位于",
+        "object": "空间站「黑塔」"
+      }
+    },
+    {
+      "id": "q2200IdentityUnknown6",
+      "source_ref": "q2200Ref58",
+      "scope": "q2200Scope35",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "开拓者",
+          "predicate": "知道",
+          "object": "自己的身份"
+        }
+      }
+    },
+    {
+      "id": "q2200FamiliarKafka6",
+      "source_ref": "q2200Ref58",
+      "scope": "q2200Scope35",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "感到熟悉",
+        "object": "卡芙卡"
+      }
+    },
+    {
+      "id": "q2200RemembersKafka",
+      "source_ref": "q2200Ref61",
+      "scope": "q2200Scope35",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "记得",
+        "object": "卡芙卡"
+      }
+    },
+    {
+      "id": "q2200IdentityUnknown7",
+      "source_ref": "q2200Ref62",
+      "scope": "q2200Scope36",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "开拓者",
+          "predicate": "知道",
+          "object": "自己的身份"
+        }
+      }
+    },
+    {
+      "id": "q2200FamiliarKafka7",
+      "source_ref": "q2200Ref62",
+      "scope": "q2200Scope36",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "感到熟悉",
+        "object": "卡芙卡"
+      }
+    },
+    {
+      "id": "q2200OnlyKafkaMemory8",
+      "source_ref": "q2200Ref66",
+      "scope": "q2200Scope37",
+      "kind": "testimony",
+      "reading": "以“记忆范围”属性保存卡芙卡说法，不擅自展开为对无限命题/人物的全称否定；台词可能同时具有言灵指令作用，未建模这种因果。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "被卡芙卡声称的记忆范围",
+        "object": "仅卡芙卡"
+      }
+    },
+    {
+      "id": "q2200OnlyKafkaMemory9",
+      "source_ref": "q2200Ref69",
+      "scope": "q2200Scope38",
+      "kind": "testimony",
+      "reading": "以“记忆范围”属性保存卡芙卡说法，不擅自展开为对无限命题/人物的全称否定；台词可能同时具有言灵指令作用，未建模这种因果。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "被卡芙卡声称的记忆范围",
+        "object": "仅卡芙卡"
+      }
+    },
+    {
+      "id": "q2200ElioForesight",
+      "source_ref": "q2200Ref71",
+      "scope": "q2200Scope38",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "艾利欧",
+        "predicate": "能力",
+        "object": "窥见未来"
+      }
+    },
+    {
+      "id": "q2200ElioChoiceLimit",
+      "source_ref": "q2200Ref71",
+      "scope": "q2200Scope38",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "艾利欧",
+          "predicate": "可以干涉",
+          "object": "开拓者的选择"
+        }
+      }
+    },
+    {
+      "id": "q2200OnlyKafkaMemory10",
+      "source_ref": "q2200Ref72",
+      "scope": "q2200Scope39",
+      "kind": "testimony",
+      "reading": "以“记忆范围”属性保存卡芙卡说法，不擅自展开为对无限命题/人物的全称否定；台词可能同时具有言灵指令作用，未建模这种因果。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "被卡芙卡声称的记忆范围",
+        "object": "仅卡芙卡"
+      }
+    },
+    {
+      "id": "q2199KafkaDeparted",
+      "source_ref": "q2199Ref76",
+      "scope": "q2199Scope40",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "卡芙卡",
+        "predicate": "离开",
+        "object": "开拓者所在处"
+      }
+    },
+    {
+      "id": "q2199TrailblazerAsleep",
+      "source_ref": "q2199Ref76",
+      "scope": "q2199Scope41",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "意识状态",
+        "object": "昏睡"
+      },
+      "adoption_basis": "上一任务的载体在本任务自报姓名为开拓者，本任务第二人称为其视角；“昏昏睡去”只记录此时状态。"
+    },
+    {
+      "id": "q2199CoordinateOrigin",
+      "source_ref": "q2199Ref77",
+      "scope": "q2199Scope42",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "开拓者的坐标",
+          "predicate": "发出来源",
+          "object": "空间站「黑塔」"
+        }
+      }
+    },
+    {
+      "id": "q2199WeakVitals",
+      "source_ref": "q2199Ref78",
+      "scope": "q2199Scope42",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "开拓者",
+          "predicate": "心跳状态",
+          "object": "微弱"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "开拓者",
+          "predicate": "脉搏状态",
+          "object": "微弱"
+        }
+      }
+    },
+    {
+      "id": "q2199TrailblazerAwake",
+      "source_ref": "q2199Ref79",
+      "scope": "q2199Scope43",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "意识状态",
+        "object": "睁眼醒来"
+      },
+      "adoption_basis": "本段第二人称为受救援的开拓者；只采用叙述的睁眼事件。"
+    },
+    {
+      "id": "q2199StationAttacked",
+      "source_ref": "q2199Ref82",
+      "scope": "q2199Scope44",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "反物质军团",
+        "predicate": "袭击",
+        "object": "空间站「黑塔」"
+      }
+    },
+    {
+      "id": "q2199RescueCommission",
+      "source_ref": "q2199Ref82",
+      "scope": "q2199Scope44",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "丹恒与三月七",
+        "predicate": "受委托救援于",
+        "object": "艾丝妲"
+      }
+    },
+    {
+      "id": "q2199LegionAffiliation",
+      "source_ref": "q2199Ref83",
+      "scope": "q2199Scope45",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "反物质军团",
+        "predicate": "效力于",
+        "object": "纳努克"
+      }
+    },
+    {
+      "id": "q2199LordRavagersAbsent",
+      "source_ref": "q2199Ref83",
+      "scope": "q2199Scope45",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "绝灭大君",
+          "predicate": "位于",
+          "object": "此次救援附近"
+        }
+      }
+    },
+    {
+      "id": "q2199LordRavagerRole",
+      "source_ref": "q2199Ref83",
+      "scope": "q2199Scope45",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "绝灭大君",
+        "predicate": "身份类别",
+        "object": "毁灭令使"
+      }
+    },
+    {
+      "id": "q2199AstaAppointment",
+      "source_ref": "q2199Ref85",
+      "scope": "q2199Scope46",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "艾丝妲",
+          "predicate": "职务",
+          "object": "空间站代理站长"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "黑塔",
+          "predicate": "任命为代理站长",
+          "object": "艾丝妲"
+        }
+      }
+    },
+    {
+      "id": "q2199ShelteredLocation",
+      "source_ref": "q2199Ref86",
+      "scope": "q2199Scope44",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "艾丝妲",
+          "predicate": "位于",
+          "object": "主控舱段"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "及时疏散的研究员",
+          "predicate": "位于",
+          "object": "主控舱段"
+        }
+      }
+    },
+    {
+      "id": "q2199TrainDocked",
+      "source_ref": "q2199Ref87",
+      "scope": "q2199Scope47",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "星穹列车",
+        "predicate": "停靠于",
+        "object": "主控舱段附近"
+      }
+    },
+    {
+      "id": "q2199CrewMembership",
+      "source_ref": "q2199Ref88",
+      "scope": "q2199Scope48",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "三月七",
+          "predicate": "成员属于",
+          "object": "星穹列车"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "成员属于",
+          "object": "星穹列车"
+        }
+      }
+    },
+    {
+      "id": "q2199HertaTrainContact",
+      "source_ref": "q2199Ref89",
+      "scope": "q2199Scope49",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "星穹列车",
+        "predicate": "有来往",
+        "object": "黑塔"
+      }
+    },
+    {
+      "id": "q2199TrainPower",
+      "source_ref": "q2199Ref90",
+      "scope": "q2199Scope50",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "星穹列车",
+        "predicate": "拥有力量来源",
+        "object": "开拓星神"
+      }
+    },
+    {
+      "id": "q2199TrainTravel",
+      "source_ref": "q2199Ref90",
+      "scope": "q2199Scope50",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "星穹列车",
+        "predicate": "能力",
+        "object": "在星海中穿行"
+      }
+    },
+    {
+      "id": "q2199ArlanLostContact",
+      "source_ref": "q2199Ref91",
+      "scope": "q2199Scope44",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "所属部门",
+          "object": "防卫科"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "联系状态",
+          "object": "失去联系"
+        }
+      }
+    },
+    {
+      "id": "q2199DanHengLeaves",
+      "source_ref": "q2199Ref92",
+      "scope": "q2199Scope51",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "丹恒",
+        "predicate": "离开",
+        "object": "开拓者与三月七所在处"
+      }
+    },
+    {
+      "id": "q2199BatOffered",
+      "source_ref": "q2199Ref93",
+      "scope": "q2199Scope52",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "三月七",
+        "predicate": "指向",
+        "object": "旁边的棒球棍"
+      }
+    },
+    {
+      "id": "q2199ReturnDanger",
+      "source_ref": "q2199Ref94",
+      "scope": "q2199Scope53",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "返回主控舱段道路",
+        "predicate": "安全状态",
+        "object": "不安全"
+      }
+    },
+    {
+      "id": "q2199HertaCurioCollection",
+      "source_ref": "q2199Ref95",
+      "scope": "q2199Scope54",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "黑塔",
+        "predicate": "收集",
+        "object": "空间站展示奇物"
+      }
+    },
+    {
+      "id": "q2199LegionEncounter",
+      "source_ref": "q2199Ref96",
+      "scope": "q2199Scope55",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者与三月七",
+        "predicate": "遭遇",
+        "object": "反物质军团"
+      },
+      "adoption_basis": "本段队伍明确为开拓者与三月七，丹恒已离开；只消歧“你们”的主体。"
+    },
+    {
+      "id": "q2199BatHeld",
+      "source_ref": "q2199Ref97",
+      "scope": "q2199Scope55",
+      "kind": "interpretation",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "持有",
+        "object": "棒球棍"
+      },
+      "adoption_basis": "第二人称为开拓者；剔除“棒球棍散发自信光彩”修辞，只记录手持物。"
+    },
+    {
+      "id": "q2199CorridorBattleWon",
+      "source_ref": "q2199Ref98",
+      "scope": "q2199Scope56",
+      "kind": "interpretation",
+      "reading": "该行是任务目标；后续熟练度评价不能单独证明此次目标已完成。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者与三月七",
+        "predicate": "当前任务目标",
+        "object": "击败走廊遭遇的反物质军团"
+      },
+      "adoption_basis": "将祈使式流程行解释为任务要求，未采纳为已完成事件。"
+    },
+    {
+      "id": "q2199BattleFamiliarity",
+      "source_ref": "q2199Ref99",
+      "scope": "q2199Scope57",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "表现",
+        "object": "习惯战斗"
+      }
+    },
+    {
+      "id": "q2199NotStationUniform",
+      "source_ref": "q2199Ref100",
+      "scope": "q2199Scope57",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "开拓者",
+          "predicate": "穿着",
+          "object": "空间站制服"
+        }
+      }
+    },
+    {
+      "id": "q2199NoElevatorRepair14",
+      "source_ref": "q2199Ref104",
+      "scope": "q2199Scope58",
+      "kind": "testimony",
+      "reading": "“那个”承接三月七上一句会修电梯；明确自述不会维修，不扩展为不会操作电梯。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "能够维修",
+          "object": "电梯"
+        }
+      }
+    },
+    {
+      "id": "q2199DanHengRoute14",
+      "source_ref": "q2199Ref105",
+      "scope": "q2199Scope58",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "抵达路线",
+          "object": "从上面一层绕行"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "在监控室看见",
+          "object": "开拓者与三月七"
+        }
+      }
+    },
+    {
+      "id": "q2199ArlanInMonitor14",
+      "source_ref": "q2199Ref106",
+      "scope": "q2199Scope58",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "阿兰",
+        "predicate": "位于",
+        "object": "监控室"
+      }
+    },
+    {
+      "id": "q2199ArlanInjured14",
+      "source_ref": "q2199Ref106",
+      "scope": "q2199Scope58",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "状态",
+          "object": "受伤"
+        },
+        "right": {
+          "op": "not",
+          "arg": {
+            "op": "atom",
+            "subject": "阿兰",
+            "predicate": "状态",
+            "object": "有生命危险"
+          }
+        }
+      }
+    },
+    {
+      "id": "q2199ElevatorNoResponse",
+      "source_ref": "q2199Ref107",
+      "scope": "q2199Scope59",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "中央电梯按键",
+          "predicate": "状态",
+          "object": "有响应"
+        }
+      }
+    },
+    {
+      "id": "q2199NoElevatorRepair15",
+      "source_ref": "q2199Ref108",
+      "scope": "q2199Scope60",
+      "kind": "testimony",
+      "reading": "“那个”承接三月七上一句会修电梯；明确自述不会维修，不扩展为不会操作电梯。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "能够维修",
+          "object": "电梯"
+        }
+      }
+    },
+    {
+      "id": "q2199DanHengRoute15",
+      "source_ref": "q2199Ref109",
+      "scope": "q2199Scope60",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "抵达路线",
+          "object": "从上面一层绕行"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "在监控室看见",
+          "object": "开拓者与三月七"
+        }
+      }
+    },
+    {
+      "id": "q2199ArlanInMonitor15",
+      "source_ref": "q2199Ref110",
+      "scope": "q2199Scope60",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "阿兰",
+        "predicate": "位于",
+        "object": "监控室"
+      }
+    },
+    {
+      "id": "q2199ArlanInjured15",
+      "source_ref": "q2199Ref110",
+      "scope": "q2199Scope60",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "状态",
+          "object": "受伤"
+        },
+        "right": {
+          "op": "not",
+          "arg": {
+            "op": "atom",
+            "subject": "阿兰",
+            "predicate": "状态",
+            "object": "有生命危险"
+          }
+        }
+      }
+    },
+    {
+      "id": "q2199ElevatorBlocked",
+      "source_ref": "q2199Ref112",
+      "scope": "q2199Scope61",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "中央电梯",
+          "predicate": "可以",
+          "object": "正常启动"
+        }
+      }
+    },
+    {
+      "id": "q2199CrewReconfirmed",
+      "source_ref": "q2199Ref113",
+      "scope": "q2199Scope62",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "三月七",
+          "predicate": "成员属于",
+          "object": "星穹列车"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "丹恒",
+          "predicate": "成员属于",
+          "object": "星穹列车"
+        }
+      }
+    },
+    {
+      "id": "q2199RelicAcquired",
+      "source_ref": "q2199Ref114",
+      "scope": "q2199Scope63",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "黑塔",
+          "predicate": "委托寻找遗器于",
+          "object": "星穹列车"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "星穹列车",
+          "predicate": "取得",
+          "object": "黑塔委托寻找的遗器"
+        }
+      }
+    },
+    {
+      "id": "q2199TrainReturnPurpose",
+      "source_ref": "q2199Ref114",
+      "scope": "q2199Scope63",
+      "kind": "testimony",
+      "reading": "返回目的已明确；没有把“返回交付”强读为交付手续已完成。",
+      "formula": {
+        "op": "atom",
+        "subject": "星穹列车",
+        "predicate": "本次返回目的",
+        "object": "交付遗器"
+      }
+    },
+    {
+      "id": "q2199DefenseFailure",
+      "source_ref": "q2199Ref115",
+      "scope": "q2199Scope64",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "空间站防卫系统",
+        "predicate": "状态",
+        "object": "失效"
+      }
+    },
+    {
+      "id": "q2199DefenseThenLegion",
+      "source_ref": "q2199Ref115",
+      "scope": "q2199Scope64",
+      "kind": "testimony",
+      "reading": "阿兰明确先失效后军团出现；不把防卫系统等同2200所述主控系统，也不把“没多久”变成精确分钟。",
+      "formula": {
+        "op": "numeric_lt",
+        "left": "空间站防卫系统失效时刻",
+        "right": "阿兰观察军团出现时刻"
+      }
+    },
+    {
+      "id": "q2199AstaEvacuates",
+      "source_ref": "q2199Ref116",
+      "scope": "q2199Scope64",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "艾丝妲",
+        "predicate": "指挥",
+        "object": "空间站避难工作"
+      }
+    },
+    {
+      "id": "q2199ArlanInjuries",
+      "source_ref": "q2199Ref117",
+      "scope": "q2199Scope63",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "受伤部位",
+          "object": "腿"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "受伤部位",
+          "object": "惯用手"
+        }
+      }
+    },
+    {
+      "id": "q2199MostResearchersEvacuated",
+      "source_ref": "q2199Ref118",
+      "scope": "q2199Scope62",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "空间站科员",
+        "predicate": "避难覆盖",
+        "object": "大部分已避难"
+      }
+    },
+    {
+      "id": "q2199ElevatorPermissionLocked",
+      "source_ref": "q2199Ref119",
+      "scope": "q2199Scope65",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "中央电梯",
+        "predicate": "权限状态",
+        "object": "封锁"
+      }
+    },
+    {
+      "id": "q2199EvacuationBeforeLock",
+      "source_ref": "q2199Ref119",
+      "scope": "q2199Scope65",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "numeric_lt",
+        "left": "撤离完成时刻",
+        "right": "中央电梯权限封锁时刻"
+      }
+    },
+    {
+      "id": "q2199KeyFound",
+      "source_ref": "q2199Ref120",
+      "scope": "q2199Scope66",
+      "kind": "testimony",
+      "reading": "“找到了”在同段问解锁密钥/卡片并自述忘记位置的上下文中，指找到密钥；不推定她从未丢失或一直知道其位置。",
+      "formula": {
+        "op": "atom",
+        "subject": "三月七",
+        "predicate": "持有",
+        "object": "电梯解锁密钥"
+      }
+    },
+    {
+      "id": "q2199UnlockCondition",
+      "source_ref": "q2199Ref121",
+      "scope": "q2199Scope67",
+      "kind": "rule_announcement",
+      "reading": "编码阿兰在密钥已找到前提下告知的本次操作可解锁规则。操作人是本次持钥操作者这一单一角色，不冒充∀任意人通用规则。",
+      "formula": {
+        "op": "implies",
+        "left": {
+          "op": "and",
+          "left": {
+            "op": "atom",
+            "subject": "操作人",
+            "predicate": "持有",
+            "object": "电梯解锁密钥"
+          },
+          "right": {
+            "op": "atom",
+            "subject": "操作人",
+            "predicate": "使用",
+            "object": "监控室操作台"
+          }
+        },
+        "right": {
+          "op": "atom",
+          "subject": "中央电梯",
+          "predicate": "权限可被",
+          "object": "解锁"
+        }
+      }
+    },
+    {
+      "id": "q2199ElevatorAtTop",
+      "source_ref": "q2199Ref122",
+      "scope": "q2199Scope68",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "中央电梯",
+        "predicate": "运行到",
+        "object": "最上层"
+      }
+    },
+    {
+      "id": "q2199OnlyTopExit",
+      "source_ref": "q2199Ref123",
+      "scope": "q2199Scope69",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "atom",
+          "subject": "中央电梯",
+          "predicate": "已开启出口范围",
+          "object": "仅最上层"
+        },
+        "right": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "开启",
+          "object": "最上层电梯口"
+        }
+      }
+    },
+    {
+      "id": "q2199ArlanMobility17",
+      "source_ref": "q2199Ref125",
+      "scope": "q2199Scope70",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "阿兰",
+        "predicate": "行动状态",
+        "object": "行动不便"
+      }
+    },
+    {
+      "id": "q2199ArlanMobility18",
+      "source_ref": "q2199Ref127",
+      "scope": "q2199Scope71",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "阿兰",
+        "predicate": "行动状态",
+        "object": "行动不便"
+      }
+    },
+    {
+      "id": "q2199AstaStationEntrustment",
+      "source_ref": "q2199Ref129",
+      "scope": "q2199Scope71",
+      "kind": "testimony",
+      "reading": "“小姐”沿阿兰前文“小姐…艾丝妲站长”消歧，保留阿兰证言。",
+      "formula": {
+        "op": "atom",
+        "subject": "黑塔",
+        "predicate": "将空间站交付管理于",
+        "object": "艾丝妲"
+      }
+    },
+    {
+      "id": "q2199SortingRoomClosed",
+      "source_ref": "q2199Ref130",
+      "scope": "q2199Scope72",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "分拣分析室",
+        "predicate": "通行状态",
+        "object": "紧急封闭"
+      }
+    },
+    {
+      "id": "q2199StellaronHearsay",
+      "source_ref": "q2199Ref131",
+      "scope": "q2199Scope73",
+      "kind": "testimony",
+      "reading": "明确保留丹恒“听闻”的证言等级；不因为此句把丹恒设为亲眼见过星核。",
+      "formula": {
+        "op": "atom",
+        "subject": "黑塔的藏品",
+        "predicate": "包含",
+        "object": "星核"
+      }
+    },
+    {
+      "id": "q2199ArlanInformationLimit",
+      "source_ref": "q2199Ref132",
+      "scope": "q2199Scope74",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "阿兰",
+          "predicate": "能接触信息",
+          "object": "黑塔藏品中的星核"
+        }
+      }
+    },
+    {
+      "id": "q2199RepulsionBridgeClosed",
+      "source_ref": "q2199Ref133",
+      "scope": "q2199Scope75",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "斥力桥",
+        "predicate": "通行状态",
+        "object": "关闭"
+      }
+    },
+    {
+      "id": "q2199BridgeDelaysEnemies",
+      "source_ref": "q2199Ref134",
+      "scope": "q2199Scope74",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "关闭斥力桥",
+        "predicate": "作用",
+        "object": "拖延敌人"
+      }
+    },
+    {
+      "id": "q2199LightConeTechnology",
+      "source_ref": "q2199Ref135",
+      "scope": "q2199Scope73",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "光锥",
+        "predicate": "技术来源",
+        "object": "流光忆庭"
+      }
+    },
+    {
+      "id": "q2199LightConeMemory",
+      "source_ref": "q2199Ref135",
+      "scope": "q2199Scope73",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "光锥",
+        "predicate": "能力",
+        "object": "随身携带记忆"
+      }
+    },
+    {
+      "id": "q2199LightConeCategory",
+      "source_ref": "q2199Ref135",
+      "scope": "q2199Scope73",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "光锥",
+        "predicate": "类别",
+        "object": "强化类奇物"
+      }
+    },
+    {
+      "id": "q2199IPCLicenseHearsay",
+      "source_ref": "q2199Ref135",
+      "scope": "q2199Scope73",
+      "kind": "testimony",
+      "reading": "“公司”承接三月七的星际和平公司；保留丹恒“据说”听闻，不作直接世界采纳。",
+      "formula": {
+        "op": "atom",
+        "subject": "星际和平公司",
+        "predicate": "购得使用权",
+        "object": "光锥技术"
+      }
+    },
+    {
+      "id": "q2199LocalLightConesLegitimate",
+      "source_ref": "q2199Ref136",
+      "scope": "q2199Scope74",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "此处几张光锥",
+        "predicate": "来源性质",
+        "object": "正当"
+      }
+    },
+    {
+      "id": "q2199LightConeCombatHelp",
+      "source_ref": "q2199Ref136",
+      "scope": "q2199Scope74",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "光锥",
+        "predicate": "作用",
+        "object": "辅助战斗"
+      }
+    },
+    {
+      "id": "q2199SkyfallCount",
+      "source_ref": "q2199Ref137",
+      "scope": "q2199Scope76",
+      "kind": "narration",
+      "reading": "仅编码明确获得事件的一份天倾，奖励表同一条不重复相加。",
+      "formula": {
+        "op": "numeric_eq",
+        "key": "本次获得天倾光锥数量",
+        "value": 1
+      }
+    },
+    {
+      "id": "q2199TramplerEncounter",
+      "source_ref": "q2199Ref138",
+      "scope": "q2199Scope77",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "虚卒·践踏者",
+        "predicate": "出现于",
+        "object": "电梯口旁"
+      }
+    },
+    {
+      "id": "q2199DanHengProtects",
+      "source_ref": "q2199Ref139",
+      "scope": "q2199Scope77",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "丹恒",
+        "predicate": "挡在前方保护",
+        "object": "同行队伍"
+      }
+    },
+    {
+      "id": "q2199TramplerWeakened",
+      "source_ref": "q2199Ref140",
+      "scope": "q2199Scope78",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "虚卒·践踏者",
+        "predicate": "战斗状态",
+        "object": "被队伍合力打残"
+      }
+    },
+    {
+      "id": "q2199Reinforcements",
+      "source_ref": "q2199Ref140",
+      "scope": "q2199Scope78",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "虚卒·践踏者",
+        "predicate": "召唤",
+        "object": "援兵"
+      }
+    },
+    {
+      "id": "q2199DroneEscapeChance",
+      "source_ref": "q2199Ref141",
+      "scope": "q2199Scope79",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "战斗无人机",
+        "predicate": "帮助创造",
+        "object": "同行队伍逃跑时机"
+      }
+    },
+    {
+      "id": "q2200ScriptCombatUnspecified",
+      "source_ref": "q2200Ref144",
+      "scope": "q2200Scope1",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "艾利欧本次剧本",
+          "predicate": "说明",
+          "object": "是否需和军团交手"
+        }
+      }
+    },
+    {
+      "id": "q2200PolkaPortraitBlank",
+      "source_ref": "q2200Ref15",
+      "scope": "q2200Scope7",
+      "kind": "testimony",
+      "reading": "只在该来源、说话者及事件阶段内采用此条明确陈述；不把证言提升为原作世界真值。",
+      "formula": {
+        "op": "atom",
+        "subject": "波尔卡·卡卡目画像",
+        "predicate": "面部状态",
+        "object": "空白"
+      }
+    },
+    {
+      "id": "q2199ArlanRole",
+      "source_ref": "q2199Ref145",
+      "scope": "q2199Scope80",
+      "kind": "narration",
+      "reading": "采用本段明确叙述的已发生事件/状态；不把任务目标、对白呈现顺序或角色推测当作已发生事实。",
+      "formula": {
+        "op": "atom",
+        "subject": "阿兰",
+        "predicate": "职务",
+        "object": "空间站防卫科负责人"
+      }
+    },
+    {
+      "id": "q2200KafkaTakesCharge",
+      "source_ref": "q2200SupplementRef1",
+      "scope": "q2200SupplementScope81",
+      "kind": "testimony",
+      "reading": "卡芙卡明确宣布从现在起接手行动；只记录当次职责宣告，不推出所有既往行动均由她领导。",
+      "formula": {
+        "op": "atom",
+        "subject": "卡芙卡",
+        "predicate": "本次行动职责",
+        "object": "从此接手行动"
+      }
+    },
+    {
+      "id": "q2200ScrewllumRival",
+      "source_ref": "q2200SupplementRef2",
+      "scope": "q2200Scope8",
+      "kind": "testimony",
+      "reading": "卡芙卡对银狼说“螺丝咕姆！你的老对手”，保留卡芙卡证言；不推出谁在全部交锋中获胜。",
+      "formula": {
+        "op": "atom",
+        "subject": "螺丝咕姆",
+        "predicate": "既往交锋对手",
+        "object": "银狼"
+      }
+    },
+    {
+      "id": "q2200SilverWolfDidNotRecognize",
+      "source_ref": "q2200SupplementRef3",
+      "scope": "q2200SupplementScope82",
+      "kind": "testimony",
+      "reading": "紧接卡芙卡点名“银狼…螺丝咕姆…你的老对手”的回应；将“我/他”最小消歧为银狼/螺丝咕姆，原始说话者仍保留？？？。仅限既往那次交锋，不断言当前仍不认识。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "银狼",
+          "predicate": "当时知道对手是",
+          "object": "螺丝咕姆"
+        }
+      }
+    },
+    {
+      "id": "q2200HuntersHuntStellarons",
+      "source_ref": "q2200SupplementRef4",
+      "scope": "q2200Scope27",
+      "kind": "narration",
+      "reading": "叙述明确星核猎手在宇宙中四处猎捕星核；只记录组织行动对象，不推定每一颗星核都已被其猎捕。",
+      "formula": {
+        "op": "atom",
+        "subject": "星核猎手",
+        "predicate": "猎捕对象",
+        "object": "星核"
+      }
+    },
+    {
+      "id": "q2200StellaronHuntCover",
+      "source_ref": "q2200SupplementRef4",
+      "scope": "q2200Scope27",
+      "kind": "narration",
+      "reading": "“它只是个幌子”沿本句的星核猎捕活动解释为组织行动的表面目的，不将星核物理存在否定。",
+      "formula": {
+        "op": "atom",
+        "subject": "猎捕星核",
+        "predicate": "在星核猎手行动中的用途",
+        "object": "幌子"
+      }
+    },
+    {
+      "id": "q2200HuntersFurtherGoal",
+      "source_ref": "q2200SupplementRef4",
+      "scope": "q2200Scope27",
+      "kind": "narration",
+      "reading": "只编码叙述明确存在的更重要目标。未披露指本段没有告诉读者具体内容，不表示任何角色不知道该目标。",
+      "formula": {
+        "op": "atom",
+        "subject": "星核猎手",
+        "predicate": "追求",
+        "object": "星核猎手未披露的更重要目标"
+      }
+    },
+    {
+      "id": "q2200FurtherGoalPriority",
+      "source_ref": "q2200SupplementRef4",
+      "scope": "q2200Scope27",
+      "kind": "narration",
+      "reading": "保留“更重要”的相对目标优先关系，不赋予数值权重、不推断隐藏目标具体内容。",
+      "formula": {
+        "op": "atom",
+        "subject": "星核猎手未披露的更重要目标",
+        "predicate": "优先于",
+        "object": "猎捕星核"
+      }
+    },
+    {
+      "id": "q2200ElioKnowsCover",
+      "source_ref": "q2200SupplementRef4",
+      "scope": "q2200Scope27",
+      "kind": "narration",
+      "reading": "“艾利欧知道，刃知道”承接前句星核是幌子；只取此知识内容，不扩大为知道全部计划或未来。",
+      "formula": {
+        "op": "atom",
+        "subject": "艾利欧",
+        "predicate": "知道",
+        "object": "猎捕星核只是幌子"
+      }
+    },
+    {
+      "id": "q2200BladeKnowsCover",
+      "source_ref": "q2200SupplementRef4",
+      "scope": "q2200Scope27",
+      "kind": "narration",
+      "reading": "“艾利欧知道，刃知道”承接前句星核是幌子；只取此知识内容，不扩大为知道全部计划或未来。",
+      "formula": {
+        "op": "atom",
+        "subject": "刃",
+        "predicate": "知道",
+        "object": "猎捕星核只是幌子"
+      }
+    },
+    {
+      "id": "q2200KafkaKnowsCover",
+      "source_ref": "q2200SupplementRef4",
+      "scope": "q2200SupplementScope83",
+      "kind": "interpretation",
+      "reading": "叙述“你也知道”承接星核是幌子，此时操作/叙述视角为卡芙卡；只采用该项知识，不扩展为知道全部隐藏目标。",
+      "formula": {
+        "op": "atom",
+        "subject": "卡芙卡",
+        "predicate": "知道",
+        "object": "猎捕星核只是幌子"
+      },
+      "adoption_basis": "该调查位于卡芙卡取星核任务、载体尚未启用的阶段，第二人称与本段执行取核动作的卡芙卡对齐；这是一条公开的指代解释。"
+    },
+    {
+      "id": "q2200KafkaClaimsChooserDuty",
+      "source_ref": "q2200SupplementRef5",
+      "scope": "q2200SupplementScope84",
+      "kind": "rule_announcement",
+      "reading": "卡芙卡在第三次等待彩蛋中强调必须由自己选择；这是决策权/规则证言，不表示银狼已成功代选或当前已完成载体选择。",
+      "formula": {
+        "op": "atom",
+        "subject": "载体选择",
+        "predicate": "被指定决策者",
+        "object": "卡芙卡"
+      }
+    },
+    {
+      "id": "q2200FirstAwakening",
+      "source_ref": "q2200SupplementRef6",
+      "scope": "q2200SupplementScope85",
+      "kind": "interpretation",
+      "reading": "记录本任务星核植入后的首次睁眼事件；与2199卡芙卡离开后睡去、救援时再次睁眼分为不同phase，不推定两次事件相同或计算间隔。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者",
+        "predicate": "意识状态",
+        "object": "睁眼醒来"
+      },
+      "adoption_basis": "该叙述紧接载体激活和卡芙卡植入星核，随后玩家操控开拓者回答；将“你”最小消歧为开拓者，未改变原始无speaker标签。"
+    },
+    {
+      "id": "q2200HertaPortraitReferent",
+      "source_ref": "q2200SupplementRef7",
+      "scope": "q2200Scope4",
+      "kind": "testimony",
+      "reading": "匿名协助者以“嗯”肯定紧邻上一句“这是谁？黑塔？”，指认画像；不从画像年龄推断黑塔真实年龄。",
+      "formula": {
+        "op": "atom",
+        "subject": "本次调查的黑塔画像",
+        "predicate": "描绘对象",
+        "object": "黑塔"
+      }
+    },
+    {
+      "id": "q2200ZandarPortraitReferent",
+      "source_ref": "q2200Ref13",
+      "scope": "q2200Scope6",
+      "kind": "testimony",
+      "reading": "卡芙卡调查画像时明确“这是赞达尔”；画像指称与赞达尔全名/序位分开编码。",
+      "formula": {
+        "op": "atom",
+        "subject": "本次调查的赞达尔画像",
+        "predicate": "描绘对象",
+        "object": "赞达尔"
+      }
+    },
+    {
+      "id": "q2200PolkaPortraitReferent",
+      "source_ref": "q2200Ref15",
+      "scope": "q2200Scope7",
+      "kind": "testimony",
+      "reading": "在波尔卡画像交互中“我知道这个人…波尔卡·卡卡目”指认所绘对象；不因头像面部空白否定画像存在。",
+      "formula": {
+        "op": "atom",
+        "subject": "本次调查的波尔卡画像",
+        "predicate": "描绘对象",
+        "object": "波尔卡·卡卡目"
+      }
+    },
+    {
+      "id": "q2200ScrewllumPortraitReferent",
+      "source_ref": "q2200SupplementRef2",
+      "scope": "q2200Scope8",
+      "kind": "testimony",
+      "reading": "卡芙卡在画像交互中说“看，是螺丝咕姆”；仅画像指称，不表示螺丝咕姆本人在场。",
+      "formula": {
+        "op": "atom",
+        "subject": "本次调查的螺丝咕姆画像",
+        "predicate": "描绘对象",
+        "object": "螺丝咕姆"
+      }
+    },
+    {
+      "id": "q2200TransferCoordinateSelection",
+      "source_ref": "q2200SupplementRef8",
+      "scope": "q2200Scope11",
+      "kind": "testimony",
+      "reading": "银狼答复虚卒去向时说随手打坐标；不补目的地、不推出随机均匀分布或传送不可控。",
+      "formula": {
+        "op": "atom",
+        "subject": "银狼本次传送虚卒所用坐标",
+        "predicate": "选定方式",
+        "object": "随手输入"
+      }
+    },
+    {
+      "id": "q2200CluesAcquired",
+      "source_ref": "q2200SupplementRef9",
+      "scope": "q2200Scope17",
+      "kind": "testimony",
+      "reading": "“必要的线索都有了”是银狼关于当前准备状态的自述；不自动推导其推理正确或已经找到星核。",
+      "formula": {
+        "op": "atom",
+        "subject": "银狼",
+        "predicate": "已获得",
+        "object": "此次定位所需线索"
+      }
+    },
+    {
+      "id": "q2199KeyLocationForgotten",
+      "source_ref": "q2199SupplementRef10",
+      "scope": "q2199SupplementScope86",
+      "kind": "testimony",
+      "reading": "三月七明确不记得卡放哪儿了；局限在随后“找到了”之前的认识状态，不断言密钥不存在、遗失或三月七没有持有它。",
+      "formula": {
+        "op": "not",
+        "arg": {
+          "op": "atom",
+          "subject": "三月七",
+          "predicate": "知道当前位置",
+          "object": "电梯解锁密钥"
+        }
+      }
+    },
+    {
+      "id": "q2199PartyAtElevator",
+      "source_ref": "q2199SupplementRef11",
+      "scope": "q2199SupplementScope87",
+      "kind": "interpretation",
+      "reading": "“你们来到电梯口旁”明确到达事件；本阶段早于后续伏击叙述，但不添加绝对时间或由所有导航边推全序。",
+      "formula": {
+        "op": "atom",
+        "subject": "开拓者与同行队伍",
+        "predicate": "位于",
+        "object": "电梯口旁"
+      },
+      "adoption_basis": "本任务此时叙述视角为开拓者，阿兰已被劝随队，丹恒和三月七同行；只用群体名“开拓者与同行队伍”，不根据本句枚举额外成员。"
+    },
+    {
+      "id": "q2199OccasionalTrainVisits",
+      "source_ref": "q2199SupplementRef12",
+      "scope": "q2199SupplementScope88",
+      "kind": "testimony",
+      "reading": "三月七说列车“时不时会来到”空间站；保留不定期的往来习惯，不写成固定周期，不造造访次数。",
+      "formula": {
+        "op": "atom",
+        "subject": "星穹列车",
+        "predicate": "会不时造访",
+        "object": "空间站「黑塔」"
+      }
+    },
+    {
+      "id": "q2199LittleRescueExperience",
+      "source_ref": "q2199SupplementRef13",
+      "scope": "q2199SupplementScope89",
+      "kind": "testimony",
+      "reading": "保留源标签女声，不自动命名三月七；“没什么经验”不是严格没有任何经验，要求丹恒接手不等于已经实施。",
+      "formula": {
+        "op": "atom",
+        "subject": "女声说话者",
+        "predicate": "人工呼吸经验",
+        "object": "不足"
+      }
+    },
+    {
+      "id": "q2199DanHengIntroducesSelf",
+      "source_ref": "q2199SupplementRef14",
+      "scope": "q2199Scope44",
+      "kind": "testimony",
+      "reading": "明确“我是丹恒”；仅记录自报，不建立全局身份不可伪装的公理。",
+      "formula": {
+        "op": "atom",
+        "subject": "当前自我介绍者",
+        "predicate": "自报姓名",
+        "object": "丹恒"
+      }
+    },
+    {
+      "id": "q2199DanHengIntroducesMarch",
+      "source_ref": "q2199SupplementRef14",
+      "scope": "q2199Scope44",
+      "kind": "testimony",
+      "reading": "“这是三月七”为丹恒对眼前同伴的介绍，不仅靠此前女声标签猜测身份。",
+      "formula": {
+        "op": "atom",
+        "subject": "丹恒",
+        "predicate": "介绍同行者姓名",
+        "object": "三月七"
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "source_ref": "q2200Ref7",
+      "reason": "疑问和估测；琥珀纪长度及黑塔年龄不明确，不把至少一百多岁改成精确年龄。"
+    },
+    {
+      "source_ref": "q2200Ref8",
+      "reason": "约数、回忆与未识别的短寿成员并存，暂不建立精确人数/寿命或全称规律。"
+    },
+    {
+      "source_ref": "q2200Ref9",
+      "reason": "未来必然正确是卡芙卡的信念，涉及模态与预言，当前不建立全称必然性规则。"
+    },
+    {
+      "source_ref": "q2200Ref10",
+      "reason": "任务计划只说明拟执行目标，不等于已成功放入。"
+    },
+    {
+      "source_ref": "q2200Ref16",
+      "reason": "同段部分能力/招惹时序为修辞性概括；未将“没人这么短时间”当宇宙全称事实。"
+    },
+    {
+      "source_ref": "q2200Ref32",
+      "reason": "由剧本未载位置到寻找手段的角色推理，其蕴含前提不足；不增加通用“未写位置则不用移动”公理。"
+    },
+    {
+      "source_ref": "q2200Ref33",
+      "reason": "明确可能性/调查建议，不当作已发现奇物。"
+    },
+    {
+      "source_ref": "q2200Ref51",
+      "reason": "银狼的预期发生在唤醒之前；后续可选“不认识”问句不能自动证明预期失败，当前不把预期当记忆事实。"
+    },
+    {
+      "source_ref": "q2200Ref43",
+      "reason": "明确计划条件，未据此把解封过程及每一步必然成功作为已发生；实际植入由后续叙述独立证明。"
+    },
+    {
+      "source_ref": "q2200Ref52",
+      "reason": "能力比较/自夸，缺乏确定比较域和全称界限，不设能力绝对排序。"
+    },
+    {
+      "source_ref": "q2200Ref53",
+      "reason": "互斥载体选项；当前采用角色级开拓者，不形式化性别或同时启用两个载体。"
+    },
+    {
+      "source_ref": "q2200Ref55",
+      "reason": "关于未来危险、同伴和冒险的预言，不断言相应事件已发生。"
+    },
+    {
+      "source_ref": "q2200Ref56",
+      "reason": "未界定未来时点和谜题集合；预言不编码成已满足的全称事实。"
+    },
+    {
+      "source_ref": "q2200Ref59",
+      "reason": "关于未来危险、同伴和冒险的预言，不断言相应事件已发生。"
+    },
+    {
+      "source_ref": "q2200Ref60",
+      "reason": "未界定未来时点和谜题集合；预言不编码成已满足的全称事实。"
+    },
+    {
+      "source_ref": "q2200Ref63",
+      "reason": "关于未来危险、同伴和冒险的预言，不断言相应事件已发生。"
+    },
+    {
+      "source_ref": "q2200Ref64",
+      "reason": "未界定未来时点和谜题集合；预言不编码成已满足的全称事实。"
+    },
+    {
+      "source_ref": "q2200Ref65",
+      "reason": "反问及银狼调侃不足以断言开拓者完全不记得卡芙卡；与另一选项不构造假冲突。"
+    },
+    {
+      "source_ref": "q2200Ref67",
+      "reason": "剧本预测而非列车组已经到场；暂不把约定到达时间具体化。"
+    },
+    {
+      "source_ref": "q2200Ref68",
+      "reason": "鼓励性条件与“故事结局”未有可检验定义，不建立魔法般必然规则。"
+    },
+    {
+      "source_ref": "q2200Ref70",
+      "reason": "剧本预测而非列车组已经到场；暂不把约定到达时间具体化。"
+    },
+    {
+      "source_ref": "q2200Ref73",
+      "reason": "剧本预测而非列车组已经到场；暂不把约定到达时间具体化。"
+    },
+    {
+      "source_ref": "q2200Ref74",
+      "reason": "离开目的和织锦比喻不等于下一处地点已抵达。"
+    },
+    {
+      "source_ref": "q2200Ref75",
+      "reason": "规范性劝告；不能编码成未来所有选择必定不后悔。"
+    },
+    {
+      "source_ref": "q2199Ref78",
+      "reason": "准备/请求不是实施；后续“住口、人醒了”不支持人工呼吸已经完成。"
+    },
+    {
+      "source_ref": "q2199Ref80",
+      "reason": "明确时间长度未知；不推定从植入到救援经历的分钟数。"
+    },
+    {
+      "source_ref": "q2199Ref81",
+      "reason": "疑问/要求，不是记忆能力已测定的事实；本节点不编码无边界“什么都不记得”。"
+    },
+    {
+      "source_ref": "q2199Ref84",
+      "reason": "未来承诺，不断言入侵者此时已全部消灭。"
+    },
+    {
+      "source_ref": "q2199Ref91",
+      "reason": "寻找并带回阿兰是丹恒的计划，非此时已完成。"
+    },
+    {
+      "source_ref": "q2199Ref101",
+      "reason": "主观怀疑，不能作为说谎已证实或员工身份被否定的证据。"
+    },
+    {
+      "source_ref": "q2199Ref102",
+      "reason": "疑问与因果猜测，不把受伤导致失忆设成事实或规则。"
+    },
+    {
+      "source_ref": "q2199Ref103",
+      "reason": "“看来”表达当时角色可见路线，不能外推空间站不存在任何其他交通方案。"
+    },
+    {
+      "source_ref": "q2199Ref107",
+      "reason": "“好像”是原因猜测；只编码按键无响应，不把硬件损坏视为真实原因。"
+    },
+    {
+      "source_ref": "q2199Ref111",
+      "reason": "对“弄坏了”的防御性否认和军团归因在故障前提未确证时不可靠；未设已损坏与损坏者事实。"
+    },
+    {
+      "source_ref": "q2199Ref124",
+      "reason": "“隐约察觉”对身份凭证的推断尚未有明确认证规则；解锁功能由阿兰另段证言支持，不将此句当严格身份认证蕴含。"
+    },
+    {
+      "source_ref": "q2199Ref125",
+      "reason": "阿兰提出留下并再封锁的计划，随后被劝同行；未把计划当已经留下/封锁。"
+    },
+    {
+      "source_ref": "q2199Ref126",
+      "reason": "确认式疑问；当前段无单独明确肯定，不把远程操作可用性设为无条件事实。"
+    },
+    {
+      "source_ref": "q2199Ref127",
+      "reason": "阿兰提出留下并再封锁的计划，随后被劝同行；未把计划当已经留下/封锁。"
+    },
+    {
+      "source_ref": "q2199Ref128",
+      "reason": "确认式疑问；当前段无单独明确肯定，不把远程操作可用性设为无条件事实。"
+    },
+    {
+      "source_ref": "q2199Ref142",
+      "reason": "阿兰对入侵目的的猜测，不采用为军团实际唯一动机。"
+    },
+    {
+      "source_ref": "q2199Ref143",
+      "reason": "末尾说话者仍标？？？，不凭记忆自动命名姬子或断言无人机操作者。"
+    },
+    {
+      "source_ref": "q2200Ref39",
+      "reason": "规则目前仅针对本次视野盲区场景实例；没有对所有奇物或所有环境建立全称规律。"
+    },
+    {
+      "source_ref": "q2199Ref121",
+      "reason": "规则仅实例化本次密钥与监控室操作台；全站任意操作人/密钥有效性及跨时段状态迁移尚未量化建模。"
+    },
+    {
+      "source_ref": "q2200SupplementRef4",
+      "reason": "更重要目标的具体内容未披露；未披露是文本覆盖边界，不是角色无知。这里的“知道”只承接星核猎捕是幌子，未建立角色知道全部目标或计划的命题。"
+    },
+    {
+      "source_ref": "q2200SupplementRef8",
+      "reason": "传送目的地具体位置未说明，随手输入坐标不等于随机分布或没有控制能力。"
+    },
+    {
+      "source_ref": "q2200SupplementRef9",
+      "reason": "必要线索的具体集合未给出；获得线索不等于已经验证找到星核的方法正确。"
+    },
+    {
+      "source_ref": "q2199SupplementRef13",
+      "reason": "女声的真实身份此句仍未命名；请丹恒实施人工呼吸是请求，不表示实施。"
+    }
+  ],
+  "review_metadata": {
+    "date": "2026-12-14",
+    "sources": [
+      {
+        "key": "mihoyo_wiki:2200",
+        "provider": "mihoyo_wiki",
+        "external_id": "2200",
+        "title": "混乱行至深处",
+        "source_kind": "wiki_quest",
+        "provenance_status": "verified",
+        "source_grade": "wiki_transcription_not_independently_checked_game_script",
+        "page_url": "https://bbs.mihoyo.com/sr/wiki/content/2200/detail?bbs_presentation_style=no_header",
+        "page_revision": "4",
+        "game_versions": [
+          "1.0"
+        ],
+        "main_story_types": [
+          "开拓任务"
+        ],
+        "tags": [
+          "地区/空间站「黑塔」",
+          "版本/1.0",
+          "类型/开拓任务"
+        ],
+        "author": "中島由贵",
+        "editor": "小笙路过此地",
+        "source_created_at": "2024-01-04 10:36:38",
+        "source_updated_at": "2026-08-12 09:16:15",
+        "fetched_at": "2026-09-04T14:29:44.685899+00:00",
+        "raw_path": "data/raw/mihoyo_wiki/2200.json",
+        "raw_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272"
+      },
+      {
+        "key": "mihoyo_wiki:2199",
+        "provider": "mihoyo_wiki",
+        "external_id": "2199",
+        "title": "漩涡止于中心",
+        "source_kind": "wiki_quest",
+        "provenance_status": "verified",
+        "source_grade": "wiki_transcription_not_independently_checked_game_script",
+        "page_url": "https://bbs.mihoyo.com/sr/wiki/content/2199/detail?bbs_presentation_style=no_header",
+        "page_revision": "3",
+        "game_versions": [
+          "1.0"
+        ],
+        "main_story_types": [
+          "开拓任务"
+        ],
+        "tags": [
+          "地区/空间站「黑塔」",
+          "版本/1.0",
+          "类型/开拓任务"
+        ],
+        "author": "中島由贵",
+        "editor": "梦-殇",
+        "source_created_at": "2024-01-04 10:36:33",
+        "source_updated_at": "2024-05-31 16:36:24",
+        "fetched_at": "2026-09-04T14:29:25.065605+00:00",
+        "raw_path": "data/raw/mihoyo_wiki/2199.json",
+        "raw_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147"
+      }
+    ],
+    "scope": "空间站开篇任务2200与2199，读取两个canonical_text及所有结构化节点；不含另外四任务",
+    "semantic_status": "assistant_reviewed_and_cross_checked_requires_human_review",
+    "branch_policy": "共同叙述段为shared；可选回答保存完整node id；同一线性节点中的可选调查/等待以node id + optional子域标记。不将选择顺序当事件全序。",
+    "time_policy": "phase是审核的事件阶段，不是发布日期；数字单位写在key及reading中。绝对钟面时间与系统时相对单位不混算。",
+    "identity_policy": "匿名来源保留原文speaker；实体跨节点消歧仅用明确上下文及adoption_basis。星/穹统一角色名开拓者，不断言同时存在。",
+    "predicate_policy": "位于、成员属于、职务、能力、状态、持有等关系复用。没有唯一性、传递性或互斥性公理；例如受伤与清醒可共存。",
+    "rules_policy": "有限实例/角色级规则，不宣称包含全称量化；未出现当前前提时，不为获得推导而虚构前提。",
+    "guarantee_boundary": "约束相容仅表明选定来源/阶段/分支解释可满足；不证明全空间站剧情一致，不证明证言真实或全部自然语言已形式化。",
+    "coverage_supplement": "逐段审计后补入行动接管、既往对手/当时认识状态、星核猎手表面与未披露目标/有限知情、载体决策权、两次苏醒分时、密钥位置知识与队伍到达等；只把原文明示内容编码，具体隐藏目标保持未决。"
+  },
+  "node_reviews": [
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "2u8f9pcag31T1702468033043",
+      "locator": "tab:0000/part:0002/node:2u8f9pcag31T1702468033043",
+      "option": "",
+      "successors": [
+        "uok4gekaxxT1702468589866"
+      ],
+      "review": "开场危机和假身份入站；保留匿名通讯者身份，系统时钟仅作钟面秒数。可选画像与电梯调查按子分支建模；模糊年龄、寿命统计和修辞暂缓。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "uok4gekaxxT1702468589866",
+      "locator": "tab:0000/part:0002/node:uok4gekaxxT1702468589866",
+      "option": "",
+      "successors": [
+        "41wy5d2u3r4T1702469449961"
+      ],
+      "review": "进入内部、兵力和可选画像。赞达尔创星神保留条件；银狼破解程序为卡芙卡证言，未因匿名发言自动统一来源身份。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "41wy5d2u3r4T1702469449961",
+      "locator": "tab:0000/part:0002/node:41wy5d2u3r4T1702469449961",
+      "option": "",
+      "successors": [
+        "am07nwh4iagT1702470010274"
+      ],
+      "review": "虚卒偷袭和传送、奇物目录、枪评分范围、目标房间及接待区调查。编号未出现时不把评分枪自动等同某件已命名奇物。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "am07nwh4iagT1702470010274",
+      "locator": "tab:0000/part:0002/node:am07nwh4iagT1702470010274",
+      "option": "",
+      "successors": [
+        "sti3q8o39oT1702470282923"
+      ],
+      "review": "核心区遭遇与监控室调查。银狼访问记录证言、艾丝妲代理/指挥身份；未把“大半年”换成精确天数。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "sti3q8o39oT1702470282923",
+      "locator": "tab:0000/part:0002/node:sti3q8o39oT1702470282923",
+      "option": "",
+      "successors": [
+        "ccovyeqrd2jT1702470734356",
+        "90kfhcq3i1kT1702470755557",
+        "4ifna1izy7fT1702470772740"
+      ],
+      "review": "监控/存储调查、黑入后定位、视野盲区规则、光幕、星核封印、载体选择及植入。可选检查与等待彩蛋独立分支；载体星/穹不同时断言两个人存在。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "ccovyeqrd2jT1702470734356",
+      "locator": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356",
+      "option": "这…是…哪里？",
+      "successors": [
+        "gqm7a2thua8T1702470843842",
+        "n6r8z865czT1702470876393",
+        "esqjnvobnj6T1702470893687"
+      ],
+      "review": "唤醒后第一层选项：保留具体节点；卡芙卡关于身份记忆的陈述已编码，未来冒险、结局及离开属于预言/计划，未当成已发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "90kfhcq3i1kT1702470755557",
+      "locator": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557",
+      "option": "卡芙…卡？",
+      "successors": [
+        "gqm7a2thua8T1702470843842",
+        "n6r8z865czT1702470876393",
+        "esqjnvobnj6T1702470893687"
+      ],
+      "review": "唤醒后第一层选项：保留具体节点；卡芙卡关于身份记忆的陈述已编码，未来冒险、结局及离开属于预言/计划，未当成已发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "4ifna1izy7fT1702470772740",
+      "locator": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740",
+      "option": "…你是…谁？",
+      "successors": [
+        "gqm7a2thua8T1702470843842",
+        "n6r8z865czT1702470876393",
+        "esqjnvobnj6T1702470893687"
+      ],
+      "review": "唤醒后第一层选项：保留具体节点；卡芙卡关于身份记忆的陈述已编码，未来冒险、结局及离开属于预言/计划，未当成已发生。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "gqm7a2thua8T1702470843842",
+      "locator": "tab:0000/part:0002/node:gqm7a2thua8T1702470843842",
+      "option": "喜欢…大概。",
+      "successors": [
+        "b2m360yj8cuT1702470930799",
+        "chbpagoivtaT1702470943483",
+        "ndoiuhq999T1702470955487"
+      ],
+      "review": "第二层反馈选项；星穹列车将抵达与卡芙卡离开保留为预测/计划；仅编码该分支明确的记忆陈述，反对选择分支另含艾利欧能力边界。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "n6r8z865czT1702470876393",
+      "locator": "tab:0000/part:0002/node:n6r8z865czT1702470876393",
+      "option": "我不要…",
+      "successors": [
+        "b2m360yj8cuT1702470930799",
+        "chbpagoivtaT1702470943483",
+        "ndoiuhq999T1702470955487"
+      ],
+      "review": "第二层反馈选项；星穹列车将抵达与卡芙卡离开保留为预测/计划；仅编码该分支明确的记忆陈述，反对选择分支另含艾利欧能力边界。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "esqjnvobnj6T1702470893687",
+      "locator": "tab:0000/part:0002/node:esqjnvobnj6T1702470893687",
+      "option": "你要去哪…",
+      "successors": [
+        "b2m360yj8cuT1702470930799",
+        "chbpagoivtaT1702470943483",
+        "ndoiuhq999T1702470955487"
+      ],
+      "review": "第二层反馈选项；星穹列车将抵达与卡芙卡离开保留为预测/计划；仅编码该分支明确的记忆陈述，反对选择分支另含艾利欧能力边界。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "b2m360yj8cuT1702470930799",
+      "locator": "tab:0000/part:0002/node:b2m360yj8cuT1702470930799",
+      "option": "不，不要…",
+      "successors": [
+        "ik6hvlo3gyT1703247116399"
+      ],
+      "review": "只含玩家告别选项，无回应正文；情绪/称呼不建立世界事实，也不据选项强判记忆状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "chbpagoivtaT1702470943483",
+      "locator": "tab:0000/part:0002/node:chbpagoivtaT1702470943483",
+      "option": "别了…",
+      "successors": [
+        "ik6hvlo3gyT1703247116399"
+      ],
+      "review": "只含玩家告别选项，无回应正文；情绪/称呼不建立世界事实，也不据选项强判记忆状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "ndoiuhq999T1702470955487",
+      "locator": "tab:0000/part:0002/node:ndoiuhq999T1702470955487",
+      "option": "卡芙…卡…",
+      "successors": [
+        "ik6hvlo3gyT1703247116399"
+      ],
+      "review": "只含玩家告别选项，无回应正文；情绪/称呼不建立世界事实，也不据选项强判记忆状态。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "node_id": "ik6hvlo3gyT1703247116399",
+      "locator": "tab:0000/part:0002/node:ik6hvlo3gyT1703247116399",
+      "option": "",
+      "successors": [],
+      "review": "共同结束节点：选择时别后悔为劝告，不是已发生事实或保证无悔的规律。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "gmlgtoy8e1bT1703250311438",
+      "locator": "tab:0000/part:0002/node:gmlgtoy8e1bT1703250311438",
+      "option": "",
+      "successors": [
+        "m168fd7lmtT1703250403183"
+      ],
+      "review": "卡芙卡离开、开拓者睡去/再醒；男声/女声/？？？按原文来源保留，不擅自改名。人工呼吸是准备动作，未断言已经实施。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "m168fd7lmtT1703250403183",
+      "locator": "tab:0000/part:0002/node:m168fd7lmtT1703250403183",
+      "option": "我…什么都不记得了。",
+      "successors": [
+        "3q8w30iht5qT1703254215009"
+      ],
+      "review": "自述什么都不记得为玩家选项，回复要求回忆姓名；既不证明彻底失忆，也不据后续姓名直接判矛盾。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "3q8w30iht5qT1703254215009",
+      "locator": "tab:0000/part:0002/node:3q8w30iht5qT1703254215009",
+      "option": "我叫开拓者",
+      "successors": [
+        "x4trvhvjwnT1703254237840",
+        "lfbf4zjn15T1703254250287"
+      ],
+      "review": "角色介绍、反物质军团袭击与受艾丝妲委托救援。两人的名字作为实体名称复用，不另造身份谓词。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "x4trvhvjwnT1703254237840",
+      "locator": "tab:0000/part:0002/node:x4trvhvjwnT1703254237840",
+      "option": "反物质军团？",
+      "successors": [
+        "tcysq48h6ecT1703254269670"
+      ],
+      "review": "查询军团分支，纳努克阵营及绝灭大君不在附近为三月七证言；承诺清除入侵者不算已完成。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "lfbf4zjn15T1703254250287",
+      "locator": "tab:0000/part:0002/node:lfbf4zjn15T1703254250287",
+      "option": "艾丝妲站长？",
+      "successors": [
+        "tcysq48h6ecT1703254269670"
+      ],
+      "review": "查询艾丝妲分支，代理站长任命可编码；可爱/没威信为评价，未作客观属性。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "tcysq48h6ecT1703254269670",
+      "locator": "tab:0000/part:0002/node:tcysq48h6ecT1703254269670",
+      "option": "我应该去哪…",
+      "successors": [
+        "krjyaj42nqjT1703254299467",
+        "uelu4zzwbs8T1703254314660"
+      ],
+      "review": "共同返回目的地及当前位置陈述；列车停泊在附近不等于无袭击风险。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "krjyaj42nqjT1703254299467",
+      "locator": "tab:0000/part:0002/node:krjyaj42nqjT1703254299467",
+      "option": "你们是谁？",
+      "successors": [
+        "nfmbxg48k6kT1703254324720"
+      ],
+      "review": "列车乘员查询分支，成员及与黑塔来往；正义评价不形式化。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "uelu4zzwbs8T1703254314660",
+      "locator": "tab:0000/part:0002/node:uelu4zzwbs8T1703254314660",
+      "option": "星穹列车？",
+      "successors": [
+        "nfmbxg48k6kT1703254324720"
+      ],
+      "review": "列车查询分支，开拓力量与星海穿行能力；未来指给你看是计划。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "nfmbxg48k6kT1703254324720",
+      "locator": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720",
+      "option": "那快走吧。",
+      "successors": [
+        "xlvlmiqm3h8T1703254397345"
+      ],
+      "review": "阿兰失联/丹恒离开，三月七指向球棒；带回阿兰是目标，不能等于已救回。任务摘要重复未重复算覆盖。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "xlvlmiqm3h8T1703254397345",
+      "locator": "tab:0000/part:0002/node:xlvlmiqm3h8T1703254397345",
+      "option": "",
+      "successors": [
+        "5c85o2nu2siT1703254494736",
+        "99jy9vd30ftT1703254499465",
+        "hmx33kfcmcaT1703254505837"
+      ],
+      "review": "走廊奇物与遭遇战，棒球棍已在手；“习惯战斗”是三月七观察。空间站归属只提出疑问，未断言开拓者员工身份。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "5c85o2nu2siT1703254494736",
+      "locator": "tab:0000/part:0002/node:5c85o2nu2siT1703254494736",
+      "option": "我是。",
+      "successors": [
+        "krdu8pkrcvT1703254577852"
+      ],
+      "review": "“我是”选项及三月七不信任，不确定真假；不据此采用开拓者空间站员工身份。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "99jy9vd30ftT1703254499465",
+      "locator": "tab:0000/part:0002/node:99jy9vd30ftT1703254499465",
+      "option": "我不记得了。",
+      "successors": [
+        "krdu8pkrcvT1703254577852"
+      ],
+      "review": "“我不记得了”选项；三月七以疑问推测失忆/受伤，未将推测升级为诊断。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "hmx33kfcmcaT1703254505837",
+      "locator": "tab:0000/part:0002/node:hmx33kfcmcaT1703254505837",
+      "option": "……",
+      "successors": [
+        "krdu8pkrcvT1703254577852"
+      ],
+      "review": "沉默选项及结束追问；无新增可确定世界命题。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "krdu8pkrcvT1703254577852",
+      "locator": "tab:0000/part:0002/node:krdu8pkrcvT1703254577852",
+      "option": "",
+      "successors": [
+        "gnzrlcidbe5T1703255418837",
+        "altn23eytgpT1703255425649"
+      ],
+      "review": "电梯路线任务提示使用“看来”；可通行路线是否唯一未确立，保留不确定性。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "gnzrlcidbe5T1703255418837",
+      "locator": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837",
+      "option": "成功了？",
+      "successors": [
+        "7wt0wwbeqigT1703255471980"
+      ],
+      "review": "电梯初诊两分支，保留三月七推测和丹恒明确不会修电梯、绕上层路线及阿兰伤情；不把故障猜测与权限封锁误作已证实冲突。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "altn23eytgpT1703255425649",
+      "locator": "tab:0000/part:0002/node:altn23eytgpT1703255425649",
+      "option": "弄坏了？",
+      "successors": [
+        "7wt0wwbeqigT1703255471980"
+      ],
+      "review": "电梯初诊两分支，保留三月七推测和丹恒明确不会修电梯、绕上层路线及阿兰伤情；不把故障猜测与权限封锁误作已证实冲突。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "7wt0wwbeqigT1703255471980",
+      "locator": "tab:0000/part:0002/node:7wt0wwbeqigT1703255471980",
+      "option": "",
+      "successors": [
+        "rlf822her2T1703255507057",
+        "gw568sn5t98T1703255516603"
+      ],
+      "review": "监控室会合及电梯解锁：遗器交付缘由、防卫系统失效先于军团出现、疏散先于封锁、伤势、卡片找到、操作条件和最高层出口。状态随明确阶段变化，未把卡片短暂找不到当永久不存在。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "rlf822her2T1703255507057",
+      "locator": "tab:0000/part:0002/node:rlf822her2T1703255507057",
+      "option": "这么麻烦？",
+      "successors": [
+        "45qieemif5lT1703255551235",
+        "may8w5954vT1703255562449",
+        "005wqq0dczvyaT1703255572163"
+      ],
+      "review": "路线选择反馈，两分支共享后续劝说但保留节点；阿兰行动不便是状态，留下再次封锁是计划，丹恒关于主控舱段可操作是问句。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "gw568sn5t98T1703255516603",
+      "locator": "tab:0000/part:0002/node:gw568sn5t98T1703255516603",
+      "option": "都听你的。",
+      "successors": [
+        "45qieemif5lT1703255551235",
+        "may8w5954vT1703255562449",
+        "005wqq0dczvyaT1703255572163"
+      ],
+      "review": "路线选择反馈，两分支共享后续劝说但保留节点；阿兰行动不便是状态，留下再次封锁是计划，丹恒关于主控舱段可操作是问句。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "45qieemif5lT1703255551235",
+      "locator": "tab:0000/part:0002/node:45qieemif5lT1703255551235",
+      "option": "相信我们就好。",
+      "successors": [
+        "3kmw4xjnl9mT1703255591297"
+      ],
+      "review": "安慰/借肩膀选项及感谢，未增加事实；不得从客套话推断已完成借肩搀扶。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "may8w5954vT1703255562449",
+      "locator": "tab:0000/part:0002/node:may8w5954vT1703255562449",
+      "option": "不用想太多",
+      "successors": [
+        "3kmw4xjnl9mT1703255591297"
+      ],
+      "review": "安慰/借肩膀选项及感谢，未增加事实；不得从客套话推断已完成借肩搀扶。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "005wqq0dczvyaT1703255572163",
+      "locator": "tab:0000/part:0002/node:005wqq0dczvyaT1703255572163",
+      "option": "要不我借你个肩膀？",
+      "successors": [
+        "3kmw4xjnl9mT1703255591297"
+      ],
+      "review": "安慰/借肩膀选项及感谢，未增加事实；不得从客套话推断已完成借肩搀扶。"
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "node_id": "3kmw4xjnl9mT1703255591297",
+      "locator": "tab:0000/part:0002/node:3kmw4xjnl9mT1703255591297",
+      "option": "",
+      "successors": [],
+      "review": "共同前往顶层：路线封闭、斥力桥、光锥来源技术、天倾数量、践踏者袭击与援兵、战斗无人机协助。目的推测/听闻明确标识，不强行识别末尾？？？或无人机操作者。"
+    }
+  ]
+}
