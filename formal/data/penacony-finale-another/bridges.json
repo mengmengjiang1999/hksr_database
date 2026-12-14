@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "method_is_unspecified_witness",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.method_is_unspecified_witness",
+      "source_refs": [
+        "q6742L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "带入心房的方法只知道存在",
+      "assumptions": [
+        "不补全员操纵机制或唯一方法 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "safe_secrets_only_in_this_heart",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.safe_secrets_only_in_this_heart",
+      "source_refs": [
+        "q6742L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "放心秘密交流场所只在此心房范围",
+      "assumptions": [
+        "必要条件并非绝对不可窥视 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_current_questions_promised_answer",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.all_current_questions_promised_answer",
+      "source_refs": [
+        "q6742L105Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "解答承诺覆盖此次疑问",
+      "assumptions": [
+        "非所有宇宙疑问，不由承诺推出实际解答 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "stolen_memories_not_empty_under_claim",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.stolen_memories_not_empty_under_claim",
+      "source_refs": [
+        "q6742L125Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遭窃取的相关记忆存在",
+      "assumptions": [
+        "采用大丽花说明，未填窃取者身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "touching_is_necessary_for_claimed_method",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.touching_is_necessary_for_claimed_method",
+      "source_refs": [
+        "q6742L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否定触碰必要性排除其声称的摸索方法",
+      "assumptions": [
+        "仅大丽花当前手段，不推所有忆者均须触碰 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "restoration_requires_stimulus",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.restoration_requires_stimulus",
+      "source_refs": [
+        "q6742L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "找回记忆需要刺激",
+      "assumptions": [
+        "不反转成刺激必找回 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "return_promise_uses_voice_and_touch",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.return_promise_uses_voice_and_touch",
+      "source_refs": [
+        "q6742L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "带回承诺保留记住声音触感前件",
+      "assumptions": [
+        "不保证其他情况下能返回 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "movement_pain_keeps_condition",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.movement_pain_keeps_condition",
+      "source_refs": [
+        "q6742L164Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "手术后乱动才用加重痛感预测",
+      "assumptions": [
+        "不断言实际乱动 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dream_entry_waits_for_tuning",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.dream_entry_waits_for_tuning",
+      "source_refs": [
+        "q6742L171Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "调试完成触发入梦承诺",
+      "assumptions": [
+        "不能因承诺已说推出调试已结束 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dreaming_recovery_conflict_requires_extra_bridges",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.dreaming_recovery_conflict_requires_extra_bridges",
+      "source_refs": [
+        "q6742L166Ref0",
+        "q6742L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "入梦与未恢复机能只有额外机制同一和时间桥才冲突",
+      "assumptions": [
+        "手术窗口不自动等于恢复自然睡梦能力 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "constructed_witness_not_real_station_history",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.constructed_witness_not_real_station_history",
+      "source_refs": [
+        "q6742L31Ref0",
+        "q6742L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "构造同伴证言不改写空间站历史",
+      "assumptions": [
+        "明确反例模型，不宣称世界事实与真实同伴身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "death_scene_requires_nonreality_bridge",
+      "lean_definition": "StarRail.PenaconyFinale1Checks.death_scene_requires_nonreality_bridge",
+      "source_refs": [
+        "q6742L110Ref0",
+        "q6742L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "替代死亡景不推出实际死亡",
+      "assumptions": [
+        "非现实语义桥接显式，未构造真实死而复生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
