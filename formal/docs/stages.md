@@ -64,7 +64,8 @@
 | 走过安眠地的花丛·争辩啊，代长矛分庭抗礼 | 1 篇，193 条组合记录，20 条剧情定理 | `5fccf23` | [#58](https://github.com/mengmengjiang1999/hksr_database/pull/58)，基于 #57 | [100 项测试、34143 条声明审计通过](amphoreus-debate-acceptance.md) |
 | 走过安眠地的花丛·断梦啊，从夙世捎来启迪 | 1 篇，139 条组合记录，15 条剧情定理 | `23d964f` | [#59](https://github.com/mengmengjiang1999/hksr_database/pull/59)，基于 #58 | [100 项测试、34330 条声明审计通过](amphoreus-slumber-acceptance.md) |
 | 走过安眠地的花丛·行者啊，向冥河解缆起航 | 1 篇，264 条组合记录，17 条剧情定理 | `f3da8a0` | [#60](https://github.com/mengmengjiang1999/hksr_database/pull/60)，基于 #59 | [100 项测试、34644 条声明审计通过](amphoreus-voyage-acceptance.md) |
-| 走过安眠地的花丛·死亡啊，如朝露滑落指尖 | 1 篇，619 条组合记录，21 条剧情定理 | `lean/04-03-07-dewdrop` | 基于 #60 单独交付 | [100 项测试、35310 条声明审计通过](amphoreus-dewdrop-acceptance.md) |
+| 走过安眠地的花丛·死亡啊，如朝露滑落指尖 | 1 篇，619 条组合记录，21 条剧情定理 | `5734c6e` | [#61](https://github.com/mengmengjiang1999/hksr_database/pull/61)，基于 #60 | [100 项测试、35310 条声明审计通过](amphoreus-dewdrop-acceptance.md) |
+| 走过安眠地的花丛·摇船啊，请载我横渡冥流 | 1 篇，1046 条组合记录，25 条剧情定理 | `lean/04-03-08-ferryman` | 基于 #61 单独交付 | [100 项测试、36424 条声明审计通过](amphoreus-ferryman-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
