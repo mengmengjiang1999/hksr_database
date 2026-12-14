@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "alias_and_farewell",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.alias_and_farewell",
+      "source_refs": [
+        "q4544L31Ref0",
+        "q4544L114Ref0",
+        "q4544L115Ref0",
+        "q4544L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来客自称万维克，告别时知更鸟称星期日为哥哥。",
+      "assumptions": [
+        "只取伪装时用名和后来的称呼，不判断最早识出时间。"
+      ]
+    },
+    {
+      "id": "watchmaker_unchanged_across_readings",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.watchmaker_unchanged_across_readings",
+      "source_refs": [
+        "q4544L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种回指解读都保留钟表匠选择留下帮助。",
+      "assumptions": [
+        "对照左右子式，否认的内容有别。"
+      ]
+    },
+    {
+      "id": "split_and_reunion",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.split_and_reunion",
+      "source_refs": [
+        "q4544L175Ref0",
+        "q4544L176Ref0",
+        "q4544L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦中分成两部分，两者外观有别，随后融为一体。",
+      "assumptions": [
+        "采纳星期日说法、瓦尔特对外观的评价与过场叙述，不据此外推两个现实人。"
+      ]
+    },
+    {
+      "id": "possibilities_need_not_coincide",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.possibilities_need_not_coincide",
+      "source_refs": [
+        "q4544L266Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若两种角色互斥，同谐成为盟友和敌人的可能性须由不同状态见证。",
+      "assumptions": [
+        "明确加入两种角色互斥前提，区分可能与现实。"
+      ]
+    },
+    {
+      "id": "possible_friendship",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.possible_friendship",
+      "source_refs": [
+        "q4565L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昨天的敌人今天可能成为朋友。",
+      "assumptions": [
+        "仅在开拓者该条发言的内容内，对同一个人检验可能性。"
+      ]
+    },
+    {
+      "id": "five_routes_rejoin",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.five_routes_rejoin",
+      "source_refs": [
+        "q4565L21Ref0",
+        "q4565LO13Ref0",
+        "q4565LO14Ref0",
+        "q4565LO15Ref0",
+        "q4565LO16Ref0",
+        "q4565LO17Ref0",
+        "q4565L27Ref0",
+        "q4565L33Ref0",
+        "q4565L39Ref0",
+        "q4565L45Ref0",
+        "q4565L49Ref0",
+        "q4565L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五条态度路线分别绑定承诺并汇入第 52 段。",
+      "assumptions": [
+        "直接核对导航节点和后继，不叠加互斥路线。"
+      ]
+    },
+    {
+      "id": "responsibility_wording",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.responsibility_wording",
+      "source_refs": [
+        "q4565L27Ref0",
+        "q4565L33Ref0",
+        "q4565L39Ref0",
+        "q4565L45Ref0",
+        "q4565L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两支承诺同伴职责，另两支承诺乘客职责，拒绝路线的乘客承诺还有不同期限。",
+      "assumptions": [
+        "比较同一发言人不同路线中的原文对应公式。"
+      ]
+    },
+    {
+      "id": "joking_seniority_disputed",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.joking_seniority_disputed",
+      "source_refs": [
+        "q4565LO14Ref0",
+        "q4565L28Ref0",
+        "q4565L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若照字面同时采信老幺玩笑和回应，会产生冲突。",
+      "assumptions": [
+        "老幺只指入列次序，同状态对齐，不是年龄判断。"
+      ]
+    },
+    {
+      "id": "temporary_ride",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.temporary_ride",
+      "source_refs": [
+        "q4544L278Ref0",
+        "q4565L29Ref0",
+        "q4565L27Ref0",
+        "q4565L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "只是搭车、未正式加入也可以承诺同伴职责。",
+      "assumptions": [
+        "在老幺路线采纳三月七和星期日的自述并假定第 33 段承诺兑现，其公式与第 27 段相同。"
+      ]
+    },
+    {
+      "id": "rejection_delays_exit",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.rejection_delays_exit",
+      "source_refs": [
+        "q4565LO17Ref0",
+        "q4565L46Ref0",
+        "q4565L48Ref0",
+        "q4565L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒绝路线计划离开阿斯德纳后择站下车，此前履行乘客职责。",
+      "assumptions": [
+        "只推演该计划与承诺兑现时的结果，不断言已经下车。"
+      ]
+    },
+    {
+      "id": "unanswered_and_requested_to_leave",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.unanswered_and_requested_to_leave",
+      "source_refs": [
+        "q4565L57Ref0",
+        "q4565L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姬子未获回应，研究人员被要求离开。",
+      "assumptions": [
+        "未推断失联原因或人员已经撤离。"
+      ]
+    },
+    {
+      "id": "herta_on_magic_and_problems",
+      "lean_definition": "StarRail.PenaconyDepartureChecks.herta_on_magic_and_problems",
+      "source_refs": [
+        "q4565L68Ref0",
+        "q4565L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按黑塔所说，任一魔法都有原理，任一问题都不属不可解。",
+      "assumptions": [
+        "仅在她的两个断言内取实例，不转为世界公理。"
+      ]
+    }
+  ]
+}
