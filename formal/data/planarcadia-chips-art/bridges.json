@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "office_access_assurance_has_no_obstruction_guard",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.office_access_assurance_has_no_obstruction_guard",
+      "source_refs": [
+        "q8104L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "办公室保证有不被高层阻挠前提",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unlock_requires_minister_level_authorization",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.unlock_requires_minister_level_authorization",
+      "source_refs": [
+        "q8104L25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "部长授权为解锁必要条件",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "quoted_coordination_time_exceeds_remaining_lobby_time",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.quoted_coordination_time_exceeds_remaining_lobby_time",
+      "source_refs": [
+        "q8104L29Ref0",
+        "q8104L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "协调24系统时超过剩余不足4系统时",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "emergency_priority_rule_has_grade_and_collaboration_conditions",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.emergency_priority_rule_has_grade_and_collaboration_conditions",
+      "source_refs": [
+        "q8104L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "应急优先需要职级与跨部协作",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "related_topics_not_trending_does_not_deny_publication",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.related_topics_not_trending_does_not_deny_publication",
+      "source_refs": [
+        "q8104L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未上热搜不等于新闻未发布",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "high_stakes_news_not_only_algorithmic_under_xuzhao_claim",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.high_stakes_news_not_only_algorithmic_under_xuzhao_claim",
+      "source_refs": [
+        "q8104L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重要新闻传播不只算法",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "button_prediction_is_scoped_to_staged_summit_guidance",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.button_prediction_is_scoped_to_staged_summit_guidance",
+      "source_refs": [
+        "q8104L187Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "骗局话术不能当可靠世界规则",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "absent_public_vote_does_not_explain_absent_search_under_suspicion",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.absent_public_vote_does_not_explain_absent_search_under_suspicion",
+      "source_refs": [
+        "q8104L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "虚照经验推断保持归属",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "promotion_is_conditional_relayed_incentive",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.promotion_is_conditional_relayed_incentive",
+      "source_refs": [
+        "q8104L266Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "晋升是指派者转述承诺",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lock_statement_does_not_promise_unlock_after_deadline",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.lock_statement_does_not_promise_unlock_after_deadline",
+      "source_refs": [
+        "q8104L267Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "到时不必然解锁",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "secret_route_requires_password_use_and_movement",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.secret_route_requires_password_use_and_movement",
+      "source_refs": [
+        "q8104L276Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "密码与沿路行进共同条件",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ui_four_minute_rule_has_both_directions",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.ui_four_minute_rule_has_both_directions",
+      "source_refs": [
+        "q8104L307Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "UI通关当且仅当限时抵达非已过四分钟",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dice_claim_promises_an_affected_world_not_every_world",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.dice_claim_promises_an_affected_world_not_every_world",
+      "source_refs": [
+        "q8104L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每次一世界不强化所有世界",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "punishment_guarantee_is_for_current_scheme_participants",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.punishment_guarantee_is_for_current_scheme_participants",
+      "source_refs": [
+        "q8104L371Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "严罚是肯尼斯保证",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seven_view_eligible_people_does_not_count_all_company_employees",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.seven_view_eligible_people_does_not_count_all_company_employees",
+      "source_refs": [
+        "q8104L383Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "七资格人数非公司总人数",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "actor_support_does_not_establish_real_zaitian_vote",
+      "lean_definition": "StarRail.PlanarcadiaChips4Checks.actor_support_does_not_establish_real_zaitian_vote",
+      "source_refs": [
+        "q8104L173Ref0",
+        "q8104L316Ref0",
+        "q8104L327Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "反模型分开伪在田支持与真在田投票",
+      "assumptions": [
+        "显式采用角色内容；扮演者与真实部长不同实体，UI条件不当实际耗时。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
