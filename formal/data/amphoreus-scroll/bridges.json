@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "companions",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.companions",
+      "source_refs": [
+        "q5420LT1Ref9",
+        "q5420L3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接续上一节的训练与前往友爱之馆",
+      "assumptions": [
+        "概述出现的特图按本段玩家显示名理解，不增同行角色"
+      ]
+    },
+    {
+      "id": "lost_wealth",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.lost_wealth",
+      "source_refs": [
+        "q5420L31Ref0",
+        "q5420L262Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅的家底与从零建坊",
+      "assumptions": [
+        "白厄现时判断与千年前故事中的家产分时"
+      ]
+    },
+    {
+      "id": "fortune_teller",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.fortune_teller",
+      "source_refs": [
+        "q5420L70Ref0",
+        "q5420L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "儿时女友人的占卜才能",
+      "assumptions": [
+        "明确早先提及者与后文昔涟为同一人才转移属性"
+      ]
+    },
+    {
+      "id": "good_omens",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.good_omens",
+      "source_refs": [
+        "q5420L73Ref0",
+        "q5420L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "故乡和吉兆都是反事实所指，另说缇宁的预言",
+      "assumptions": [
+        "反事实只对选中情境生效，未普遍保证预言"
+      ]
+    },
+    {
+      "id": "disputed_history",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.disputed_history",
+      "source_refs": [
+        "q5420L148Ref0",
+        "q5420L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黄金战争起因与史书立场分开",
+      "assumptions": [
+        "分别采用白厄叙述和队长质疑，不排定史实"
+      ]
+    },
+    {
+      "id": "no_votes",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.no_votes",
+      "source_refs": [
+        "q5420L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人投票给清洗者",
+      "assumptions": [
+        "仅采纳白厄的预测，未按实测投票处理"
+      ]
+    },
+    {
+      "id": "tradition",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.tradition",
+      "source_refs": [
+        "q5420L190Ref0",
+        "q5420L191Ref0",
+        "q5420L192Ref0",
+        "q5420L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "历史记述与模糊的集体回忆",
+      "assumptions": [
+        "传闻中引文和缇宝的判断分开采纳"
+      ]
+    },
+    {
+      "id": "reported_margin",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.reported_margin",
+      "source_refs": [
+        "q5204L112Ref0",
+        "q5204L116Ref0",
+        "q5204L173Ref0",
+        "q5420L208Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "克拉特鲁斯所报一票与前章推算相合",
+      "assumptions": [
+        "取相同大会中继续逐火为黄金裔方，沿用前章最后一人只加一票且其他票不变的假定"
+      ]
+    },
+    {
+      "id": "theft",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.theft",
+      "source_refs": [
+        "q5420L202Ref0",
+        "q5420L204Ref0",
+        "q5420L206Ref0",
+        "q5420L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一周三起事件、能力减弱的猜测与凯妮斯的承认",
+      "assumptions": [
+        "未把凯妮斯所述盗窃扩大为本周全部事件"
+      ]
+    },
+    {
+      "id": "dates",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.dates",
+      "source_refs": [
+        "q5420L218Ref0",
+        "q5420L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "倡建浴场与所纪念英雄牺牲相差百年",
+      "assumptions": [
+        "只比较同一段给出的两个年数，未断言建成日期"
+      ]
+    },
+    {
+      "id": "titan_count",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.titan_count",
+      "source_refs": [
+        "q5419L5Ref0",
+        "q5420L249Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅回望一千年见证十位泰坦殒落",
+      "assumptions": [
+        "与开篇对比数量，不推每位身份全同"
+      ]
+    },
+    {
+      "id": "question",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.question",
+      "source_refs": [
+        "q5420L251Ref0",
+        "q5420L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赛法利娅是否驻足是同一条件问句",
+      "assumptions": [
+        "询问不赋予事实性"
+      ]
+    },
+    {
+      "id": "testimony",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.testimony",
+      "source_refs": [
+        "q5420L270Ref0",
+        "q5420L271Ref0",
+        "q5420L272Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "金线未动与赛飞儿自称诚实以及阿格莱雅的质疑",
+      "assumptions": [
+        "不把金线无反应与从未说谎视为等价"
+      ]
+    },
+    {
+      "id": "gift",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.gift",
+      "source_refs": [
+        "q5420L284Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "金靴受祝福与持有者能力",
+      "assumptions": [
+        "传说中的所有者须拥有故事中的靴子"
+      ]
+    },
+    {
+      "id": "claimed_power",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.claimed_power",
+      "source_refs": [
+        "q5420L283Ref0",
+        "q5420L284Ref0",
+        "q5420L294Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧日神奇力量与当前无神力何时冲突",
+      "assumptions": [
+        "须是同一双靴子，且神奇力量来自扎格列斯并延续至今"
+      ]
+    },
+    {
+      "id": "intention_open",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.intention_open",
+      "source_refs": [
+        "q5420L294Ref0",
+        "q5420L299Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否认神力仍容许非故意误导",
+      "assumptions": [
+        "仅在巴特鲁斯的可能状态中"
+      ]
+    },
+    {
+      "id": "negotiation",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.negotiation",
+      "source_refs": [
+        "q5420L310Ref0",
+        "q5420L311Ref0",
+        "q5420L313Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后接受的方案与初案一致，异于还价",
+      "assumptions": [
+        "比较分配内容，不比较说话方式"
+      ]
+    },
+    {
+      "id": "division",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.division",
+      "source_refs": [
+        "q5420L310Ref0",
+        "q5420L313Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "八二分配合计十份，两份额不相同",
+      "assumptions": [
+        "保留两种归属，未假定谁拿八份"
+      ]
+    },
+    {
+      "id": "swimming",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.swimming",
+      "source_refs": [
+        "q5420L315Ref0",
+        "q5420L316Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "多洛斯人不善游泳",
+      "assumptions": [
+        "限赛飞儿自述范围，不据嘲问推过敏"
+      ]
+    },
+    {
+      "id": "suspicion",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.suspicion",
+      "source_refs": [
+        "q5420L323Ref0",
+        "q5420L324Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赛飞儿察觉破绽并打算将计就计",
+      "assumptions": [
+        "破绽限定信念状态，未断言身份已揭露"
+      ]
+    },
+    {
+      "id": "reading",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.reading",
+      "source_refs": [
+        "q5420LO1Ref0",
+        "q5420LO4Ref0",
+        "q5420LO5Ref0",
+        "q5420LO6Ref0",
+        "q5420L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一拳神王阅读分支与暂停阅读的后继不同",
+      "assumptions": [
+        "源图未给读完后重选边"
+      ]
+    },
+    {
+      "id": "reader",
+      "lean_definition": "StarRail.AmphoreusScrollChecks.reader",
+      "source_refs": [
+        "q5420LO4Ref0",
+        "q5420L18Ref0",
+        "q5420L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "读后力量充盈与仿佛化身的幻想",
+      "assumptions": [
+        "不作开拓者实际身份变化"
+      ]
+    }
+  ]
+}
