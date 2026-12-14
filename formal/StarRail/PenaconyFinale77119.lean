@@ -74,15 +74,15 @@ def q7119L5Record : SourceReading :=
 theorem q7119L5_contents_closed : q7119L5Record.ContentsClosed := by decide
 
 def q7119L6 : StarRail.Rich.Formula :=
-  .at "复述当时" (.ascription .assertion (.const "大丽花") (none) (.conj (.conj (.pred "限梦中/1" [(.const "再造蝗灾")]) (.neg (.pred "Y真正复兴/2" [(.const "星核"), (.const "寰宇蝗灾")]))) (.pred "只能唤起/2" [(.const "梦主作为"), (.const "入梦者恐惧")])))
+  .at "复述当时" (.ascription .assertion (.const "大丽花") (none) (.conj (.conj (.pred "限梦中/1" [(.const "再造蝗灾")]) (.neg (.possible (.const "大丽花") (.pred "真正复兴/2" [(.const "星核"), (.const "寰宇蝗灾")])))) (.pred "只能唤起/2" [(.const "梦主作为"), (.const "入梦者恐惧")])))
 
 def q7119L6Record : SourceReading :=
   { id := "q7119L6",
     sourceRefs := ["q7119L6Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q7119L:node:i7rvj0ky1urT1774691209665", "reported:大丽花", "node:i7rvj0ky1urT1774691209665"⟩,
-    reading := "@复述当时:(S大丽花:(限梦中 再造蝗灾&!Y真正复兴 星核 寰宇蝗灾&只能唤起 梦主作为 入梦者恐惧))", status := .formalized,
+    reading := "@复述当时:(S大丽花:(限梦中 再造蝗灾&!Y大丽花:真正复兴 星核 寰宇蝗灾&只能唤起 梦主作为 入梦者恐惧))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@复述当时:(S大丽花:(限梦中 再造蝗灾&!Y真正复兴 星核 寰宇蝗灾&只能唤起 梦主作为 入梦者恐惧))", content := q7119L6 }] }
+    alternatives := [{ id := "selected", reason := "@复述当时:(S大丽花:(限梦中 再造蝗灾&!Y大丽花:真正复兴 星核 寰宇蝗灾&只能唤起 梦主作为 入梦者恐惧))", content := q7119L6 }] }
 
 theorem q7119L6_contents_closed : q7119L6Record.ContentsClosed := by decide
 
@@ -503,15 +503,15 @@ def q7119L40Record : SourceReading :=
 theorem q7119L40_contents_closed : q7119L40Record.ContentsClosed := by decide
 
 def q7119L41 : StarRail.Rich.Formula :=
-  .counterfactual (.ascription .conjecture (.const "黑天鹅") (none) (.pred "黄泉未提前布局/0" [])) (.pred "Y永远沉梦/1" [(.const "众人")])
+  .ascription .conjecture (.const "黑天鹅") (none) (.counterfactual (.pred "黄泉未提前布局/0" []) (.possible (.const "黑天鹅") (.pred "永远沉梦/1" [(.const "众人")])))
 
 def q7119L41Record : SourceReading :=
   { id := "q7119L41",
     sourceRefs := ["q7119L41Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q7119L:node:r7p46a70w6bT1774691314056", "reported:黑天鹅", "node:r7p46a70w6bT1774691314056"⟩,
-    reading := "G黑天鹅:黄泉未提前布局~Y永远沉梦 众人", status := .formalized,
+    reading := "G黑天鹅:(黄泉未提前布局~Y黑天鹅:永远沉梦 众人)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "G黑天鹅:黄泉未提前布局~Y永远沉梦 众人", content := q7119L41 }] }
+    alternatives := [{ id := "selected", reason := "G黑天鹅:(黄泉未提前布局~Y黑天鹅:永远沉梦 众人)", content := q7119L41 }] }
 
 theorem q7119L41_contents_closed : q7119L41Record.ContentsClosed := by decide
 
@@ -2921,15 +2921,15 @@ def q7119L229Record : SourceReading :=
 theorem q7119L229_contents_closed : q7119L229Record.ContentsClosed := by decide
 
 def q7119L230 : StarRail.Rich.Formula :=
-  .at "知更鸟歌唱宣言" (.ascription .prediction (.const "知更鸟") (none) (.implies (.conj (.pred "自己注定坠亡/0" []) (.pred "无法再歌唱/0" [])) (.conj (.pred "Y坠声为己最后乐章/0" []) (.pred "不是世界最后乐声/0" []))))
+  .at "知更鸟歌唱宣言" (.ascription .prediction (.const "知更鸟") (none) (.implies (.conj (.pred "自己注定坠亡/0" []) (.pred "无法再歌唱/0" [])) (.conj (.possible (.const "知更鸟") (.pred "坠声为己最后乐章/0" [])) (.pred "不是世界最后乐声/0" []))))
 
 def q7119L230Record : SourceReading :=
   { id := "q7119L230",
     sourceRefs := ["q7119L230Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q7119L:node:d19y7qrr42T1774691605124", "reported:知更鸟", "node:d19y7qrr42T1774691605124"⟩,
-    reading := "@知更鸟歌唱宣言:(P知更鸟:((自己注定坠亡&无法再歌唱)>Y坠声为己最后乐章&不是世界最后乐声))", status := .formalized,
+    reading := "@知更鸟歌唱宣言:(P知更鸟:((自己注定坠亡&无法再歌唱)>Y知更鸟:坠声为己最后乐章&不是世界最后乐声))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "@知更鸟歌唱宣言:(P知更鸟:((自己注定坠亡&无法再歌唱)>Y坠声为己最后乐章&不是世界最后乐声))", content := q7119L230 }] }
+    alternatives := [{ id := "selected", reason := "@知更鸟歌唱宣言:(P知更鸟:((自己注定坠亡&无法再歌唱)>Y知更鸟:坠声为己最后乐章&不是世界最后乐声))", content := q7119L230 }] }
 
 theorem q7119L230_contents_closed : q7119L230Record.ContentsClosed := by decide
 

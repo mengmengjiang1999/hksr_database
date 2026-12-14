@@ -104,4 +104,30 @@ theorem nobody_may_remove_anothers_search (h : searchDuty.Holds m env (horizon m
 theorem firefly_illuminates_each_neighbor_in_promise (h : illumination.Holds m env (horizon m s))
     (x : E) (near : m.inSort (horizon m s) "身边者" x) :
     m.relation (horizon m s) "照亮/2" [m.denote "流萤",x] := h x near
+
+def swarmLimit := (reported q7119L6 "大丽花" .assertion [.atLabel "复述当时"]).get (by decide)
+def swanSupposition := (reported q7119L41 "黑天鹅" .conjecture []).get (by decide)
+def lastSong := (reported q7119L230 "知更鸟" .prediction [.atLabel "知更鸟歌唱宣言"]).get (by decide)
+
+theorem denied_swarm_revival_excludes_each_accessible_case
+    (h : swarmLimit.Holds m env (narrative m s)) (t : S)
+    (reachable : m.epistemicReach (m.denote "大丽花") (narrative m s) t) :
+    ¬ m.relation t "真正复兴/2" [m.denote "星核", m.denote "寰宇蝗灾"] :=
+  fun revival => h.1.2 ⟨t, reachable, revival⟩
+
+theorem swan_counterfactual_selects_a_possibility
+    (h : swanSupposition.Holds m env s) (t : S)
+    (selected : m.counterfactualFrame.select s (fun u => m.relation u "黄泉未提前布局/0" []) t) :
+    ∃ u, m.epistemicReach (m.denote "黑天鹅") t u ∧ m.relation u "永远沉梦/1" [m.denote "众人"] :=
+  h t selected
+
+theorem robins_possible_last_song_does_not_qualify_the_world_clause
+    (h : lastSong.Holds m env (m.atState s "知更鸟歌唱宣言"))
+    (falls : m.relation (m.atState s "知更鸟歌唱宣言") "自己注定坠亡/0" [])
+    (silent : m.relation (m.atState s "知更鸟歌唱宣言") "无法再歌唱/0" []) :
+    (∃ t, m.epistemicReach (m.denote "知更鸟") (m.atState s "知更鸟歌唱宣言") t ∧
+      m.relation t "坠声为己最后乐章/0" []) ∧
+    m.relation (m.atState s "知更鸟歌唱宣言") "不是世界最后乐声/0" [] :=
+  h ⟨falls, silent⟩
+
 end StarRail.PenaconyFinale7Checks

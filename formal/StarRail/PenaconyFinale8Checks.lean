@@ -118,4 +118,14 @@ theorem current_problem_cure_not_permanent_entropy_cure :
   change ("可治好流萤当前问题/0" = "可治好流萤当前问题/0") ∧
     ¬ ("永久根治失熵症/1" = "可治好流萤当前问题/0")
   decide
+
+def fireworks := (reported q7346L168 "流萤" .assertion [.atLabel "烟花回忆"]).get (by decide)
+
+theorem each_permitted_action_has_an_accessible_witness
+    (h : fireworks.Holds m env (m.atState s "烟花回忆"))
+    (x : E) (kind : m.inSort (m.atState s "烟花回忆") "梦想地相关行为" x) :
+    m.relation (m.atState s "烟花回忆") "允许/1" [x] ∧
+    ∃ t, m.epistemicReach (m.denote "流萤") (m.atState s "烟花回忆") t ∧ m.relation t "发生/1" [x] :=
+  h x kind
+
 end StarRail.PenaconyFinale8Checks

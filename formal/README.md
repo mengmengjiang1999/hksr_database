@@ -214,9 +214,9 @@
 
 [《记忆是梦的开场白·树上的灾兆》](docs/penacony-finale-omen-acceptance.md)覆盖 1 篇、282 段对白、0 个选项和 2 个模板块。新增 13 条剧情定理。
 
-[《记忆是梦的开场白·世间的每一个清晨》](docs/penacony-finale-mornings-acceptance.md)覆盖 1 篇、414 段对白、51 个选项和 2 个模板块。新增 16 条剧情定理。
+[《记忆是梦的开场白·世间的每一个清晨》](docs/penacony-finale-mornings-acceptance.md)覆盖 1 篇、414 段对白、51 个选项和 2 个模板块。复核后共 19 条剧情定理。
 
-[《记忆是梦的开场白·终将实现的》](docs/penacony-finale-fulfilled-acceptance.md)覆盖 1 篇、198 段对白、56 个选项和 2 个模板块。新增 16 条剧情定理。
+[《记忆是梦的开场白·终将实现的》](docs/penacony-finale-fulfilled-acceptance.md)覆盖 1 篇、198 段对白、56 个选项和 2 个模板块。复核后共 17 条剧情定理。
 
 [《欢迎来到乐园·幻月是慈悲的女王》](docs/planarcadia-welcome-moon-acceptance.md)覆盖 1 篇、325 段对白、50 个选项和 2 个模板块。新增 14 条剧情定理。
 
