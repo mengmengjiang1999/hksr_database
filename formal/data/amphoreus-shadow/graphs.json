@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-shadow",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5819",
+      "title": "囚人啊，踏过日影见沧溟",
+      "raw_sha256": "639e7ab0fc97681895cddb90272b5702ff54a5decd0ad543b9262552b3f9e050",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "a687b434ea00ed9f212f675023bf5c9c7babe66ca00fb08e0c58de5e97d829b0",
+      "roots": [
+        "4am9px4614bT1755961208371"
+      ],
+      "nodes": [
+        {
+          "id": "4am9px4614bT1755961208371",
+          "successors": [
+            "oxoc7222hrT1755961353782"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "oxoc7222hrT1755961353782",
+          "successors": [
+            "cfv8rn1598eT1755961747740"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "cfv8rn1598eT1755961747740",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 3,
+        "edge_count": 2,
+        "roots": [
+          "4am9px4614bT1755961208371"
+        ],
+        "terminals": [
+          "cfv8rn1598eT1755961747740"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "4am9px4614bT1755961208371": [
+            "4am9px4614bT1755961208371"
+          ],
+          "oxoc7222hrT1755961353782": [
+            "4am9px4614bT1755961208371",
+            "oxoc7222hrT1755961353782"
+          ],
+          "cfv8rn1598eT1755961747740": [
+            "4am9px4614bT1755961208371",
+            "oxoc7222hrT1755961353782",
+            "cfv8rn1598eT1755961747740"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 3,
+    "edges": 2
+  }
+}

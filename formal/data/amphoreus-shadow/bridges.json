@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "personal_loop",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.personal_loop",
+      "source_refs": [
+        "q5819L2Ref0",
+        "q5819L5Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "个人记忆重演不要求调动整台权杖",
+      "assumptions": [
+        "采纳赞达尔说法和昔涟承诺并给出继续妄为前提"
+      ]
+    },
+    {
+      "id": "possibility",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.possibility",
+      "source_refs": [
+        "q5819L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忆质充盈只给出知觉关联的可能情境",
+      "assumptions": [
+        "限定生命体对，不从可能推出当下必然"
+      ]
+    },
+    {
+      "id": "negotiation",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.negotiation",
+      "source_refs": [
+        "q5819L16Ref0",
+        "q5819L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "天才采用类似联觉梦境的原理参与谈判",
+      "assumptions": [
+        "保留擅调律盟友存在，未推具体身份"
+      ]
+    },
+    {
+      "id": "necessary_step",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.necessary_step",
+      "source_refs": [
+        "q5819L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不前进便不能窥见结果",
+      "assumptions": [
+        "采用叙述给出的必要条件"
+      ]
+    },
+    {
+      "id": "recollection",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.recollection",
+      "source_refs": [
+        "q5819L37Ref0",
+        "q5819L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记忆内对话仍涉及早已死去的凯撒",
+      "assumptions": [
+        "不将记忆现场当现实复活"
+      ]
+    },
+    {
+      "id": "reconstruction",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.reconstruction",
+      "source_refs": [
+        "q5819L54Ref0",
+        "q5819L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无法完整复现而由讲述补缺",
+      "assumptions": [
+        "知道创造者身份与不了解细节分离"
+      ]
+    },
+    {
+      "id": "two_conquests",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.two_conquests",
+      "source_refs": [
+        "q5819L173Ref0",
+        "q5819L232Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "征服主张与神谕在附加条件下冲突",
+      "assumptions": [
+        "须有合理牺牲并把个人征服与翁法罗斯征服解释为同一目标"
+      ]
+    },
+    {
+      "id": "a_single_law",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.a_single_law",
+      "source_refs": [
+        "q5819L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "改写一条律令与献上一位半神均为计划",
+      "assumptions": [
+        "不可与前次五百人献祭合算"
+      ]
+    },
+    {
+      "id": "historical_uncertainty",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.historical_uncertainty",
+      "source_refs": [
+        "q5819L194Ref0",
+        "q5819L195Ref0",
+        "q5819L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死法众说、离去时仍喃喃与死讯传播并存",
+      "assumptions": [
+        "不从传播时点反推死亡时刻及直接死因"
+      ]
+    },
+    {
+      "id": "two_senses",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.two_senses",
+      "source_refs": [
+        "q5819L235Ref0",
+        "q5819L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能杀凯撒与能毁灭凯撒适用不同范围",
+      "assumptions": [
+        "仅对后一种取唯一性，不直接裁判史书"
+      ]
+    },
+    {
+      "id": "last_memory",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.last_memory",
+      "source_refs": [
+        "q5819L267Ref0",
+        "q5819L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "临终一刻想起棋盘，没有想征服或忏悔",
+      "assumptions": [
+        "只限此刻内心，不能推广到一生"
+      ]
+    },
+    {
+      "id": "copies",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.copies",
+      "source_refs": [
+        "q5778L268Ref0",
+        "q5819L299Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "分布于九具躯体与问句中余八相差一",
+      "assumptions": [
+        "只算问句假设的数量，复制体与躯体映射待核"
+      ]
+    },
+    {
+      "id": "answer",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.answer",
+      "source_refs": [
+        "q5819L310Ref0",
+        "q5819L311Ref0",
+        "q5819L312Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒确认回答正确却认为三月不可能记得",
+      "assumptions": [
+        "取双方报告，不以此全局确认匿名者身份"
+      ]
+    },
+    {
+      "id": "rival_hypothesis",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.rival_hypothesis",
+      "source_refs": [
+        "q5819L316Ref0",
+        "q5819L317Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "取回记忆且未占用身体是一种可设想解释",
+      "assumptions": [
+        "限匿名者的同一替代情境，不宣称已经发生"
+      ]
+    },
+    {
+      "id": "unique_reply",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.unique_reply",
+      "source_refs": [
+        "q5819L324Ref0",
+        "q5819L325Ref0",
+        "q5819L326Ref0",
+        "q5819L327Ref0",
+        "q5819L328Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同轮回复的有效组号唯一",
+      "assumptions": [
+        "以单值整数编码本轮回复，不假设一定选择"
+      ]
+    },
+    {
+      "id": "delivery",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.delivery",
+      "source_refs": [
+        "q5819L329Ref0",
+        "q5819L330Ref0",
+        "q5819L333Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "发送失败和预埋短信独立",
+      "assumptions": [
+        "不推出已接收这轮消息或收件人死亡"
+      ]
+    },
+    {
+      "id": "departure",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.departure",
+      "source_refs": [
+        "q5779L229Ref0",
+        "q5819L338Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预留信背景轮次与离牢后字幕一致",
+      "assumptions": [
+        "只比轮次，不将离村重计一次新轮"
+      ]
+    },
+    {
+      "id": "companionship",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.companionship",
+      "source_refs": [
+        "q5819L343Ref0",
+        "q5819L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "共同回忆陪伴到重逢",
+      "assumptions": [
+        "仅采纳书信承诺，不作永生公理"
+      ]
+    },
+    {
+      "id": "five_guards",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.five_guards",
+      "source_refs": [
+        "q5819L324Ref0",
+        "q5819L325Ref0",
+        "q5819L326Ref0",
+        "q5819L327Ref0",
+        "q5819L328Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五行原文的条件依次是第一、第二、第二、第三、第三组",
+      "assumptions": [
+        "采用页面水平线分组，保留五条独立来源"
+      ]
+    },
+    {
+      "id": "no_joint_replies",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.no_joint_replies",
+      "source_refs": [
+        "q5819L324Ref0",
+        "q5819L325Ref0",
+        "q5819L326Ref0",
+        "q5819L327Ref0",
+        "q5819L328Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一轮第一组不能兼选另两组",
+      "assumptions": [
+        "限定同一状态，不妨碍另一周目不同选择"
+      ]
+    },
+    {
+      "id": "common_referent",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.common_referent",
+      "source_refs": [
+        "q5819L61Ref0",
+        "q5819L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若两句的她共指，两种候选都能给出同一主体的认知限制",
+      "assumptions": [
+        "只取两条一致读法，不强定哪位女性，也不要求两个认知反例同一情境"
+      ]
+    },
+    {
+      "id": "delayed",
+      "lean_definition": "StarRail.AmphoreusShadowChecks.delayed",
+      "source_refs": [
+        "q5819LT1Ref9",
+        "q5757L322Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任务说明的延缓和来古士关于最终完成的预言并列",
+      "assumptions": [
+        "分别采纳说明和预测，不从延缓推出永久阻止"
+      ]
+    }
+  ]
+}
