@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "great_success_preserves_trailblaze_claim",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.great_success_preserves_trailblaze_claim",
+      "source_refs": [
+        "q7981L132Ref0",
+        "q7981L135Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大成功中的第四终末开拓说",
+      "assumptions": [
+        "enabled含本题127且大成功，另需采用归寂信念的当前视角 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "success_preserves_elation_claim",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.success_preserves_elation_claim",
+      "source_refs": [
+        "q7981L144Ref0",
+        "q7981L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成功中的欢愉说",
+      "assumptions": [
+        "enabled含同题成功，与大成功互斥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failure_keeps_later_all_paths_reframing",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.failure_keeps_later_all_paths_reframing",
+      "source_refs": [
+        "q7981L166Ref0",
+        "q7981L168Ref0",
+        "q7981L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失败存护回答后改全部命途",
+      "assumptions": [
+        "只在失败分支提取后续框架，不压成统一答复 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "distinct_dice_answers_not_jointly_active",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.distinct_dice_answers_not_jointly_active",
+      "source_refs": [
+        "q7981L135Ref0",
+        "q7981L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一次作答不能同时大成功和成功",
+      "assumptions": [
+        "Dice有限枚举实际互斥，不用相互独立布尔默认全真 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "already_asked_stellaron_blocks_unasked_reply",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.already_asked_stellaron_blocks_unasked_reply",
+      "source_refs": [
+        "q7981L47Ref0",
+        "q7981L48Ref0",
+        "q7981L49Ref0",
+        "q7981L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同题骰果内的是否已问二层条件互斥",
+      "assumptions": [
+        "同一answer context，后续可改上下文不锁死整游程 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "free_reask_is_conditioned_on_prior_success",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.free_reask_is_conditioned_on_prior_success",
+      "source_refs": [
+        "q7981L62Ref0",
+        "q7981L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先成功问第四终末才免费重选",
+      "assumptions": [
+        "输出仅原发言Holds，无自动知真公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prior_success_and_new_dice_answer_exclusive",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.prior_success_and_new_dice_answer_exclusive",
+      "source_refs": [
+        "q7981L62Ref0",
+        "q7981L64Ref0",
+        "q7981L70Ref0",
+        "q7981L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "免费提前结束与新掷骰分支分开",
+      "assumptions": [
+        "已问成功条件的真/假两侧显式 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "final_himeko_answer_exception_covers_every_dice",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.final_himeko_answer_exception_covers_every_dice",
+      "source_refs": [
+        "q7981L570Ref0",
+        "q7981L572Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最后姬子问题不论骰果的承诺例外",
+      "assumptions": [
+        "不与前一般半真半假规则同时机械认证真值 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failure_treat_as_dead_not_death_report",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.failure_treat_as_dead_not_death_report",
+      "source_refs": [
+        "q7981L208Ref0",
+        "q7981L209Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失败答案指令当作死不确认真死",
+      "assumptions": [
+        "源S骰差/R当死可成立而死亡命题假 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "helping_revenge_does_not_mean_commanding",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.helping_revenge_does_not_mean_commanding",
+      "source_refs": [
+        "q7981L327Ref0",
+        "q7981L329Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赠血肉助复仇与未驱使可同真",
+      "assumptions": [
+        "同题大成功两追问可全问；援助与下令区别 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "next_era_survival_requires_sated_husk",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.next_era_survival_requires_sated_husk",
+      "source_refs": [
+        "q7981L537Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "过下琥珀纪的必要兽蜕饱食条件",
+      "assumptions": [
+        "仅该题大成功且采用内容 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "next_era_survival_triggers_minute_reward_in_this_answer",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.next_era_survival_triggers_minute_reward_in_this_answer",
+      "source_refs": [
+        "q7981L536Ref0",
+        "q7981L537Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "生灵存续经饱食条件接一分钟奖赏",
+      "assumptions": [
+        "未把一分钟规则倒推全部历届都是同条件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "willing_transfer_does_not_eradicate_brand",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.willing_transfer_does_not_eradicate_brand",
+      "source_refs": [
+        "q7981L777Ref0",
+        "q7981L778Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自愿代承与根除不可混同",
+      "assumptions": [
+        "人sort须外给，未把素子默认为普通人；原文终身交换也独立保留 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "moon_voice_conflict_needs_identity_and_speaking_bridge",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.moon_voice_conflict_needs_identity_and_speaking_bridge",
+      "source_refs": [
+        "q7981L320Ref0",
+        "q7981L771Ref0",
+        "q7981L773Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯阿哈让幻月开口与非欢愉月影的候选冲突",
+      "assumptions": [
+        "同一影子x、非欢愉即非阿哈、帮忙发声等于使幻月开口、跨时规则采用均明确；非实际吃书结论 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_old_heralds_dead_conflicts_only_with_membership_and_persistence",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.all_old_heralds_dead_conflicts_only_with_membership_and_persistence",
+      "source_refs": [
+        "q7981L589Ref0",
+        "q7934L462Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当届谒者皆非命死与原姬子活者",
+      "assumptions": [
+        "需原姬子属于当届谒者、同人同命及无复活/换形保命桥；不自动填身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "promised_perfect_roll_does_not_certify_every_answer",
+      "lean_definition": "StarRail.PlanarcadiaShow5Checks.promised_perfect_roll_does_not_certify_every_answer",
+      "source_refs": [
+        "q7981L27Ref0",
+        "q7981L297Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大成功可靠度承诺仍不自动认证事实",
+      "assumptions": [
+        "实际源规则与对应上下文式为真、所述赐种事实为假反例 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

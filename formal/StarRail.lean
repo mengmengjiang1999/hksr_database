@@ -724,3 +724,7 @@ import StarRail.PlanarcadiaShow47957
 import StarRail.PlanarcadiaShow47957Extra
 import StarRail.PlanarcadiaShow4Graph
 import StarRail.PlanarcadiaShow4Checks
+import StarRail.PlanarcadiaShow57981
+import StarRail.PlanarcadiaShow57981Extra
+import StarRail.PlanarcadiaShow5Graph
+import StarRail.PlanarcadiaShow5Checks
