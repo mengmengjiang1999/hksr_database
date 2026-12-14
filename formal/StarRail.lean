@@ -384,3 +384,7 @@ import StarRail.AmphoreusStarlight5419
 import StarRail.AmphoreusStarlight5419Extra
 import StarRail.AmphoreusStarlightGraph
 import StarRail.AmphoreusStarlightChecks
+import StarRail.AmphoreusScroll5420
+import StarRail.AmphoreusScroll5420Extra
+import StarRail.AmphoreusScrollGraph
+import StarRail.AmphoreusScrollChecks
