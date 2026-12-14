@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "agreement",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.agreement",
+      "source_refs": [
+        "q5184L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公开商定搁置试炼，若死亡消失才引出永享安宁等说法",
+      "assumptions": [
+        "采用遐蝶转述与凯妮斯方案，不推真实动机"
+      ]
+    },
+    {
+      "id": "necessity",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.necessity",
+      "source_refs": [
+        "q5184L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能根绝黑潮要求完成再创世",
+      "assumptions": [
+        "采纳遐蝶所述阿格莱雅理想并用逆否，未倒置条件"
+      ]
+    },
+    {
+      "id": "missions",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.missions",
+      "source_refs": [
+        "q5184L10Ref0",
+        "q5184L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谈判需要先有人带回火种，挽回灵魂需要有人前往",
+      "assumptions": [
+        "规范分别取前件，两位行动者无需相同"
+      ]
+    },
+    {
+      "id": "divine_precedent",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.divine_precedent",
+      "source_refs": [
+        "q5184L28Ref0",
+        "q5184L29Ref0",
+        "q5184L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从神话和阿格莱雅推断得到继承者应有通行能力，向导另有预告",
+      "assumptions": [
+        "未把神话当成普遍传承规则"
+      ]
+    },
+    {
+      "id": "island_clue",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.island_clue",
+      "source_refs": [
+        "q5163L126Ref0",
+        "q5184L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前节故事描述与阿格莱雅的到访说明相接",
+      "assumptions": [
+        "符合描述不代表能轻易抵达"
+      ]
+    },
+    {
+      "id": "old_farewell",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.old_farewell",
+      "source_refs": [
+        "q5058L406Ref0",
+        "q5058L407Ref0",
+        "q5184L100Ref0",
+        "q5184L101Ref0",
+        "q5184L143Ref0",
+        "q5184L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前两句话再次出现，三条支线对善意谎言的说法相同",
+      "assumptions": [
+        "同一内容不强定为三个事件"
+      ]
+    },
+    {
+      "id": "confidante",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.confidante",
+      "source_refs": [
+        "q5184L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅是例外，其余相关同伴不知往事细节",
+      "assumptions": [
+        "限定大家的指称范围"
+      ]
+    },
+    {
+      "id": "unfinished_gift",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.unfinished_gift",
+      "source_refs": [
+        "q5184L94Ref0",
+        "q5184L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缇安未完成的礼物由缇宝和缇宁加工，另有送达承诺及告别心愿",
+      "assumptions": [
+        "不推出缇安可能回应"
+      ]
+    },
+    {
+      "id": "later_promise",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.later_promise",
+      "source_refs": [
+        "q5184L112Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "返回才触发在此再见的邀约，明天见另作承诺",
+      "assumptions": [
+        "未推定明天已重逢"
+      ]
+    },
+    {
+      "id": "apparent_departure",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.apparent_departure",
+      "source_refs": [
+        "q5184LO17Ref0",
+        "q5184L213Ref0",
+        "q5184L214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "玩家的玩笑式告别不能推出魂息离体",
+      "assumptions": [
+        "采用遐蝶观察"
+      ]
+    },
+    {
+      "id": "ballot",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.ballot",
+      "source_refs": [
+        "q5176L100Ref0",
+        "q5184L218Ref0",
+        "q5184L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "议题变更后遐蝶推测表决已开始",
+      "assumptions": [
+        "未编码票数或最终结果"
+      ]
+    },
+    {
+      "id": "positions",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.positions",
+      "source_refs": [
+        "q5184L222Ref0",
+        "q5184L223Ref0",
+        "q5184L224Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "信徒对黄金世范围的质疑、神罚的条件和让位要求分列",
+      "assumptions": [
+        "仅采纳发言内容，未确立世界规则"
+      ]
+    },
+    {
+      "id": "successive_roles",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.successive_roles",
+      "source_refs": [
+        "q5184L242Ref0",
+        "q5184L243Ref0",
+        "q5184L244Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔日督战圣女与今日入殓师分属不同阶段",
+      "assumptions": [
+        "哀地里亚人把诅咒视为祝福是当地判断"
+      ]
+    },
+    {
+      "id": "duty_and_faith",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.duty_and_faith",
+      "source_refs": [
+        "q5184L246Ref0",
+        "q5184L249Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "昔日制度职责覆盖英雄，遐蝶不认同将剥夺生命当作信仰",
+      "assumptions": [
+        "传统规范与当事人评价分时分层"
+      ]
+    },
+    {
+      "id": "different_manners",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.different_manners",
+      "source_refs": [
+        "q5184L248Ref0",
+        "q5184L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "暴烈和体面的死亡在遐蝶看来都是死亡",
+      "assumptions": [
+        "不增设第三类结果"
+      ]
+    },
+    {
+      "id": "three_replies",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.three_replies",
+      "source_refs": [
+        "q5184L1Ref0",
+        "q5184LO1Ref0",
+        "q5184LO2Ref0",
+        "q5184LO3Ref0",
+        "q5184L36Ref0",
+        "q5184L54Ref0",
+        "q5184L72Ref0",
+        "q5184LO4Ref0",
+        "q5184LO5Ref0",
+        "q5184LO6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个选项同源，第二项不是在答迷迷，重复的问题接另一组选项",
+      "assumptions": [
+        "按原始节点和有向边读"
+      ]
+    },
+    {
+      "id": "one_knock",
+      "lean_definition": "StarRail.AmphoreusVoyageChecks.one_knock",
+      "source_refs": [
+        "q5184LO7Ref0",
+        "q5184LO9Ref0",
+        "q5184LO10Ref0",
+        "q5184L115Ref0",
+        "q5184L158Ref0",
+        "q5184L193Ref0",
+        "q5184LO11Ref0",
+        "q5184LO12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个夜间节点含相同敲门记录，均通往同两项，排列次序有别",
+      "assumptions": [
+        "按分支复述同一场景解读，不将节点数作为事件次数"
+      ]
+    }
+  ]
+}
