@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "proposed_odds",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.proposed_odds",
+      "source_refs": [
+        "q5949L10Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自设百分之一胜算与选择代价",
+      "assumptions": [
+        "仅限长夜月提出的情境"
+      ]
+    },
+    {
+      "id": "other_route",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.other_route",
+      "source_refs": [
+        "q5949L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "忘却按钮对应的多重后果",
+      "assumptions": [
+        "不能据此声称已发生"
+      ]
+    },
+    {
+      "id": "disclosure",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.disclosure",
+      "source_refs": [
+        "q5949L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被牺牲者全知情且未受骗",
+      "assumptions": [
+        "仅按出题者的预测实例化"
+      ]
+    },
+    {
+      "id": "same_question",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.same_question",
+      "source_refs": [
+        "q5949L16Ref0",
+        "q5949LO5Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二人收到同题不决定回答",
+      "assumptions": [
+        "选项质疑胜率而未确认"
+      ]
+    },
+    {
+      "id": "hidden_spirit",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.hidden_spirit",
+      "source_refs": [
+        "q5949L52Ref0",
+        "q5949L53Ref0",
+        "q5949L58Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "藏精魄与听到快门后进入相机",
+      "assumptions": [
+        "须满足残余心识和快门条件"
+      ]
+    },
+    {
+      "id": "wait_for_photos",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.wait_for_photos",
+      "source_refs": [
+        "q5949L60Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "守拍照承诺则有重逢机会",
+      "assumptions": [
+        "三月七的信念而非履约证明"
+      ]
+    },
+    {
+      "id": "partial_memory",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.partial_memory",
+      "source_refs": [
+        "q5949L72Ref0",
+        "q5949L73Ref0",
+        "q5949L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相机随行、回忆进入和目前不完整",
+      "assumptions": [
+        "足以对话不等于恢复完整"
+      ]
+    },
+    {
+      "id": "motivation",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.motivation",
+      "source_refs": [
+        "q5949L94Ref0",
+        "q5949L95Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "守约与唯一动机的推断分开",
+      "assumptions": [
+        "后者要另采纳猜测"
+      ]
+    },
+    {
+      "id": "from_photos",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.from_photos",
+      "source_refs": [
+        "q5949L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "构成当前精魄的记忆均源于照片",
+      "assumptions": [
+        "不泛化到三月七全部历史"
+      ]
+    },
+    {
+      "id": "return_of_memories",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.return_of_memories",
+      "source_refs": [
+        "q5949L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "力量在最需要时再现",
+      "assumptions": [
+        "仅预测内容"
+      ]
+    },
+    {
+      "id": "earlier_plan",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.earlier_plan",
+      "source_refs": [
+        "q5949L133Ref0",
+        "q5949L136Ref0",
+        "q5949L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "列车旧计划、相机承诺与两站后缺席",
+      "assumptions": [
+        "当时计划不覆盖实际行程"
+      ]
+    },
+    {
+      "id": "ninety_seven",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.ninety_seven",
+      "source_refs": [
+        "q5950L190Ref0",
+        "q5949L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "前节经历和此处独处同为九十七天",
+      "assumptions": [
+        "只比天数，不合并起讫时刻"
+      ]
+    },
+    {
+      "id": "device",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.device",
+      "source_refs": [
+        "q5949L158Ref0",
+        "q5949L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "另用手机与重放记忆的猜想",
+      "assumptions": [
+        "分别采纳开拓者和丹恒说法"
+      ]
+    },
+    {
+      "id": "amendment",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.amendment",
+      "source_refs": [
+        "q5949L194Ref0",
+        "q5949L199Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新增规则且不知具体计划",
+      "assumptions": [
+        "预防背叛不等于预知全部"
+      ]
+    },
+    {
+      "id": "exclusion",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.exclusion",
+      "source_refs": [
+        "q5949L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "再创世异常时剔除每一外来因素",
+      "assumptions": [
+        "同时给定阶段和异常且采用昔涟转述"
+      ]
+    },
+    {
+      "id": "two_paths",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.two_paths",
+      "source_refs": [
+        "q5949L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实例化记忆开拓及十二枚火种",
+      "assumptions": [
+        "两项需在指定对象域，未主张已执行"
+      ]
+    },
+    {
+      "id": "worst_case",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.worst_case",
+      "source_refs": [
+        "q5949L200Ref0",
+        "q5949L201Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "坚持方案的最糟预测包含三名同伴各自结果",
+      "assumptions": [
+        "不从预测反推已实施"
+      ]
+    },
+    {
+      "id": "consequences",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.consequences",
+      "source_refs": [
+        "q5949L81Ref0",
+        "q5949L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "追求两全与告别分裂分别触发两条预测",
+      "assumptions": [
+        "两条条件不能混用"
+      ]
+    },
+    {
+      "id": "recognition",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.recognition",
+      "source_refs": [
+        "q5949L222Ref0",
+        "q5949L231Ref0",
+        "q5949L234Ref0",
+        "q5949L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一度未见到与后来辨认出三月七",
+      "assumptions": [
+        "先前观察不等于缺席"
+      ]
+    },
+    {
+      "id": "asleep_afterwards",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.asleep_afterwards",
+      "source_refs": [
+        "q5949L104Ref0",
+        "q5949LT1Ref10",
+        "q5949L239Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "醒睡关系与后来重逢沉睡相互印证",
+      "assumptions": [
+        "结合梗概和事后陈述，不能推出死亡"
+      ]
+    },
+    {
+      "id": "return_order",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.return_order",
+      "source_refs": [
+        "q5949L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先完成开拓再共同回列车",
+      "assumptions": [
+        "承诺中顺序未实现"
+      ]
+    },
+    {
+      "id": "repeated_maxim",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.repeated_maxim",
+      "source_refs": [
+        "q6029L132Ref0",
+        "q5947L64Ref0",
+        "q5949L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第三次转述种子格言内容相同",
+      "assumptions": [
+        "不把格言当作一般法则"
+      ]
+    },
+    {
+      "id": "last_wish",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.last_wish",
+      "source_refs": [
+        "q5949L257Ref0",
+        "q5949L258Ref0",
+        "q5949L259Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不再代选与忘却名字意向",
+      "assumptions": [
+        "未证明名字已经消失"
+      ]
+    },
+    {
+      "id": "future_call",
+      "lean_definition": "StarRail.AmphoreusRendezvousChecks.future_call",
+      "source_refs": [
+        "q5949L239Ref0",
+        "q5949L263Ref0",
+        "q5949L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此刻沉睡与日后可以唤醒力量",
+      "assumptions": [
+        "告别中的许可和守望承诺"
+      ]
+    }
+  ]
+}
