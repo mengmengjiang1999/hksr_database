@@ -37,7 +37,10 @@ def atom(tokens, pack):
             raise ValueError("equality requires exactly two terms")
         return dict(op="eq", left=term(args[0]), right=term(args[1]))
     if name.startswith("#"):
-        cmp, name = re.fullmatch(r"#([<>]?)([^<>]+)", name).groups()
+        match = re.fullmatch(r"#([<>]=?)?([^<>=]+)", name)
+        if not match:
+            raise ValueError("expected #, #>, #<, #>= or #<= followed by a measure name")
+        cmp, name = match.groups()
         if len(args) < 2:
             raise ValueError("measure requires arguments and an integer")
         rhs = args.pop()
@@ -52,8 +55,9 @@ def atom(tokens, pack):
         symbol = name + "/" + str(len(args))
         pack["measures"][symbol] = len(args)
         measure = dict(op="measure", name=symbol, args=list(map(term, args)))
-        left, right = (value, measure) if cmp == ">" else (measure, value)
-        return dict(op="int_lt" if cmp else "int_eq", left=left, right=right)
+        left, right = (value, measure) if cmp in (">", ">=") else (measure, value)
+        op = "int_le" if cmp in (">=", "<=") else "int_lt" if cmp else "int_eq"
+        return dict(op=op, left=left, right=right)
     if name.startswith(("$", "=", "%")) or any(":" in t or "?" in t for t in tokens):
         raise ValueError("invalid predicate or misplaced prefix")
     symbol = name + "/" + str(len(args))
