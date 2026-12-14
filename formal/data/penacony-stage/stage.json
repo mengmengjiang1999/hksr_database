@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "penacony-stage",
+  "scope": "在我们的时代里·告解与海选",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2877",
+      "raw_sha256": "92665e4efa87c09b9cdf6d8dd6661713000272a7118f4ee6bf31e6c9c8343afe",
+      "readings": "penacony-stage/2877.txt",
+      "namespace": "StarRail.PenaconyStage2877",
+      "extra_namespace": "StarRail.PenaconyStage2877Extra"
+    },
+    {
+      "source_key": "mihoyo_wiki:2781",
+      "raw_sha256": "1d4e2dac61ff13a28b19db935f22206acc3d089c01a20b6d378a8441699f2113",
+      "readings": "penacony-stage/2781.txt",
+      "namespace": "StarRail.PenaconyStage2781",
+      "extra_namespace": "StarRail.PenaconyStage2781Extra"
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json",
+    "penacony-dewlight/stage.json",
+    "penacony-shadow/stage.json",
+    "penacony-robbery/stage.json",
+    "penacony-enemy/stage.json"
+  ],
+  "graph_data": "penacony-stage/graphs.json",
+  "graph_namespace": "StarRail.PenaconyStageGraph",
+  "bridge_data": "penacony-stage/bridges.json"
+}

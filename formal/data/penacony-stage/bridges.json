@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "missing_tuner",
+      "lean_definition": "StarRail.PenaconyStageChecks.missing_tuner",
+      "source_refs": [
+        "q2877L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有调弦师时，按知更鸟的两条条件，大典只会是普通演出。",
+      "assumptions": [
+        "采纳其判断且确实没有调弦师。"
+      ]
+    },
+    {
+      "id": "descent_requires_tuner",
+      "lean_definition": "StarRail.PenaconyStageChecks.descent_requires_tuner",
+      "source_refs": [
+        "q2877L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "齐响诗班降世要求有调弦师。",
+      "assumptions": [
+        "按知更鸟的话取逆否方向，不以有调弦师保证降世。"
+      ]
+    },
+    {
+      "id": "gifts_and_conditional_request",
+      "lean_definition": "StarRail.PenaconyStageChecks.gifts_and_conditional_request",
+      "source_refs": [
+        "q2877L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "送出两份礼物，若大典继续且按请求行事，兄妹将在现场使用礼物。",
+      "assumptions": [
+        "采纳请求内容及大典仍召开，不预设已使用。"
+      ]
+    },
+    {
+      "id": "no_flight_does_not_refute_robins_value_judgment",
+      "lean_definition": "StarRail.PenaconyStageChecks.no_flight_does_not_refute_robins_value_judgment",
+      "source_refs": [
+        "q2877L193Ref0",
+        "q2877L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按知更鸟的评价，无力飞翔的鸟也以天空为归宿。",
+      "assumptions": [
+        "采用该价值判断，星期日的追问独立保留。"
+      ]
+    },
+    {
+      "id": "entry_by_first_place",
+      "lean_definition": "StarRail.PenaconyStageChecks.entry_by_first_place",
+      "source_refs": [
+        "q2781L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第一名可获巨星称号并提前入剧院。",
+      "assumptions": [
+        "按三月七转述的规则，另给获得第一的前提。"
+      ]
+    },
+    {
+      "id": "same_competition_at_final",
+      "lean_definition": "StarRail.PenaconyStageChecks.same_competition_at_final",
+      "source_refs": [
+        "q2781L78Ref0",
+        "q2781L348Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开赛与第三关的届数、场次及赞助相同。",
+      "assumptions": [
+        "逐项比较同次海选的描述。"
+      ]
+    },
+    {
+      "id": "greeting_after_a_fixed_choice",
+      "lean_definition": "StarRail.PenaconyStageChecks.greeting_after_a_fixed_choice",
+      "source_refs": [
+        "q2781L350Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "银枝的称呼只由开篇已选形象分流，后续选择尝试不改变结果。",
+      "assumptions": [
+        "先有选定形象，再应用统一的载体锁定定理。"
+      ]
+    },
+    {
+      "id": "both_routes_grant_passage",
+      "lean_definition": "StarRail.PenaconyStageChecks.both_routes_grant_passage",
+      "source_refs": [
+        "q2781L377Ref0",
+        "q2781L380Ref0",
+        "q2781L388Ref0",
+        "q2781L391Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战胜与告知真相两条路线均得到银枝放行并承认二人获胜。",
+      "assumptions": [
+        "分别核对两端的许可与桂冠，不拼接互斥事件。"
+      ]
+    },
+    {
+      "id": "two_named_champions",
+      "lean_definition": "StarRail.PenaconyStageChecks.two_named_champions",
+      "source_refs": [
+        "q2781L414Ref0",
+        "q2781L417Ref0",
+        "q2781L418Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "广播宣布夺冠和星期日祝贺的人数一致，都是两人。",
+      "assumptions": [
+        "按二位指开拓者与流萤。"
+      ]
+    },
+    {
+      "id": "quota_conflict_if_counted_individually",
+      "lean_definition": "StarRail.PenaconyStageChecks.quota_conflict_if_counted_individually",
+      "source_refs": [
+        "q2781L346Ref0",
+        "q2781L414Ref0",
+        "q2781L417Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若只有一人的规则确实执行且和获贺者按人头同口径计，结果冲突。",
+      "assumptions": [
+        "接受规则、实际人数及同一限额的约束。"
+      ]
+    },
+    {
+      "id": "reported_limit_with_joint_result",
+      "lean_definition": "StarRail.PenaconyStageChecks.reported_limit_with_joint_result",
+      "source_refs": [
+        "q2781L346Ref0",
+        "q2781L414Ref0",
+        "q2781L417Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一人规则的发布与二人获贺的记录可以同时成立。",
+      "assumptions": [
+        "保留规则的发言事实，不额外假设规则必获执行。"
+      ]
+    }
+  ]
+}
