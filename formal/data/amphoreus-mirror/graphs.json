@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-mirror",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5185",
+      "title": "魔女的镜中回天",
+      "raw_sha256": "6265356650b0758081de01d22fac794236d43aa1030aa94751efc2646c5f8213",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "fd8379c7b426fe96889d3bedc0d27c2a95dd1415e75e0346db5898c4308f5883",
+      "roots": [
+        "qz95n3bh4u8T1744458073229"
+      ],
+      "nodes": [
+        {
+          "id": "qz95n3bh4u8T1744458073229",
+          "successors": [
+            "2exfiq152q5T1744458171033"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "2exfiq152q5T1744458171033",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 2,
+        "edge_count": 1,
+        "roots": [
+          "qz95n3bh4u8T1744458073229"
+        ],
+        "terminals": [
+          "2exfiq152q5T1744458171033"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "qz95n3bh4u8T1744458073229": [
+            "qz95n3bh4u8T1744458073229"
+          ],
+          "2exfiq152q5T1744458171033": [
+            "qz95n3bh4u8T1744458073229",
+            "2exfiq152q5T1744458171033"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 2,
+    "edges": 1
+  }
+}
