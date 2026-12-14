@@ -17,6 +17,27 @@ def fixture():
 
 
 class ReadingTests(unittest.TestCase):
+    def test_integer_bounds_keep_measure_and_orientation(self):
+        expected = dict(op="measure", name="人数/1", args=[{"const": "队伍"}])
+        for prefix, op, lower in [("#", "int_eq", False), ("#>", "int_lt", True),
+                                  ("#<", "int_lt", False), ("#>=", "int_le", True),
+                                  ("#<=", "int_le", False)]:
+            with self.subTest(prefix=prefix):
+                pack = readings.empty_pack()
+                node = readings.parse(prefix + "人数 队伍 3", "甲", pack)
+                value = dict(op="lit", value=3)
+                left, right = (value, expected) if lower else (expected, value)
+                self.assertEqual(node, dict(op=op, left=left, right=right))
+                self.assertEqual(pack["measures"], {"人数/1": 1})
+        node = readings.parse("#<=人数 队伍 满员阈值", "甲", readings.empty_pack())
+        self.assertEqual(node, dict(op="int_le", left=expected,
+                                    right=dict(op="measure", name="人数.满员阈值/0", args=[])))
+
+    def test_invalid_measure_comparisons(self):
+        for name in ("#>=", "#==人数", "#>==人数", "#<>人数", "#<<人数", "#"):
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                readings.parse(name + " 队伍 3", "甲", readings.empty_pack())
+
     def test_unknown_answers_are_quantified_outside_knowledge(self):
         # These lines ask which answer, how much, or when. An existential
         # inside knowledge would instead ask whether any answer exists.
