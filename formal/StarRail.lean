@@ -208,3 +208,9 @@ import StarRail.PenaconyAscent2803
 import StarRail.PenaconyAscent2803Extra
 import StarRail.PenaconyAscentGraph
 import StarRail.PenaconyAscentChecks
+import StarRail.PenaconyEighth2804
+import StarRail.PenaconyEighth2804Extra
+import StarRail.PenaconyEighth2805
+import StarRail.PenaconyEighth2805Extra
+import StarRail.PenaconyEighthGraph
+import StarRail.PenaconyEighthChecks

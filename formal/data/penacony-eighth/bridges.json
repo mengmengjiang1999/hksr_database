@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "route_ballots_pair_with_destinations",
+      "lean_definition": "StarRail.PenaconyEighthChecks.route_ballots_pair_with_destinations",
+      "source_refs": [
+        "q2804LO25Ref0",
+        "q2804LO26Ref0",
+        "q2804LO27Ref0",
+        "q2804LO28Ref0",
+        "q2804LO29Ref0",
+        "q2804L165Ref0",
+        "q2804L166Ref0",
+        "q2804L173Ref0",
+        "q2804L174Ref0",
+        "q2804L181Ref0",
+        "q2804L182Ref0",
+        "q2804L189Ref0",
+        "q2804L190Ref0",
+        "q2804L197Ref0",
+        "q2804L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五种航线选择分别与各自的计票及结果同节点。",
+      "assumptions": [
+        "依据源图分支标识，五个节点互异。"
+      ]
+    },
+    {
+      "id": "same_destination_different_vote",
+      "lean_definition": "StarRail.PenaconyEighthChecks.same_destination_different_vote",
+      "source_refs": [
+        "q2804L181Ref0",
+        "q2804L182Ref0",
+        "q2804L197Ref0",
+        "q2804L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全票与一票弃权两支的下一站都是江户星。",
+      "assumptions": [
+        "相同的是目的地公式，计票公式不同。"
+      ]
+    },
+    {
+      "id": "incompatible_vote_totals",
+      "lean_definition": "StarRail.PenaconyEighthChecks.incompatible_vote_totals",
+      "source_refs": [
+        "q2804L165Ref0",
+        "q2804L197Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "江户星二票和四票不能算作同一轮同一分支。",
+      "assumptions": [
+        "反设两段在相同表面胜利情景的同一票数字段成立。"
+      ]
+    },
+    {
+      "id": "compare_endings",
+      "lean_definition": "StarRail.PenaconyEighthChecks.compare_endings",
+      "source_refs": [
+        "q2805L4Ref0",
+        "q2805L17Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "表面结尾和黑天鹅的失败结论只有在额外对齐战果时才导出冲突。",
+      "assumptions": [
+        "同时采信两份内容，将开拓者纳入成员，假设同场集体胜利排除其个人失败。"
+      ]
+    },
+    {
+      "id": "meeting_not_in_waking_reality",
+      "lean_definition": "StarRail.PenaconyEighthChecks.meeting_not_in_waking_reality",
+      "source_refs": [
+        "q2805L21Ref0",
+        "q2805L23Ref0",
+        "q2805L24Ref0",
+        "q2805L25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "米沙不能在清醒现实出现。",
+      "assumptions": [
+        "采信相关内容，把梦泡记忆米沙归为忆域诞生生命，且当前状态对黑天鹅可达。"
+      ]
+    },
+    {
+      "id": "porter_introduction_does_not_require_reality",
+      "lean_definition": "StarRail.PenaconyEighthChecks.porter_introduction_does_not_require_reality",
+      "source_refs": [
+        "q2681L10Ref0",
+        "q2805L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "米沙的门童自述可与现实出现禁令共存。",
+      "assumptions": [
+        "构造单状态模型，服务生身份不要求现实在场。"
+      ]
+    },
+    {
+      "id": "no_glance_does_not_entail_no_power",
+      "lean_definition": "StarRail.PenaconyEighthChecks.no_glance_does_not_entail_no_power",
+      "source_refs": [
+        "q2742L157Ref0",
+        "q2805L32Ref0",
+        "q2805L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人获瞥视不蕴含无人可获虚无权柄。",
+      "assumptions": [
+        "构造黄泉可获权柄的单状态反例，信念可及关系自反，不断言实际获得。"
+      ]
+    },
+    {
+      "id": "exact_oak_count_meets_later_bound",
+      "lean_definition": "StarRail.PenaconyEighthChecks.exact_oak_count_meets_later_bound",
+      "source_refs": [
+        "q2803L4Ref0",
+        "q2805L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "107336 满足十万余人的严格下界。",
+      "assumptions": [
+        "将两处家系指称和统计时点对齐，只使用后句人数子式。"
+      ]
+    },
+    {
+      "id": "two_necessary_conditions",
+      "lean_definition": "StarRail.PenaconyEighthChecks.two_necessary_conditions",
+      "source_refs": [
+        "q2805L96Ref0",
+        "q2805L97Ref0",
+        "q2805L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "诗班显现要求同愿，存在不愿醒来的人便不满足破梦条件。",
+      "assumptions": [
+        "限于匹诺康尼人和当时的太一之梦，两个方向均不倒置。"
+      ]
+    },
+    {
+      "id": "new_arrivals_do_not_exclude_risk",
+      "lean_definition": "StarRail.PenaconyEighthChecks.new_arrivals_do_not_exclude_risk",
+      "source_refs": [
+        "q2805L114Ref0",
+        "q2805L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大批人到来动摇梦境根基，同时仍有沉沦风险。",
+      "assumptions": [
+        "接受跃迁前提，风险只在黑天鹅可及的某个状态成立。"
+      ]
+    },
+    {
+      "id": "jade_lifetime_quota",
+      "lean_definition": "StarRail.PenaconyEighthChecks.jade_lifetime_quota",
+      "source_refs": [
+        "q2803L136Ref0",
+        "q2805L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "结盟玉兆的终生额度两处均为一次。",
+      "assumptions": [
+        "对照终生额度，未推断是否已使用。"
+      ]
+    },
+    {
+      "id": "shades_repeat_and_return",
+      "lean_definition": "StarRail.PenaconyEighthChecks.shades_repeat_and_return",
+      "source_refs": [
+        "q2805L165Ref0",
+        "q2805L166Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "血罪灵生于阴影，自认原型并重复行为，最后归于虚无。",
+      "assumptions": [
+        "限死海往昔的同一血罪灵，自认不代表实体相等。"
+      ]
+    },
+    {
+      "id": "current_employees_spared",
+      "lean_definition": "StarRail.PenaconyEighthChecks.current_employees_spared",
+      "source_refs": [
+        "q2805L408Ref0",
+        "q2805L409Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "波提欧澄清当场两人只是昏睡。",
+      "assumptions": [
+        "采信其本人澄清，不把砂金措辞或过去经历套用到当场。"
+      ]
+    }
+  ]
+}
