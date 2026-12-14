@@ -260,3 +260,7 @@ import StarRail.AmphoreusPrayers4687
 import StarRail.AmphoreusPrayers4687Extra
 import StarRail.AmphoreusPrayersGraph
 import StarRail.AmphoreusPrayersChecks
+import StarRail.AmphoreusEvening4889
+import StarRail.AmphoreusEvening4889Extra
+import StarRail.AmphoreusEveningGraph
+import StarRail.AmphoreusEveningChecks
