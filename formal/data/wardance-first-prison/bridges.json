@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "completed_inspection_suffices_for_release_in_kongqings_statement",
+      "lean_definition": "StarRail.WardanceA3Checks.completed_inspection_suffices_for_release_in_kongqings_statement",
+      "source_refs": [
+        "q3707L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完成安检是放行充分条件",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "release_requires_further_inspection_in_xikuis_statement",
+      "lean_definition": "StarRail.WardanceA3Checks.release_requires_further_inspection_in_xikuis_statement",
+      "source_refs": [
+        "q3707L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "进一步检查是放行必要条件，完成与进一步不是无条件同义",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "indemnity_requires_damage_report_not_automatic_payment",
+      "lean_definition": "StarRail.WardanceA3Checks.indemnity_requires_damage_report_not_automatic_payment",
+      "source_refs": [
+        "q3707L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赔付需明确损坏报告",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "scott_withdraws_delegate_necessity",
+      "lean_definition": "StarRail.WardanceA3Checks.scott_withdraws_delegate_necessity",
+      "source_refs": [
+        "q3707L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "学会代表在场从问题到撤回必要性",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "arrival_imposes_search_under_cited_port_norm",
+      "lean_definition": "StarRail.WardanceA3Checks.arrival_imposes_search_under_cited_port_norm",
+      "source_refs": [
+        "q3707L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "入港搜检只适用官私货物域",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "refusing_inspection_imposes_contraband_classification",
+      "lean_definition": "StarRail.WardanceA3Checks.refusing_inspection_imposes_contraband_classification",
+      "source_refs": [
+        "q3707L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒检按赃是规范归类",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "transit_sender_risk_excludes_transport_safety",
+      "lean_definition": "StarRail.WardanceA3Checks.transit_sender_risk_excludes_transport_safety",
+      "source_refs": [
+        "q3707L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "运输风险条款排除运输安全风险",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lawful_people_free_movement_is_about_people",
+      "lean_definition": "StarRail.WardanceA3Checks.lawful_people_free_movement_is_about_people",
+      "source_refs": [
+        "q3707L148Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "人员自由来去不推货物放行",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ship_permission_and_cargo_detention_are_distinct_objects",
+      "lean_definition": "StarRail.WardanceA3Checks.ship_permission_and_cargo_detention_are_distinct_objects",
+      "source_refs": [
+        "q3707L251Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "船与货物权限不同",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "export_reading_one_requires_safe_or_inactive",
+      "lean_definition": "StarRail.WardanceA3Checks.export_reading_one_requires_safe_or_inactive",
+      "source_refs": [
+        "q3707L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "确认仅辖无害的候选读法",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "export_reading_two_requires_confirmation_of_either",
+      "lean_definition": "StarRail.WardanceA3Checks.export_reading_two_requires_confirmation_of_either",
+      "source_refs": [
+        "q3707L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "确认同时辖失活的候选读法",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "typical_wait_is_47_sidereal_years_of_existing_cases",
+      "lean_definition": "StarRail.WardanceA3Checks.typical_wait_is_47_sidereal_years_of_existing_cases",
+      "source_refs": [
+        "q3707L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "47为典型案例星历年，不是普遍生物寿命",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_cause_does_not_name_a_cause",
+      "lean_definition": "StarRail.WardanceA3Checks.unknown_cause_does_not_name_a_cause",
+      "source_refs": [
+        "q3707L279Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不存在已知原因保留存在量词外否定",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wetware_uses_nerves_without_identifying_species",
+      "lean_definition": "StarRail.WardanceA3Checks.wetware_uses_nerves_without_identifying_species",
+      "source_refs": [
+        "q3707L284Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "湿件神经来源未给具体物种",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "machine_tissue_report_is_not_automatic_world_fact",
+      "lean_definition": "StarRail.WardanceA3Checks.machine_tissue_report_is_not_automatic_world_fact",
+      "source_refs": [
+        "q3707L282Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "组织初检证言需显式采信",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "delegate_question_does_not_establish_necessity",
+      "lean_definition": "StarRail.WardanceA3Checks.delegate_question_does_not_establish_necessity",
+      "source_refs": [
+        "q3707L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "问句不建立代理人在场客观必要性",
+      "assumptions": [
+        "各辩论节点独立路径；法规为转述规范，采信内容是显式桥接前提。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
