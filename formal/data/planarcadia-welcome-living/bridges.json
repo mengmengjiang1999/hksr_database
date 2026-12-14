@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "conference_duration_excludes_full_hour",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.conference_duration_excludes_full_hour",
+      "source_refs": [
+        "q6997L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开场到结束不足一小时，不混宣告参赛时钟",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "scott_report_keeps_age_and_affiliation",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.scott_report_keeps_age_and_affiliation",
+      "source_refs": [
+        "q6997L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "斯科特年龄34与职位来自现场报告",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "preliminary_case_includes_two_named_members",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.preliminary_case_includes_two_named_members",
+      "source_refs": [
+        "q6997L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "初判被害名单含池波恶水",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_second_entry_rule_does_not_prove_death",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.no_second_entry_rule_does_not_prove_death",
+      "source_refs": [
+        "q6997L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能再次参赛不推出已死亡或无法再犯案",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "detective_joining_promise_requires_continued_need",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.detective_joining_promise_requires_continued_need",
+      "source_refs": [
+        "q6997L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仍需侦探为参赛承诺前提",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "report_keeps_resident_and_company_categories",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.report_keeps_resident_and_company_categories",
+      "source_refs": [
+        "q6997L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "33居民加1公司分类，不擅定唯一凶手",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mimic_is_an_existential_claim_not_named_culprit",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.mimic_is_an_existential_claim_not_named_culprit",
+      "source_refs": [
+        "q6997L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "模仿者存在是认定未指名真凶",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pearl_demands_victory_to_console_dead",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.pearl_demands_victory_to_console_dead",
+      "source_refs": [
+        "q6997L47Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真珠以胜利为慰亡条件",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "detective_demands_justice_to_console_dead",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.detective_demands_justice_to_console_dead",
+      "source_refs": [
+        "q6997L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不死途以公义为慰亡条件，二者未必逻辑互否",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "emissary_rumor_has_a_claimant_not_emissary_proof",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.emissary_rumor_has_a_claimant_not_emissary_proof",
+      "source_refs": [
+        "q6997L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有人称令使不证明零号真是令使",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dark_domain_rumor_has_its_own_claimant",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.dark_domain_rumor_has_its_own_claimant",
+      "source_refs": [
+        "q6997L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "另一传说见证不强令与前人相同或不同",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "abandoned_path_statement_remains_reported_rule",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.abandoned_path_statement_remains_reported_rule",
+      "source_refs": [
+        "q6997L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "放弃旧命途仍听闻非永久无能力定理",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "logged_banned_accounts_number_seventy_six",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.logged_banned_accounts_number_seventy_six",
+      "source_refs": [
+        "q6997L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "76账号未推全部账号或盗取76数据切片",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "first_fight_no_injury_and_separate_massacre_are_compatible",
+      "lean_definition": "StarRail.PlanarcadiaWelcome10Checks.first_fight_no_injury_and_separate_massacre_are_compatible",
+      "source_refs": [
+        "q6997L90Ref0",
+        "q6997L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "首战无人伤与另案33加1遇害可同时满足的明确模型",
+      "assumptions": [
+        "取所列来源内容与指定场景；构造模型只验证逻辑可并存，不作为实际世界真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

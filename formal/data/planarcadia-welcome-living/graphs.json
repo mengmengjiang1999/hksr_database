@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-welcome-living",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:6997",
+      "title": "生者对死者无动于衷",
+      "raw_sha256": "06ff3b96792f79f641220f705a62f4eea9326c83584cb71ce4584faae233f65e",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "b7cd7d518d27b7332a7e62976c2f47022c92f087ee8441be520fb6876fecae11",
+      "roots": [
+        "rofg8070kpjT1772180838141"
+      ],
+      "nodes": [
+        {
+          "id": "rofg8070kpjT1772180838141",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "rofg8070kpjT1772180838141"
+        ],
+        "terminals": [
+          "rofg8070kpjT1772180838141"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "rofg8070kpjT1772180838141": [
+            "rofg8070kpjT1772180838141"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
