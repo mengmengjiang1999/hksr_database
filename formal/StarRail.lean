@@ -484,3 +484,7 @@ import StarRail.AmphoreusSolar7160
 import StarRail.AmphoreusSolar7160Extra
 import StarRail.AmphoreusSolarGraph
 import StarRail.AmphoreusSolarChecks
+import StarRail.AmphoreusEarth5932
+import StarRail.AmphoreusEarth5932Extra
+import StarRail.AmphoreusEarthGraph
+import StarRail.AmphoreusEarthChecks
