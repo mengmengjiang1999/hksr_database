@@ -64,6 +64,8 @@ def main():
     run([lake, "build"], env)
     if (FORMAL / "BridgeAudit.lean").exists():
         run([lake, "env", "lean", "BridgeAudit.lean"], env)
+    for stage_audit in sorted(FORMAL.glob("ExtensionAudit*.lean")):
+        run([lake, "env", "lean", stage_audit.name], env)
     audit_output = run([lake, "env", "lean", "Audit.lean"], env)
     audited = check_audit(audit_output)
     summary = re.search(r"^Audited (\d+) StarRail theorem declarations$", audit_output, re.MULTILINE)

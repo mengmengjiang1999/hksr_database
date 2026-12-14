@@ -1,0 +1,893 @@
+{
+  "schema_version": 1,
+  "requested_chapter_label": "于枯索的冬夜里",
+  "chapter_label_status": "corroborated_by_external_community_catalog; absent_from_raw_archive",
+  "region": "雅利洛-Ⅵ",
+  "version": "1.0",
+  "boundary_status": "external_community_catalog_supported; not_verified_against_game_script_or_official_prerequisite_table",
+  "ordering_policy": "No ordering by numeric Wiki IDs. Links use exact narrative transition evidence. They support before/after but do not certify engine prerequisites or absence of intervening optional tasks.",
+  "candidate_sequence": [
+    "mihoyo_wiki:238",
+    "mihoyo_wiki:251",
+    "mihoyo_wiki:261",
+    "mihoyo_wiki:421",
+    "mihoyo_wiki:391",
+    "mihoyo_wiki:392",
+    "mihoyo_wiki:393",
+    "mihoyo_wiki:1926",
+    "mihoyo_wiki:1925",
+    "mihoyo_wiki:1927",
+    "mihoyo_wiki:394",
+    "mihoyo_wiki:1928",
+    "mihoyo_wiki:1929"
+  ],
+  "transition_before": {
+    "source_key": "mihoyo_wiki:2587",
+    "title": "星间流浪",
+    "role": "train_departure_transition; external_catalog_prior_prologue_member",
+    "membership_status": "external_catalog_places_in_今天是昨天的明天; separate_from_Jarilo_chapter",
+    "raw_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+    "export_sha256": "2d38ca44a346afd2ffb3e9d45e8cd486eb2fd8310c2c3d4eecd24e9a143fc8da",
+    "page_url": "https://bbs.mihoyo.com/sr/wiki/content/2587/detail?bbs_presentation_style=no_header",
+    "page_revision": "3",
+    "tags": [
+      "地区/雅利洛-Ⅵ",
+      "版本/1.0",
+      "类型/开拓任务"
+    ],
+    "counts": {
+      "graphs": 1,
+      "nodes": 12,
+      "dialogue_paragraphs": 81,
+      "nonempty_player_options": 8,
+      "nonempty_template_prose": 2
+    },
+    "source_metadata_block": "任务名\n星间流浪\n任务地区\n星穹列车\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n你踏上星穹列车，结识了一群志不同道不合的同伴，好在他们的态度都还算友善。\n一段不知终点的星间流浪之旅即将开启，或许你真的在不经意间把自己卷进了某部科幻电影的拍摄片场。\n根据列车长帕姆的通报，「跃迁」即将开始——鉴于你还是个星际穿越新手，最好还是找个地方坐稳扶好吧。\n奖励\n里程*200、旅情见闻*8、信用点*6000",
+    "catalog_url": "https://wiki.biligame.com/sr/星间流浪"
+  },
+  "previous_selected_task": {
+    "source_key": "mihoyo_wiki:2240",
+    "title": "旅途正在继续",
+    "role": "previous_space_station_scope",
+    "membership_status": "candidate_from_narrative_transition; no_chapter_field_in_source",
+    "raw_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e",
+    "export_sha256": "a5180960c2d1c3f4c53a110471a30b2676bdbab0ee4e621466686db482e9e1c7",
+    "page_url": "https://bbs.mihoyo.com/sr/wiki/content/2240/detail?bbs_presentation_style=no_header",
+    "page_revision": "3",
+    "tags": [
+      "地区/空间站「黑塔」",
+      "版本/1.0",
+      "类型/开拓任务"
+    ],
+    "counts": {
+      "graphs": 1,
+      "nodes": 40,
+      "dialogue_paragraphs": 500,
+      "nonempty_player_options": 29,
+      "nonempty_template_prose": 2
+    },
+    "source_metadata_block": "任务名\n旅途正在继续\n任务地区\n空间站「黑塔」、星穹列车\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n黑塔原来不止一个……仔细想想，倒也合理。这位黑塔要求你前往她的办公室。\n原来，黑塔联合天才俱乐部的几位会员开发了一个「模拟宇宙」，用来探求宇宙的真理。\n体验一下试试吧。\n奖励\n里程*200、旅情见闻*4、信用点*10000"
+  },
+  "boundary_after": {
+    "source_key": "mihoyo_wiki:258",
+    "title": "在屋外的黑暗中洗涤",
+    "role": "next_surface_return_phase; official_chapter_boundary_unknown",
+    "membership_status": "candidate_from_narrative_transition; no_chapter_field_in_source",
+    "raw_sha256": "4401a21c00fa9f800df3bedba0f5ecce39fea5cef6f7729d19c57693d3ed05bd",
+    "export_sha256": "b696fe63df45db3c709601cdea4e19aec90d49e1e99a6819ea8df7c98d410fd5",
+    "page_url": "https://bbs.mihoyo.com/sr/wiki/content/258/detail?bbs_presentation_style=no_header",
+    "page_revision": "6",
+    "tags": [
+      "地区/雅利洛-Ⅵ",
+      "版本/1.0",
+      "类型/开拓任务"
+    ],
+    "counts": {
+      "graphs": 1,
+      "nodes": 39,
+      "dialogue_paragraphs": 247,
+      "nonempty_player_options": 30,
+      "nonempty_template_prose": 2
+    },
+    "source_metadata_block": "任务名\n在屋外的黑暗中洗涤\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n24\n任务描述\n在这地下的巨大空间中待的时间越长，就越难区分冷峭的岩层与天空的区别。\n现在是时候重返地面了…但仅凭你们一己之力是无法实现这一宏愿的——否则你们早就爬上去了，不是吗？\n「地火」的诸位代布洛妮娅向你们致意，也表示愿为你们开路…只是不能对向导过于挑剔。\n做好心理建设之后就随桑博一道出发吧。\n奖励\n里程*300、凝缩以太*3、信用点*8000、"
+  },
+  "tasks": [
+    {
+      "source_key": "mihoyo_wiki:238",
+      "title": "激「冻」人心的大冒险",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6",
+      "export_sha256": "09d888ddd0c6e8bbdb0552fdf69394c8a5944ea6dc2bc509f70e23467fcff4c2",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/238/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 42,
+        "dialogue_paragraphs": 115,
+        "nonempty_player_options": 29,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n激「冻」人心的大冒险\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n列车搁浅在了一颗白色星球的外空间。根据姬子的说法，是「星核」带来的影响阻塞了列车的前进路线。\n想要继续旅程的话，就必须清除「星核」造成的轨道阻塞。\n姬子想让你去找丹恒聊聊，她希望你们三人能结伴成行，完成这一次对雅利洛-Ⅵ的「开拓之旅」。\n奖励\n里程*200、旅情见闻*8、信用点*6000",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:251",
+      "title": "如果在冬夜，一群旅人",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "102bfad4ad7abd141af4b1334a427fcc778bb77300d464bc072516f16e12331d",
+      "export_sha256": "acabb589f72546dd3571aa16f3953861b791dd0db17a26884e7b5965d87ad4ae",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/251/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 15,
+        "dialogue_paragraphs": 105,
+        "nonempty_player_options": 11,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n如果在冬夜，一群旅人\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n你们平安着陆雅利洛-Ⅵ，却发现此处只有冷冽的霜风和无垠的雪原向各位表示欢迎。\n毫无头绪的你回想起姬子的话：成功的开拓需要「探索」、「了解」、「建立」和「连结」…现在大概是正处于「探索」的阶段吧——\n无论如何，现在恐怕只剩下在风雪中前进，或者等星核自己找上门这两种选择了。\n奖励\n星琼*80、里程*600、冒险记录*3、凝缩以太*1",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:261",
+      "title": "永冬城之夜",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "71cf9bcb9a98753d1e9d4f2b4e7c1aedc79a822876b00e1d3774c13cee8c4f9e",
+      "export_sha256": "cd6c1c1a36b89a51cc2d2b03d994406b2cd55fb48ca54a28bee7994f97187db6",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/261/detail?bbs_presentation_style=no_header",
+      "page_revision": "6",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 80,
+        "dialogue_paragraphs": 306,
+        "nonempty_player_options": 58,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n永冬城之夜\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n坏消息是，你的「好哥们」桑博抛弃了你，留下你独自面对银鬃铁卫戍卫官——杰帕德•朗道；好消息是，面前这位威风凛凛的军人似乎没那么死板。\n你成功说服了杰帕德，令他相信你们来自天外世界。他承诺会护送你前往贝洛伯格的大守护者之所在。\n这一切看起来是那么恰到好处…别怀疑，跟着银鬃铁卫们走就是了。\n奖励\n里程*600、冒险记录*3、凝缩以太*1、信用点*6000",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:421",
+      "title": "躲得过初一，躲不过十五",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "cde0140bf1a1c7ff933b033ec2b2c4589b44ec928db3a1e343a513802a36cd63",
+      "export_sha256": "4476b99feb74a63fa9b772940a43088deb1ed59c00099bf3dd6a646726378c1e",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/421/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 1,
+        "dialogue_paragraphs": 85,
+        "nonempty_player_options": 0,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n躲得过初一，躲不过十五\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n为了逃脱追捕，你们冲进了裂界。可你们怎会突然沦落至此？三月七也无法解释，因为她的人设只是一位单纯可爱的少女。\n不过，你们迅速达成共识：当务之急是找到裂界的出口，其他事项等离开这片险地再作商议。\n奖励\n星琼*80、里程*600、冒险记录*6、凝缩以太*3、奇巧零食*10、简易抢救器*10、固态净水*10、基本食材 *10、果腹粮食*10",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:391",
+      "title": "捉迷藏",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "bca255035e140baafb84b7d3c09b3b6806617b1d6b2a5c628095bd3d888d1acf",
+      "export_sha256": "01f4ed8c63cc9918789b2ba1686d9813abd95930c80e15013878f4f537f0f384",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/391/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 44,
+        "dialogue_paragraphs": 200,
+        "nonempty_player_options": 32,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n捉迷藏\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n身为大守护者之女，布洛妮娅总是剖决如流、一马当先——当然，她在这次针对你的追捕行动中也不例外。\n好在你的「好哥们」桑博及时现身解围，只是…如果他没用成分不明的烟雾弹将你迷晕就更好了。\n你在阵阵晕眩中发觉自己没被五花大绑，而是被安置在某处的床板上——这多少能说明你暂无性命之虞。至于具体情况嘛，则要你向面前这位陌生女性讨教了。\n奖励\n里程*300、冒险记录*3、信用点*4000",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:392",
+      "title": "第八条、也是最后一条规则",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "df552ff963e92435a5377541b2ef13f49cca2f721b026bd730f3c304d43232e1",
+      "export_sha256": "c24dcc072249a9a1b2b850793422c3cfb4465d15c76575799f3cf072d20e8a10",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/392/detail?bbs_presentation_style=no_header",
+      "page_revision": "4",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 20,
+        "dialogue_paragraphs": 64,
+        "nonempty_player_options": 15,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n第八条、也是最后一条规则\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n虎克将你和三月七带至拳馆入口处。你隔墙听到馆中如怒涛般的欢呼时一浪接着一浪，又联想到虎克所说的内容，这使你不寒而栗。\n眼前这破旧的建筑物中究竟潜藏着何等程度的黑暗？恐怕只有亲自进去调查一番才能得知真相了。\n你甚至觉得自己可能真能在这里找到丹恒——毕竟你一直觉得他会是那种背负着黑暗过去的人…不过这番话可别真让他听见啊。\n奖励\n里程*300、凝缩以太*1、信用点*4000",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:393",
+      "title": "她等待刀尖已经太久",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "8bd47c3bd74ffb3bd548244ba19777ef699be9411750e010a35e00c99f754a26",
+      "export_sha256": "87bbd5a6a1b3d94b534cb2a6e24fd9c86220d693ae377ce91246227c4411ec0c",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/393/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 12,
+        "dialogue_paragraphs": 200,
+        "nonempty_player_options": 8,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n她等待刀尖已经太久\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n无\n任务描述\n你不得不佩服桑博的油嘴滑舌。要不是丹恒不吃这一套，你们三人恐怕又要吃哑巴亏了。在丹恒的威逼下，桑博终于提出要将你们引荐给「地火」。\n你不清楚「地火」具体是怎样的组织，但听多了这地下的街谈巷议后，你凭本能觉得他们极有可能了解指向星核的线索…\n奖励\n里程*300、凝缩以太*1、信用点*4000",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:1926",
+      "title": "他们有多少人已掉进深渊",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "9677e9646a2360bcc95d58c3d48d12385cee4fb4f8c9ba95dd76d5e0ec9d5cb2",
+      "export_sha256": "732add6221b10cafb3b5c0acc65fac756a91eb8b594513e85aa8ccc0281602b5",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/1926/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 53,
+        "dialogue_paragraphs": 411,
+        "nonempty_player_options": 36,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n他们有多少人已掉进深渊\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n14\n任务描述\n布洛妮娅被恶徒围攻之际，「地火」骨干希儿及时赶到解围，却转头又与铁卫少女对峙起来。\n最终，希儿终于表明来意：原来是「地火」首领奥列格要求面见这位来自地上的高贵少女。\n而你们自然不能放过这个接触「地火」的机会。按照希儿的指示，立刻前往「大矿区」吧！\n奖励\n星琼*80、里程*600、深邃的星外质*2、冒险记录*6、凝缩以太*3、《苍逝冷阳》*1",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:1925",
+      "title": "相会在日落时分",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "cf888b71e6e30bf7f07c00ec5738f06cb3c1aba24a61724e9f4d223a2ab729d1",
+      "export_sha256": "ebf835409b30e0b5818d8665d2cb0c0aca0081d2b6935b4f6c94468fecbd7d8d",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/1925/detail?bbs_presentation_style=no_header",
+      "page_revision": "4",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 50,
+        "dialogue_paragraphs": 154,
+        "nonempty_player_options": 36,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n相会在日落时分\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n14\n任务描述\n矿区风波暂告一段落。「地火」首领奥列格为报答各位无名客的支援，他同意与你们合作，并为你们安排了合适的住处。\n不过，上一次在大人物安排下入住旅店、随后被人反手捅一刀仿佛就发生在昨天。\n不知道现在返回列车，向帕姆索要绊线地雷还来得来不及…\n奖励\n里程*600、冒险记录*3、凝缩以太*1、信用点*8000",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:1927",
+      "title": "已故去的必如雪崩再来",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "df926475d85c532e45e8b44897bf121972b9b7055d423ccc7a54ab0c8500d3a2",
+      "export_sha256": "3a0a056c08791b93d76f13260eac46f377ee286e64dc83679a0d0f4ab9eff5d8",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/1927/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 45,
+        "dialogue_paragraphs": 276,
+        "nonempty_player_options": 31,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n已故去的必如雪崩再来\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n14\n任务描述\n根据娜塔莎的说法，在已经废弃的「铆钉镇」或许还有剩余的医疗物资，而你们和希儿的任务就是把那些物资抢救回来，榨干它们的最后一点价值…呃，不对，是让它们在诊所里发光发热。\n希儿似乎是在彼处度过了尚可称为完整的童年…此次任务对她来说或许有着特殊的意义。\n那个工业小镇就在磐岩镇的北方不远处，收拾停当后就和大家一起出发吧。\n奖励\n星琼*80、里程*700、冒险记录*6、 凝缩以太*3、《旧日之影》* 1",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:394",
+      "title": "躺在铁锈中",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "c6482dec141bc4748ff07d55d9497b306a2c55a9b5672837132d8d4bd287cd8c",
+      "export_sha256": "8bfa965051dd5529b275a60887c700661efca2f0d67061965c8959f3de0782ef",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/394/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 16,
+        "dialogue_paragraphs": 61,
+        "nonempty_player_options": 10,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n躺在铁锈中\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n14\n任务描述\n你们最终达成一致：将止痛剂分一半给克拉拉，让她带回去治疗流浪者。\n尽管娜塔莎不像是会因为这种事大发雷霆的人，但你的心里还是有些愧疚和不安——\n娜塔莎究竟会对此作何反应？恐怕只有亲自问问她才能知道了。\n奖励\n里程*200、冒险记录*5、信用点*8000、娜塔莎*1",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:1928",
+      "title": "腐烂或燃烧",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "a1f2e296630cc9fed8d3fd92c4d2b2c2e6bf7b141b01d12de2b1e1054ff398a3",
+      "export_sha256": "c0adeef586cc5051e58f2c4c82527b32414b97cb72f892efc07542fbd4ccd3a7",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/1928/detail?bbs_presentation_style=no_header",
+      "page_revision": "5",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 116,
+        "dialogue_paragraphs": 659,
+        "nonempty_player_options": 83,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n腐烂或燃烧\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n14\n任务描述\n看来，在三月七和丹恒的斡旋下，「地火」终于和无名客们统一战线。现在，你们的目标已经非常清晰了：尽量与史瓦罗和平交涉；如果不成，「地火」也做好了开战的准备。\n为了达成这一目标，奥列格为列车组的各位安排了向导。至于向导的人选，你恐怕已经心里有数了——\n然而，在指定地点等待着你们的，似乎不是那个熟悉的深蓝色人影，而是某个混沌的漆黑化身…\n奖励\n星琼*80、里程*1000、「毁灭」之影*1、早餐的仪式感*1、冒险记录*10、凝缩以太*5",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    },
+    {
+      "source_key": "mihoyo_wiki:1929",
+      "title": "我们不擅长告别",
+      "role": "candidate_chapter_task",
+      "membership_status": "matches_external_community_chapter_catalog; raw_archive_has_no_chapter_field",
+      "raw_sha256": "cdbcfd13c488a22413eba8b90a3d0a4ee1e3acd4464fced850cac78f878a58a2",
+      "export_sha256": "21c62f9b3a5754311d905acc2b8892f66f0525ff738778bdfab633ddb2d25ed6",
+      "page_url": "https://bbs.mihoyo.com/sr/wiki/content/1929/detail?bbs_presentation_style=no_header",
+      "page_revision": "4",
+      "tags": [
+        "地区/雅利洛-Ⅵ",
+        "版本/1.0",
+        "类型/开拓任务"
+      ],
+      "counts": {
+        "graphs": 1,
+        "nodes": 32,
+        "dialogue_paragraphs": 148,
+        "nonempty_player_options": 23,
+        "nonempty_template_prose": 2
+      },
+      "source_metadata_block": "任务名\n我们不擅长告别\n任务地区\n雅利洛-Ⅵ\n任务类型\n开拓任务\n开放等级\n18\n任务描述\n行星的真相已近乎明朗：席卷行星的巨大浩劫肇始于星核。\n历任守护者对此皆心知肚明却全无办法，只好选择罗织谎言，使城市和她的子民能够在这虚假的片刻安宁中继续苟延残喘。\n——但这并不能彻底解决问题。你非常清楚：只有摧毁星核，这颗星球和贝洛伯格才能重回正轨，而你们的列车也可再度踏上旅途。\n将你的想法与同伴分享，并讨论决定接下来的行动吧。\n奖励\n里程*300、凝缩以太*3、信用点*8000",
+      "catalog_url": "https://wiki.biligame.com/sr/于枯索的冬夜里"
+    }
+  ],
+  "order_evidence": [
+    {
+      "earlier": "mihoyo_wiki:2240",
+      "later": "mihoyo_wiki:2587",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "列车内召集准备跃迁，随后驶离安全区并倒计时。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:2240",
+          "locator": "tab:0000/part:0002/node:zhcu1o8hskT1705126708266/dialogue/p:0002",
+          "quote": "帕姆：列车跃迁在即，请各位速至列车大厅集合。",
+          "paragraph_sha256": "197a3547bee3c87d0743a8665bfb11dd9e3d589603b7e1aef015c39537319903",
+          "raw_sha256": "86493a29b82502b8885f8c4657c8fc09f721514fa97c929bf612964b6d4e539e"
+        },
+        {
+          "source_key": "mihoyo_wiki:2587",
+          "locator": "tab:0000/part:0002/node:8kt77zbez6T1710327962410/dialogue/p:0003",
+          "quote": "帕姆：列车已经驶出空间站安全范围，预计在十分钟后开启跃迁。",
+          "paragraph_sha256": "05a84ecb7566817735b86ad50c1ca18d29053be5338a1a8de845e38e0ea2a7f0",
+          "raw_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/星间流浪",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:2587",
+      "later": "mihoyo_wiki:238",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "跃迁开始与完成后的同一行程转接。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:2587",
+          "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/dialogue/p:0004",
+          "quote": "帕姆：跃迁即将开始",
+          "paragraph_sha256": "11826282dbd04aea62f93c37798963a1f8e83a7f518b648f383a4ee716d004c1",
+          "raw_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25"
+        },
+        {
+          "source_key": "mihoyo_wiki:238",
+          "locator": "tab:0000/part:0002/node:pwph9ht8tjfT1704858508869/dialogue/p:0000",
+          "quote": "列车完成跃迁后…",
+          "paragraph_sha256": "f5ab987c9c4e6d08c64a44489c787cae9c340692cf3ad68f531524ff687c48fe",
+          "raw_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:238",
+      "later": "mihoyo_wiki:251",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "前一任务完成着陆，后一任务以雪原探索接续。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:238",
+          "locator": "tab:0000/part:0002/node:ne3trr0moyT1704859140335/dialogue/p:0001",
+          "quote": "你们踏上了雅利洛-Ⅵ这颗星球…",
+          "paragraph_sha256": "bf693de615a8c1e6201af3abe17adec5449abf466f810e9cb1fdbf41d6b9c771",
+          "raw_sha256": "64d467d4f7c7db9ddbf31354e3b09bce60cda3afeca9f8f743f1d945282c92c6"
+        },
+        {
+          "source_key": "mihoyo_wiki:251",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "你们平安着陆雅利洛-Ⅵ，却发现此处只有冷冽的霜风和无垠的雪原向各位表示欢迎。",
+          "paragraph_sha256": "325e25d48b40d3627d52e927689b33806add3f02072427b3a416f410fec381d9",
+          "raw_sha256": "102bfad4ad7abd141af4b1334a427fcc778bb77300d464bc072516f16e12331d"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:251",
+      "later": "mihoyo_wiki:261",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "杰帕德决定护送见大守护者，下一任务导航接该护送。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:251",
+          "locator": "tab:0000/part:0002/node:tapvn90c4yaT1704863517165/dialogue/p:0007",
+          "quote": "杰帕德：我们该做的，是将他们带到大守护者的面前。",
+          "paragraph_sha256": "4eddd14938e288d14b0ece95d1f7bf53779806157cf486e4973f69b91063bd96",
+          "raw_sha256": "102bfad4ad7abd141af4b1334a427fcc778bb77300d464bc072516f16e12331d"
+        },
+        {
+          "source_key": "mihoyo_wiki:261",
+          "locator": "tab:0000/part:0001/data/content/0000/content/p:0000",
+          "quote": "跟随杰帕德•朗道前往守护者的居所",
+          "paragraph_sha256": "f4480dff958e2a8b8b90dbe2eda36c28f06da22949c4ecc5096ebd6f1681be5b",
+          "raw_sha256": "71cf9bcb9a98753d1e9d4f2b4e7c1aedc79a822876b00e1d3774c13cee8c4f9e"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:261",
+      "later": "mihoyo_wiki:421",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "逃入裂界后寻找出口。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:261",
+          "locator": "tab:0000/part:0002/node:yoemvyc4qkT1704871830320/dialogue/p:0016",
+          "quote": "逃进裂界的你们…",
+          "paragraph_sha256": "8d28cb3401f45e4e766d5a9f0d764f5c0d3035325481c7303bf6edad913f4cd3",
+          "raw_sha256": "71cf9bcb9a98753d1e9d4f2b4e7c1aedc79a822876b00e1d3774c13cee8c4f9e"
+        },
+        {
+          "source_key": "mihoyo_wiki:421",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "为了逃脱追捕，你们冲进了裂界。可你们怎会突然沦落至此？三月七也无法解释，因为她的人设只是一位单纯可爱的少女。",
+          "paragraph_sha256": "e2c21c997cec0065a1df7694cf006dd85894809e10a460f6984448a788b7098c",
+          "raw_sha256": "cde0140bf1a1c7ff933b033ec2b2c4589b44ec928db3a1e343a513802a36cd63"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:421",
+      "later": "mihoyo_wiki:391",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "桑博烟雾解围与被迷晕后床上醒来。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:421",
+          "locator": "tab:0000/part:0002/node:2xxw7gdhn3sT1704872373774/dialogue/p:0068",
+          "quote": "几枚烟雾弹被人扔了过来…",
+          "paragraph_sha256": "1c7202f50fe0c95c72ca4d34b7c738de4bddf3a07874a7d63ab6e6762509309a",
+          "raw_sha256": "cde0140bf1a1c7ff933b033ec2b2c4589b44ec928db3a1e343a513802a36cd63"
+        },
+        {
+          "source_key": "mihoyo_wiki:391",
+          "locator": "tab:0000/part:0000/data/text/p:0010",
+          "quote": "好在你的「好哥们」桑博及时现身解围，只是…如果他没用成分不明的烟雾弹将你迷晕就更好了。",
+          "paragraph_sha256": "cbeb433dda20354f3818568d40c62b6a10f5b985e1a1f2fa7d244c9967afad71",
+          "raw_sha256": "bca255035e140baafb84b7d3c09b3b6806617b1d6b2a5c628095bd3d888d1acf"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:391",
+      "later": "mihoyo_wiki:392",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "虎克引路到拳馆门口，下一任务入馆。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:391",
+          "locator": "tab:0000/part:0002/node:6953frbmw1uT1704939324919/dialogue/p:0014",
+          "quote": "你们被带到了搏击俱乐部门口…",
+          "paragraph_sha256": "d078e0b6f40c414f0c0dcc67d5adefe932652a118fd4d93c25bbde41d531213b",
+          "raw_sha256": "bca255035e140baafb84b7d3c09b3b6806617b1d6b2a5c628095bd3d888d1acf"
+        },
+        {
+          "source_key": "mihoyo_wiki:392",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "虎克将你和三月七带至拳馆入口处。你隔墙听到馆中如怒涛般的欢呼时一浪接着一浪，又联想到虎克所说的内容，这使你不寒而栗。",
+          "paragraph_sha256": "667108472fefef8e4b4efd12fd921741a7fb40b9a841fb6d81ce3b12884b00f3",
+          "raw_sha256": "df552ff963e92435a5377541b2ef13f49cca2f721b026bd730f3c304d43232e1"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:392",
+      "later": "mihoyo_wiki:393",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "引荐地火的承诺与寻找地火。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:392",
+          "locator": "tab:0000/part:0002/node:w55fxi8eximT1704940871385/dialogue/p:0008",
+          "quote": "桑博：为表诚意，我先引荐各位认识「地火」。如果你们想在地下找什么，问他们就对了！",
+          "paragraph_sha256": "d98a0162e8daf82638cf1533ab1f868ae7f8c737647928fe385672c8f3a638bd",
+          "raw_sha256": "df552ff963e92435a5377541b2ef13f49cca2f721b026bd730f3c304d43232e1"
+        },
+        {
+          "source_key": "mihoyo_wiki:393",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "你不得不佩服桑博的油嘴滑舌。要不是丹恒不吃这一套，你们三人恐怕又要吃哑巴亏了。在丹恒的威逼下，桑博终于提出要将你们引荐给「地火」。",
+          "paragraph_sha256": "d40d819a91d1e76ae2661fa8bfee075ec45043633e31c56a10264391089d64ee",
+          "raw_sha256": "8bd47c3bd74ffb3bd548244ba19777ef699be9411750e010a35e00c99f754a26"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:393",
+      "later": "mihoyo_wiki:1926",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "希儿指示矿区入口，下一任务前往并进入。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:393",
+          "locator": "tab:0000/part:0002/node:268xrvkpwe3T1704941873176/dialogue/p:0003",
+          "quote": "希儿：我是不懂，而且也没打算帮你们传话。「地火」在大矿区遇到了点麻烦，头儿正在忙着处理。你们要是真想见他，就到矿区入口来找我吧。",
+          "paragraph_sha256": "198a38086765c85adcd11080c0b6f49b6ac5db0e82f9e6889a7bc7a55dc3bb7a",
+          "raw_sha256": "8bd47c3bd74ffb3bd548244ba19777ef699be9411750e010a35e00c99f754a26"
+        },
+        {
+          "source_key": "mihoyo_wiki:1926",
+          "locator": "tab:0000/part:0001/data/content/0000/content/p:0000",
+          "quote": "到「大矿区」的入口寻找希儿",
+          "paragraph_sha256": "504c72f3aae9ef9605869b7d342b68566d21cbfb43bf98d0477c44ad5cc21e8f",
+          "raw_sha256": "9677e9646a2360bcc95d58c3d48d12385cee4fb4f8c9ba95dd76d5e0ec9d5cb2"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:1926",
+      "later": "mihoyo_wiki:1925",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "奥列格安排休息住处，下一任务入住。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:1926",
+          "locator": "tab:0000/part:0002/node:l46tfl2xdwoT1704953973886/dialogue/p:0006",
+          "quote": "奥列格：——具体办法，等明天再讨论也不迟。时候不早了，你们也折腾坏了吧？回镇上休息吧，一切我来安排。",
+          "paragraph_sha256": "06387960098ede925bb7a349c1f23501e0ac5ece17348ea01305203e17ffe5ad",
+          "raw_sha256": "9677e9646a2360bcc95d58c3d48d12385cee4fb4f8c9ba95dd76d5e0ec9d5cb2"
+        },
+        {
+          "source_key": "mihoyo_wiki:1925",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "矿区风波暂告一段落。「地火」首领奥列格为报答各位无名客的支援，他同意与你们合作，并为你们安排了合适的住处。",
+          "paragraph_sha256": "2ed413bd50f0a7ab3668d49f68190d9aaa4574449faf1311f1ad8e6958f704ee",
+          "raw_sha256": "cf888b71e6e30bf7f07c00ec5738f06cb3c1aba24a61724e9f4d223a2ab729d1"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:1925",
+      "later": "mihoyo_wiki:1927",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "为诊所列物资清单/指路，下一任务赴铆钉镇收集。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:1925",
+          "locator": "tab:0000/part:0002/node:4whxmmxxbzcT1704956104210/dialogue/p:0006",
+          "quote": "娜塔莎：你们要去的地方叫铆钉镇，顺着北方的山路走下去，不用多久就能看到它了。",
+          "paragraph_sha256": "d912c09637a821e62a740ce14e861c7bbba1566e93fbd32768d884ce5386bca6",
+          "raw_sha256": "cf888b71e6e30bf7f07c00ec5738f06cb3c1aba24a61724e9f4d223a2ab729d1"
+        },
+        {
+          "source_key": "mihoyo_wiki:1927",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "根据娜塔莎的说法，在已经废弃的「铆钉镇」或许还有剩余的医疗物资，而你们和希儿的任务就是把那些物资抢救回来，榨干它们的最后一点价值…呃，不对，是让它们在诊所里发光发热。",
+          "paragraph_sha256": "df46d07eae6916d56a88c0e07623d063ed3444594014efbf1b944ae86121cc4c",
+          "raw_sha256": "df926475d85c532e45e8b44897bf121972b9b7055d423ccc7a54ab0c8500d3a2"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:1927",
+      "later": "mihoyo_wiki:394",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "收集物资后的返回与交付。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:1927",
+          "locator": "tab:0000/part:0002/node:e1v3s2qkeiT1704957932016/dialogue/p:0024",
+          "quote": "希儿：快走吧，我预估的时间应该还赶得上。回磐岩镇找娜塔莎交差吧。",
+          "paragraph_sha256": "a9e902fc5503d745cb65e253d8790c481d84d822756f43e76f42f4de2e6fda39",
+          "raw_sha256": "df926475d85c532e45e8b44897bf121972b9b7055d423ccc7a54ab0c8500d3a2"
+        },
+        {
+          "source_key": "mihoyo_wiki:394",
+          "locator": "tab:0000/part:0001/data/content/0000/content/p:0000",
+          "quote": "向娜塔莎交付物资",
+          "paragraph_sha256": "0e909d43e5f4b21d313e8b1730684274831852ab82bcbcbdb95c50172bab3709",
+          "raw_sha256": "c6482dec141bc4748ff07d55d9497b306a2c55a9b5672837132d8d4bd287cd8c"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:394",
+      "later": "mihoyo_wiki:1928",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "商讨去史瓦罗基地、安排向导后前往。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:394",
+          "locator": "tab:0000/part:0002/node:wgd47iw9ollT1704958813583/dialogue/p:0001",
+          "quote": "奥列格：希儿，再带外来者朋友一程吧。",
+          "paragraph_sha256": "0d47745088437a607d66d53df62763f3b83dd2a4c6923427dd42b3a13583f41d",
+          "raw_sha256": "c6482dec141bc4748ff07d55d9497b306a2c55a9b5672837132d8d4bd287cd8c"
+        },
+        {
+          "source_key": "mihoyo_wiki:1928",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "看来，在三月七和丹恒的斡旋下，「地火」终于和无名客们统一战线。现在，你们的目标已经非常清晰了：尽量与史瓦罗和平交涉；如果不成，「地火」也做好了开战的准备。",
+          "paragraph_sha256": "eb59c7d3fb9b339ad3d668daec12350e64ee1ffbd4b5fbd3eb862eae3a617b83",
+          "raw_sha256": "a1f2e296630cc9fed8d3fd92c4d2b2c2e6bf7b141b01d12de2b1e1054ff398a3"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:1928",
+      "later": "mihoyo_wiki:1929",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "取得史瓦罗历史记录后的集体讨论与下一步计划。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:1928",
+          "locator": "tab:0000/part:0002/node:2g3niw8p4jvT1704967046148/dialogue/p:0005",
+          "quote": "你从史瓦罗处得知了这个世界的真相。",
+          "paragraph_sha256": "d7e61b14ca7ca0bd01ac005e7b010c92ed9b97ae513dc3e8bd4d31d9a08552e0",
+          "raw_sha256": "a1f2e296630cc9fed8d3fd92c4d2b2c2e6bf7b141b01d12de2b1e1054ff398a3"
+        },
+        {
+          "source_key": "mihoyo_wiki:1929",
+          "locator": "tab:0000/part:0000/data/text/p:0009",
+          "quote": "行星的真相已近乎明朗：席卷行星的巨大浩劫肇始于星核。",
+          "paragraph_sha256": "1d6c6ddd230ec96042e34cc9f70d7c32750483b2f8036e12951951701609c208",
+          "raw_sha256": "cdbcfd13c488a22413eba8b90a3d0a4ee1e3acd4464fced850cac78f878a58a2"
+        }
+      ],
+      "catalog_corrobation": {
+        "relation": "listed_prerequisite_or_next_task",
+        "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+        "grade": "community_catalog"
+      }
+    },
+    {
+      "earlier": "mihoyo_wiki:1929",
+      "later": "mihoyo_wiki:258",
+      "relation": "precedes_supported_by_shared_event",
+      "immediate_successor_status": "not_explicit_in_archive",
+      "reason": "决定由桑博引路上行，下一任务重返地面；此处只有叙事阶段边界，官方章节边界未知。",
+      "evidence": [
+        {
+          "source_key": "mihoyo_wiki:1929",
+          "locator": "tab:0000/part:0002/node:mjb7ujw2zmtT1705028472090/dialogue/p:0003",
+          "quote": "桑博：不用不用，这次我们通过「炉心」上去。",
+          "paragraph_sha256": "68d034a5296cdd64e7f26968e4aad57b848caa9c465140979b29631a8a7bdcb9",
+          "raw_sha256": "cdbcfd13c488a22413eba8b90a3d0a4ee1e3acd4464fced850cac78f878a58a2"
+        },
+        {
+          "source_key": "mihoyo_wiki:258",
+          "locator": "tab:0000/part:0000/data/text/p:0010",
+          "quote": "现在是时候重返地面了…但仅凭你们一己之力是无法实现这一宏愿的——否则你们早就爬上去了，不是吗？",
+          "paragraph_sha256": "eea964a26067642f2d9f04f7809e97442a76dcfb37d82fc597f20d43c63a3c56",
+          "raw_sha256": "4401a21c00fa9f800df3bedba0f5ecce39fea5cef6f7729d19c57693d3ed05bd"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "graphs": 13,
+    "nodes": 526,
+    "dialogue_paragraphs": 2784,
+    "nonempty_player_options": 372,
+    "nonempty_template_prose": 26
+  },
+  "opening_model_selection": {
+    "source_key": "mihoyo_wiki:238",
+    "reason": "First task that explicitly starts the stranded-at-Jarilo VI journey; preceding 2587 is separately retained as train-warp transition.",
+    "semantic_focus": [
+      "12%读数与7天计划变为无限期",
+      "星核坠临/空间扭曲规则与角色证言",
+      "计划带回星核而非已经移除",
+      "源未明的播撒星神与瓦尔特明确归因",
+      "命途微弱力量的环境适应能力",
+      "三人合作、身份和当前记忆界限"
+    ]
+  },
+  "source_audit": {
+    "sources_searched": 263,
+    "raw_and_export_search_terms": [
+      "于枯索的冬夜里",
+      "于枯索",
+      "冬夜里",
+      "前置任务",
+      "后续任务",
+      "任务章节",
+      "所属章节",
+      "章节名称"
+    ],
+    "matches": 0,
+    "verification": "All selected 16 raw snapshots re-export verified with corpus.verify; no new downloads."
+  },
+  "external_catalogs": [
+    {
+      "url": "https://wiki.biligame.com/sr/于枯索的冬夜里",
+      "stable_revision_url": "https://wiki.biligame.com/sr/index.php?title=于枯索的冬夜里&oldid=8900",
+      "source_grade": "community_catalog_not_primary_game_script",
+      "reviewed_on": "2026-12-14",
+      "page_updated_on": "2023-05-28",
+      "observations": [
+        "Lists the same thirteen task titles in the candidate sequence.",
+        "Each entry names the preceding task as completion condition, including Starward Drifting before the first Jarilo task."
+      ],
+      "corpus_use": "boundary/order metadata only; dialogue AST continues to use existing hashed mihoyo archive"
+    },
+    {
+      "url": "https://wiki.biligame.com/sr/星间流浪",
+      "source_grade": "community_catalog_not_primary_game_script",
+      "reviewed_on": "2026-12-14",
+      "page_updated_on": "2026-01-19",
+      "observations": [
+        "Places Starward Drifting in Today Is Yesterday’s Tomorrow.",
+        "Names The Voyage Continues as predecessor and A Grand Cool Adventure as successor."
+      ],
+      "corpus_use": "boundary/order metadata only; no downloaded replacement dialogue"
+    }
+  ],
+  "metadata_disagreements": [
+    {
+      "source_key": "mihoyo_wiki:1928",
+      "field": "opening_level",
+      "archive_value": "14",
+      "community_catalog_value": "18",
+      "disposition": "retain_archive_value_and_report_difference; not_a_lore_contradiction"
+    }
+  ]
+}

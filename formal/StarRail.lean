@@ -23,3 +23,10 @@ import StarRail.ChapterGraph
 import StarRail.ChapterRules
 import StarRail.Quantities
 import StarRail.ChapterCases
+import StarRail.Transition
+import StarRail.TransitionExtra
+import StarRail.JariloOpening
+import StarRail.JariloOpeningExtra
+import StarRail.JariloOpeningGraph
+import StarRail.CrossChapterIce
+import StarRail.JariloChecks

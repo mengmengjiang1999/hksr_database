@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "relations": {
+    "awokeFrom": 2,
+    "beforeFreezing": 2,
+    "beginsImminently": 1,
+    "beginsSoon": 1,
+    "boarded": 2,
+    "continuesChatWith": 2,
+    "finalEndpointNotDisclosed": 1,
+    "findsSeat": 1,
+    "holdsOn": 1,
+    "interstellarTravelNovice": 1,
+    "met": 2,
+    "reasonablyFriendlyTo": 2,
+    "remembers": 2,
+    "resembles": 2,
+    "sealedByMethod": 3,
+    "sitsSecurely": 1,
+    "variedGoals": 1,
+    "variedOutlooks": 1,
+    "waitsUntil": 2,
+    "watchedAt": 3
+  },
+  "measures": {},
+  "sorts": [
+    "CrewAtMarchAwakening",
+    "Method",
+    "NewlyMetTrainCompanion",
+    "PersonalPastEvent"
+  ],
+  "records": [
+    {
+      "id": "tr2587Option00",
+      "source_refs": [
+        "tr2587Option00Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:kpy1cvabpnT1710327886887/option:selected"
+      },
+      "status": "formalized",
+      "reading": "确认从冰中醒来的问句，不直接确立冻冰原因。",
+      "adoption_basis": "按现有Wiki节点、调查对象与玩家选项解释；分支话语只在该选择下采用，不把所有回应合取成一段现实经历。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "三月七"
+        },
+        "body": {
+          "op": "pred",
+          "name": "awokeFrom",
+          "args": [
+            {
+              "const": "三月七"
+            },
+            {
+              "const": "三月七封存冰"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tr2587Option01",
+      "source_refs": [
+        "tr2587Option01Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:ojg3b62web9T1710327892944/option:selected"
+      },
+      "status": "formalized",
+      "reading": "确认当时列车组全员围观，不包括未来新增乘客。",
+      "adoption_basis": "按现有Wiki节点、调查对象与玩家选项解释；分支话语只在该选择下采用，不把所有回应合取成一段现实经历。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "三月七"
+        },
+        "body": {
+          "op": "forall",
+          "sort": "CrewAtMarchAwakening",
+          "var": "crew",
+          "body": {
+            "op": "pred",
+            "name": "watchedAt",
+            "args": [
+              {
+                "var": "crew"
+              },
+              {
+                "const": "三月七"
+              },
+              {
+                "const": "三月苏醒时"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "tr2587Option02",
+      "source_refs": [
+        "tr2587Option02Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:gyvje0c50l4T1710327928981/option:selected"
+      },
+      "status": "formalized",
+      "reading": "询问如何冰封，方法未知；不预先指定封印者。",
+      "adoption_basis": "按现有Wiki节点、调查对象与玩家选项解释；分支话语只在该选择下采用，不把所有回应合取成一段现实经历。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "三月七"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Method",
+          "var": "method",
+          "body": {
+            "op": "pred",
+            "name": "sealedByMethod",
+            "args": [
+              {
+                "const": "三月七"
+              },
+              {
+                "const": "三月七封存冰"
+              },
+              {
+                "var": "method"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "tr2587Option03",
+      "source_refs": [
+        "tr2587Option03Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:cnopzznsmaqT1710327949193/option:selected"
+      },
+      "status": "formalized",
+      "reading": "问是否记得此前任何个人经历，不问当下新形成的记忆。",
+      "adoption_basis": "按现有Wiki节点、调查对象与玩家选项解释；分支话语只在该选择下采用，不把所有回应合取成一段现实经历。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "三月七"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "PersonalPastEvent",
+          "var": "event",
+          "body": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "beforeFreezing",
+              "args": [
+                {
+                  "var": "event"
+                },
+                {
+                  "const": "三月七"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "remembers",
+              "args": [
+                {
+                  "const": "三月七"
+                },
+                {
+                  "var": "event"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "tr2587Option06",
+      "source_refs": [
+        "tr2587Option06Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/option:selected"
+      },
+      "status": "formalized",
+      "reading": "选择就座等待，不把菜单出现当已完成跃迁。",
+      "adoption_basis": "按现有Wiki节点、调查对象与玩家选项解释；分支话语只在该选择下采用，不把所有回应合取成一段现实经历。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "sitsSecurely",
+            "args": [
+              {
+                "const": "开拓者"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "holdsOn",
+              "args": [
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "waitsUntil",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "const": "跃迁完成"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "tr2587Option07",
+      "source_refs": [
+        "tr2587Option07Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:0cicatb66ru9T1710854529718/option:selected"
+      },
+      "status": "formalized",
+      "reading": "与等待选项分开的继续聊天意图。",
+      "adoption_basis": "按现有Wiki节点、调查对象与玩家选项解释；分支话语只在该选择下采用，不把所有回应合取成一段现实经历。",
+      "formula": {
+        "op": "ascription",
+        "force": "intention",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "continuesChatWith",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "同伴"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tr2587Prose0P09",
+      "source_refs": [
+        "tr2587Prose0P09Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:quest-briefing",
+        "perspective": "narrator",
+        "branch": "quest-summary"
+      },
+      "status": "formalized",
+      "reading": "登车、结识、志趣多样与态度友善分别编码；不把志不同推成互相敌对。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "boarded",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "星穹列车"
+            }
+          ]
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "met",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "列车同伴"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "variedGoals",
+              "args": [
+                {
+                  "const": "列车同伴"
+                }
+              ]
+            },
+            "right": {
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "variedOutlooks",
+                "args": [
+                  {
+                    "const": "列车同伴"
+                  }
+                ]
+              },
+              "right": {
+                "op": "forall",
+                "sort": "NewlyMetTrainCompanion",
+                "var": "companion",
+                "body": {
+                  "op": "pred",
+                  "name": "reasonablyFriendlyTo",
+                  "args": [
+                    {
+                      "var": "companion"
+                    },
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "tr2587Prose0P10",
+      "source_refs": [
+        "tr2587Prose0P10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:quest-briefing",
+        "perspective": "narrator",
+        "branch": "quest-summary"
+      },
+      "status": "formalized",
+      "reading": "最终终点未披露不等于下一站未知；电影片场作为幽默类比的推测，不确立真实拍摄宇宙。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "finalEndpointNotDisclosed",
+          "args": [
+            {
+              "const": "星间旅程"
+            }
+          ]
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "ascription",
+            "force": "prediction",
+            "speaker": {
+              "const": "任务说明"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "beginsSoon",
+              "args": [
+                {
+                  "const": "星间旅程"
+                }
+              ]
+            }
+          },
+          "right": {
+            "op": "ascription",
+            "force": "conjecture",
+            "speaker": {
+              "const": "任务说明"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "resembles",
+              "args": [
+                {
+                  "const": "当前经历"
+                },
+                {
+                  "const": "无意卷入科幻电影片场"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "tr2587Prose0P11",
+      "source_refs": [
+        "tr2587Prose0P11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "tr2587:quest-briefing",
+        "perspective": "narrator",
+        "branch": "quest-summary"
+      },
+      "status": "formalized",
+      "reading": "引用帕姆通报、开拓者新手身份与就座建议；不当实际跃迁完成。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "ascription",
+          "force": "hearsay",
+          "speaker": {
+            "const": "任务说明"
+          },
+          "addressee": null,
+          "body": {
+            "op": "ascription",
+            "force": "prediction",
+            "speaker": {
+              "const": "帕姆"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "beginsImminently",
+              "args": [
+                {
+                  "const": "当前跃迁"
+                }
+              ]
+            }
+          }
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "interstellarTravelNovice",
+            "args": [
+              {
+                "const": "开拓者"
+              }
+            ]
+          },
+          "right": {
+            "op": "ascription",
+            "force": "request",
+            "speaker": {
+              "const": "任务说明"
+            },
+            "addressee": {
+              "const": "开拓者"
+            },
+            "body": {
+              "op": "and",
+              "left": {
+                "op": "pred",
+                "name": "findsSeat",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  }
+                ]
+              },
+              "right": {
+                "op": "and",
+                "left": {
+                  "op": "pred",
+                  "name": "sitsSecurely",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
+                },
+                "right": {
+                  "op": "pred",
+                  "name": "holdsOn",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "tr2587Option00Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:kpy1cvabpnT1710327886887/option",
+      "quote": "你从冰里醒来？",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "id": "tr2587Option01Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:ojg3b62web9T1710327892944/option",
+      "quote": "所有人围着你看？",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "tr2587Option02Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:gyvje0c50l4T1710327928981/option",
+      "quote": "你是怎么被冻起来的？",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "id": "tr2587Option03Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:cnopzznsmaqT1710327949193/option",
+      "quote": "被冰冻之前的事，你还记得吗？",
+      "start": 0,
+      "end": 14
+    },
+    {
+      "id": "tr2587Option06Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:2xlqikfgtmvT1710854526763/option",
+      "quote": "坐稳扶好，等待跃迁完成。",
+      "start": 0,
+      "end": 12
+    },
+    {
+      "id": "tr2587Option07Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0002/node:0cicatb66ru9T1710854529718/option",
+      "quote": "再和其他同伴聊聊。",
+      "start": 0,
+      "end": 9
+    },
+    {
+      "id": "tr2587Prose0P09Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "你踏上星穹列车，结识了一群志不同道不合的同伴，好在他们的态度都还算友善。",
+      "start": 41,
+      "end": 77
+    },
+    {
+      "id": "tr2587Prose0P10Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "一段不知终点的星间流浪之旅即将开启，或许你真的在不经意间把自己卷进了某部科幻电影的拍摄片场。",
+      "start": 78,
+      "end": 124
+    },
+    {
+      "id": "tr2587Prose0P11Ref",
+      "source_key": "mihoyo_wiki:2587",
+      "source_sha256": "a00588f26e9605ec9f355b966c9bfc1d26b4ba6d1b7d89eb50d34b3413a3ca25",
+      "source_speaker": null,
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "根据列车长帕姆的通报，「跃迁」即将开始——鉴于你还是个星际穿越新手，最好还是找个地方坐稳扶好吧。",
+      "start": 125,
+      "end": 173
+    }
+  ]
+}

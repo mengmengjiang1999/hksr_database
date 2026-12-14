@@ -1,0 +1,2524 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:238"
+  ],
+  "review_metadata": {
+    "reviewer": "assistant /root/clauses_a",
+    "date": "2026-12-14",
+    "method": "逐段审读全部115段及逐个29非空选项、2模板块；同话轮复合子句组合AST，未知保持未知，计数阈值/数词读法明示。",
+    "limits": "reported是证言归属不是世界公理；选项按selected分支局部采纳；情节图不是时间全序；数值阈值需章节解释外部固定。"
+  },
+  "paragraphs": [
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:pwph9ht8tjfT1704858508869/dialogue/p:0000",
+      "sha256": "f5ab987c9c4e6d08c64a44489c787cae9c340692cf3ad68f531524ff687c48fe",
+      "units": [
+        {
+          "id": "j238N00P000Unit",
+          "start": 0,
+          "end": 8,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N00P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:pwph9ht8tjfT1704858508869/dialogue/p:0001",
+      "sha256": "bbea5b5a054a6f239c5eb43db60171ac1bd4aa31e0f2050354ba419415950b02",
+      "units": [
+        {
+          "id": "j238N00P001Unit",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "对几千年后变化惊叹；起点只是姬子参照的过去，未说它必是列车上次到访。几千按千年以上万年以下的宽范围，不给精确年份。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N00P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:pwph9ht8tjfT1704858508869/dialogue/p:0002",
+      "sha256": "52b1802e1fca3d1730b439e9c0c85da80f6e2576843d5db40be8e18a00e2cd5c",
+      "units": [
+        {
+          "id": "j238N00P002Unit",
+          "start": 0,
+          "end": 26,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N00P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:pwph9ht8tjfT1704858508869/dialogue/p:0003",
+      "sha256": "e1ff05c8ea31b6468a5a58ea98d0d98bd87c24168f2e60c369894c6e1fddda3d",
+      "units": [
+        {
+          "id": "j238N00P003Unit",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N00P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:pwph9ht8tjfT1704858508869/dialogue/p:0004",
+      "sha256": "403f0938778ce20c315700df65bb01d61ab01b3836808b49853fd587eeca6f50",
+      "units": [
+        {
+          "id": "j238N00P004Unit",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "12是百分数读数，不是0.12倍以外的其他单位；下降另以读数有序关系保留，不把此前数值限成整数，也不擅推原先至少13%。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N00P004"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:pwph9ht8tjfT1704858508869/dialogue/p:0005",
+      "sha256": "46d2c47948c24aca7784a4036edbdfcb569a7c7108bc60e0519891aa068b5c03",
+      "units": [
+        {
+          "id": "j238N00P005Unit",
+          "start": 0,
+          "end": 26,
+          "status": "formalized",
+          "note": "7天属于原计划；无限期是未定截止时间，不把实际停留长度赋为数学无穷。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N00P005"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:lxtixhfhsrhT1704858523207/dialogue/p:0000",
+      "sha256": "fe6ce318a496f8c7af458ea33cc5b4a71d50016fb895f457ab7c940fda61d131",
+      "units": [
+        {
+          "id": "j238N01P000Unit",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "直到异常消除是重新出发的必要条件；不保证一消除便立即出发。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N01P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:lpnmy0tjeqaT1704858522463/dialogue/p:0000",
+      "sha256": "c3a0b6dbe2c611b68bd640e204eb2af06c433efa70af6d329321a3184c0fa7ca",
+      "units": [
+        {
+          "id": "j238N02P000Unit",
+          "start": 0,
+          "end": 39,
+          "status": "modeled_unknown",
+          "note": "某种情况/堵塞物有存在量词，尚未凭这句指定星核；下文初步检测另给归因。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N02P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:szssb378v2fT1704858545431/dialogue/p:0000",
+      "sha256": "6b95a1f90740f8a8a64634afac5da9b7c05036f1030ce5c2d2bbdd4d6437dd8b",
+      "units": [
+        {
+          "id": "j238N03P000Unit",
+          "start": 0,
+          "end": 40,
+          "status": "formalized",
+          "note": "类比保留断轨、塌陷深渊和深度夸张内容，位于明确想象场景；不把星轨当作物质桥梁，万丈按夸张极深而非实测长度。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N03P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:szssb378v2fT1704858545431/dialogue/p:0001",
+      "sha256": "9e59e8413efec5670ff7e555385e2e2c45adcc782cdd72ffa40dbf61c63333d2",
+      "units": [
+        {
+          "id": "j238N03P001Unit",
+          "start": 0,
+          "end": 18,
+          "status": "formalized",
+          "note": "反问说明类比中的行动，不额外断言真实列车已经执行某具体刹车机构。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N03P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:szssb378v2fT1704858545431/dialogue/p:0002",
+      "sha256": "b18cde502f7a950b6b0c6381e774d6ab9b472c197c64aa9a428ad41c3e1068da",
+      "units": [
+        {
+          "id": "j238N03P002Unit",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "条件性的危险可能，不推出强行前进已经发生或一定发生特定灾难。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N03P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:szssb378v2fT1704858545431/dialogue/p:0003",
+      "sha256": "2a81888cc5b17b9d6b45e765c5d4da513170d524e535b10c6b9c5f8d9144e300",
+      "units": [
+        {
+          "id": "j238N03P003Unit",
+          "start": 0,
+          "end": 28,
+          "status": "modeled_unknown",
+          "note": "又是这种情况保留既往经历；原因尾句尚未完成，“也是”只给当前与此前的共同原因类型存在，类型变量未填星核，也不等同今昔致因对象，保留接续槽。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N03P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:szssb378v2fT1704858545431/dialogue/p:0004",
+      "sha256": "39fc71dbe22f2b344ce6144dd0f0496bbf8aeac3bd9074dc155585a68a46f923",
+      "units": [
+        {
+          "id": "j238N03P004Unit",
+          "start": 0,
+          "end": 29,
+          "status": "formalized",
+          "note": "归因是初步检测结果的报告，不擅升为不可修正的宇宙法则。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N03P004"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:szssb378v2fT1704858545431/dialogue/p:0005",
+      "sha256": "c0894cc54a22cba47e3130b26f7a25232d44978cb5e00e161f0f2f6ba56c8860",
+      "units": [
+        {
+          "id": "j238N03P005Unit",
+          "start": 0,
+          "end": 7,
+          "status": "nontruth",
+          "note": "复述“星核”表示接收/疑惑，无新增性质。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "复述“星核”表示接收/疑惑，无新增性质。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:szssb378v2fT1704858545431/dialogue/p:0006",
+      "sha256": "adc5be681e3b9af04c902eedd73405f2f183910610f69a833d797f4affc783a4",
+      "units": [
+        {
+          "id": "j238N03P006Unit",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "保留星核被置入身体；同物质种类不是对象同一。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N03P006"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:apd8h3xf6yoT1704858565751/dialogue/p:0000",
+      "sha256": "dd410b0b69a5b28ec79fbade361a19487d70a281982107431a237ee0c10ea3b9",
+      "units": [
+        {
+          "id": "j238N04P000Unit",
+          "start": 0,
+          "end": 27,
+          "status": "modeled_unknown",
+          "note": "诸多谜团以问题集合计数及语境many阈值表示，阈值未给且不得事后调参证明任意数量；不完全解析不是一无所知。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N04P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:apd8h3xf6yoT1704858565751/dialogue/p:0001",
+      "sha256": "9b7bce88072cbee0ffae2ea1b62a792ff1bc235cdc2be3243d93bd095c3c9f5d",
+      "units": [
+        {
+          "id": "j238N04P001Unit",
+          "start": 0,
+          "end": 64,
+          "status": "modeled_unknown",
+          "note": "曾遇星核阻塞与方法能力保留；已肯定有抵消方法，同时把“就算不清楚”保留为让步条件，不据此推出完全不懂原理。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N04P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:daf0q4typdiT1704858564895/dialogue/p:0000",
+      "sha256": "89652687811130b6c2d19e1776d76bfe0d42d82d9ad1aedc6d80d1cd4b4dddd3",
+      "units": [
+        {
+          "id": "j238N05P000Unit",
+          "start": 0,
+          "end": 30,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N05P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:daf0q4typdiT1704858564895/dialogue/p:0001",
+      "sha256": "ab051a55f944e1d472412aba18515fbe86feecae70ef645eea9d3c9f8fdfd8bf",
+      "units": [
+        {
+          "id": "j238N05P001Unit",
+          "start": 0,
+          "end": 48,
+          "status": "modeled_unknown",
+          "note": "多数未解问题与已有抵消方法并存；many计数的语境阈值外部固定，内容仍未披露。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N05P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0vn79sh3j4mT1704858585255/dialogue/p:0000",
+      "sha256": "ce8136f715ac44eaafd029abe5b39d84f8cf22aff1d44afe90877a550f7343e1",
+      "units": [
+        {
+          "id": "j238N06P000Unit",
+          "start": 0,
+          "end": 47,
+          "status": "formalized",
+          "note": "瓦尔特所确信的坠临后果规则与其确定性范围分开；“裂界一类”不强制每次扭曲都是完全同一种裂界。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N06P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0vn79sh3j4mT1704858585255/dialogue/p:0001",
+      "sha256": "99c0f84f02695a9bc75c6c6f7b6581bf170e58ccbe51e9ced862c76eb1ba8168",
+      "units": [
+        {
+          "id": "j238N06P001Unit",
+          "start": 0,
+          "end": 39,
+          "status": "formalized",
+          "note": "脱不开关系是有关/贡献性因果，不推唯一充分原因。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N06P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0vn79sh3j4mT1704858585255/dialogue/p:0002",
+      "sha256": "cb4cb4b4b6c74caa26dae7cb6638633297b48f65dff3ea01978ab80dfd64f4e0",
+      "units": [
+        {
+          "id": "j238N06P002Unit",
+          "start": 0,
+          "end": 53,
+          "status": "modeled_unknown",
+          "note": "猜想中的某位星神向谈论的各世界播撒星核；量词域限制受星核影响世界，其开拓被说成需拔除源头，不推广所有宇宙任务。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N06P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:1dfqg5v9p9hT1704858602695/dialogue/p:0000",
+      "sha256": "d81fe1e8accdd90a159a4cede26ac20b6e324f483aa2ba1e2f9cdae64bb4433c",
+      "units": [
+        {
+          "id": "j238N07P000Unit",
+          "start": 0,
+          "end": 23,
+          "status": "nontruth",
+          "note": "对“列车组本质很酷”的玩笑评价，未给独立客观定义。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "对“列车组本质很酷”的玩笑评价，未给独立客观定义。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:csaa6tybqxfT1704858601095/dialogue/p:0000",
+      "sha256": "05eb369d5bbe369401e4d635a0f47e7971bea08c01f4581b7b5eafbb4a6da091",
+      "units": [
+        {
+          "id": "j238N08P000Unit",
+          "start": 0,
+          "end": 35,
+          "status": "formalized",
+          "note": "在当前人类观察者域量化可能错觉；错觉不产生任何真实全知能力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N08P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:csaa6tybqxfT1704858601095/dialogue/p:0001",
+      "sha256": "a49f3a3450e051ba48907a2fcca4786b4301819f4732a35f1874434fe52d04ab",
+      "units": [
+        {
+          "id": "j238N08P001Unit",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "预测真正登陆后认识渺小；才字限定这次亲身体会须在登陆后，不否定主角此前知道任何能力界限。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N08P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:qrwsytj5omoT1704858600311/dialogue/p:0000",
+      "sha256": "ba69f1f63336b04556c46920684fe55ff6d5d07d8643a3501d1cb230d9928270",
+      "units": [
+        {
+          "id": "j238N09P000Unit",
+          "start": 0,
+          "end": 18,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N09P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:offqaoryroT1704858637871/dialogue/p:0000",
+      "sha256": "e852e0683bd23facb8fcfbda9b5a93906a8ac29c099acd6a211f9d09f1a8fc4f",
+      "units": [
+        {
+          "id": "j238N10P000Unit",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "三人任务安排的意向，未宣告三人已完成旅程。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N10P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:offqaoryroT1704858637871/dialogue/p:0001",
+      "sha256": "0fb1b5500a2dabdf13dd6b70c969d2a496d90f7a6fb1e52b47e08331d7c7a82f",
+      "units": [
+        {
+          "id": "j238N10P001Unit",
+          "start": 0,
+          "end": 59,
+          "status": "formalized",
+          "note": "带回星核是任务目标，不把后续实际采取封印等方法预先判成事实矛盾；归因仍在姬子证言范围。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N10P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:offqaoryroT1704858637871/dialogue/p:0002",
+      "sha256": "21f7cb52e36139919d0d3647fd552be2a9fcdd1a1cccaf05ee0a3708a56581f2",
+      "units": [
+        {
+          "id": "j238N10P002Unit",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N10P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:t43cbdss3uhT1704858653255/dialogue/p:0000",
+      "sha256": "a33ab95464437fbe46324945089bdfeb8f619d90bd6a1a98d4dbeba82d775938",
+      "units": [
+        {
+          "id": "j238N11P000Unit",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N11P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:9b4xw4wkjpqT1704858652246/dialogue/p:0000",
+      "sha256": "fcda8b0ee27383b9fb7bc2a2b8c42ac1eeb05341370f7e2fb8b68ef30a45f9ca",
+      "units": [
+        {
+          "id": "j238N12P000Unit",
+          "start": 0,
+          "end": 49,
+          "status": "formalized",
+          "note": "诸多已化解难题以集合计数和外部固定many阈值表示；配合更佳只是猜测。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N12P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:zvunens0q1qT1704858651590/dialogue/p:0000",
+      "sha256": "2d403de905455a5dbf11a832a1aac195c0dd88eea5c27a4be61341d967cab9cd",
+      "units": [
+        {
+          "id": "j238N13P000Unit",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "留守责任与无人陪伴时的孤独预测，不推帕姆当前已经孤独。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N13P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:zvunens0q1qT1704858651590/dialogue/p:0001",
+      "sha256": "9d5ccff4aa606fb4d6a6fd439e05723cdeb86220deb6637f7b20f4ae97f67d0b",
+      "units": [
+        {
+          "id": "j238N13P001Unit",
+          "start": 0,
+          "end": 38,
+          "status": "formalized",
+          "note": "“我们被瞥”按群体遭遇，不扩大为纳努克逐个注视每名乘员；再被盯上只是风险。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N13P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0000",
+      "sha256": "9158007f5c0603263e23166eac789de55117fbc537092e9b4918994426bbfe7a",
+      "units": [
+        {
+          "id": "j238N14P000Unit",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0001",
+      "sha256": "3d4bc0e38760cd5ef0d4a8592b7846bda7ad020c9dc026b190c9edeed04bc312",
+      "units": [
+        {
+          "id": "j238N14P001Unit",
+          "start": 0,
+          "end": 33,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0002",
+      "sha256": "06764e39baa0f7e59c994565b57da02844fbf7fe17d5cce7859d063a36bc1cde",
+      "units": [
+        {
+          "id": "j238N14P002Unit",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "实际表达附条件请求；条件位于请求内容内，不能因有异议便把已表达请求空真消掉。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0003",
+      "sha256": "ac7ef50a8ffe21c446546cf7f148387d02c7b4c4a345a5e2b29faab8bfb1d6fa",
+      "units": [
+        {
+          "id": "j238N14P003Unit",
+          "start": 0,
+          "end": 51,
+          "status": "formalized",
+          "note": "丹恒已开始整理是“大概”猜测，搜集情报是建议。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0004",
+      "sha256": "f0be49d0aaeee56bf2d3c5e098c515eeaacdf762b442a4ace8f8826632cedd21",
+      "units": [
+        {
+          "id": "j238N14P004Unit",
+          "start": 0,
+          "end": 4,
+          "status": "nontruth",
+          "note": "任务导航。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0005",
+      "sha256": "91d8dcc943c09c51a8a23fc7267d0fdefebd35e10fbe64f35b896fa891b6f6cd",
+      "units": [
+        {
+          "id": "j238N14P005Unit",
+          "start": 0,
+          "end": 46,
+          "status": "formalized",
+          "note": "列车搁浅与白色星球空间位置由叙述给出；阻塞归因明确归姬子说法。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P005"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0006",
+      "sha256": "63a012e3f5dc092fdff204f528da864bf8fee603def0c7f52a662c56d02c1318",
+      "units": [
+        {
+          "id": "j238N14P006Unit",
+          "start": 0,
+          "end": 26,
+          "status": "formalized",
+          "note": "继续旅程必须清除本次阻塞，必要方向，不等同物理取走星核是唯一方法。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P006"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0007",
+      "sha256": "bf918e15f9ac5f50880a994185e9a2bac3602c42b5a5c618c56c58b7a5e40873",
+      "units": [
+        {
+          "id": "j238N14P007Unit",
+          "start": 0,
+          "end": 44,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P007"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0008",
+      "sha256": "4bc2bc1114a9814ddf7ec2427499a9c5864b5afa724e73fe04ba6d4c13691397",
+      "units": [
+        {
+          "id": "j238N14P008Unit",
+          "start": 0,
+          "end": 11,
+          "status": "nontruth",
+          "note": "可选调查帕姆标签。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "可选调查帕姆标签。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0009",
+      "sha256": "0e0a8057387ca1bd16a01222d820440bf6f30e836a326e7c25d50e9fc321f133",
+      "units": [
+        {
+          "id": "j238N14P009Unit",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "每站大冒险为帕姆概括性期待/宣传，不是每个已访问站点所有人都实际冒险。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P009"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0010",
+      "sha256": "8cb7e72ea7d289d45bb2a73a47ec6ea64d6ebf8eb19013772f6634af101c60c6",
+      "units": [
+        {
+          "id": "j238N14P010Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P010"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0011",
+      "sha256": "408732019a6e5eeed31481c129fdcb7a9cb1767890d181f9888893821f3db7f9",
+      "units": [
+        {
+          "id": "j238N14P011Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "“没有”承接前问；后续补充支持引用。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P011"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0012",
+      "sha256": "d040d538ad70196f74b83a75a95d1065d3090332f0b13facd53210898130606e",
+      "units": [
+        {
+          "id": "j238N14P012Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P012"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0013",
+      "sha256": "919ccbe69d0d97612f2e1b9093fc4b94917802090cc5d36b885794945a9501c5",
+      "units": [
+        {
+          "id": "j238N14P013Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "“没有”只否认去过雅利洛，与前问关联。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P013"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0014",
+      "sha256": "17f10c41eb5a8aefe5f4ab29d85da84ea9d31a8bb28dbd2fea0440c2cebd56eb",
+      "units": [
+        {
+          "id": "j238N14P014Unit",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "当前不能离车，不扩大成永远不能离开。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P014"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0015",
+      "sha256": "1b945e65fb03911e7e947cd47959c8819a478b8e886f8a40ab993d9e754bd25f",
+      "units": [
+        {
+          "id": "j238N14P015Unit",
+          "start": 0,
+          "end": 14,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P015"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0016",
+      "sha256": "1e9dad2319fa1e996a88592b2e689f3afe7d35d436311967881d5143c2389fab",
+      "units": [
+        {
+          "id": "j238N14P016Unit",
+          "start": 0,
+          "end": 14,
+          "status": "nontruth",
+          "note": "可选调查瓦尔特标签。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "可选调查瓦尔特标签。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0017",
+      "sha256": "c5cd075cbf2b1f6de6ae81d606e3da06ff7f5dbfcca42b518ea6b7af53e4536d",
+      "units": [
+        {
+          "id": "j238N14P017Unit",
+          "start": 0,
+          "end": 29,
+          "status": "formalized",
+          "note": "毁灭归因是瓦尔特证言；许多世界只给语境固定many阈值及集合计数，不给精确数量，不能把晚于自动当作充分因果。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P017"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0018",
+      "sha256": "0206c9008a75cbca0d7eb3013d91d5bc76eb8e5344e5b884077cf832913264a7",
+      "units": [
+        {
+          "id": "j238N14P018Unit",
+          "start": 0,
+          "end": 55,
+          "status": "modeled_unknown",
+          "note": "列举星神并陈述有些难理解，不断言列举三位全部不可理解。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P018"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0019",
+      "sha256": "15ee070dfe9aa9a395f82a2a71091ec24c2dbfabea28f21380505cf533df6257",
+      "units": [
+        {
+          "id": "j238N14P019Unit",
+          "start": 0,
+          "end": 12,
+          "status": "nontruth",
+          "note": "可选调查三月七标签。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "可选调查三月七标签。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0020",
+      "sha256": "5948996a2cb7823e01c93bcaaa95474360294ac6e53cbf59b07ecd30093df86a",
+      "units": [
+        {
+          "id": "j238N14P020Unit",
+          "start": 0,
+          "end": 26,
+          "status": "modeled_unknown",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P020"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0021",
+      "sha256": "dc1b863e884f11c5636c63660fddca5f53c9696ebbd367b63f8d025852260cf1",
+      "units": [
+        {
+          "id": "j238N14P021Unit",
+          "start": 0,
+          "end": 18,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P021"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0022",
+      "sha256": "06591738a9c4aac1a7d7a24fd884842842daa208c0ee21b62e8297ff12a6073d",
+      "units": [
+        {
+          "id": "j238N14P022Unit",
+          "start": 0,
+          "end": 36,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P022"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0023",
+      "sha256": "a0c7a5313ebbd31f7b10eb06f66749d7c8a0921cb1c10e7d33e34db823156301",
+      "units": [
+        {
+          "id": "j238N14P023Unit",
+          "start": 0,
+          "end": 11,
+          "status": "nontruth",
+          "note": "可选调查姬子标签。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "可选调查姬子标签。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0024",
+      "sha256": "64b56058762ae6d79cf207259a1b2dcd10aa48a3fe53ae76711b334af47f906c",
+      "units": [
+        {
+          "id": "j238N14P024Unit",
+          "start": 0,
+          "end": 46,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P024"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0025",
+      "sha256": "8a1da1af302ae3d9aefa2b6d34cf4acd7f39916e875c16a6412a9bd86c161995",
+      "units": [
+        {
+          "id": "j238N14P025Unit",
+          "start": 0,
+          "end": 45,
+          "status": "formalized",
+          "note": "四项工作是每到世界的开拓规范；列举为四个不同任务类别，不推出已执行完所有世界工作。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P025"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0026",
+      "sha256": "c9d07c3bbb7abe8e807e5879d672b09493ade5be55934864c7eaf7ccc580ca90",
+      "units": [
+        {
+          "id": "j238N14P026Unit",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P026"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0027",
+      "sha256": "85609ea1a94015f62c1dc5d9870957780cf09d8a0e53731751722b88348027a5",
+      "units": [
+        {
+          "id": "j238N14P027Unit",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P027"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y0np7r6xfiqT1704858703455/dialogue/p:0028",
+      "sha256": "63d87b56a92b8fdd7bd8f103f4edbbcc8f05bf5bed1518db64284bbe558eaae2",
+      "units": [
+        {
+          "id": "j238N14P028Unit",
+          "start": 0,
+          "end": 25,
+          "status": "formalized",
+          "note": "正常反应类型不等于主角实际出现症状；习惯后改善为预测。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N14P028"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:75gscfnlo8oT1704858920551/dialogue/p:0000",
+      "sha256": "8c40dfcc10766a7aa8732a609b98a1a3326844d433bafecb3ed4eb8084e81b83",
+      "units": [
+        {
+          "id": "j238N15P000Unit",
+          "start": 0,
+          "end": 26,
+          "status": "modeled_unknown",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N15P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:t6ek1wo346T1704858919807/dialogue/p:0000",
+      "sha256": "2a8d92b996e13781169b2374ec1f0c63316322970c5a34dcdaee21909877df72",
+      "units": [
+        {
+          "id": "j238N16P000Unit",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "相性及吉兆是对前选项回复的判断，不全局保证未来跃迁无不适。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N16P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:8xm4gqd7tiaT1704858944510/dialogue/p:0000",
+      "sha256": "ba9231540ecbd9ee1b94fe7923192b274b243957b3cda17c802ca044149b83ea",
+      "units": [
+        {
+          "id": "j238N17P000Unit",
+          "start": 0,
+          "end": 56,
+          "status": "formalized",
+          "note": "查库和原非冰封证言与巨变推断分层；几个世纪按2至9的宽数词读法，不固定变动起止年或总冰封时长。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N17P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:8xm4gqd7tiaT1704858944510/dialogue/p:0001",
+      "sha256": "c5b71dcbdf41d4c55c21c940abe75849935f8803d6b49a07665622944a54b32d",
+      "units": [
+        {
+          "id": "j238N17P001Unit",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N17P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:8xm4gqd7tiaT1704858944510/dialogue/p:0002",
+      "sha256": "844d2e0b08780e3c3a5c7a717ae227f5271da8c4c425ec66bcb14c0a3bbe28d9",
+      "units": [
+        {
+          "id": "j238N17P002Unit",
+          "start": 0,
+          "end": 36,
+          "status": "formalized",
+          "note": "确认瓦尔特说法并提高可能性判断，不构成丹恒独立实测因果证据。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N17P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:8xm4gqd7tiaT1704858944510/dialogue/p:0003",
+      "sha256": "a28baa6d42c2345f184392bc7f9856fa62d620ed83ee5da5d4600f29d434e0d5",
+      "units": [
+        {
+          "id": "j238N17P003Unit",
+          "start": 0,
+          "end": 58,
+          "status": "formalized",
+          "note": "有一处相对温暖为存在性，不凭一处排除其他所有温暖区域；正常明确限人类勉强生存阈值。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N17P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:8xm4gqd7tiaT1704858944510/dialogue/p:0004",
+      "sha256": "1238fe47a7f0e421cae9a57b93bcc1a3c8cc69efebd525b7cf9cc52eddbad222",
+      "units": [
+        {
+          "id": "j238N17P004Unit",
+          "start": 0,
+          "end": 38,
+          "status": "formalized",
+          "note": "条件式选址意向，不等于本句已完成着陆。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N17P004"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3vy0eos2co9T1704858957247/dialogue/p:0000",
+      "sha256": "2f4cbf256cf47d2b9b67ad0f67ae879d338253aa523f3ec2d6cc2d85700fd615",
+      "units": [
+        {
+          "id": "j238N18P000Unit",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N18P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3vy0eos2co9T1704858957247/dialogue/p:0001",
+      "sha256": "d09cd6d79bf51972649d7cf51978a361f0def5207c778ebf7e9ded36818d5566",
+      "units": [
+        {
+          "id": "j238N18P001Unit",
+          "start": 0,
+          "end": 28,
+          "status": "formalized",
+          "note": "刚上车有已知情境；姬子动机是丹恒推断，肯定不作为全知心读。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N18P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3vy0eos2co9T1704858957247/dialogue/p:0002",
+      "sha256": "26006a73658eef77e538f05f47d357b1ceaa56db171c694f94d3f62f110afebb",
+      "units": [
+        {
+          "id": "j238N18P002Unit",
+          "start": 0,
+          "end": 24,
+          "status": "formalized",
+          "note": "一般不会无聊是习惯概括，不全称所有场景必有娱乐。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N18P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:4gsjnelgc8uT1704858956175/dialogue/p:0000",
+      "sha256": "efba607defab3721cc42e2e7c05b0dd96b8486d4737a09ed3accbb259b704ac8",
+      "units": [
+        {
+          "id": "j238N19P000Unit",
+          "start": 0,
+          "end": 35,
+          "status": "formalized",
+          "note": "过去三月出行的陪同安排；不推每次都实际同行，亦不推广至主角登车后。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N19P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:4gsjnelgc8uT1704858956175/dialogue/p:0001",
+      "sha256": "71d1f2e8ac5dab1a588ddf10e975bb2c8c5f76e1c84765d1c0c2c35c62503d79",
+      "units": [
+        {
+          "id": "j238N19P001Unit",
+          "start": 0,
+          "end": 20,
+          "status": "formalized",
+          "note": "“解放的大概不是我”按继续陪同行程的推测，不建立政治奴役关系。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N19P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:6tko05326zhT1704858988071/dialogue/p:0000",
+      "sha256": "ba7423c42bdd19665c2780e912ca0988751ee98b1092c273a7b5487688fb372b",
+      "units": [
+        {
+          "id": "j238N20P000Unit",
+          "start": 0,
+          "end": 48,
+          "status": "formalized",
+          "note": "对任务目标确认，不写成已找出或已清除。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N20P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:6tko05326zhT1704858988071/dialogue/p:0001",
+      "sha256": "2b194af5cd2d2d2de9024a042559490092a78460636ba9172ed5462ac32143ef",
+      "units": [
+        {
+          "id": "j238N20P001Unit",
+          "start": 0,
+          "end": 34,
+          "status": "formalized",
+          "note": "先去找三月与准备好后会合分别为请求和意向，保留计划顺序而不产生已执行事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N20P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:6tko05326zhT1704858988071/dialogue/p:0002",
+      "sha256": "16a1a3585ce1dad4fab9542028f8d2ccaedffb00224edef21c424e87913146b1",
+      "units": [
+        {
+          "id": "j238N20P002Unit",
+          "start": 0,
+          "end": 12,
+          "status": "nontruth",
+          "note": "任务导航。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务导航。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:6tko05326zhT1704858988071/dialogue/p:0003",
+      "sha256": "91d8dcc943c09c51a8a23fc7267d0fdefebd35e10fbe64f35b896fa891b6f6cd",
+      "units": [
+        {
+          "id": "j238N20P003Unit",
+          "start": 0,
+          "end": 46,
+          "status": "formalized",
+          "note": "重复任务叙述保留新定位，归因仍来自姬子。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N20P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:6tko05326zhT1704858988071/dialogue/p:0004",
+      "sha256": "63a012e3f5dc092fdff204f528da864bf8fee603def0c7f52a662c56d02c1318",
+      "units": [
+        {
+          "id": "j238N20P004Unit",
+          "start": 0,
+          "end": 26,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N20P004"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:6tko05326zhT1704858988071/dialogue/p:0005",
+      "sha256": "2b9ccf09d0ed0193bbd7c1ec6ece93b92b9edd4e2ec32f093c68820fa01989a2",
+      "units": [
+        {
+          "id": "j238N20P005Unit",
+          "start": 0,
+          "end": 53,
+          "status": "formalized",
+          "note": "三人已集结是叙述；所有人迫不及待仅明确归三月七看法，不对其他角色内心强作事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N20P005"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:6tko05326zhT1704858988071/dialogue/p:0006",
+      "sha256": "fcf975d2b8fc0570112f2f279b60878e4bb7c2723349fbd66cde0a25b030d8ac",
+      "units": [
+        {
+          "id": "j238N20P006Unit",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N20P006"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:9o14ws9o7cjT1704859016431/dialogue/p:0000",
+      "sha256": "1949481e3bc4b4a020bc947060a438c9f465c5cf3d556744b7995a6611629ec7",
+      "units": [
+        {
+          "id": "j238N21P000Unit",
+          "start": 0,
+          "end": 28,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N21P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:ma0290gflz9T1704859015507/dialogue/p:0000",
+      "sha256": "cca91ad280cc812e382808097bbb38e479913a89cbd6de3b477b62c68ca5115c",
+      "units": [
+        {
+          "id": "j238N22P000Unit",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "回指本节点玩家选项“干劲满满”；疑问/怀疑不等于肯定丹恒无干劲。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N22P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:qhrmmngkctT1704859038391/dialogue/p:0000",
+      "sha256": "f3d8ad405a3c7f5395acb4e19949f15cf1bacf9c746ca8e013a6df8620e5d34d",
+      "units": [
+        {
+          "id": "j238N23P000Unit",
+          "start": 0,
+          "end": 53,
+          "status": "formalized",
+          "note": "有肉吃承诺具有跟随二人和星球上找得到肉两个前提；后件明确是肉而非任意食物，不断言已找到肉。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N23P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:qhrmmngkctT1704859038391/dialogue/p:0001",
+      "sha256": "0d787eb664a43065719e0a880c154b01e081d9f3564876a772d02935658d15eb",
+      "units": [
+        {
+          "id": "j238N23P001Unit",
+          "start": 0,
+          "end": 17,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N23P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:2fo3qc1dj4lT1704859049215/dialogue/p:0000",
+      "sha256": "47f0934df8a529abccf04fbadc3d5bd746a8128e321ed242e6b188ed3873ea3c",
+      "units": [
+        {
+          "id": "j238N25P000Unit",
+          "start": 0,
+          "end": 55,
+          "status": "modeled_unknown",
+          "note": "身世关联只是问题/想法，不假定雅利洛就是故乡。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N25P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:2fo3qc1dj4lT1704859049215/dialogue/p:0001",
+      "sha256": "12e00e876d62311f216526226e7c3d736d3e74ad61f09b3655ecbb3d65258170",
+      "units": [
+        {
+          "id": "j238N25P001Unit",
+          "start": 0,
+          "end": 42,
+          "status": "formalized",
+          "note": "过去困冰与稀有性证言、普通星球难找猜想分开；不作所有普通星球绝对不存在。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N25P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yu63kad4xsT1704859103719/dialogue/p:0000",
+      "sha256": "1a5d6054a73bd617d2c2e4b6522d7e848be416af43ce477b01e007ee550a481d",
+      "units": [
+        {
+          "id": "j238N28P000Unit",
+          "start": 0,
+          "end": 42,
+          "status": "formalized",
+          "note": "不希望是故乡不等于确认不是；美少女怕冷是自我形象评价，不推无命途保护能力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N28P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yu63kad4xsT1704859103719/dialogue/p:0001",
+      "sha256": "05cdc624418028ee37cabb581b665e44b54e882e2591945a16a18f85853569b6",
+      "units": [
+        {
+          "id": "j238N28P001Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N28P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yu63kad4xsT1704859103719/dialogue/p:0002",
+      "sha256": "18e0bc340842fc8ae461af3e0257940a236aba905b0312e30f4e21395872c19e",
+      "units": [
+        {
+          "id": "j238N28P002Unit",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N28P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yu63kad4xsT1704859103719/dialogue/p:0003",
+      "sha256": "f9ec5d46c9bd9b339acf68a95d28551fac854864c6f4f2cd8cc322b5cd847f2a",
+      "units": [
+        {
+          "id": "j238N28P003Unit",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "“没”仅回答脸上东西问题；想象不使趣事发生。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N28P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yu63kad4xsT1704859103719/dialogue/p:0004",
+      "sha256": "d334896ddfd350842f5853df7d4c1b5bb6635d56498f882ee3c81edf55bdc6b0",
+      "units": [
+        {
+          "id": "j238N28P004Unit",
+          "start": 0,
+          "end": 33,
+          "status": "formalized",
+          "note": "先后次序保留；将三月七也当灾难是调侃，不加入真实灾害因果。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N28P004"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:ne3trr0moyT1704859140335/dialogue/p:0000",
+      "sha256": "9e098a33e335c9e9eb4ee3823d77861b2464cfde7a6999f1d275a0a3e3c5e1bf",
+      "units": [
+        {
+          "id": "j238N32P000Unit",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N32P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:ne3trr0moyT1704859140335/dialogue/p:0001",
+      "sha256": "bf693de615a8c1e6201af3abe17adec5449abf466f810e9cb1fdbf41d6b9c771",
+      "units": [
+        {
+          "id": "j238N32P001Unit",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N32P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:ne3trr0moyT1704859140335/dialogue/p:0002",
+      "sha256": "20f5605db24aeaa8c1b9906447d8e7a82897495ba631f132fd61b2fe2491286e",
+      "units": [
+        {
+          "id": "j238N32P002Unit",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N32P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:ne3trr0moyT1704859140335/dialogue/p:0003",
+      "sha256": "f18c917232c963703f518386c964ec03d9efb2cfec69c983f19396918b8a2a01",
+      "units": [
+        {
+          "id": "j238N32P003Unit",
+          "start": 0,
+          "end": 15,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N32P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:zkjzwalqdiT1704859163023/dialogue/p:0000",
+      "sha256": "061aafc3a91514604951eb8392378cbbeb1decf43617824e7f7bcd7a1d5e8e96",
+      "units": [
+        {
+          "id": "j238N33P000Unit",
+          "start": 0,
+          "end": 32,
+          "status": "formalized",
+          "note": "丹恒给出这支小队的弱力量与适应能力；不全称所有踏上开拓命途者对任何极端环境免疫。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N33P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:1208olkmitqT1704859161763/dialogue/p:0000",
+      "sha256": "8542830737f5d8cb1453f4f5e7e6f1aca8bc2a096beb92344bac9a97c0593ea3",
+      "units": [
+        {
+          "id": "j238N34P000Unit",
+          "start": 0,
+          "end": 10,
+          "status": "nontruth",
+          "note": "复读机调侃，不把主角类型改成机械。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "复读机调侃，不把主角类型改成机械。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y5im87336isT1704859185279/dialogue/p:0000",
+      "sha256": "793577161c05d9bf1230b1bf2d3eaafb137bdbe32bfb7ba8048f358f945b63f2",
+      "units": [
+        {
+          "id": "j238N35P000Unit",
+          "start": 0,
+          "end": 21,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N35P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y5im87336isT1704859185279/dialogue/p:0001",
+      "sha256": "adb1ac9d68a1595e0c8bc427fcffb17c26557fd37f41090b5c3945b037002561",
+      "units": [
+        {
+          "id": "j238N35P001Unit",
+          "start": 0,
+          "end": 20,
+          "status": "formalized",
+          "note": "目标地点按上下文为调查选址，不能无依据直接等同星核精确位置。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N35P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:y5im87336isT1704859185279/dialogue/p:0002",
+      "sha256": "6251ee2c2324bec6dfe7424c220755b54329b54fdc6ef9c59daad08e957bbd6a",
+      "units": [
+        {
+          "id": "j238N35P002Unit",
+          "start": 0,
+          "end": 16,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N35P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3d4rqmq9tvaT1704859207239/dialogue/p:0000",
+      "sha256": "2a5d9bd1d68114e3bbb424620b0e554433105ceaa252a3a2181909c37d85ac4e",
+      "units": [
+        {
+          "id": "j238N36P000Unit",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "无备用雪地车是具体装备缺口，不是否定列车所有交通能力。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N36P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3d4rqmq9tvaT1704859207239/dialogue/p:0001",
+      "sha256": "33520659d9fe0616e0be8f76015fa5963076755de393191fc3c649d399342f2a",
+      "units": [
+        {
+          "id": "j238N36P001Unit",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "保留三月开过上一台雪地车及询问其结果；不擅填报废等损害程度。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N36P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:3d4rqmq9tvaT1704859207239/dialogue/p:0002",
+      "sha256": "5697a09f8bd81aa542f63673a4bc24a6aa2af3aac577177b54dd24933719ca14",
+      "units": [
+        {
+          "id": "j238N36P002Unit",
+          "start": 0,
+          "end": 13,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N36P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:j0svwhkukvnT1704859206429/dialogue/p:0000",
+      "sha256": "c77cc60eb11a586bf235c43740d74d52eb9b1e6b4e306749c327242f72b2b981",
+      "units": [
+        {
+          "id": "j238N37P000Unit",
+          "start": 0,
+          "end": 27,
+          "status": "formalized",
+          "note": "先前球馆损害为共同回顾；问谁讲述不自动推损坏方式或载具。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N37P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:j0svwhkukvnT1704859206429/dialogue/p:0001",
+      "sha256": "7d8875b747690589831dbe438d21f61ab0f65e307f61b4af7e004555d2009ca8",
+      "units": [
+        {
+          "id": "j238N37P001Unit",
+          "start": 0,
+          "end": 31,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N37P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:j0svwhkukvnT1704859206429/dialogue/p:0002",
+      "sha256": "4e0d029c7d08e175e56a878193ed5b3b62b741f026482c6ecaa3a1bce98f8ebb",
+      "units": [
+        {
+          "id": "j238N37P002Unit",
+          "start": 0,
+          "end": 22,
+          "status": "formalized",
+          "note": "除非句承接前一“着陆在没什么生物地方”建议，按“若不如此便是想体验惩罚”的讥讽读法；劳动期另有半月结构描述，不宣称任何人已经服罚。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N37P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:j0svwhkukvnT1704859206429/dialogue/p:0003",
+      "sha256": "c5d44339038ace1d10e11fad63a9cdb4ee7f02da5e3403d2c3e47e69800c560d",
+      "units": [
+        {
+          "id": "j238N37P003Unit",
+          "start": 0,
+          "end": 11,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N37P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:hlw835by9awT1704862669124/dialogue/p:0000",
+      "sha256": "43a229f051b4360b2b1933ae9de8839329879e33b952391e1708e6a8b990ad72",
+      "units": [
+        {
+          "id": "j238N38P000Unit",
+          "start": 0,
+          "end": 32,
+          "status": "formalized",
+          "note": "每一步谨慎是要求；所知甚少用非负知识范围低于语境固定阈值，非零知识也可满足，不当作无任何知识。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N38P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:hlw835by9awT1704862669124/dialogue/p:0001",
+      "sha256": "5615f209a7a04840575ba31c6a42c767316376c2df3b92044b8ab8a3a22a4f97",
+      "units": [
+        {
+          "id": "j238N38P001Unit",
+          "start": 0,
+          "end": 23,
+          "status": "formalized",
+          "note": "什么解决不了是鼓励式保证，明确三人都在场处理这个问题的前提及当前相关问题域，不升级为三人全能公理。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N38P001"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:hlw835by9awT1704862669124/dialogue/p:0002",
+      "sha256": "aceec943163346d1f7f4192ba694a439987c3b0849b133333863c075f04991c0",
+      "units": [
+        {
+          "id": "j238N38P002Unit",
+          "start": 0,
+          "end": 48,
+          "status": "modeled_unknown",
+          "note": "星核、六相冰神秘晶体和丹恒神秘过去分别保留；独一无二为特质评价，不知神秘过去具体为何，不抹掉三月可能掌握的其他过往细节，不捏造秘密。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N38P002"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:hlw835by9awT1704862669124/dialogue/p:0003",
+      "sha256": "8a1ee904af8bbbddede25e8f7cada9c9e05147906e548c4b1be6cad8b0e7ecda",
+      "units": [
+        {
+          "id": "j238N38P003Unit",
+          "start": 0,
+          "end": 20,
+          "status": "formalized",
+          "note": "威慑预测，不是实际敌人已倒霉。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N38P003"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:yaa8w92vbbT1704862694572/dialogue/p:0000",
+      "sha256": "752b8d64eef1454904c5c3aab098c7766e2f2561248c8c1d2e077c86eb4d9399",
+      "units": [
+        {
+          "id": "j238N39P000Unit",
+          "start": 0,
+          "end": 18,
+          "status": "formalized",
+          "note": "回答“我们别找麻烦就好”：三月拒绝保证小队自己不惹麻烦，不是保证“敌人倒霉”失效。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N39P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:0ujlkx9dv08T1704862693812/dialogue/p:0000",
+      "sha256": "9f4ea39655b6499b7ceb0f2dd5477dd566972f1dc44ef8757306976b7ca54954",
+      "units": [
+        {
+          "id": "j238N40P000Unit",
+          "start": 0,
+          "end": 17,
+          "status": "nontruth",
+          "note": "复读症状的调侃，不作医学诊断。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "复读症状的调侃，不作医学诊断。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "locator": "tab:0000/part:0002/node:v1pgteifxaeT1704862718380/dialogue/p:0000",
+      "sha256": "009a865769d791ef2f164e49e9062efd89ecd051c7fec1664806a66a8c93e47e",
+      "units": [
+        {
+          "id": "j238N41P000Unit",
+          "start": 0,
+          "end": 27,
+          "status": "formalized",
+          "note": "逐句组合编码本段内容；见所连rich记录的scope、公式和说明。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "j238N41P000"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "jarilo-opening",
+  "scope": "Full archived 2587 train transition and 238 Jarilo opening; other twelve tasks in the cataloged chapter remain to be modeled.",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2587",
+      "pack": "jarilo-opening/pack-rich-transition.json",
+      "ledger": "jarilo-opening/clauses-transition.json",
+      "extra_pack": "jarilo-opening/pack-extra-transition.json",
+      "extra_ledger": "jarilo-opening/extra-transition.json",
+      "namespace": "StarRail.Transition",
+      "extra_namespace": "StarRail.TransitionExtra"
+    },
+    {
+      "source_key": "mihoyo_wiki:238",
+      "pack": "jarilo-opening/pack-rich-238.json",
+      "ledger": "jarilo-opening/clauses-238.json",
+      "extra_pack": "jarilo-opening/pack-extra-238.json",
+      "extra_ledger": "jarilo-opening/extra-238.json",
+      "namespace": "StarRail.JariloOpening",
+      "extra_namespace": "StarRail.JariloOpeningExtra"
+    }
+  ],
+  "graph_namespace": "StarRail.JariloOpeningGraph",
+  "graph_data": "jarilo-opening/graphs.json",
+  "bridge_data": "jarilo-opening/bridges.json"
+}
