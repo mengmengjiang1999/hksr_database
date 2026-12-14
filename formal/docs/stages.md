@@ -232,7 +232,8 @@
 | 蕉恶非道•无忍义之战·阿斯德纳狂想曲 | 1 篇，181 条组合记录，15 条剧情定理 | `13b31f7` | [#226](https://github.com/mengmengjiang1999/hksr_database/pull/226)，基于 #225 | [132 项测试、94393 条声明审计通过](continuance-banana-rhapsody-acceptance.md) |
 | 蕉恶非道•无忍义之战·无忍义之战 | 1 篇，346 条组合记录，17 条剧情定理 | `9c58327` | [#227](https://github.com/mengmengjiang1999/hksr_database/pull/227)，基于 #226 | [132 项测试、94777 条声明审计通过](continuance-banana-battle-acceptance.md) |
 | 美梦与圣杯·命运/驻足梦国之夜 | 1 篇，502 条组合记录，13 条剧情定理 | `c3c68b9` | [#228](https://github.com/mengmengjiang1999/hksr_database/pull/228)，基于 #227 | [132 项测试、95319 条声明审计通过](continuance-grail-stay-acceptance.md) |
-| 美梦与圣杯·命运/重返静默时代 | 1 篇，765 条组合记录，14 条剧情定理 | `lean/06-07-02-silence` | 基于 #228 单独交付 | [132 项测试、96128 条声明审计通过](continuance-grail-silence-acceptance.md) |
+| 美梦与圣杯·命运/重返静默时代 | 1 篇，765 条组合记录，14 条剧情定理 | `5d86a4f` | [#229](https://github.com/mengmengjiang1999/hksr_database/pull/229)，基于 #228 | [132 项测试、96128 条声明审计通过](continuance-grail-silence-acceptance.md) |
+| 美梦与圣杯·命运/咏叹腐朽金黄 | 1 篇，782 条组合记录，12 条剧情定理 | `lean/06-07-03-gold` | 基于 #229 单独交付 | [132 项测试、96955 条声明审计通过](continuance-grail-gold-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

@@ -1005,3 +1005,7 @@ import StarRail.DreamGrail25697
 import StarRail.DreamGrail25697Extra
 import StarRail.DreamGrail2Graph
 import StarRail.DreamGrail2Checks
+import StarRail.DreamGrail35738
+import StarRail.DreamGrail35738Extra
+import StarRail.DreamGrail3Graph
+import StarRail.DreamGrail3Checks
