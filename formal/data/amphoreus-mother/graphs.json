@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-mother",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5642",
+      "title": "母亲啊，暌离于冬去春来",
+      "raw_sha256": "3a6f47654c1fd9557e5efc87e10e1a14dc5dfeb074a3667d24bb84543717b7b5",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "6452bc9fbebddbcddcaf3728f6bc3be4663c84075009bb898f05b69502d42bfb",
+      "roots": [
+        "hqz2cewf3teT1742389664845"
+      ],
+      "nodes": [
+        {
+          "id": "hqz2cewf3teT1742389664845",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "hqz2cewf3teT1742389664845"
+        ],
+        "terminals": [
+          "hqz2cewf3teT1742389664845"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "hqz2cewf3teT1742389664845": [
+            "hqz2cewf3teT1742389664845"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}

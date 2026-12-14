@@ -420,3 +420,7 @@ import StarRail.AmphoreusOath5643
 import StarRail.AmphoreusOath5643Extra
 import StarRail.AmphoreusOathGraph
 import StarRail.AmphoreusOathChecks
+import StarRail.AmphoreusMother5642
+import StarRail.AmphoreusMother5642Extra
+import StarRail.AmphoreusMotherGraph
+import StarRail.AmphoreusMotherChecks
