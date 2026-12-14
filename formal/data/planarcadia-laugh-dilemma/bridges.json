@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "catastrophe_implies_red_sign_in_divination_rule",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.catastrophe_implies_red_sign_in_divination_rule",
+      "source_refs": [
+        "q7478L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灾难则红签的规则",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "repeated_observation_scoped_to_surveyed_passersby",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.repeated_observation_scoped_to_surveyed_passersby",
+      "source_refs": [
+        "q7478L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重复占卜全吉仍限当前所占行人",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "disaster_survival_explains_auspicious_sign_reading",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.disaster_survival_explains_auspicious_sign_reading",
+      "source_refs": [
+        "q7478L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灾后存活可解释吉签不证明平安无灾",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "surviving_subjects_predicted_to_lose_human_identity",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.surviving_subjects_predicted_to_lose_human_identity",
+      "source_refs": [
+        "q7478L53Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幸存非人只针对所述转变者",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hunt_attention_prediction_waits_for_transformation",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.hunt_attention_prediction_waits_for_transformation",
+      "source_refs": [
+        "q7478L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "转变显现后巡猎目光才锁定",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "judge_obligation_targets_abusive_seekers",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.judge_obligation_targets_abusive_seekers",
+      "source_refs": [
+        "q7478L57Ref0",
+        "q7478L58Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "裁判职责限谒者扭曲规则",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "nonseeker_status_blocks_this_adjudication",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.nonseeker_status_blocks_this_adjudication",
+      "source_refs": [
+        "q7478L84Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "满愿非谒者则裁断无从谈起",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blade_alias_transports_wanted_status",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.blade_alias_transports_wanted_status",
+      "source_refs": [
+        "q7478L92Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "刃应星明示别名可传输罪犯身份",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "submitting_to_trial_keeps_prosecution_condition",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.submitting_to_trial_keeps_prosecution_condition",
+      "source_refs": [
+        "q7478L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一心判罪才触发受审承诺",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fanghu_war_relative_date_is_thirty_years",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.fanghu_war_relative_date_is_thirty_years",
+      "source_refs": [
+        "q7478L116Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三十年前为相对年代非外部年号",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "operation_recipient_is_already_seeker_in_blade_account",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.operation_recipient_is_already_seeker_in_blade_account",
+      "source_refs": [
+        "q7478L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受术者已谒者为刃声明",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "converging_will_threatens_every_host",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.converging_will_threatens_every_host",
+      "source_refs": [
+        "q7478L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿力汇聚才有宿主全化养料预测",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_every_fool_has_registered_information",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.not_every_fool_has_registered_information",
+      "source_refs": [
+        "q7478L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不是所有登记不等所有未登记",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "intelligence_exchange_triggers_mask_return_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.intelligence_exchange_triggers_mask_return_promise",
+      "source_refs": [
+        "q7478L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "换情报才还面具",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "streamer_contact_promise_waits_for_intelligence",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.streamer_contact_promise_waits_for_intelligence",
+      "source_refs": [
+        "q7478L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拿到情报才联系",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "benevolence_requires_suffering_only_in_shopkeepers_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh3Checks.benevolence_requires_suffering_only_in_shopkeepers_claim",
+      "source_refs": [
+        "q7478L170Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "店主只说苦难必要，非苦难足以使人善良",
+      "assumptions": [
+        "显式采纳角色陈述；命签、身份、制度与预言各有范围，不把不同谓词无桥接合并 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
