@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "no_direct_memory_display_from_any_person",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.no_direct_memory_display_from_any_person",
+      "source_refs": [
+        "q7346L5Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未直接展示任何人的记忆",
+      "assumptions": [
+        "包括大丽花本人的直读方式，区别剧本刺激自忆 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_script_entry_claimed_historical",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.every_script_entry_claimed_historical",
+      "source_refs": [
+        "q7346L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "剧本条目确实发生过的最终自述",
+      "assumptions": [
+        "保留剧本记载sort，不把所有想象结局当历史 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "black_cat_not_elio_claim",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.black_cat_not_elio_claim",
+      "source_refs": [
+        "q7346L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "眼前黑猫非艾利欧且是末王一缕神躯",
+      "assumptions": [
+        "是关系按原稿保留，不偷偷把每猫当全量星神 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "knowing_elio_requires_hunter_status",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.knowing_elio_requires_hunter_status",
+      "source_refs": [
+        "q7346L18Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知艾利欧真面目者需猎手身份",
+      "assumptions": [
+        "必要不反转每个猎手都知 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_visit_in_original_window",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.no_visit_in_original_window",
+      "source_refs": [
+        "q7346L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "指定旧结局时间窗无人受流萤拜访",
+      "assumptions": [
+        "不跨到末王拨转后的重访时间线 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "changing_past_requires_both_end_conditions",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.changing_past_requires_both_end_conditions",
+      "source_refs": [
+        "q7346L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "主角过去随变需末王记声音且决定改未来",
+      "assumptions": [
+        "呼喊本身不是必然充分条件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "joining_hunters_branch_predicts_betrayal",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.joining_hunters_branch_predicts_betrayal",
+      "source_refs": [
+        "q7346L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "加入猎手的可能世界才预言大丽花背叛毁忆",
+      "assumptions": [
+        "双层银狼转述艾利欧，未宣告所有未来无条件如此 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "death_meme_is_excluded_by_later_correction",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.death_meme_is_excluded_by_later_correction",
+      "source_refs": [
+        "q7118L72Ref0",
+        "q7346L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "死亡迷因不计三死的后续纠正",
+      "assumptions": [
+        "保留早期流萤误解，不让两个阶段成为同刻世界公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "waking_removes_dream_self_in_first_death_account",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.waking_removes_dream_self_in_first_death_account",
+      "source_refs": [
+        "q7346L112Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "醒来触发无法再入梦和梦中自我不存",
+      "assumptions": [
+        "不是生理肉身必死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "true_power_accelerates_third_death",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.true_power_accelerates_third_death",
+      "source_refs": [
+        "q7346L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真正力量使用触发第三死病程代价",
+      "assumptions": [
+        "未无条件断言使用时点和立即死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "staying_promise_keeps_ability_condition",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.staying_promise_keeps_ability_condition",
+      "source_refs": [
+        "q7346L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不偷偷离开的承诺保留做得到条件",
+      "assumptions": [
+        "不是永恒存在保证 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "slow_phase_can_still_move",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.slow_phase_can_still_move",
+      "source_refs": [
+        "q7346L148Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "慢性阶段解离与仍能活动可并存",
+      "assumptions": [
+        "引文虚构病程，非临床建议，不推广所有晚期 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "late_phase_blurs_dream_reality",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.late_phase_blurs_dream_reality",
+      "source_refs": [
+        "q7346L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "晚期梦实难分限定晚期sort",
+      "assumptions": [
+        "不据梦实混淆判每个感知都假 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "trailblazer_promise_covers_promised_actions",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.trailblazer_promise_covers_promised_actions",
+      "source_refs": [
+        "q7346L156Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已答应流萤的承诺在会做到范围内",
+      "assumptions": [
+        "不推出所有任意愿望已实现 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "earlier_and_corrected_script_claims_need_same_literal_reading",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.earlier_and_corrected_script_claims_need_same_literal_reading",
+      "source_refs": [
+        "q7346L192Ref0",
+        "q7346L193Ref0",
+        "q7346L194Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "剧本没说被有说但不懂明确纠正",
+      "assumptions": [
+        "只在错误共同采纳同刻字面内容时冲突 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_problem_cure_not_permanent_entropy_cure",
+      "lean_definition": "StarRail.PenaconyFinale8Checks.current_problem_cure_not_permanent_entropy_cure",
+      "source_refs": [
+        "q7346L183Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可治当前问题不等于失熵症永恒根治",
+      "assumptions": [
+        "显式模型，避免扩大银狼短信范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
