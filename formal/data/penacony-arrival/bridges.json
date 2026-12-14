@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "prison_and_hotel_in_different_eras",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.prison_and_hotel_in_different_eras",
+      "source_refs": [
+        "q1903L514Ref0",
+        "q2677L35Ref0",
+        "q2676L101Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "智库的监狱星、姬子所述的公司边陲监狱、帕姆所见的豪华酒店可以分时成立。",
+      "assumptions": [
+        "暂将智库记载时代和数千年前放在同一历史状态，另置当下。只检验所摘录内容。"
+      ]
+    },
+    {
+      "id": "three_recorded_passengers",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.three_recorded_passengers",
+      "source_refs": [
+        "q2677L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "名册中三位旧乘客分别对应护卫、机修工与测绘师。",
+      "assumptions": [
+        "采纳姬子转述的名册内容。名册人数是文本给定的计量值，并非从不同名字倒推出的人数。"
+      ]
+    },
+    {
+      "id": "same_rating_without_identifying_the_researchers",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.same_rating_without_identifying_the_researchers",
+      "source_refs": [
+        "q2677L54Ref0",
+        "q2677L64Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "播报提要与详细报道对械皇遗冢的潜在灾害评级相同。",
+      "assumptions": [
+        "比较特定分句的公式，不要求先合并简称和全名。"
+      ]
+    },
+    {
+      "id": "any_one_symptom_suffices",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.any_one_symptom_suffices",
+      "source_refs": [
+        "q2677L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任一列举症状即可触发不应轻视的要求。",
+      "assumptions": [
+        "检验帕姆的规范内容，前提是乘客实际遵守，未推定已经出现症状。"
+      ]
+    },
+    {
+      "id": "instant_total_forgetting_conflicts_with_recall",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.instant_total_forgetting_conflicts_with_recall",
+      "source_refs": [
+        "q2676L8Ref0",
+        "q2676LO30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若预言指立即忘掉全部事件，真实的醒后回忆就会与之冲突。",
+      "assumptions": [
+        "预言为真，选中此答复，并且它能证明在同一时刻仍记得至少一次梦中经历。"
+      ]
+    },
+    {
+      "id": "immediate_recall_and_later_forgetting",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.immediate_recall_and_later_forgetting",
+      "source_refs": [
+        "q2676L8Ref0",
+        "q2676LO30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保留所述梦中事件，允许刚醒来回忆叙述、稍后完全遗忘。",
+      "assumptions": [
+        "预言的遗忘时点晚于回答时点。事件范围在两时点均非空。"
+      ]
+    },
+    {
+      "id": "dream_sensation_does_not_require_a_waking_wound",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.dream_sensation_does_not_require_a_waking_wound",
+      "source_refs": [
+        "q2676L94Ref0",
+        "q2676L96Ref0",
+        "q2676L97Ref0",
+        "q2676LO30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦中感受、醒来流泪和对梦的回答可与醒来时没有被砍共同成立。",
+      "assumptions": [
+        "梦境和清醒时刻分别解释，没有设定身体状态跨越梦境。"
+      ]
+    },
+    {
+      "id": "arrival_persists_until_waking",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.arrival_persists_until_waking",
+      "source_refs": [
+        "q2676L96Ref0",
+        "q2676L100Ref0",
+        "q2677L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "睡着时已到站与醒来后叙述的到站状态相衔接。",
+      "assumptions": [
+        "两处醒来是同一事件，从睡眠到醒来保持到站状态。"
+      ]
+    },
+    {
+      "id": "common_reminder_distinct_memories",
+      "lean_definition": "StarRail.PenaconyArrivalChecks.common_reminder_distinct_memories",
+      "source_refs": [
+        "q2676L72Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条选角分支都有眼前人令黄泉想起故人的内容，回忆中的关系描述分别保留。",
+      "assumptions": [
+        "仅对照两种读法的结构，未合并路线，也未将眼前人与故人认作同一人。"
+      ]
+    }
+  ]
+}
