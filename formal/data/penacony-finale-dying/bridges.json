@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "avoiding_bad_outcomes_requires_resources",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.avoiding_bad_outcomes_requires_resources",
+      "source_refs": [
+        "q6872L2Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "避免坏走向需要猎手投入",
+      "assumptions": [
+        "不把投入当充分确保成功 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "consent_requires_willing_and_bearable",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.consent_requires_willing_and_bearable",
+      "source_refs": [
+        "q6872L3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同待遇许可需愿意且能承受",
+      "assumptions": [
+        "双条件未丢 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "iron_cavalry_are_propagation_walkers",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.iron_cavalry_are_propagation_walkers",
+      "source_refs": [
+        "q6872L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "铁骑清虫目的与繁育行者来源",
+      "assumptions": [
+        "采纳歌斐木说法，不把立场一致当必然 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "elimination_requires_ar214_death",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.elimination_requires_ar214_death",
+      "source_refs": [
+        "q6872L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "排除所述繁育需AR214死的必要判断",
+      "assumptions": [
+        "不证明该判断正确或杀人有正当性 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "single_memory_retrieval_exceeds_ordinary_walker",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.single_memory_retrieval_exceeds_ordinary_walker",
+      "source_refs": [
+        "q6872L166Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "单忆打捞特定历史超出仅普通行者",
+      "assumptions": [
+        "不直接推出令使身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "message_trust_has_extreme_exception",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.message_trust_has_extreme_exception",
+      "source_refs": [
+        "q6872L174Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "口信信任条件排除极端情况",
+      "assumptions": [
+        "不是无条件验明身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "extraordinary_control_requires_edict",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.extraordinary_control_requires_edict",
+      "source_refs": [
+        "q6872L200Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "超常控忆需梦主律令授力",
+      "assumptions": [
+        "必要不反转任授力者均有此能力 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "betrayal_quantifier_has_joined_scope",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.betrayal_quantifier_has_joined_scope",
+      "source_refs": [
+        "q6872L216Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "背叛全称仅已加入势力",
+      "assumptions": [
+        "不推所有宇宙势力都被背叛 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "surviving_ban_blocks_adverse_actions",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.surviving_ban_blocks_adverse_actions",
+      "source_refs": [
+        "q6872L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尚存禁制才阻止不利行为",
+      "assumptions": [
+        "不移用于禁制烧掉后 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "removed_ban_allows_disclosure_without_rule_conflict",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.removed_ban_allows_disclosure_without_rule_conflict",
+      "source_refs": [
+        "q6872L212Ref0",
+        "q6872L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "禁制已烧且可透露秘密与旧条件规则相容",
+      "assumptions": [
+        "显式模型，不由否定前件直接证明实际后果 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hunter_self_claim_is_later_retracted_under_bridge",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.hunter_self_claim_is_later_retracted_under_bridge",
+      "source_refs": [
+        "q6742L121Ref0",
+        "q6872L258Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "早先猎手自称与后来自否的同身份候选冲突",
+      "assumptions": [
+        "需要同一时期成员身份桥；发言可同时存在且一个不可靠 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "accidental_dreamers_drift_to_desire",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.accidental_dreamers_drift_to_desire",
+      "source_refs": [
+        "q6872L302Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "误入忆域者漂向满足渴求处",
+      "assumptions": [
+        "局部梦域规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "freedom_seekers_see_original_dream",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.freedom_seekers_see_original_dream",
+      "source_refs": [
+        "q6872L303Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "向往自由者看原始梦",
+      "assumptions": [
+        "不反推每个见原梦者都向往自由 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lost_and_uncertain_return_to_twelve",
+      "lean_definition": "StarRail.PenaconyFinale5Checks.lost_and_uncertain_return_to_twelve",
+      "source_refs": [
+        "q6872L304Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "茫然且不知去处者重返十二时刻",
+      "assumptions": [
+        "合取前件不减弱 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

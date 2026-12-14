@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "stage": "penacony-finale-dying",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:6872",
+      "title": "我弥留之际",
+      "raw_sha256": "1c5c43a5517a77b94eec51d3054698280e2082bf724183f98b69cbb87ae90f45",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "fe651ecaecc803444abcb107d43430a7cd9b8cf2d581938dce55a23b3d305a84",
+      "roots": [
+        "aihio47wwomT1770568255082"
+      ],
+      "nodes": [
+        {
+          "id": "aihio47wwomT1770568255082",
+          "successors": [
+            "w5f38fdzrjT1770568263148",
+            "2v6hvocp1a3T1770568263506",
+            "73t73xr1wqbT1770568263806",
+            "7c2iu6kcargT1770568264457"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "w5f38fdzrjT1770568263148",
+          "successors": [
+            "7c2iu6kcargT1770568264457"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "2v6hvocp1a3T1770568263506",
+          "successors": [
+            "7c2iu6kcargT1770568264457"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "73t73xr1wqbT1770568263806",
+          "successors": [
+            "7c2iu6kcargT1770568264457"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "7c2iu6kcargT1770568264457",
+          "successors": [
+            "wxal1depqokT1770568383603",
+            "eegst46hkt8T1770568383917",
+            "8uj1vs4xjecT1770568384601"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "wxal1depqokT1770568383603",
+          "successors": [
+            "eegst46hkt8T1770568383917",
+            "8uj1vs4xjecT1770568384601"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "eegst46hkt8T1770568383917",
+          "successors": [
+            "8uj1vs4xjecT1770568384601"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "8uj1vs4xjecT1770568384601",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 8,
+        "edge_count": 13,
+        "roots": [
+          "aihio47wwomT1770568255082"
+        ],
+        "terminals": [
+          "8uj1vs4xjecT1770568384601"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "aihio47wwomT1770568255082": [
+            "aihio47wwomT1770568255082"
+          ],
+          "w5f38fdzrjT1770568263148": [
+            "aihio47wwomT1770568255082",
+            "w5f38fdzrjT1770568263148"
+          ],
+          "2v6hvocp1a3T1770568263506": [
+            "aihio47wwomT1770568255082",
+            "2v6hvocp1a3T1770568263506"
+          ],
+          "73t73xr1wqbT1770568263806": [
+            "aihio47wwomT1770568255082",
+            "73t73xr1wqbT1770568263806"
+          ],
+          "7c2iu6kcargT1770568264457": [
+            "aihio47wwomT1770568255082",
+            "7c2iu6kcargT1770568264457"
+          ],
+          "wxal1depqokT1770568383603": [
+            "aihio47wwomT1770568255082",
+            "7c2iu6kcargT1770568264457",
+            "wxal1depqokT1770568383603"
+          ],
+          "eegst46hkt8T1770568383917": [
+            "aihio47wwomT1770568255082",
+            "7c2iu6kcargT1770568264457",
+            "eegst46hkt8T1770568383917"
+          ],
+          "8uj1vs4xjecT1770568384601": [
+            "aihio47wwomT1770568255082",
+            "7c2iu6kcargT1770568264457",
+            "8uj1vs4xjecT1770568384601"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 8,
+    "edges": 13
+  }
+}
