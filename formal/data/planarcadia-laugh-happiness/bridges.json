@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "nameless_caused_awakenings_are_fewer_than_total_claimed_awakenings",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.nameless_caused_awakenings_are_fewer_than_total_claimed_awakenings",
+      "source_refs": [
+        "q8241L105Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三复醒中两起无名客，未强认前三次借力同集合",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_expectant_person_suffices_for_persistence_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.one_expectant_person_suffices_for_persistence_promise",
+      "source_refs": [
+        "q8241L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仍有人期待即不放弃承诺",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "alternate_reply_repeats_same_persistence_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.alternate_reply_repeats_same_persistence_promise",
+      "source_refs": [
+        "q8241L131Ref0",
+        "q8241L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回应分支重复不另计事件",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "future_betrayal_is_only_in_an_accessible_possibility",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.future_betrayal_is_only_in_an_accessible_possibility",
+      "source_refs": [
+        "q8241L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "forall可能不改forall实际背叛",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_decent_mask_does_not_assert_no_mask_at_all",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.no_decent_mask_does_not_assert_no_mask_at_all",
+      "source_refs": [
+        "q8241L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有像样面具不否认旧浣熊面具",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "identity_loss_is_conditional_forecast",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.identity_loss_is_conditional_forecast",
+      "source_refs": [
+        "q8241L152Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失去自我为任愿力涌入的预测",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "promise_accepts_only_currently_arriving_wishes",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.promise_accepts_only_currently_arriving_wishes",
+      "source_refs": [
+        "q8241L232Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前愿望承诺不泛化全部未来",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "actual_absorption_quantifier_is_locally_scoped",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.actual_absorption_quantifier_is_locally_scoped",
+      "source_refs": [
+        "q8241L234Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实际叙述仅当前来力全吸收",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "displayed_one_percent_is_above_displayed_zero",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.displayed_one_percent_is_above_displayed_zero",
+      "source_refs": [
+        "q8241L250Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "1%是游戏显示不推精密生物血量",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ongoing_transformation_is_condition_for_demon_planet_forecast",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.ongoing_transformation_is_condition_for_demon_planet_forecast",
+      "source_refs": [
+        "q8241L268Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "持续转化才推妖星结局",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "further_disaster_waves_are_conditional_not_already_counted",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.further_disaster_waves_are_conditional_not_already_counted",
+      "source_refs": [
+        "q8241L272Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第三四波尚为条件预测",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blade_uniqueness_requires_both_hosthood_and_sanity",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.blade_uniqueness_requires_both_hosthood_and_sanity",
+      "source_refs": [
+        "q8241L297Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "理智宿主唯一性有两个前提",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lack_of_spirit_whisper_prevents_full_confidence_not_all_success",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.lack_of_spirit_whisper_prevents_full_confidence_not_all_success",
+      "source_refs": [
+        "q8241L298Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有完全把握不等于束缚必败",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "public_appeal_names_more_than_thirty_victims",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.public_appeal_names_more_than_thirty_victims",
+      "source_refs": [
+        "q8241L310Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "共愿帮33人不混入其他伤亡集合",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "authentic_emotion_is_necessary_not_sufficient_for_salvation",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.authentic_emotion_is_necessary_not_sufficient_for_salvation",
+      "source_refs": [
+        "q8241L312Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真实感情为必要条件",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pain_right_is_promised_for_each_person",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.pain_right_is_promised_for_each_person",
+      "source_refs": [
+        "q8241L320Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "感痛权承诺全称保留",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "cell_gathering_covers_planarcadia_cells_not_all_universe_cells",
+      "lean_definition": "StarRail.PlanarcadiaLaugh11Checks.cell_gathering_covers_planarcadia_cells_not_all_universe_cells",
+      "source_refs": [
+        "q8241L321Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "细胞全称域仅二相乐园",
+      "assumptions": [
+        "显式采用说话内容或叙述状态；全称量词保留原域及时间限定。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
