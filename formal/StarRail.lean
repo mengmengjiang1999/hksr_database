@@ -965,3 +965,7 @@ import StarRail.WardanceB144198
 import StarRail.WardanceB144198Extra
 import StarRail.WardanceB14Graph
 import StarRail.WardanceB14Checks
+import StarRail.PenaconyBanana14281
+import StarRail.PenaconyBanana14281Extra
+import StarRail.PenaconyBanana1Graph
+import StarRail.PenaconyBanana1Checks
