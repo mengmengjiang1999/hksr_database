@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "two_teams",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.two_teams",
+      "source_refs": [
+        "q5057L37Ref0",
+        "q5056L3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒与白厄援助万敌，开拓者收集记忆",
+      "assumptions": [
+        "前后两次第一人称均按分工解作丹恒"
+      ]
+    },
+    {
+      "id": "memory_context",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.memory_context",
+      "source_refs": [
+        "q5056L12Ref0",
+        "q5056L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "迷迷许诺复现往世，遐蝶说明此时身处记忆",
+      "assumptions": [
+        "两句分别在复现前与复现内"
+      ]
+    },
+    {
+      "id": "team_size",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.team_size",
+      "source_refs": [
+        "q5056L154Ref0",
+        "q5056L162Ref0",
+        "q5056L166Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "报名要求、遐蝶所述人数与实际人数一致",
+      "assumptions": [
+        "限往世复现中的祭典"
+      ]
+    },
+    {
+      "id": "passage_blocked",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.passage_blocked",
+      "source_refs": [
+        "q5056L360Ref0",
+        "q5056L364Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未点燃两处就不能开启通路",
+      "assumptions": [
+        "采纳遐蝶所述必要条件"
+      ]
+    },
+    {
+      "id": "summoning_limit",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.summoning_limit",
+      "source_refs": [
+        "q5056L436Ref0",
+        "q5056L437Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已彻底死去者不在可唤来之列",
+      "assumptions": [
+        "仅使用尚未彻底死去这一必要条件"
+      ]
+    },
+    {
+      "id": "five_parts",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.five_parts",
+      "source_refs": [
+        "q5056L518Ref0",
+        "q5056L594Ref0",
+        "q5056L645Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四尊雕像与一瓣未归之和符合五分计划",
+      "assumptions": [
+        "只比数量，不从计划推出已经完成"
+      ]
+    },
+    {
+      "id": "missing_not_lost",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.missing_not_lost",
+      "source_refs": [
+        "q5056L594Ref0",
+        "q5056L645Ref0",
+        "q5056L647Ref0",
+        "q5056L652Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若确实五分，尚有一瓣不知下落，后来说明并未遗失",
+      "assumptions": [
+        "区分下落、遗失与归位进度"
+      ]
+    },
+    {
+      "id": "distinct_conditions",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.distinct_conditions",
+      "source_refs": [
+        "q5056L670Ref0",
+        "q5056L674Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "铸魂可恢复完整，终结疯狂须回归本源",
+      "assumptions": [
+        "不互换必要和充分条件"
+      ]
+    },
+    {
+      "id": "name_and_reunion",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.name_and_reunion",
+      "source_refs": [
+        "q5056L700Ref0",
+        "q5056L713Ref0",
+        "q5056L714Ref0",
+        "q5056L717Ref0",
+        "q5056L869Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "格奈乌斯自述同一，遐蝶说明为碎片，随后往世与今朝交融",
+      "assumptions": [
+        "只核对自述中的等式结构，不把两者设为全局同一对象"
+      ]
+    },
+    {
+      "id": "immortality_changes",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.immortality_changes",
+      "source_refs": [
+        "q4885L450Ref0",
+        "q5056LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先称不死，归位后失去不死神躯，两者不能在同一状态成立",
+      "assumptions": [
+        "额外要求这个失去事件排除同一状态的不死属性"
+      ]
+    },
+    {
+      "id": "conditional_vow",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.conditional_vow",
+      "source_refs": [
+        "q5056L698Ref0",
+        "q5056L699Ref0",
+        "q5056L751Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶的承诺有前提，后来回忆所作约定",
+      "assumptions": [
+        "只有满足所述条件才适用承诺"
+      ]
+    },
+    {
+      "id": "city_saved",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.city_saved",
+      "source_refs": [
+        "q5056L740Ref0",
+        "q5056L741Ref0",
+        "q5056L744Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "圣城获保护，此次攻击未奏效，白厄宣告本次战役结束",
+      "assumptions": [
+        "限定此次事件"
+      ]
+    },
+    {
+      "id": "two_readings_of_strife",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.two_readings_of_strife",
+      "source_refs": [
+        "q5056L743Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "纷争可指泰坦也可指世上争端，两种读法内容不同",
+      "assumptions": [
+        "均为白厄的预测，不断言已经实现"
+      ]
+    },
+    {
+      "id": "interim_vessel",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.interim_vessel",
+      "source_refs": [
+        "q5056L755Ref0",
+        "q5056L757Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "暂时承载火种是转述义务，白厄得到承载许可",
+      "assumptions": [
+        "不由许可推出神职已经交接"
+      ]
+    },
+    {
+      "id": "office_is_conditional",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.office_is_conditional",
+      "source_refs": [
+        "q5056L810Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄若填补神职将鼓舞市民",
+      "assumptions": [
+        "采纳预测并假设已经填补"
+      ]
+    },
+    {
+      "id": "unknown_price",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.unknown_price",
+      "source_refs": [
+        "q5056L824Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能指出任何人已知的具体代价",
+      "assumptions": [
+        "按人和代价分别量化"
+      ]
+    },
+    {
+      "id": "lost_contact",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.lost_contact",
+      "source_refs": [
+        "q4889L197Ref0",
+        "q5056L947Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "短期无法联络列车的猜测和发不出给三月七的消息分列",
+      "assumptions": [
+        "不同范围和对象，不证明永久失联"
+      ]
+    },
+    {
+      "id": "simultaneous_scenes",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.simultaneous_scenes",
+      "source_refs": [
+        "q5056L988Ref0",
+        "q5056L1001Ref0",
+        "q5056L1014Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见书与迷迷不知原因在梦中，另一处场景与梦同时",
+      "assumptions": [
+        "按转场提示分开叙述位置"
+      ]
+    },
+    {
+      "id": "rite_announced",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.rite_announced",
+      "source_refs": [
+        "q5056L823Ref0",
+        "q5056L1015Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅安排明日归火，遐蝶确认仪式在明天",
+      "assumptions": [
+        "仅核对安排，不当作已经举行"
+      ]
+    },
+    {
+      "id": "prolonged_light",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.prolonged_light",
+      "source_refs": [
+        "q4889L189Ref0",
+        "q5056L1016Ref0",
+        "q5056L1017Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒观察的明亮时段与白厄关于黎明和睡眠的陈述分离",
+      "assumptions": [
+        "额外给出强光一直持续的前提"
+      ]
+    },
+    {
+      "id": "cooling",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.cooling",
+      "source_refs": [
+        "q5056L808Ref0",
+        "q5056L809Ref0",
+        "q5056L1020Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "刚承载时滚烫与现在冷却需要不同状态",
+      "assumptions": [
+        "同一火种在同一时刻不能同时满足两种温度判断"
+      ]
+    },
+    {
+      "id": "dedication_and_lie",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.dedication_and_lie",
+      "source_refs": [
+        "q5056L821Ref0",
+        "q5056L1035Ref0",
+        "q5056L1036Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "献身使命的评价、只想使命的自认谎言和选择性忽视分别保留",
+      "assumptions": [
+        "不把有使命感直接解释为心无旁骛"
+      ]
+    },
+    {
+      "id": "week_in_the_bath",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.week_in_the_bath",
+      "source_refs": [
+        "q5056L1044Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "罚扫浴池的时长为七天",
+      "assumptions": [
+        "限先前考试后，不推测分数"
+      ]
+    },
+    {
+      "id": "only_at_home",
+      "lean_definition": "StarRail.AmphoreusReunionChecks.only_at_home",
+      "source_refs": [
+        "q5056L1048Ref0",
+        "q5056L1049Ref0",
+        "q5056L1050Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按白厄所言，故乡之外不能暂享安宁",
+      "assumptions": [
+        "只有给出必要条件，不给充分条件"
+      ]
+    }
+  ]
+}

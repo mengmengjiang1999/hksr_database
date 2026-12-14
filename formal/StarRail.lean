@@ -280,3 +280,7 @@ import StarRail.AmphoreusThreads5149
 import StarRail.AmphoreusThreads5149Extra
 import StarRail.AmphoreusThreadsGraph
 import StarRail.AmphoreusThreadsChecks
+import StarRail.AmphoreusReunion5056
+import StarRail.AmphoreusReunion5056Extra
+import StarRail.AmphoreusReunionGraph
+import StarRail.AmphoreusReunionChecks
