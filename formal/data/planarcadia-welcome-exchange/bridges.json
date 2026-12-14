@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "unknown_income_excludes_known_income_source",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.unknown_income_excludes_known_income_source",
+      "source_refs": [
+        "q7085L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没人知道收入来源的量词否定",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wage_preserves_two_payment_units",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.wage_preserves_two_payment_units",
+      "source_refs": [
+        "q7085L40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "信用点与香蕉不得相加",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "mistaken_identification_conflicts_only_if_both_adopted",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.mistaken_identification_conflicts_only_if_both_adopted",
+      "source_refs": [
+        "q7085L43Ref0",
+        "q7085L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "误认卡芙卡随后纠正银狼",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "commission_is_thirty_million_not_paid_fact",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.commission_is_thirty_million_not_paid_fact",
+      "source_refs": [
+        "q7085L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "事后三千万委托不证明已支付",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "call_estimate_is_below_five_percent",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.call_estimate_is_below_five_percent",
+      "source_refs": [
+        "q7085L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来电概率是事件预测",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "overattention_and_excess_will_create_life_in_scientific_account",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.overattention_and_excess_will_create_life_in_scientific_account",
+      "source_refs": [
+        "q7085L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "科学转述须过度关注及因此过多愿力两条件",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lineage_reproduction_requires_drawn_descendants",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.lineage_reproduction_requires_drawn_descendants",
+      "source_refs": [
+        "q7085L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谱系繁衍必需绘师不覆盖缘生",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "claimed_seeker_without_harm_blocks_police_action",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.claimed_seeker_without_harm_blocks_police_action",
+      "source_refs": [
+        "q7085L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无伤害门槛不逆推有伤害必行动",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "local_calendar_has_not_reached_two_thousand",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.local_calendar_has_not_reached_two_thousand",
+      "source_refs": [
+        "q7085L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "乐园历1999不等现实公历",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sole_rescuer_strong_reading_needs_qualification",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.sole_rescuer_strong_reading_needs_qualification",
+      "source_refs": [
+        "q7085L166Ref0",
+        "q7085L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先说唯一随后补姬子，强读法只作候选",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "uninformed_brave_return_is_dangerous",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.uninformed_brave_return_is_dangerous",
+      "source_refs": [
+        "q7085L195Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知过去未来且莽进三条件",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "miracle_action_bears_and_answers_public_wishes",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.miracle_action_bears_and_answers_public_wishes",
+      "source_refs": [
+        "q7085L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "奇迹承载且回应民众愿望",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_investigation_results_reveal_intent",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.two_investigation_results_reveal_intent",
+      "source_refs": [
+        "q7085L218Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "查对话且查失物后才可知企图",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tavern_meeting_request_keeps_readiness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome6Checks.tavern_meeting_request_keeps_readiness",
+      "source_refs": [
+        "q7085L221Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "准备好再来请求不是已入酒馆",
+      "assumptions": [
+        "明确采纳该来源内容；同一时空和实体条件不得跨场景省略 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
