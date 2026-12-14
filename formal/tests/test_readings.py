@@ -150,6 +150,26 @@ class ReadingTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing or extra"):
             readings.compile_task(snap, txt.split("\n", 1)[1], "q123L", "1.0")
 
+    def test_split_description_anchors_exclude_title_and_reward(self):
+        snap = fixture()
+        desc = "任务名\n任务要求\n任务描述\n这是一次实验。\n任务要求：不要迟到。\n奖励\n任务要求"
+        snap["blocks"][1] = corpus.make_block("tab:0/template", "template_prose", desc)
+        txt = "1 Q:出发 甲\n2 ?!>找到 甲 出口\n3 !想去 甲\nT1 实验 此行 ;;任务要求;; D甲:!迟到 甲"
+        _, _, extra, ledger = readings.compile_task(snap, txt, "q123L", "1.0")
+        report = supplement.validate([ledger], [extra], [snap], dict(assertions=[], references=[], deferred=[]))
+        self.assertEqual(report["statuses"], {"nontruth": 2, "formalized": 2})
+        units = ledger["blocks"][0]["units"]
+        self.assertEqual([desc[u["start"]:u["end"]] for u in units[1:3]],
+                         ["这是一次实验。\n", "任务要求：不要迟到。"])
+        self.assertEqual([r["id"] for r in extra["records"]], ["q123LT1Part1", "q123LT1Part2"])
+        self.assertEqual([len(r["source_refs"]) for r in extra["records"]], [1, 1])
+
+    def test_metadata_cannot_supply_missing_description_anchor(self):
+        txt = "1 Q:出发 甲\n2 ?!>找到 甲 出口\n3 !想去 甲\nT1 实验 此行 ;;{};; D甲:!迟到 甲"
+        for anchor in ("测试", "奖励", "无"):
+            with self.subTest(anchor=anchor), self.assertRaises(ValueError):
+                readings.compile_task(fixture(), txt.format(anchor), "q123L", "1.0")
+
     def test_mixed_speaker_template_needs_both_paragraphs(self):
         snap = fixture()
         txt = "1 Q:出发 甲\n2 ?!>找到 甲 出口\n3 !想去 甲\nT1 实验 此行&D甲:!迟到 甲"

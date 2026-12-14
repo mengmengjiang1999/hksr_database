@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "ending_destruction_requires_cooperation",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.ending_destruction_requires_cooperation",
+      "source_refs": [
+        "q6995L15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "根除威胁的必要条件",
+      "assumptions": [
+        "同心不保证根除 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "chosen_stop_requires_collective_decision",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.chosen_stop_requires_collective_decision",
+      "source_refs": [
+        "q6995L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "停靠选择须全体共同决定",
+      "assumptions": [
+        "不把全体决定误作全票一致且不直接生成停靠事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hometown_alias_transports_origin",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.hometown_alias_transports_origin",
+      "source_refs": [
+        "q6995L105Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "哈托彼亚和二相乐园同地",
+      "assumptions": [
+        "只代换已给地点等式 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "black_swan_requests_help_only_under_stated_need",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.black_swan_requests_help_only_under_stated_need",
+      "source_refs": [
+        "q6995L138Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "需要帮助则请求",
+      "assumptions": [
+        "不保证已经求援 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "black_swan_service_remains_conditional",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.black_swan_service_remains_conditional",
+      "source_refs": [
+        "q6995L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "列车需要忆者才履行效劳承诺",
+      "assumptions": [
+        "不保证此时返回 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pearl_promise_needs_time_and_reasonableness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.pearl_promise_needs_time_and_reasonableness",
+      "source_refs": [
+        "q6995L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真珠接待承诺有双条件",
+      "assumptions": [
+        "不升级无限满足愿望 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "full_moon_triggers_game_in_pearl_claim",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.full_moon_triggers_game_in_pearl_claim",
+      "source_refs": [
+        "q6995L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "满月触发游戏",
+      "assumptions": [
+        "每个时点实例化保留sort 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_moon_gap_is_not_one_year",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.current_moon_gap_is_not_one_year",
+      "source_refs": [
+        "q6995L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此次间隔十五年",
+      "assumptions": [
+        "不泛化全部历史固定周期 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "full_moon_triggers_rite_in_himeko_claim",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.full_moon_triggers_rite_in_himeko_claim",
+      "source_refs": [
+        "q6995L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姬子的满月仪式规则",
+      "assumptions": [
+        "未暗自合并此地幻月满盈和幻月满盈谓词 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "paid_tour_grants_close_view_not_response",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.paid_tour_grants_close_view_not_response",
+      "source_refs": [
+        "q6995L252Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "支付项目费用可近观",
+      "assumptions": [
+        "不推出星神回答或权柄 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "winning_prize_is_one_minute",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.winning_prize_is_one_minute",
+      "source_refs": [
+        "q6995L258Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "史料权柄分享一分钟",
+      "assumptions": [
+        "两层转述显式取内容，非永久星神 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "prize_duration_excludes_two_minutes",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.prize_duration_excludes_two_minutes",
+      "source_refs": [
+        "q6995L258Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "准确一分钟与两分钟不兼容",
+      "assumptions": [
+        "同次同人分享测量 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reported_planet_preserver_has_a_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.reported_planet_preserver_has_a_witness",
+      "source_refs": [
+        "q6995L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有人将星球保存画中",
+      "assumptions": [
+        "三个存在句不证明三人互异 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_fulfilment_excludes_known_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome1Checks.unknown_fulfilment_excludes_known_witness",
+      "source_refs": [
+        "q6995L262Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人知真相是对知识证人的否定",
+      "assumptions": [
+        "角色概括作为明确前提，不假设知识可反推真相 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

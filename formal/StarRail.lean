@@ -564,3 +564,7 @@ import StarRail.PenaconyFinale87346
 import StarRail.PenaconyFinale87346Extra
 import StarRail.PenaconyFinale8Graph
 import StarRail.PenaconyFinale8Checks
+import StarRail.PlanarcadiaWelcome16995
+import StarRail.PlanarcadiaWelcome16995Extra
+import StarRail.PlanarcadiaWelcome1Graph
+import StarRail.PlanarcadiaWelcome1Checks
