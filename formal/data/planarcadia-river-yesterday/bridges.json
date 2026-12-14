@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "reunion_statistics_only_sum_two_categories",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.reunion_statistics_only_sum_two_categories",
+      "source_refs": [
+        "q7763L4Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "22与59统计数加为81",
+      "assumptions": [
+        "未给抽样总体及类别互斥；不推出剩余19人行为或19个百分点实际群体 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "five_paintings_not_automatically_five_worlds",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.five_paintings_not_automatically_five_worlds",
+      "source_refs": [
+        "q7763L9Ref0",
+        "q7763L10Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "5幅作品描绘消失世界",
+      "assumptions": [
+        "没有画作与世界一一对应公理 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "alibi_is_evidence_claim",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.alibi_is_evidence_claim",
+      "source_refs": [
+        "q7763L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "存在所称异地证据",
+      "assumptions": [
+        "证据关系不自动转为真实唯一地点 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "helping_follows_classroom_completion",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.helping_follows_classroom_completion",
+      "source_refs": [
+        "q7763L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "幻影美玲完成布置后帮米娅",
+      "assumptions": [
+        "当前幻造教室承诺，不将现实死者恢复生存 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "third_year_duty_stays_inside_current_phantoms",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.third_year_duty_stays_inside_current_phantoms",
+      "source_refs": [
+        "q7763L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三年级学生离校前义务",
+      "assumptions": [
+        "在当前补办典礼场景，不能重置当前日历为1984 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_meeting_enables_claimed_self_deception",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.no_meeting_enables_claimed_self_deception",
+      "source_refs": [
+        "q7763L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不见面可以维持自欺解释",
+      "assumptions": [
+        "可以自欺不等于女儿真实身份和星空经历已证实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_curse_claim_is_local",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.current_curse_claim_is_local",
+      "source_refs": [
+        "q7763L229Ref0",
+        "q7763L234Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前自述无诅咒",
+      "assumptions": [
+        "不与童年诅咒自动矛盾，未强加永久疾病规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "modest_goal_is_sufficient_for_contentment",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.modest_goal_is_sufficient_for_contentment",
+      "source_refs": [
+        "q7763L251Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "修列车送至少一人即满意",
+      "assumptions": [
+        "不要求姬子本人永不离开，也不推已经送人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "defeating_opponent_has_necessary_requirement",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.defeating_opponent_has_necessary_requirement",
+      "source_refs": [
+        "q7763L339Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "胜敌需使其失能",
+      "assumptions": [
+        "抽象必要条件，反向不能保证获胜，不记录具体伤害手段 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "plan_cost_not_reversed_into_sufficient_victory",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.plan_cost_not_reversed_into_sufficient_victory",
+      "source_refs": [
+        "q7763L347Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "采用方案会失去游戏胜利",
+      "assumptions": [
+        "击败敌人与赢游戏不同目标 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "exhausting_wish_power_loses_game_chance",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.exhausting_wish_power_loses_game_chance",
+      "source_refs": [
+        "q7763L348Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "耗尽愿力的胜率代价",
+      "assumptions": [
+        "关系为角色判断，不添概率等式 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "qualification_judgment_keeps_moral_context",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.qualification_judgment_keeps_moral_context",
+      "source_refs": [
+        "q7763L350Ref0",
+        "q7763L351Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "放任无辜者无资格的道德判断",
+      "assumptions": [
+        "明确evaluation内容采纳，非宇宙命途客观规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "father_hypothesis_requires_some_helper",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.father_hypothesis_requires_some_helper",
+      "source_refs": [
+        "q7763L387Ref0",
+        "q7763L388Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "父亲推论成事需有人协助",
+      "assumptions": [
+        "存在量词不指定帮手身份，未把假如自画像当实际事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "evidence_claim_does_not_alone_separate_identities",
+      "lean_definition": "StarRail.PlanarcadiaRiver6Checks.evidence_claim_does_not_alone_separate_identities",
+      "source_refs": [
+        "q7763L16Ref0",
+        "q7763L407Ref0",
+        "q7763L408Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "异地证据陈述不能独立推出隆介与归寂不等",
+      "assumptions": [
+        "Unit实体状态非空且所有sort真，不使用空域；模型只说明需实际事件/唯一位置/时间身份桥接 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}

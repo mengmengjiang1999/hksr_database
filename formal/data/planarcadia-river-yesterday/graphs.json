@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-river-yesterday",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7763",
+      "title": "昨日的世界",
+      "raw_sha256": "ffd175520955bfa11fb663405f2e388f76a301ef289f385f8e10802a06df82a9",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "f15665f10afc4dd96d1f67e7fbf049e536d19a3c585ad1a7d39aae5bb63700bc",
+      "roots": [
+        "gnc77yfyaa6T1772183279834"
+      ],
+      "nodes": [
+        {
+          "id": "gnc77yfyaa6T1772183279834",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "gnc77yfyaa6T1772183279834"
+        ],
+        "terminals": [
+          "gnc77yfyaa6T1772183279834"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "gnc77yfyaa6T1772183279834": [
+            "gnc77yfyaa6T1772183279834"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
