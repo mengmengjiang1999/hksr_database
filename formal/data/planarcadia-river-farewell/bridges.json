@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "no_known_old_city_appearance",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.no_known_old_city_appearance",
+      "source_refs": [
+        "q7982L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无人知道故国原貌",
+      "assumptions": [
+        "不等于故国没有确定原貌 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "retreat_has_alternative_motives",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.retreat_has_alternative_motives",
+      "source_refs": [
+        "q7982L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿力枯竭或厌倦者选择入画",
+      "assumptions": [
+        "两个动机析取，不误并要求两者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "seen_death_claim_keeps_universal_strength",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.seen_death_claim_keeps_universal_strength",
+      "source_refs": [
+        "q7982L267Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "见过绘世者全已死的强原话",
+      "assumptions": [
+        "不替角色减弱为临终见者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "casper_tension_requires_lexical_temporal_and_life_bridges",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.casper_tension_requires_lexical_temporal_and_life_bridges",
+      "source_refs": [
+        "q7982L267Ref0",
+        "q7982L330Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "卡斯佩见过且现仍活会与全称冲突",
+      "assumptions": [
+        "需同一绘世、当前时点、活与已死排斥以及幻造种sort；对话发生本身不等于活着 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "other_kappa_may_have_entered_painting",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.other_kappa_may_have_entered_painting",
+      "source_refs": [
+        "q7982L288Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "其他河童未湮灭则可能已入画",
+      "assumptions": [
+        "最后河童限定现世，不由缺席认定全族灭绝 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "remaining_member_prevents_clan_disappearance",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.remaining_member_prevents_clan_disappearance",
+      "source_refs": [
+        "q7982L291Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "垢尝仍存在时族未消逝",
+      "assumptions": [
+        "只要前件仅存在，故土与记忆义务为独立内容 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "weary_prayer_is_conditional_hearsay",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.weary_prayer_is_conditional_hearsay",
+      "source_refs": [
+        "q7982L299Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "厌世者真诚祈愿有接引传言",
+      "assumptions": [
+        "转述需采纳；不宣称已对当前开拓者发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "eight_is_reported_team_size",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.eight_is_reported_team_size",
+      "source_refs": [
+        "q7982L339Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "卡斯佩报队伍八人",
+      "assumptions": [
+        "六伙伴躺地不动不是其直接说六人死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sole_survivors_still_depend_on_war_interpretation",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.sole_survivors_still_depend_on_war_interpretation",
+      "source_refs": [
+        "q7982L343Ref0",
+        "q7982L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两幸存者是战事解读下推测",
+      "assumptions": [
+        "不把开拓者猜测提升旁白事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "adoption_story_has_unspecified_painter",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.adoption_story_has_unspecified_painter",
+      "source_refs": [
+        "q7982L444Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有画师收养命名女婴",
+      "assumptions": [
+        "存在量词无具体姓名；未把后续人物补回 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "losing_game_does_not_erase_reported_sealing",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.losing_game_does_not_erase_reported_sealing",
+      "source_refs": [
+        "q7982L474Ref0",
+        "q7982L475Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未赢游戏与成功绘世界可并存",
+      "assumptions": [
+        "不同成败指标，不用全局失败解释抹除行动 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "wrapped_world_is_sufficient_for_barrier",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.wrapped_world_is_sufficient_for_barrier",
+      "source_refs": [
+        "q7982L478Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "画卷仍包裹则阻止染指",
+      "assumptions": [
+        "只充分条件；未包裹不自动有成功入侵 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ferry_promise_keeps_all_four_steps",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.ferry_promise_keeps_all_four_steps",
+      "source_refs": [
+        "q7982L485Ref0",
+        "q7982L486Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "渡画承诺须准备挑灵默念放河",
+      "assumptions": [
+        "整套前件和承诺内容显式采用，不仅念名 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ferry_promise_report_does_not_prove_crossing",
+      "lean_definition": "StarRail.PlanarcadiaRiver4Checks.ferry_promise_report_does_not_prove_crossing",
+      "source_refs": [
+        "q7982L486Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有承诺话语不意味着已经渡画",
+      "assumptions": [
+        "非空全sort反例；第5篇未引用 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
