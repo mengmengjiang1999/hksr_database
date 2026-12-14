@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "new_moon_promise_grants_permanent_divinity",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.new_moon_promise_grants_permanent_divinity",
+      "source_refs": [
+        "q7448L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姬子转述幻月永久权柄承诺，speaker不偷换",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "path_death_claim_carries_tens_of_amber_eras",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.path_death_claim_carries_tens_of_amber_eras",
+      "source_refs": [
+        "q7448L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命途消亡触发数十琥珀纪动荡量级",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "path_absorption_has_separate_sufficient_trigger",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.path_absorption_has_separate_sufficient_trigger",
+      "source_refs": [
+        "q7448L27Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "吞并也是独立触发，不要求同时消亡",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "real_prize_reading_is_not_only_one_minute",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.real_prize_reading_is_not_only_one_minute",
+      "source_refs": [
+        "q7448L31Ref0",
+        "q7448L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非恶毒玩笑或文字游戏才推出永久主人解释",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "incomplete_game_history_has_unrecorded_witness",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.incomplete_game_history_has_unrecorded_witness",
+      "source_refs": [
+        "q7448L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "并非每局记录转为存在未记录实际幻月游戏",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "former_reward_duration_remains_one_minute",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.former_reward_duration_remains_one_minute",
+      "source_refs": [
+        "q7448L34Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧奖赏一分钟与本次加码分离不立跨期矛盾",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "request_for_emissary_appointment_requires_becoming_aeon",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.request_for_emissary_appointment_requires_becoming_aeon",
+      "source_refs": [
+        "q7448L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "晋升请求有成神前件",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "belief_in_power_triggers_pearl_risk_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.belief_in_power_triggers_pearl_risk_claim",
+      "source_refs": [
+        "q7448L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相信掌权非实际掌权也可触发其社会预测",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "confirmed_company_ties_worsen_public_image_in_prediction",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.confirmed_company_ties_worsen_public_image_in_prediction",
+      "source_refs": [
+        "q7448L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仅公开接触减少不等解除合作",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "new_intelligence_triggers_sharing_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.new_intelligence_triggers_sharing_promise",
+      "source_refs": [
+        "q7448L127Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新情报才触发分享",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "disclosure_risk_keeps_alternative_outcomes",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.disclosure_risk_keeps_alternative_outcomes",
+      "source_refs": [
+        "q7448L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谎言或恐慌的两个风险不是共同实际化",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "train_statement_can_be_edited_and_distorted",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.train_statement_can_be_edited_and_distorted",
+      "source_refs": [
+        "q7448L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每言论可能被剪辑曲解，不说全部已被剪",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fighting_for_fans_is_promise_not_all_survive",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.fighting_for_fans_is_promise_not_all_survive",
+      "source_refs": [
+        "q7448L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "为粉丝作战承诺不保证全部获救",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tree_counterpart_is_not_known_to_exist",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.tree_counterpart_is_not_known_to_exist",
+      "source_refs": [
+        "q7448L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知是否对应真实物体的正侧未知",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tree_counterpart_is_not_known_absent_either",
+      "lean_definition": "StarRail.PlanarcadiaLaugh1Checks.tree_counterpart_is_not_known_absent_either",
+      "source_refs": [
+        "q7448L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知是否的反侧未知，不准确信无实体",
+      "assumptions": [
+        "来源内容需显式采纳；模态、时段、对象范围与证言主体保持不变 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
