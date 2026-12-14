@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "false_ending",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.false_ending",
+      "source_refs": [
+        "q5946L7Ref0",
+        "q5946L140Ref0",
+        "q5946L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "假象中的圆满结局被主角识破",
+      "assumptions": [
+        "保留浴室与酒店的不同呈现，不直接采纳其外部真值"
+      ]
+    },
+    {
+      "id": "same_request",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.same_request",
+      "source_refs": [
+        "q5946LO7Ref0",
+        "q5946LO8Ref0",
+        "q5946LO9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种唤醒话语内容相同但可能发话者不同",
+      "assumptions": [
+        "候选公式不同，重复选项不决定说话者"
+      ]
+    },
+    {
+      "id": "past_not_present",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.past_not_present",
+      "source_refs": [
+        "q5946L110Ref0",
+        "q5946L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前逃离监牢与此次自信分开",
+      "assumptions": [
+        "后者在开拓者信念可达状态求值"
+      ]
+    },
+    {
+      "id": "changing_scene",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.changing_scene",
+      "source_refs": [
+        "q5946L148Ref0",
+        "q5946L149Ref0",
+        "q5946L151Ref0",
+        "q5946L152Ref0",
+        "q5946L154Ref0",
+        "q5946L155Ref0",
+        "q5946L162Ref0",
+        "q5946L163Ref0",
+        "q5946L165Ref0",
+        "q5946L166Ref0",
+        "q5946L168Ref0",
+        "q5946L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两组记忆转场各有三次共用响应",
+      "assumptions": [
+        "只核对重用公式"
+      ]
+    },
+    {
+      "id": "visible_memory",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.visible_memory",
+      "source_refs": [
+        "q5946L162Ref0",
+        "q5946L163Ref0",
+        "q5946L201Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "允许回看与影像消失并存",
+      "assumptions": [
+        "影像消失不等于人物死亡"
+      ]
+    },
+    {
+      "id": "ordered_message",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.ordered_message",
+      "source_refs": [
+        "q5946L180Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先记住、再忘却和将来唤醒依次进入指令",
+      "assumptions": [
+        "不要求同一时点记得又忘记"
+      ]
+    },
+    {
+      "id": "choice",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.choice",
+      "source_refs": [
+        "q5946L183Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "人物提醒不要当作预言且强调自主选择",
+      "assumptions": [
+        "保留劝告与陈述两种言语行为"
+      ]
+    },
+    {
+      "id": "majority",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.majority",
+      "source_refs": [
+        "q5946L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "多数范围限定在艾利欧所见可能性之内",
+      "assumptions": [
+        "只对指向危机者推出相应危机"
+      ]
+    },
+    {
+      "id": "four_paths",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.four_paths",
+      "source_refs": [
+        "q6029L23Ref0",
+        "q5946L187Ref0",
+        "q5946L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赞达尔与末王预言都说四条，并都列出毁灭",
+      "assumptions": [
+        "分开谈判和卡芙卡转述的预言内容"
+      ]
+    },
+    {
+      "id": "fourth_hidden",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.fourth_hidden",
+      "source_refs": [
+        "q5946L188Ref0",
+        "q5946L189Ref0",
+        "q5946L190Ref0",
+        "q5946L191Ref0",
+        "q5946L192Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可见三条的名称，第四条被遮挡",
+      "assumptions": [
+        "不以其它篇章知识补字"
+      ]
+    },
+    {
+      "id": "distinct_strength",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.distinct_strength",
+      "source_refs": [
+        "q5946L181Ref0",
+        "q5946L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者判断危机不可避免强于对多数可能性的转述",
+      "assumptions": [
+        "两项独立采纳，不由多数推出必然"
+      ]
+    },
+    {
+      "id": "tuning",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.tuning",
+      "source_refs": [
+        "q5946L224Ref0",
+        "q5946L225Ref0",
+        "q5946L228Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "联络和调律局部有效，星期日仅承诺尽力",
+      "assumptions": [
+        "不预设全程成功"
+      ]
+    },
+    {
+      "id": "lost_grip",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.lost_grip",
+      "source_refs": [
+        "q5946L243Ref0",
+        "q5946L245Ref0",
+        "q5946L251Ref0",
+        "q5946L253Ref0",
+        "q5946L256Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救援中拉住主角却未能持续，黑塔救出的另有其人",
+      "assumptions": [
+        "区分意图、动作、持续时间和最终结果"
+      ]
+    },
+    {
+      "id": "two_sources",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.two_sources",
+      "source_refs": [
+        "q5934L88Ref0",
+        "q5946L259Ref0",
+        "q5946L260Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑天鹅只感知气息，星期日另报告外貌相同",
+      "assumptions": [
+        "不同见证者，外表相似不确定内在同一"
+      ]
+    },
+    {
+      "id": "foresight_only",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.foresight_only",
+      "source_refs": [
+        "q5946L263Ref0",
+        "q5946L264Ref0",
+        "q5946L266Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保护欲与预见结局的猜测分开",
+      "assumptions": [
+        "采用当句更正，不将预见当已经历"
+      ]
+    },
+    {
+      "id": "upstream",
+      "lean_definition": "StarRail.AmphoreusWandererChecks.upstream",
+      "source_refs": [
+        "q5946L272Ref0",
+        "q5946L273Ref0",
+        "q5946L274Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑天鹅行动与将来的敌对预测分开",
+      "assumptions": [
+        "不由违规推出当前已经全面敌对"
+      ]
+    }
+  ]
+}
