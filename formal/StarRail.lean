@@ -300,3 +300,7 @@ import StarRail.AmphoreusHonor5000
 import StarRail.AmphoreusHonor5000Extra
 import StarRail.AmphoreusHonorGraph
 import StarRail.AmphoreusHonorChecks
+import StarRail.AmphoreusGrove5001
+import StarRail.AmphoreusGrove5001Extra
+import StarRail.AmphoreusGroveGraph
+import StarRail.AmphoreusGroveChecks
