@@ -21,7 +21,8 @@
 | 喧哗与骚动·夜色名为温柔 | 1 篇，564 条组合记录，9 条剧情定理 | `3ce1701` | [#15](https://github.com/mengmengjiang1999/hksr_database/pull/15)，基于 #14 | [94 项测试、13007 条声明审计通过](penacony-tender-acceptance.md) |
 | 喧哗与骚动·午夜与疑案 | 3 篇，786 条组合记录，11 条剧情定理 | `a79d791` | [#16](https://github.com/mengmengjiang1999/hksr_database/pull/16)，基于 #15 | [94 项测试、13822 条声明审计通过](penacony-midnight-acceptance.md) |
 | 鸽群中的猫·调查与谈判 | 3 篇，735 条组合记录，14 条剧情定理 | `2b98efa` | [#17](https://github.com/mengmengjiang1999/hksr_database/pull/17)，基于 #16 | [94 项测试、14602 条声明审计通过](penacony-velvet-acceptance.md) |
-| 鸽群中的猫·酒店与证词 | 3 篇，748 条组合记录，12 条剧情定理 | `lean/03-02-02-behind-doors` | 基于 #17 单独交付 | [94 项测试、15381 条声明审计通过](penacony-doors-acceptance.md) |
+| 鸽群中的猫·酒店与证词 | 3 篇，748 条组合记录，12 条剧情定理 | `5b692cd` | [#18](https://github.com/mengmengjiang1999/hksr_database/pull/18)，基于 #17 | [94 项测试、15381 条声明审计通过](penacony-doors-acceptance.md) |
+| 鸽群中的猫·朝露公馆与往事 | 2 篇，508 条组合记录，11 条剧情定理 | `lean/03-02-03-dewlight` | 基于 #18 单独交付 | [94 项测试、15920 条声明审计通过](penacony-dewlight-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

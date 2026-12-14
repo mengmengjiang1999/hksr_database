@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "penacony-dewlight",
+  "scope": "鸽群中的猫·朝露公馆与往事",
+  "parts": [
+    {
+      "source_key": "mihoyo_wiki:2740",
+      "raw_sha256": "620441a12c6fa122e59fce6a9b3b92faf1e1331eed8a0696800901b42344d0fa",
+      "readings": "penacony-dewlight/2740.txt",
+      "namespace": "StarRail.PenaconyDewlight2740",
+      "extra_namespace": "StarRail.PenaconyDewlight2740Extra",
+      "label_readings": {
+        "注": "星期日的受害者清单批注",
+        "另注": "星期日的后续修订批注",
+        "亲爱的兄长": "知更鸟来信的收件人称呼",
+        "这是个极其危险的信号": "知更鸟来信叙述",
+        "致星期日": "老奥帝来信的收件人称呼",
+        "尊敬的橡木家主": "伊斯梅报告的收件人称呼",
+        "附件": "报告附件标签",
+        "多莱尼，折纸大学教授，灰短发，学生评价": "嫌疑人清单所引学生评价"
+      }
+    },
+    {
+      "source_key": "mihoyo_wiki:2741",
+      "raw_sha256": "558e8512fd576b069fe76aa581ffe418c69d3b13255988e822561dc045f8a91c",
+      "readings": "penacony-dewlight/2741.txt",
+      "namespace": "StarRail.PenaconyDewlight2741",
+      "extra_namespace": "StarRail.PenaconyDewlight2741Extra",
+      "label_readings": {
+        "游玩《钟表小子》外传·《仓鼠球骑士": "小游戏操作标题"
+      }
+    }
+  ],
+  "inherit": [
+    "jarilo-opening/stage.json",
+    "jarilo-winter/stage.json",
+    "jarilo-sun/stage.json",
+    "luofu-windswept/stage.json",
+    "luofu-tower/stage.json",
+    "luofu-farewell/stage.json",
+    "penacony-arrival/stage.json",
+    "penacony-reverie/stage.json",
+    "penacony-golden/stage.json",
+    "penacony-tender/stage.json",
+    "penacony-midnight/stage.json",
+    "penacony-velvet/stage.json",
+    "penacony-doors/stage.json"
+  ],
+  "graph_data": "penacony-dewlight/graphs.json",
+  "graph_namespace": "StarRail.PenaconyDewlightGraph",
+  "bridge_data": "penacony-dewlight/bridges.json"
+}
