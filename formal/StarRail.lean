@@ -428,3 +428,7 @@ import StarRail.AmphoreusHomeland5665
 import StarRail.AmphoreusHomeland5665Extra
 import StarRail.AmphoreusHomelandGraph
 import StarRail.AmphoreusHomelandChecks
+import StarRail.AmphoreusFirstSun5693
+import StarRail.AmphoreusFirstSun5693Extra
+import StarRail.AmphoreusFirstSunGraph
+import StarRail.AmphoreusFirstSunChecks

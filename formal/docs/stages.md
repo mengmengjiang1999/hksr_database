@@ -82,7 +82,8 @@
 | 在黎明升起时坠落·黎明啊，执耀于全世之终 | 1 篇，930 条组合记录，28 条剧情定理 | `f81f194` | [#76](https://github.com/mengmengjiang1999/hksr_database/pull/76)，基于 #75 | [100 项测试、42100 条声明审计通过](amphoreus-sunrise-acceptance.md) |
 | 因为太阳将要毁伤·英雄啊，兑现那染血的冀望 | 1 篇，216 条组合记录，26 条剧情定理 | `cf011bd` | [#77](https://github.com/mengmengjiang1999/hksr_database/pull/77)，基于 #76 | [100 项测试、42392 条声明审计通过](amphoreus-oath-acceptance.md) |
 | 因为太阳将要毁伤·母亲啊，暌离于冬去春来 | 1 篇，126 条组合记录，19 条剧情定理 | `779fb10` | [#78](https://github.com/mengmengjiang1999/hksr_database/pull/78)，基于 #77 | [100 项测试、42577 条声明审计通过](amphoreus-mother-acceptance.md) |
-| 因为太阳将要毁伤·英雄啊，回返那安宁的家乡 | 1 篇，987 条组合记录，26 条剧情定理 | `lean/04-05-03-homeland` | 基于 #78 单独交付 | [100 项测试、43640 条声明审计通过](amphoreus-homeland-acceptance.md) |
+| 因为太阳将要毁伤·英雄啊，回返那安宁的家乡 | 1 篇，987 条组合记录，26 条剧情定理 | `489d091` | [#79](https://github.com/mengmengjiang1999/hksr_database/pull/79)，基于 #78 | [100 项测试、43640 条声明审计通过](amphoreus-homeland-acceptance.md) |
+| 因为太阳将要毁伤·英雄啊，点燃那最初的骄阳 | 1 篇，574 条组合记录，22 条剧情定理 | `lean/04-05-04-first-sun` | 基于 #79 单独交付 | [100 项测试、44292 条声明审计通过](amphoreus-first-sun-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
