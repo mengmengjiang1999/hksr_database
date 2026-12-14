@@ -209,7 +209,8 @@
 | 明霄竞武试锋芒•上·潜迹狼烽，兽骇鸟惊 | 1 篇，101 条组合记录，14 条剧情定理 | `cd134c5` | [#203](https://github.com/mengmengjiang1999/hksr_database/pull/203)，基于 #202 | [132 项测试、88144 条声明审计通过](wardance-first-pursuit-acceptance.md) |
 | 明霄竞武试锋芒•上·诘辩无愧，折狱论非 | 1 篇，433 条组合记录，22 条剧情定理 | `f88e53f` | [#204](https://github.com/mengmengjiang1999/hksr_database/pull/204)，基于 #203 | [132 项测试、88631 条声明审计通过](wardance-first-trial-acceptance.md) |
 | 明霄竞武试锋芒•上·狼戾亡命，群凶未定 | 1 篇，158 条组合记录，16 条剧情定理 | `0431949` | [#205](https://github.com/mengmengjiang1999/hksr_database/pull/205)，基于 #204 | [132 项测试、88828 条声明审计通过](wardance-first-escape-acceptance.md) |
-| 明霄竞武试锋芒•下·烽举烟传，枕弧待战 | 1 篇，99 条组合记录，15 条剧情定理 | `lean/06-05-01-alarm` | 基于 #205 单独交付 | [132 项测试、88964 条声明审计通过](wardance-second-alarm-acceptance.md) |
+| 明霄竞武试锋芒•下·烽举烟传，枕弧待战 | 1 篇，99 条组合记录，15 条剧情定理 | `df70197` | [#206](https://github.com/mengmengjiang1999/hksr_database/pull/206)，基于 #205 | [132 项测试、88964 条声明审计通过](wardance-second-alarm-acceptance.md) |
+| 明霄竞武试锋芒•下·缕析条分，故事重问 | 1 篇，199 条组合记录，17 条剧情定理 | `lean/06-05-02-review` | 基于 #206 单独交付 | [132 项测试、89201 条声明审计通过](wardance-second-review-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
