@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "visible_fate_implies_multiple_paths",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.visible_fate_implies_multiple_paths",
+      "source_refs": [
+        "q7181L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命奴可见则猎手多路",
+      "assumptions": [
+        "保持充分条件方向 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_many_paths_prevents_stated_visibility",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.not_many_paths_prevents_stated_visibility",
+      "source_refs": [
+        "q7181L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非多路的逆否",
+      "assumptions": [
+        "没有无可见必无路的谬误 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_and_new_bounty_differ",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.old_and_new_bounty_differ",
+      "source_refs": [
+        "q7181L110Ref0",
+        "q7181L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧61亿与新0的跨段变化",
+      "assumptions": [
+        "不同时间参照的指标，不同刻互否 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "treating_original_as_current_creates_artificial_conflict",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.treating_original_as_current_creates_artificial_conflict",
+      "source_refs": [
+        "q7181L110Ref0",
+        "q7181L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "混同新旧指标才矛盾",
+      "assumptions": [
+        "错误同时间桥显式列出 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "chosen_shadow_counterfactual_has_fatal_result",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.chosen_shadow_counterfactual_has_fatal_result",
+      "source_refs": [
+        "q7181L88Ref0",
+        "q7181L89Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未制影子反事实世界的灾害后果",
+      "assumptions": [
+        "仅选中反事实世界，不推实际所有人死亡 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_surgery_total_not_any_known_number",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.unknown_surgery_total_not_any_known_number",
+      "source_refs": [
+        "q7181L164Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无已知受术人数而非人数不存在",
+      "assumptions": [
+        "正确否定存在已知项范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "at_most_three_answerable_questions",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.at_most_three_answerable_questions",
+      "source_refs": [
+        "q7181L142Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三问上限",
+      "assumptions": [
+        "答疑承诺内容，不强推已答3个 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "fourth_question_after_three_triggers_dismissal",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.fourth_question_after_three_triggers_dismissal",
+      "source_refs": [
+        "q7181L142Ref0",
+        "q7181L143Ref0",
+        "q7181L144Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "超过三问才逐客",
+      "assumptions": [
+        "未补143是否计入题数的歧义 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_this_round_winner_receives_all_power",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.each_this_round_winner_receives_all_power",
+      "source_refs": [
+        "q7181L189Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次胜者的全部权柄奖励",
+      "assumptions": [
+        "保留本次sort与承诺采用 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_this_round_winner_becomes_permanent",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.each_this_round_winner_becomes_permanent",
+      "source_refs": [
+        "q7181L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次新奖永久星神",
+      "assumptions": [
+        "不回溯改过去一分钟规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "new_reward_jointly_requires_same_winner",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.new_reward_jointly_requires_same_winner",
+      "source_refs": [
+        "q7181L189Ref0",
+        "q7181L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同一胜者获得两项新奖的跨段合成",
+      "assumptions": [
+        "新增本次确有胜者前提，来源宣告不自行生成人选 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "inability_to_see_does_not_remove_paths",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.inability_to_see_does_not_remove_paths",
+      "source_refs": [
+        "q7181L114Ref0",
+        "q7181L118Ref0",
+        "q7181L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "看不清而仍多路径的反例",
+      "assumptions": [
+        "119仅接近未证实118全因果解释 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "declared_reward_does_not_create_winner",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.declared_reward_does_not_create_winner",
+      "source_refs": [
+        "q7181L189Ref0",
+        "q7181L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "奖励规则无存在性承诺",
+      "assumptions": [
+        "当前可无胜者；另一条定理明确非空后才推出得奖者 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "promised_peaceful_end_not_already_fulfilled",
+      "lean_definition": "StarRail.PlanarcadiaTrial7Checks.promised_peaceful_end_not_already_fulfilled",
+      "source_refs": [
+        "q7181L97Ref0",
+        "q7181L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "侦探解苦与老死承诺尚非已实现",
+      "assumptions": [
+        "不预设游戏已胜或权能绝对兑现 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
