@@ -46,7 +46,8 @@
 | 落木逐火英雄纪·夜帷啊，轻遮那静默过往 | 1 篇，586 条组合记录，18 条剧情定理 | `04a40b1` | [#40](https://github.com/mengmengjiang1999/hksr_database/pull/40)，基于 #39 | [100 项测试、26333 条声明审计通过](amphoreus-night-acceptance.md) |
 | 落木逐火英雄纪·悬锋啊，请涤去你的血锈•上 | 1 篇，153 条组合记录，11 条剧情定理 | `dcd4819` | [#41](https://github.com/mengmengjiang1999/hksr_database/pull/41)，基于 #40 | [100 项测试、26525 条声明审计通过](amphoreus-rust-acceptance.md) |
 | 落木逐火英雄纪·金缕荡污浊 | 1 篇，159 条组合记录，13 条剧情定理 | `87b7c44` | [#42](https://github.com/mengmengjiang1999/hksr_database/pull/42)，基于 #41 | [100 项测试、26733 条声明审计通过](amphoreus-threads-acceptance.md) |
-| 落木逐火英雄纪·悬锋啊，请涤去你的血锈•下 | 1 篇，1030 条组合记录，24 条剧情定理 | `lean/04-01-08-blood-rust-finale` | 基于 #42 单独交付 | [100 项测试、27838 条声明审计通过](amphoreus-reunion-acceptance.md) |
+| 落木逐火英雄纪·悬锋啊，请涤去你的血锈•下 | 1 篇，1030 条组合记录，24 条剧情定理 | `5bd23a9` | [#43](https://github.com/mengmengjiang1999/hksr_database/pull/43)，基于 #42 | [100 项测试、27838 条声明审计通过](amphoreus-reunion-acceptance.md) |
+| 落木逐火英雄纪·魔女的科学剩宴 | 1 篇，246 条组合记录，16 条剧情定理 | `lean/04-01-09-scientific-feast` | 基于 #43 单独交付 | [100 项测试、28140 条声明审计通过](amphoreus-audience-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
