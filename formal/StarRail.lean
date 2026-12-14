@@ -376,3 +376,7 @@ import StarRail.AmphoreusReturn5183
 import StarRail.AmphoreusReturn5183Extra
 import StarRail.AmphoreusReturnGraph
 import StarRail.AmphoreusReturnChecks
+import StarRail.AmphoreusMirror5185
+import StarRail.AmphoreusMirror5185Extra
+import StarRail.AmphoreusMirrorGraph
+import StarRail.AmphoreusMirrorChecks

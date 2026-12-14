@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "interruption",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.interruption",
+      "source_refs": [
+        "q5010LT1Ref9",
+        "q5185LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "瓦尔特和星期日打断谒见与这次调查的前因",
+      "assumptions": [
+        "按同一次中断对照，当前篇未重演谒见"
+      ]
+    },
+    {
+      "id": "search_results",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.search_results",
+      "source_refs": [
+        "q5185L11Ref0",
+        "q5185L13Ref0",
+        "q5185L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第四面镜检索所得和瓦尔特的推断",
+      "assumptions": [
+        "称谓仅为检索结果，黑天鹅隐瞒保留信念范围"
+      ]
+    },
+    {
+      "id": "remote_visit",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.remote_visit",
+      "source_refs": [
+        "q5185L17Ref0",
+        "q5185L18Ref0",
+        "q5185L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "亲自前往与数据精神体抵达",
+      "assumptions": [
+        "亲临不要求肉身到达"
+      ]
+    },
+    {
+      "id": "connection",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.connection",
+      "source_refs": [
+        "q5185L19Ref0",
+        "q5185L21Ref0",
+        "q5185L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通信服务范围与公司网络直接覆盖分开",
+      "assumptions": [
+        "将目标星域纳入投射目标并假定联合技术可用"
+      ]
+    },
+    {
+      "id": "direct_only",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.direct_only",
+      "source_refs": [
+        "q5185L19Ref0",
+        "q5185L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "服务范围若等于直连范围会冲突",
+      "assumptions": [
+        "需额外假定任何可服务区域都受公司网络直接覆盖"
+      ]
+    },
+    {
+      "id": "instruments",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.instruments",
+      "source_refs": [
+        "q5185L29Ref0",
+        "q5185L33Ref0",
+        "q5185L37Ref0",
+        "q5185L49Ref0",
+        "q5185L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三面镜分工与实际准备情况",
+      "assumptions": [
+        "职务指令与已经完成的准备分列"
+      ]
+    },
+    {
+      "id": "likeness",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.likeness",
+      "source_refs": [
+        "q5185L1Ref0",
+        "q5185L39Ref0",
+        "q5185L41Ref0",
+        "q5185L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑塔选择精神体用本人形象",
+      "assumptions": [
+        "这次外观选择的主体为黑塔，不改开拓者载体"
+      ]
+    },
+    {
+      "id": "fourth",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.fourth",
+      "source_refs": [
+        "q5185L11Ref0",
+        "q5185L44Ref0",
+        "q5185L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第四镜前次协助与后来待命",
+      "assumptions": [
+        "待命只在额外交谈场景"
+      ]
+    },
+    {
+      "id": "actual_power",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.actual_power",
+      "source_refs": [
+        "q5185L34Ref0",
+        "q5185L50Ref0",
+        "q5185L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "最大功率与后悔时提出的较低功率",
+      "assumptions": [
+        "调低的要求只在早知颠簸的反事实情境"
+      ]
+    },
+    {
+      "id": "fan_account",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.fan_account",
+      "source_refs": [
+        "q5185L67Ref0",
+        "q5185L68Ref0",
+        "q5185L72Ref0",
+        "q5185L78Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旁白确信与黑塔对影子的判断",
+      "assumptions": [
+        "粉丝评价不保证全知，不确认本体在场"
+      ]
+    },
+    {
+      "id": "disclosure_limits",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.disclosure_limits",
+      "source_refs": [
+        "q5185L85Ref0",
+        "q5185L86Ref0",
+        "q5185L88Ref0",
+        "q5185L89Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自报名号与披露权限",
+      "assumptions": [
+        "接受来古士自述，只取协议为许可的必要条件"
+      ]
+    },
+    {
+      "id": "selection",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.selection",
+      "source_refs": [
+        "q5185L97Ref0",
+        "q5185L98Ref0",
+        "q5185L99Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可选总数与认为足够的三条相差178241",
+      "assumptions": [
+        "后者按来古士的信念，不推实际消耗和说服成效"
+      ]
+    },
+    {
+      "id": "threshold",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.threshold",
+      "source_refs": [
+        "q5185LT1Ref9",
+        "q5185L62Ref0",
+        "q5185L79Ref0",
+        "q5185L89Ref0",
+        "q5185L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "到入口与进入内部有不同条件",
+      "assumptions": [
+        "仅取此时帮助黑塔进入内部的方法，入内需借助来古士"
+      ]
+    },
+    {
+      "id": "warning_content",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.warning_content",
+      "source_refs": [
+        "q5185L112Ref0",
+        "q5185L113Ref0",
+        "q5185L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第三条命途与警告中的后果",
+      "assumptions": [
+        "后果仅在接受来古士的预测且无视警告强闯时推出，不指定大君"
+      ]
+    },
+    {
+      "id": "earlier_uncertainty",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.earlier_uncertainty",
+      "source_refs": [
+        "q5059L148Ref0",
+        "q5185L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "黑天鹅先前不知道与来古士后来说明并存",
+      "assumptions": [
+        "毁灭属于命途，未知限定先前知识可及状态"
+      ]
+    },
+    {
+      "id": "forecast",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.forecast",
+      "source_refs": [
+        "q5185L109Ref0",
+        "q5185L113Ref0",
+        "q5185L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预期放弃与强闯后果",
+      "assumptions": [
+        "得知后果为前提，放弃尝试还需排除一意强闯"
+      ]
+    },
+    {
+      "id": "indirect_service",
+      "lean_definition": "StarRail.AmphoreusMirrorChecks.indirect_service",
+      "source_refs": [
+        "q5185L19Ref0",
+        "q5185L21Ref0",
+        "q5185L62Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "无公司网络直连也能满足通信范围要求的局部模型",
+      "assumptions": [
+        "服务可及而直连不可及，模型只检查黑塔两项说法及目标可投射"
+      ]
+    }
+  ]
+}
