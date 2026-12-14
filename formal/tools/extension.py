@@ -8,6 +8,9 @@ import re
 import sys
 
 import assemble
+import bwiki_display
+import bwiki_readings
+from bwiki_provider import Provider
 import chapter_graph
 import clauses
 import corpus
@@ -34,6 +37,14 @@ def module_target(namespace):
     return ROOT / (namespace.replace(".", "/") + ".lean")
 
 
+def community(key):
+    return re.fullmatch(r"bwiki:sr:oldid:[1-9][0-9]*", key) is not None
+
+
+def bwiki():
+    return Provider(safe_data_path("bwiki-sources.json"), OUTPUTS / "gap-review", allow_reviewed_structure=True)
+
+
 def validate_config(config, config_path=None):
     if config.get("schema_version") != 1 or not config.get("parts"):
         raise ValueError("stage needs a supported schema and actual source parts")
@@ -41,7 +52,14 @@ def validate_config(config, config_path=None):
         raise ValueError("invalid stage ID")
     sources, modules, inputs = set(), set(), set()
     for part in config["parts"]:
-        if not re.fullmatch(r"mihoyo_wiki:\d+", part["source_key"]) or part["source_key"] in sources:
+        key = part["source_key"]
+        if community(key):
+            if len(config["parts"]) != 1 or "readings" not in part or "inline_choices" in part:
+                raise ValueError("community display evidence requires a separate numbered stage")
+            bwiki().entry(key)
+        elif not re.fullmatch(r"mihoyo_wiki:[1-9][0-9]*", key):
+            raise ValueError("unsupported stage source key")
+        if key in sources:
             raise ValueError("invalid or duplicate stage source")
         sources.add(part["source_key"])
         fields = ("pack", "ledger", "extra_pack", "extra_ledger")
@@ -77,7 +95,19 @@ EXTRA_WIKI = wiki_archive.index(read("additional-wiki.json"))
 def load(part):
     if "readings" not in part:
         return tuple(read(part[k]) for k in ("pack", "ledger", "extra_pack", "extra_ledger"))
-    number = part["source_key"].split(":")[1]
+    key = part["source_key"]
+    if community(key):
+        provider = bwiki()
+        snapshot = provider.export(key)
+        source = snapshot["source"]
+        if source["raw_sha256"] != part["raw_sha256"]:
+            raise ValueError("community reading source changed: " + key)
+        revision = str(source["page_revision"])
+        return bwiki_readings.compile_task(
+            provider, snapshot, safe_data_path(part["readings"]).read_text(),
+            "bw" + revision + "L", source["game_versions"][0], "review-" + revision,
+            part.get("label_readings"))
+    number = key.split(":")[1]
     snapshot = wiki_archive.snapshot(OUTPUTS, part["source_key"], EXTRA_WIKI)
     source = snapshot["source"]
     if source["key"] != part["source_key"] or source["raw_sha256"] != part["raw_sha256"]:
@@ -108,6 +138,15 @@ def verify_evidence(refs, previous, snapshots):
         if ref_id not in previous:
             grouped.setdefault(ref["source_key"], []).append(ref)
     for key, group in sorted(grouped.items()):
+        if community(key):
+            provider = bwiki()
+            if key not in snapshots:
+                snapshots[key] = provider.export(key)
+            if snapshots[key]["source"]["key"] != key:
+                raise ValueError("community snapshot identity differs from assigned evidence key")
+            provider.require_adoptable(snapshots[key])
+            provider.verify(snapshots[key], {"references": group})
+            continue
         if not re.fullmatch(r"mihoyo_wiki:\d+", key):
             raise ValueError("unsupported inherited evidence source key")
         if key not in snapshots:
@@ -164,7 +203,7 @@ def main():
 
 def process_stage(config_path, config, check, packs, ledgers, extras, extra_ledgers,
                   signatures, evidence, refs, verified_snapshots):
-    snapshots, graphs = [], []
+    snapshots, graphs, displays = [], [], []
     for part, ledger, extra_ledger in zip(config["parts"], ledgers, extra_ledgers):
         key = part["source_key"]
         if ledger["sources"] != [key] or extra_ledger["sources"] != [key]:
@@ -173,6 +212,9 @@ def process_stage(config_path, config, check, packs, ledgers, extras, extra_ledg
             raise ValueError("configured source has no verified semantic evidence")
         snapshot = verified_snapshots[key]
         snapshots.append(snapshot)
+        if community(key):
+            displays.append(bwiki_display.summary(snapshot))
+            continue
         for graph in snapshot["graphs"]:
             audit = chapter_graph.audit_graph(graph)
             if audit["unreachable"]: raise ValueError("stage source graph has unreachable nodes")
@@ -193,7 +235,12 @@ def process_stage(config_path, config, check, packs, ledgers, extras, extra_ledg
                              "edges": sum(g["audit"]["edge_count"] for g in graphs)}}
     namespace = config["graph_namespace"]
     header = "import StarRail.ChapterGraph\n\nnamespace " + namespace + "\n\nopen StarRail.StoryGraph\n"
-    generated.append((module_target(namespace), chapter_graph.render(graph_data, header, namespace)))
+    if displays:
+        graph_data["display_structure"], = displays
+        rendered = bwiki_display.render(graph_data["display_structure"], namespace)
+    else:
+        rendered = chapter_graph.render(graph_data, header, namespace)
+    generated.append((module_target(namespace), rendered))
     generated.append((safe_data_path(config["graph_data"]), json.dumps(graph_data, ensure_ascii=False, indent=2) + "\n"))
     if "bridge_data" in config:
         bridges = semantic_bridges.validate([read(config["bridge_data"])], refs)
