@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "prior_retirements_and_current_reappointment_are_distinct_events",
+      "lean_definition": "StarRail.WardanceA2Checks.prior_retirements_and_current_reappointment_are_distinct_events",
+      "source_refs": [
+        "q3704L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曾卸任和被召重任不同时间",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yanqing_defending_luofu_is_prediction_not_completed_match",
+      "lean_definition": "StarRail.WardanceA2Checks.yanqing_defending_luofu_is_prediction_not_completed_match",
+      "source_refs": [
+        "q3704L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "守擂是未来安排未保证实际比赛",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "lost_battlefield_swords_return_rule_is_zhuming_norm",
+      "lean_definition": "StarRail.WardanceA2Checks.lost_battlefield_swords_return_rule_is_zhuming_norm",
+      "source_refs": [
+        "q3704L37Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "战场失剑规则是朱明转述规范",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "honorable_retrieval_triggers_yunli_respect_promise",
+      "lean_definition": "StarRail.WardanceA2Checks.honorable_retrieval_triggers_yunli_respect_promise",
+      "source_refs": [
+        "q3704L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "堂正夺回触发心服承诺",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "defeating_defender_gives_rewards_but_only_possible_fame",
+      "lean_definition": "StarRail.WardanceA2Checks.defeating_defender_gives_rewards_but_only_possible_fame",
+      "source_refs": [
+        "q3704L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "奖品与可能扬名不同模态",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "early_return_consideration_requires_politeness",
+      "lean_definition": "StarRail.WardanceA2Checks.early_return_consideration_requires_politeness",
+      "source_refs": [
+        "q3704L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "考虑提前归剑需礼貌必要条件",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_every_general_is_frontline_specialist",
+      "lean_definition": "StarRail.WardanceA2Checks.not_every_general_is_frontline_specialist",
+      "source_refs": [
+        "q3704L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "否定全称给匿名反例不指定怀炎",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "huaiyan_denies_own_critical_intent_not_every_visitors_intent",
+      "lean_definition": "StarRail.WardanceA2Checks.huaiyan_denies_own_critical_intent_not_every_visitors_intent",
+      "source_refs": [
+        "q3704L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "怀炎否认自身意图不否认飞霄动机",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "jiaoqiu_introduction_names_two_aides",
+      "lean_definition": "StarRail.WardanceA2Checks.jiaoqiu_introduction_names_two_aides",
+      "source_refs": [
+        "q3704L128Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "椒丘与貊泽来源称谓",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "feixiao_visit_prediction_depends_on_finishing_sightseeing",
+      "lean_definition": "StarRail.WardanceA2Checks.feixiao_visit_prediction_depends_on_finishing_sightseeing",
+      "source_refs": [
+        "q3704L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "观景结束后亲访为预测",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "every_yanqing_sword_is_treasured_in_his_statement",
+      "lean_definition": "StarRail.WardanceA2Checks.every_yanqing_sword_is_treasured_in_his_statement",
+      "source_refs": [
+        "q3704L136Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "彦卿之剑都珍视不决定所有权争议",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revived_arbor_evidence_does_not_select_plot_cause",
+      "lean_definition": "StarRail.WardanceA2Checks.revived_arbor_evidence_does_not_select_plot_cause",
+      "source_refs": [
+        "q3704L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "建木复生证据不选择阴谋原因",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "yanqing_counterfactual_belief_does_not_establish_actual_duel",
+      "lean_definition": "StarRail.WardanceA2Checks.yanqing_counterfactual_belief_does_not_establish_actual_duel",
+      "source_refs": [
+        "q3704L137Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "反事实在信念内不证明发生决斗",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "appearance_based_robot_conjecture_does_not_establish_robot_identity",
+      "lean_definition": "StarRail.WardanceA2Checks.appearance_based_robot_conjecture_does_not_establish_robot_identity",
+      "source_refs": [
+        "q3704L105Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "机器人外貌猜测不作身份事实",
+      "assumptions": [
+        "言语力、回忆/现在、反事实/实际分离；inline玩家分支仅逐路径使用。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
