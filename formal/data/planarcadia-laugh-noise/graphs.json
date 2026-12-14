@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "stage": "planarcadia-laugh-noise",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7336",
+      "title": "嚎叫、白噪音，或个人的体验",
+      "raw_sha256": "bd517f95842350c1eb4482ac0e034062949a2d8b39ab4716b0597a3316b250c8",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "a6a18285d02e21d5a4e0d4fe4a668feb8f3a741714de5808c8a70813c34dc168",
+      "roots": [
+        "rofg8070kpjT1772180838141"
+      ],
+      "nodes": [
+        {
+          "id": "rofg8070kpjT1772180838141",
+          "successors": [
+            "s2j0m6t32roT1776860068902"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "s2j0m6t32roT1776860068902",
+          "successors": [
+            "an59hnt37qT1776860483572"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "an59hnt37qT1776860483572",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 3,
+        "edge_count": 2,
+        "roots": [
+          "rofg8070kpjT1772180838141"
+        ],
+        "terminals": [
+          "an59hnt37qT1776860483572"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "rofg8070kpjT1772180838141": [
+            "rofg8070kpjT1772180838141"
+          ],
+          "s2j0m6t32roT1776860068902": [
+            "rofg8070kpjT1772180838141",
+            "s2j0m6t32roT1776860068902"
+          ],
+          "an59hnt37qT1776860483572": [
+            "rofg8070kpjT1772180838141",
+            "s2j0m6t32roT1776860068902",
+            "an59hnt37qT1776860483572"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 3,
+    "edges": 2
+  }
+}

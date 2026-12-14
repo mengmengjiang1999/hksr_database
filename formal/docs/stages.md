@@ -141,7 +141,8 @@
 | 如是，众生欢笑不已·观光客的哲学 | 1 篇，217 条组合记录，15 条剧情定理 | `50f3cfb` | [#135](https://github.com/mengmengjiang1999/hksr_database/pull/135)，基于 #134 | [114 项测试、66698 条声明审计通过](planarcadia-laugh-tourist-acceptance.md) |
 | 如是，众生欢笑不已·在千禧年的阴影下 | 1 篇，368 条组合记录，14 条剧情定理 | `da20f8e` | [#136](https://github.com/mengmengjiang1999/hksr_database/pull/136)，基于 #135 | [114 项测试、67101 条声明审计通过](planarcadia-laugh-millennium-acceptance.md) |
 | 如是，众生欢笑不已·超级英雄的道德困境 | 1 篇，172 条组合记录，16 条剧情定理 | `294a212` | [#137](https://github.com/mengmengjiang1999/hksr_database/pull/137)，基于 #136 | [114 项测试、67311 条声明审计通过](planarcadia-laugh-dilemma-acceptance.md) |
-| 如是，众生欢笑不已·如果我们的语言是笑声 | 1 篇，96 条组合记录，14 条剧情定理 | `lean/05-03-04-language` | 基于 #137 单独交付 | [114 项测试、67442 条声明审计通过](planarcadia-laugh-language-acceptance.md) |
+| 如是，众生欢笑不已·如果我们的语言是笑声 | 1 篇，96 条组合记录，14 条剧情定理 | `476bbbd` | [#138](https://github.com/mengmengjiang1999/hksr_database/pull/138)，基于 #137 | [114 项测试、67442 条声明审计通过](planarcadia-laugh-language-acceptance.md) |
+| 如是，众生欢笑不已·嚎叫、白噪音，或个人的体验 | 1 篇，84 条组合记录，13 条剧情定理 | `lean/05-03-05-noise` | 基于 #138 单独交付 | [114 项测试、67556 条声明审计通过](planarcadia-laugh-noise-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
