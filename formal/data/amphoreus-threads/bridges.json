@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "no_superior_gods",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.no_superior_gods",
+      "source_refs": [
+        "q5149L5Ref0",
+        "q5149L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预言中的新世界里没有凌驾凡人之上的神",
+      "assumptions": [
+        "仅限阿格莱雅预测的未来语境"
+      ]
+    },
+    {
+      "id": "joke_acknowledged",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.joke_acknowledged",
+      "source_refs": [
+        "q5149L17Ref0",
+        "q5149L19Ref0",
+        "q5149L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅说明是安慰玩笑，缇宝称早已知道",
+      "assumptions": [
+        "不将玩笑内容当作实际计划"
+      ]
+    },
+    {
+      "id": "risk_of_notice",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.risk_of_notice",
+      "source_refs": [
+        "q5149L25Ref0",
+        "q5149L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通知可能带来失控风险",
+      "assumptions": [
+        "另需假定惊动公民会使渗透消息传开"
+      ]
+    },
+    {
+      "id": "perspective",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.perspective",
+      "source_refs": [
+        "q5149LO1Ref0",
+        "q5149LO2Ref0",
+        "q5149LO3Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三个交互动作均由阿格莱雅发起",
+      "assumptions": [
+        "按本节切换的视角核对意图归属"
+      ]
+    },
+    {
+      "id": "contact",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.contact",
+      "source_refs": [
+        "q5149LO3Ref0",
+        "q5149L68Ref0",
+        "q5149L69Ref0",
+        "q5149L75Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "伸臂与行动相符，两人心灵相通，阿格莱雅收回金线",
+      "assumptions": [
+        "按动作叙述核对主体"
+      ]
+    },
+    {
+      "id": "amulet",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.amulet",
+      "source_refs": [
+        "q5149L81Ref0",
+        "q5149L82Ref0",
+        "q5149L91Ref0",
+        "q5149L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "女孩肯定护身符问题，承诺注意危险并打算赠礼",
+      "assumptions": [
+        "限定心灵交流，未宣称已交付"
+      ]
+    },
+    {
+      "id": "city_cleanup",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.city_cleanup",
+      "source_refs": [
+        "q5057L134Ref0",
+        "q5149L96Ref0",
+        "q5149L124Ref0",
+        "q5149L132Ref0",
+        "q5149L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "稳定政局是承诺，余一处与清理完成分属不同时点",
+      "assumptions": [
+        "已清除的范围限这批标记威胁"
+      ]
+    },
+    {
+      "id": "civic_control",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.civic_control",
+      "source_refs": [
+        "q5149L142Ref0",
+        "q5149L143Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "管理权是临时托管，神谕破灭则预测公民重新掌握命运",
+      "assumptions": [
+        "采纳凯妮斯的说法并假设前件"
+      ]
+    },
+    {
+      "id": "political_time",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.political_time",
+      "source_refs": [
+        "q5149L145Ref0",
+        "q5149L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "过去接近半数反对与当下并非敌对分开",
+      "assumptions": [
+        "不确定投票比例的精确值"
+      ]
+    },
+    {
+      "id": "corrected_estimate",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.corrected_estimate",
+      "source_refs": [
+        "q5149L159Ref0",
+        "q5149L160Ref0",
+        "q5149L161Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "修正后估计包含本次共两次，本次使用后余一次",
+      "assumptions": [
+        "按最终估计减一次，不把初估当成另一个事实"
+      ]
+    },
+    {
+      "id": "succession_prediction",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.succession_prediction",
+      "source_refs": [
+        "q5149L159Ref0",
+        "q5149L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缇安接近极限，缇宝接替属于预测",
+      "assumptions": [
+        "不推断已经交接"
+      ]
+    },
+    {
+      "id": "clear_but_silent",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.clear_but_silent",
+      "source_refs": [
+        "q5149L168Ref0",
+        "q5149L169Ref0",
+        "q5149L170Ref0",
+        "q5149L171Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "看清神谕不保证得知胜负",
+      "assumptions": [
+        "采纳缇宁对清晰度与沉默的报告"
+      ]
+    },
+    {
+      "id": "story_condition",
+      "lean_definition": "StarRail.AmphoreusThreadsChecks.story_condition",
+      "source_refs": [
+        "q5149L173Ref0",
+        "q5149L174Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若白厄被选中，预言只是旁白",
+      "assumptions": [
+        "跨句合读，不由此断言前件或胜利"
+      ]
+    }
+  ]
+}

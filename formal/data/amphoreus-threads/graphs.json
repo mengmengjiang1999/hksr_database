@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-threads",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5149",
+      "title": "金缕荡污浊",
+      "raw_sha256": "cc3ff32dcefb982d1f5881f5a13ad598cffe7ddf46bac1ad27a2e4a31e3c5f94",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "4027167ea3f4cae5e05e47d3616c22e247feced33037e9ff2f44266ea13c036b",
+      "roots": [
+        "bmbk6a2u0uhT1743560116438"
+      ],
+      "nodes": [
+        {
+          "id": "bmbk6a2u0uhT1743560116438",
+          "successors": [
+            "8v0lp3w2rt9T1743561710087",
+            "h5phwq455k4T1743561720063"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "8v0lp3w2rt9T1743561710087",
+          "successors": [
+            "2s9fdcmsj25T1743561774254"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "h5phwq455k4T1743561720063",
+          "successors": [
+            "2s9fdcmsj25T1743561774254"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "2s9fdcmsj25T1743561774254",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 4,
+        "edge_count": 4,
+        "roots": [
+          "bmbk6a2u0uhT1743560116438"
+        ],
+        "terminals": [
+          "2s9fdcmsj25T1743561774254"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "bmbk6a2u0uhT1743560116438": [
+            "bmbk6a2u0uhT1743560116438"
+          ],
+          "8v0lp3w2rt9T1743561710087": [
+            "bmbk6a2u0uhT1743560116438",
+            "8v0lp3w2rt9T1743561710087"
+          ],
+          "h5phwq455k4T1743561720063": [
+            "bmbk6a2u0uhT1743560116438",
+            "h5phwq455k4T1743561720063"
+          ],
+          "2s9fdcmsj25T1743561774254": [
+            "bmbk6a2u0uhT1743560116438",
+            "8v0lp3w2rt9T1743561710087",
+            "2s9fdcmsj25T1743561774254"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 4,
+    "edges": 4
+  }
+}
