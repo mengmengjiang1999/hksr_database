@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "persistent_rescue_requires_first_breaking_moon",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.persistent_rescue_requires_first_breaking_moon",
+      "source_refs": [
+        "q7937L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不再受影响的必要先碎源条件",
+      "assumptions": [
+        "不反向推碎源可绝所有污染 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "not_breaking_moon_predicts_recurrence",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.not_breaking_moon_predicts_recurrence",
+      "source_refs": [
+        "q7937L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "源不先除则救后复发",
+      "assumptions": [
+        "角色警告范围 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tavern_exclusion_has_some_person",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.tavern_exclusion_has_some_person",
+      "source_refs": [
+        "q7937L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非人人可入蕴含某人不可入",
+      "assumptions": [
+        "不是人人不可入，不抹存在见证 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "present_sparkle_does_not_abandon_any_loving_fan",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.present_sparkle_does_not_abandon_any_loving_fan",
+      "source_refs": [
+        "q7937L134Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "火花仍在下的全称粉丝承诺",
+      "assumptions": [
+        "粉丝域限定爱她者，非全宇宙全人 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_local_escape_ship_disabled",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.each_local_escape_ship_disabled",
+      "source_refs": [
+        "q7937L289Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失灵仅本地外逃星船",
+      "assumptions": [
+        "不包含无sort前提的星穹列车 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tuning_relief_not_ignore_apocalypse",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.tuning_relief_not_ignore_apocalypse",
+      "source_refs": [
+        "q7937L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "平情绪与不能否认现实同存",
+      "assumptions": [
+        "不用心理能力推出物理安全 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "supplies_and_staff_shortage_can_both_be_reported",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.supplies_and_staff_shortage_can_both_be_reported",
+      "source_refs": [
+        "q7937L291Ref0",
+        "q7937L292Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "物资到位与缺人互不排斥",
+      "assumptions": [
+        "人力/物资不同资源域 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "destroyed_local_moon_not_global_permanent_safety",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.destroyed_local_moon_not_global_permanent_safety",
+      "source_refs": [
+        "q7937L69Ref0",
+        "q7937L98Ref0",
+        "q7937L238Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "局部妖月消除与全球负愿浓度仍高相容",
+      "assumptions": [
+        "显式共同模型采用三段真实内容，不泛化源效果 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "local_awaking_and_later_relapses_compatible",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.local_awaking_and_later_relapses_compatible",
+      "source_refs": [
+        "q7937L104Ref0",
+        "q7937L239Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此处群众清醒与站长后续复发相容",
+      "assumptions": [
+        "不同人群/时间，未加同时同域同义桥 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "failed_local_starships_do_not_include_every_ship",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.failed_local_starships_do_not_include_every_ship",
+      "source_refs": [
+        "q7937L289Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "局部全称不成为宇宙全称",
+      "assumptions": [
+        "实际全称式与拒绝全宇宙失灵的模型 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blocked_station_and_rescue_promise_not_completed_escape",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.blocked_station_and_rescue_promise_not_completed_escape",
+      "source_refs": [
+        "q7937L202Ref0",
+        "q7937L327Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通道堵塞可与救全体承诺并存",
+      "assumptions": [
+        "不把未来意向当已完成逃离 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hoping_for_comfort_dream_not_successful_rescue",
+      "lean_definition": "StarRail.PlanarcadiaShow2Checks.hoping_for_comfort_dream_not_successful_rescue",
+      "source_refs": [
+        "q7937L322Ref0",
+        "q7937L323Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "希望梦不是现实获救",
+      "assumptions": [
+        "也不反向认定真正救援必失败 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
