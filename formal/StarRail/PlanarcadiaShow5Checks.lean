@@ -105,8 +105,8 @@ theorem helping_revenge_does_not_mean_commanding (c : Context)
     adopt c 327 notOrdered assistanceNotCommand (fun _ => ()) () ∧
     adopt c 329 aided assistanceNotCommand (fun _ => ()) () ∧
     ¬assistanceNotCommand.relation () "驱使/2" [(),()] := by
-  simp [adopt,notOrdered,aided,reported,selectPart,q7981L327,q7981L329,
-    StarRail.Rich.Formula.Holds,assistanceNotCommand,StarRail.Rich.Term.eval]
+  simp [adopt,active1,active2,notOrdered,aided,reported,selectPart,q7981L327,q7981L329,
+    StarRail.Rich.Formula.Holds,assistanceNotCommand]
 
 theorem next_era_survival_requires_sated_husk (c : Context)
     (h : adopt c 537 foodReward m env s) (active : enabled c 537)

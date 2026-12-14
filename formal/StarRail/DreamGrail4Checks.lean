@@ -75,26 +75,26 @@ theorem recovery_conjecture_and_uninjured_claim_have_no_automatic_conflict :
     noMasterInjured.Holds compatibleClaims (fun _ => ()) () ∧
     ¬scottRecoveryGuess.Holds compatibleClaims (fun _ => ()) () := by
   simp [noMasterInjured,scottRecoveryGuess,reported,selectPart,q5696L66,q5697L674,
-    StarRail.Rich.Formula.Holds,compatibleClaims,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,compatibleClaims]
 
 theorem local_last_pair_allows_rider_on_train :
     q5696L104.Holds compatibleClaims (fun _ => ()) () ∧
     q5696L149.Holds compatibleClaims (fun _ => ()) () ∧
     q5696L150.Holds compatibleClaims (fun _ => ()) () ∧
     ¬compatibleClaims.relation () "全宇宙仅剩一对主从/0" [] := by
-  simp [q5696L104,q5696L149,q5696L150,StarRail.Rich.Formula.Holds,compatibleClaims,StarRail.Rich.Term.eval]
+  simp [q5696L104,q5696L149,q5696L150,StarRail.Rich.Formula.Holds,compatibleClaims]
 
 theorem absent_at_reunion_not_unsummoned_everywhere :
     notAtParty.Holds compatibleClaims (fun _ => ()) () ∧
     q5696L149.Holds compatibleClaims (fun _ => ()) () ∧
     ¬compatibleClaims.relation () "米哈伊尔全章从未被召/0" [] := by
   simp [notAtParty,reported,selectPart,q5696L127,q5696L149,
-    StarRail.Rich.Formula.Holds,compatibleClaims,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,compatibleClaims]
 
 theorem interrupted_command_not_universal_inefficacy :
     q5696L56.Holds compatibleClaims (fun _ => ()) () ∧
     ¬compatibleClaims.relation () "令咒在此宇宙永无效/0" [] := by
-  simp [q5696L56,StarRail.Rich.Formula.Holds,compatibleClaims,StarRail.Rich.Term.eval]
+  simp [q5696L56,StarRail.Rich.Formula.Holds,compatibleClaims]
 
 def recoverableHarm : Model Unit Unit where
   denote _ := ()
@@ -112,7 +112,7 @@ theorem reversible_harm_does_not_prove_no_injury :
     scottRecoveryGuess.Holds recoverableHarm (fun _ => ()) () ∧
     ¬noMasterInjured.Holds recoverableHarm (fun _ => ()) () := by
   simp [scottRecoveryGuess,noMasterInjured,reported,selectPart,q5697L675,q5697L674,q5696L66,
-    StarRail.Rich.Formula.Holds,recoverableHarm,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,recoverableHarm]
 
 def noWhistle : Model Unit Unit where
   denote _ := ()
@@ -157,6 +157,6 @@ theorem three_robin_commands_not_corporate_rights_transfer :
     q5696L142.Holds layeredSpeech (fun _ => ()) () ∧
     ¬layeredSpeech.relation () "阿斯娜商业权利已正式转移/0" [] := by
   simp [q5738L539,q5738L542,q5738L546,q5696L142,
-    StarRail.Rich.Formula.Holds,layeredSpeech,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,layeredSpeech]
 
 end StarRail.DreamGrail4Checks

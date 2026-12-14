@@ -124,17 +124,17 @@ theorem deposit_clause_not_full_price_forfeiture :
     depositRule.Holds nonAutomatic (fun _ => ()) () ∧
     ¬nonAutomatic.relation () "全款必被没收/0" [] := by
   simp [depositRule,reported,selectPart,q8139L138,StarRail.Rich.Formula.Holds,
-    nonAutomatic,StarRail.Rich.Term.eval]
+    nonAutomatic]
 
 theorem gift_intention_not_actual_gift_violation :
     q8139L40.Holds nonAutomatic (fun _ => ()) () ∧
     q8139L231.Holds nonAutomatic (fun _ => ()) () ∧
     ¬nonAutomatic.relation () "已直接赠予四百万/0" [] := by
-  simp [q8139L40,q8139L231,StarRail.Rich.Formula.Holds,nonAutomatic,StarRail.Rich.Term.eval]
+  simp [q8139L40,q8139L231,StarRail.Rich.Formula.Holds,nonAutomatic]
 
 theorem near_bankruptcy_not_completed_bankruptcy :
     teamPast.Holds nonAutomatic (fun _ => ()) () ∧
     ¬nonAutomatic.relation () "车队已依法破产/0" [] := by
   simp [teamPast,reported,selectPart,q8139L147,StarRail.Rich.Formula.Holds,
-    nonAutomatic,StarRail.Rich.Term.eval]
+    nonAutomatic]
 end StarRail.CityChallenge2Checks

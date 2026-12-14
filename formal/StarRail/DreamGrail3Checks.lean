@@ -51,24 +51,24 @@ def layeredSpeech : Model Unit Unit where
 theorem dream_minor_label_not_actual_age :
     q5738L462.Holds layeredSpeech (fun _ => ()) () ∧
     ¬layeredSpeech.relation () "开拓者现实未成年/0" [] := by
-  simp [q5738L462,StarRail.Rich.Formula.Holds,layeredSpeech,StarRail.Rich.Term.eval]
+  simp [q5738L462,StarRail.Rich.Formula.Holds,layeredSpeech]
 
 theorem mysterious_staff_question_not_identity_confirmation :
     q5738L566.Holds layeredSpeech (fun _ => ()) () ∧
     ¬layeredSpeech.relation () "谜之科员A已确认为Archer/0" [] := by
-  simp [q5738L566,StarRail.Rich.Formula.Holds,layeredSpeech,StarRail.Rich.Term.eval]
+  simp [q5738L566,StarRail.Rich.Formula.Holds,layeredSpeech]
 
 theorem defeat_and_destroy_command_alone_not_completed_destruction :
     q5738L675.Holds layeredSpeech (fun _ => ()) () ∧
     q5738L679.Holds layeredSpeech (fun _ => ()) () ∧
     ¬layeredSpeech.relation () "已解体/1" [()] := by
-  simp [q5738L675,q5738L679,StarRail.Rich.Formula.Holds,layeredSpeech,StarRail.Rich.Term.eval]
+  simp [q5738L675,q5738L679,StarRail.Rich.Formula.Holds,layeredSpeech]
 
 theorem memory_report_does_not_make_induced_grief_real_history :
     q5738L206.Holds layeredSpeech (fun _ => ()) () ∧
     q5697L504.Holds layeredSpeech (fun _ => ()) () ∧
     ¬layeredSpeech.relation () "开拓者真实经历幻觉事件/0" [] := by
-  simp [q5738L206,q5697L504,StarRail.Rich.Formula.Holds,layeredSpeech,StarRail.Rich.Term.eval]
+  simp [q5738L206,q5697L504,StarRail.Rich.Formula.Holds,layeredSpeech]
 
 def distinctProjection : Model String Unit where
   denote name := name
@@ -85,7 +85,7 @@ theorem self_as_catalyst_not_identity_with_historical_servant :
     selfCatalyst.Holds distinctProjection (fun _ => "") () ∧
     distinctProjection.denote "老奥帝" ≠ distinctProjection.denote "奥帝历史从者" := by
   simp [selfCatalyst,reported,selectPart,q5738L640,StarRail.Rich.Formula.Holds,
-    distinctProjection,StarRail.Rich.Term.eval]
+    distinctProjection]
 
 theorem two_masters_command_sets_can_coexist :
     q5738L539.Holds distinctProjection (fun _ => "") () ∧
@@ -96,7 +96,7 @@ theorem two_masters_command_sets_can_coexist :
     q5738L674.Holds distinctProjection (fun _ => "") () ∧
     distinctProjection.denote "知更鸟" ≠ distinctProjection.denote "开拓者" := by
   simp [q5738L539,q5738L542,q5738L546,q5738L667,q5738L669,q5738L674,
-    StarRail.Rich.Formula.Holds,distinctProjection,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,distinctProjection]
 
 def unspecifiedDuration : Model String Unit where
   denote name := name
@@ -140,5 +140,5 @@ theorem winning_local_battle_does_not_establish_entire_ritual_winner :
     q5738L679.Holds localBattle (fun _ => ()) () ∧
     ¬localBattle.relation () "同盟已赢得整个圣杯战争/0" [] := by
   simp [winnerClaim,reported,selectPart,q5738L594,q5738L679,
-    StarRail.Rich.Formula.Holds,localBattle,StarRail.Rich.Term.eval]
+    StarRail.Rich.Formula.Holds,localBattle]
 end StarRail.DreamGrail3Checks
