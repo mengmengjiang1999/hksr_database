@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "impostor_admits_earlier_meeting",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.impostor_admits_earlier_meeting",
+      "source_refs": [
+        "q7833L15Ref0",
+        "q7982L404Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归寂自认此前以绘世身份见面",
+      "assumptions": [
+        "新证言不覆写旧来源speaker与自称，身份对齐需采用揭露内容 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_attack_zero_is_scoped_claim",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.current_attack_zero_is_scoped_claim",
+      "source_refs": [
+        "q7833L52Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前攻击成功率为零的角色宣言",
+      "assumptions": [
+        "不是普遍所有攻击永远为零的物理定律 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "dice_claim_has_only_existential_event",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.dice_claim_has_only_existential_event",
+      "source_refs": [
+        "q7833L54Ref0",
+        "q7833L55Ref0",
+        "q7833L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "某万分之一事件在掷骰后成定数",
+      "assumptions": [
+        "存在量词而非∀事件操纵；不擅认哪个事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "serious_attack_is_warned_as_trap",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.serious_attack_is_warned_as_trap",
+      "source_refs": [
+        "q7833L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真攻击绘世会落计的警告",
+      "assumptions": [
+        "仅该行动范围，非永远不能制止绘世 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blade_now_reports_living_return",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.blade_now_reports_living_return",
+      "source_refs": [
+        "q7833L82Ref0",
+        "q7656L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本节活着回来是新增结果",
+      "assumptions": [
+        "区别前篇冒险意图，不把旧意图倒改为已发生 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "current_confinement_is_new_result",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.current_confinement_is_new_result",
+      "source_refs": [
+        "q7833L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前借兽口囚倏忽",
+      "assumptions": [
+        "囚禁不等于倏忽从此从所有域消失 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_mission_done_can_coexist_with_not_all",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.one_mission_done_can_coexist_with_not_all",
+      "source_refs": [
+        "q7833L91Ref0",
+        "q7833L92Ref0",
+        "q7833L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完成所谈任务与尚有别的任务共存",
+      "assumptions": [
+        "不把不定单任务强解释所有任务；加入游戏仍意图 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "intact_painting_protects_huishi_conditionally",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.intact_painting_protects_huishi_conditionally",
+      "source_refs": [
+        "q7833L98Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "画卷存在才不能杀绘世",
+      "assumptions": [
+        "不等于归寂不能进入画界，不是全体世界对象都无敌 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "possession_tension_needs_same_attempt_bridge",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.possession_tension_needs_same_attempt_bridge",
+      "source_refs": [
+        "q7982L91Ref0",
+        "q7982L104Ref0",
+        "q7833L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已附身与此前未成功附身的候选张力",
+      "assumptions": [
+        "必须相同尘灵/尝试/成功标准，且对齐上岸时与进入前；不可偷偷补第二次附身 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "infiltration_is_not_automatically_relic_contact",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.infiltration_is_not_automatically_relic_contact",
+      "source_refs": [
+        "q7833L98Ref0",
+        "q7833L105Ref0",
+        "q7982L478Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "潜入成功与画存在保护绘世可并存",
+      "assumptions": [
+        "潜入画界、杀绘世、触及遗骸是三个谓词，不因一件发生宣布全部限制被推翻 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "replacement_age_stays_in_opponent_claim",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.replacement_age_stays_in_opponent_claim",
+      "source_refs": [
+        "q7833L128Ref0",
+        "q7833L129Ref0",
+        "q7833L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "取代时六岁仍归对手叙述",
+      "assumptions": [
+        "姬子说谎言同时保留，定理并不确定真正隆介死亡年代 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_promise_requires_next_full_moon",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.old_promise_requires_next_full_moon",
+      "source_refs": [
+        "q7833L144Ref0",
+        "q7833L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧约在下次满月触发",
+      "assumptions": [
+        "红发女性和受诺者未明确不强定身份；不让阅读时序等于已兑现 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "simultaneous_locations_conflict_only_with_added_uniqueness",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.simultaneous_locations_conflict_only_with_added_uniqueness",
+      "source_refs": [
+        "q7833L110Ref0",
+        "q7833L153Ref0",
+        "q7763L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "多地现身需要额外唯一位置公理才成矛盾",
+      "assumptions": [
+        "显式两个不同地点的存在见证，无空域；不默认世界观服从单地点 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "declaration_of_plan_does_not_prove_new_disaster",
+      "lean_definition": "StarRail.PlanarcadiaRiver7Checks.declaration_of_plan_does_not_prove_new_disaster",
+      "source_refs": [
+        "q7833L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "威胁意图不等于灾难已发生",
+      "assumptions": [
+        "非空全sort反例，不否认后续可能应验 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
