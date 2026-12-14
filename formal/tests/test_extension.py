@@ -2,6 +2,7 @@ import copy
 import sys
 from pathlib import Path
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import chapter_graph
@@ -42,6 +43,35 @@ class ExtensionConfigurationTests(unittest.TestCase):
         data = config()
         with self.assertRaises(ValueError):
             extension.validate_config(data, extension.safe_data_path("test/graph.json"))
+
+    def test_chain_requires_ordered_complete_prefixes(self):
+        first, second = config(), config()
+        second["inherit"] = ["one.json"]
+        chain = {"inherit": ["one.json", "two.json"]}
+        with mock.patch.object(extension, "read", side_effect={"one.json": first, "two.json": second}.__getitem__):
+            self.assertEqual([p for _, p in extension.inherited_configs(chain, True)], [first, second])
+            second["inherit"] = []
+            with self.assertRaisesRegex(ValueError, "nonlinear"):
+                list(extension.inherited_configs(chain, True))
+            self.assertEqual(len(list(extension.inherited_configs(chain, False))), 2)
+
+    def test_same_source_new_evidence_is_verified_again(self):
+        key = "mihoyo_wiki:1"
+        snapshots = {key: {"source": {"key": key}}}
+        old = {"a": {"id": "a", "source_key": key}}
+        new = {"id": "b", "source_key": key}
+        with mock.patch.object(extension.corpus, "verify") as verify:
+            extension.verify_evidence(old, {}, snapshots)
+            extension.verify_evidence(old, old, snapshots)
+            extension.verify_evidence({**old, "b": new}, old, snapshots)
+        self.assertEqual([call.args[3]["references"] for call in verify.call_args_list],
+                         [[old["a"]], [new]])
+
+    def test_no_generation_in_chain_mode(self):
+        with mock.patch.object(sys, "argv", ["extension", "--config", "unused", "--chain"]), \
+                mock.patch("sys.stderr"), self.assertRaises(SystemExit) as caught:
+            extension.main()
+        self.assertEqual(caught.exception.code, 2)
 
 
 if __name__ == "__main__": unittest.main()

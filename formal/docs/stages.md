@@ -101,7 +101,8 @@
 | 于长夜重返大地·大地啊，承载万物的苦难 | 1 篇，500 条组合记录，25 条剧情定理 | `5c4aafb` | [#95](https://github.com/mengmengjiang1999/hksr_database/pull/95)，基于 #94 | [102 项测试、49964 条声明审计通过](amphoreus-earth-acceptance.md) |
 | 于长夜重返大地·大墓啊，深藏轮回的秘密 | 1 篇，656 条组合记录，32 条剧情定理 | `7c2c964` | [#96](https://github.com/mengmengjiang1999/hksr_database/pull/96)，基于 #95 | [102 项测试、50721 条声明审计通过](amphoreus-tomb-acceptance.md) |
 | 于长夜重返大地·重逢啊，笑泪相拥的约定 | 1 篇，270 条组合记录，24 条剧情定理 | `77a4f54` | [#97](https://github.com/mengmengjiang1999/hksr_database/pull/97)，基于 #96 | [102 项测试、51062 条声明审计通过](amphoreus-rendezvous-acceptance.md) |
-| 于长夜重返大地·诸神啊，奏响创世的凯歌 | 1 篇，159 条组合记录，20 条剧情定理 | `lean/04-07-09-paean` | 基于 #97 单独交付 | [102 项测试、51293 条声明审计通过](amphoreus-paean-acceptance.md) |
+| 于长夜重返大地·诸神啊，奏响创世的凯歌 | 1 篇，159 条组合记录，20 条剧情定理 | `e6d5786` | [#98](https://github.com/mengmengjiang1999/hksr_database/pull/98)，基于 #97 | [102 项测试、51293 条声明审计通过](amphoreus-paean-acceptance.md) |
+| 逐章验证工具 | 一次核对完整前序与全部剧情定理引用 | `lean/04-08-00-stage-checks` | 基于 #98 单独交付 | 107 项测试、51293 条声明审计通过 |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

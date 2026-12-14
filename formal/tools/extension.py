@@ -66,51 +66,99 @@ def validate_config(config, config_path=None):
             raise ValueError("bridge metadata must not alias other stage data")
 
 
+def read(relative):
+    return json.loads(safe_data_path(relative).read_text())
+
+
+def load(part):
+    if "readings" not in part:
+        return tuple(read(part[k]) for k in ("pack", "ledger", "extra_pack", "extra_ledger"))
+    number = part["source_key"].split(":")[1]
+    snapshot = json.loads((OUTPUTS / "quests" / (number + ".json")).read_text())
+    source = snapshot["source"]
+    if source["key"] != part["source_key"] or source["raw_sha256"] != part["raw_sha256"]:
+        raise ValueError("numbered reading source changed: " + part["source_key"])
+    return readings.compile_task(snapshot, safe_data_path(part["readings"]).read_text(),
+                                 "q" + number + "L", ",".join(source["game_versions"]) or "undated",
+                                 part.get("label_readings"), part.get("inline_choices", []))
+
+
+def inherited_configs(config, chain):
+    """A single traversal requires each predecessor to name exactly its prefix."""
+    prefix = []
+    for relative in config.get("inherit", []):
+        path = safe_data_path(relative)
+        prior = read(relative)
+        validate_config(prior, path)
+        if chain and (relative in prefix or prior.get("inherit", []) != prefix):
+            raise ValueError("nonlinear stage inheritance at " + relative)
+        prefix.append(relative)
+        yield path, prior
+
+
+def verify_evidence(refs, previous, snapshots):
+    """Check every newly introduced reference, even for an earlier source."""
+    grouped = {}
+    for ref_id, ref in refs.items():
+        # reference_index has already rejected any conflicting reused IDs.
+        if ref_id not in previous:
+            grouped.setdefault(ref["source_key"], []).append(ref)
+    for key, group in sorted(grouped.items()):
+        if not re.fullmatch(r"mihoyo_wiki:\d+", key):
+            raise ValueError("unsupported inherited evidence source key")
+        if key not in snapshots:
+            snapshots[key] = json.loads((OUTPUTS / "quests" / (key.split(":")[1] + ".json")).read_text())
+        snapshot = snapshots[key]
+        if snapshot["source"]["key"] != key:
+            raise ValueError("inherited snapshot identity differs from assigned evidence key")
+        corpus.verify(snapshot, OUTPUTS / "cloud/sources.sqlite3", ROOT.parent,
+                      {"references": group}, OUTPUTS / "cloud/raw")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--chain", action="store_true", help="check the entire ordered prefix in one run")
     args = parser.parse_args()
+    if args.chain and not args.check:
+        parser.error("--chain requires --check")
     config = json.loads(args.config.read_text())
     validate_config(config, args.config)
-    def read(relative): return json.loads(safe_data_path(relative).read_text())
-    def load(part):
-        if "readings" not in part:
-            return tuple(read(part[k]) for k in ("pack", "ledger", "extra_pack", "extra_ledger"))
-        number = part["source_key"].split(":")[1]
-        snapshot = json.loads((OUTPUTS / "quests" / (number + ".json")).read_text())
-        source = snapshot["source"]
-        if source["key"] != part["source_key"] or source["raw_sha256"] != part["raw_sha256"]:
-            raise ValueError("numbered reading source changed: " + part["source_key"])
-        return readings.compile_task(snapshot, safe_data_path(part["readings"]).read_text(),
-                                     "q" + number + "L", ",".join(source["game_versions"]) or "undated",
-                                     part.get("label_readings"), part.get("inline_choices", []))
-    packs, ledgers, extras, extra_ledgers = map(list, zip(*(load(p) for p in config["parts"])))
-    base = assemble.assemble(); base["deferred"] = []
-    known_packs = [json.loads((ROOT / "data/semantic-cases.json").read_text())]
-    known_packs += [json.loads(path.read_text()) for pattern in ("pack-rich-?.json", "pack-extra-?.json")
-                   for path in sorted((ROOT / "data").glob(pattern))]
-    for relative in config.get("inherit", []):
-        prior = read(relative)
-        validate_config(prior, safe_data_path(relative))
-        for part in prior["parts"]:
-            previous, _, previous_extra, _ = load(part)
-            known_packs.extend((previous, previous_extra))
-    base["references"] = list(clauses.reference_index(base, known_packs).values())
-    signatures = rich_model.validate_family(known_packs + packs + extras)
-    refs = clauses.reference_index(base, packs + extras)
-    # Cross-task context may cite inherited evidence. Recheck those snapshots
-    # too, so a standalone stage check never trusts an old reference ID alone.
+    parents = list(inherited_configs(config, args.chain))
+    base = assemble.assemble()
+    base["deferred"] = []
+    family = [json.loads((ROOT / "data/semantic-cases.json").read_text())]
+    family.extend(json.loads(p.read_text()) for pattern in ("pack-rich-?.json", "pack-extra-?.json")
+                  for p in sorted((ROOT / "data").glob(pattern)))
+    stages = [(args.config, config)]
+    if args.chain:
+        stages = parents + stages
+    else:
+        for _, prior in parents:
+            for part in prior["parts"]:
+                previous, _, extra, _ = load(part)
+                family.extend((previous, extra))
+    # No cache crosses a command boundary. Each stage sees only its own prefix.
+    refs = clauses.reference_index(base, family)
+    symbols = [{k: p[k] for k in ("relations", "measures")} for p in family]
     verified_snapshots = {}
-    for key in sorted({r["source_key"] for r in refs.values()}):
-        if not re.fullmatch(r"mihoyo_wiki:\d+", key):
-            raise ValueError("unsupported inherited evidence source key")
-        snapshot = json.loads((OUTPUTS / "quests" / (key.split(":")[1] + ".json")).read_text())
-        if snapshot["source"]["key"] != key:
-            raise ValueError("inherited snapshot identity differs from assigned evidence key")
-        corpus.verify(snapshot, OUTPUTS / "cloud/sources.sqlite3", ROOT.parent,
-                      {"references": [r for r in refs.values() if r["source_key"] == key]}, OUTPUTS / "cloud/raw")
-        verified_snapshots[key] = snapshot
+    verify_evidence(refs, {}, verified_snapshots)
+    for path, stage in stages:
+        packs, ledgers, extras, extra_ledgers = map(list, zip(*(load(p) for p in stage["parts"])))
+        symbols.extend({k: p[k] for k in ("relations", "measures")} for p in packs + extras)
+        signatures = rich_model.validate_family(symbols)
+        evidence = {**base, "references": list(refs.values())}
+        current = clauses.reference_index(evidence, packs + extras)
+        verify_evidence(current, refs, verified_snapshots)
+        evidence["references"] = list(current.values())
+        process_stage(path, stage, args.check, packs, ledgers, extras, extra_ledgers,
+                      signatures, evidence, current, verified_snapshots)
+        refs = current
+
+
+def process_stage(config_path, config, check, packs, ledgers, extras, extra_ledgers,
+                  signatures, evidence, refs, verified_snapshots):
     snapshots, graphs = [], []
     for part, ledger, extra_ledger in zip(config["parts"], ledgers, extra_ledgers):
         key = part["source_key"]
@@ -128,7 +176,6 @@ def main():
                            "exported_graph_sha256": chapter_graph.digest(graph), "roots": graph["roots"],
                            "nodes": [{k: n[k] for k in ("id", "successors", "reselect_marker")} for n in graph["nodes"]],
                            "audit": audit})
-    evidence = {**base, "references": list(refs.values())}
     dialogue = clauses.validate(ledgers, packs, snapshots, evidence, [], require_complete=True)
     extra_report = supplement.validate(extra_ledgers, extras, snapshots, evidence)
     generated = []
@@ -147,16 +194,16 @@ def main():
         bridges = semantic_bridges.validate([read(config["bridge_data"])], refs)
         generated.append((ROOT / ("ExtensionAudit" + namespace.split(".")[-1] + ".lean"), semantic_bridges.render(bridges)))
     # Complete all output ownership checks before the first file mutation.
-    if not args.check:
+    if not check:
         for target, _ in generated:
-            if target.resolve() == args.config.resolve():
+            if target.resolve() == config_path.resolve():
                 raise ValueError("generated output cannot overwrite its stage configuration")
             if target.suffix == ".lean" and target.exists():
                 previous = target.read_text()
                 if not (previous.startswith("-- Generated") or "-- BEGIN GENERATED SOURCE GRAPH DATA" in previous):
                     raise ValueError("refusing to replace a handwritten Lean module: " + str(target))
     for target, text in generated:
-        if args.check:
+        if check:
             if not target.exists() or target.read_text() != text:
                 raise ValueError("stage generated artifact differs: " + str(target))
         else:

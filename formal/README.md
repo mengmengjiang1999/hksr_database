@@ -262,6 +262,8 @@ python3 formal/tools/corpus.py export-all --database outputs/formal/cloud/source
 
 **2. 核对审核映射、逐条引用和已保存的 Lean 编码。**
 
+`--check --chain` 按顺序检查目标小节和全部前置小节。每一节只能引用本节和已核对的前文。后文新增的原文引用仍需核实，进程退出后不保留验证缓存。只核对单节生成结果时可去掉 `--chain`。Lean 验证会在一次导入中运行各节的 `#check`，再审计全库定理的公理依赖。
+
 ```bash
 python3 formal/tools/assemble.py --check
 python3 formal/tools/coverage.py
@@ -270,95 +272,7 @@ python3 formal/tools/semantic_bridges.py --check
 python3 formal/tools/clauses.py --check --require-complete
 python3 formal/tools/supplement.py --check
 python3 formal/tools/chapter_graph.py --check
-python3 formal/tools/extension.py --config formal/data/jarilo-opening/stage.json --check
-python3 formal/tools/extension.py --config formal/data/jarilo-winter/stage.json --check
-python3 formal/tools/extension.py --config formal/data/jarilo-sun/stage.json --check
-python3 formal/tools/extension.py --config formal/data/luofu-windswept/stage.json --check
-python3 formal/tools/extension.py --config formal/data/luofu-tower/stage.json --check
-python3 formal/tools/extension.py --config formal/data/luofu-farewell/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-arrival/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-reverie/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-golden/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-tender/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-midnight/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-velvet/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-doors/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-dewlight/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-shadow/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-robbery/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-enemy/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-stage/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-watchmaker/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-ascent/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-eighth/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-settlement/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-bells/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-stranger/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-awakening/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-echo/stage.json --check
-python3 formal/tools/extension.py --config formal/data/penacony-departure/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-descent/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-prayers/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-evening/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-ruins/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-night/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-rust/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-threads/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-reunion/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-audience/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-coreflame/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-strife/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-honor/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-grove/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-lament/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-steam/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-gates/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-rivals/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-throne/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-trail/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-spindle/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-olive/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-papyrus/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-debate/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-slumber/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-voyage/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-dewdrop/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-ferryman/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-meadows/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-senate/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-truth/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-return/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-mirror/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-starlight/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-scroll/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-chest/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-oracle/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-academy/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-ascent/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-descent-song/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-tablet/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-sunrise/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-oath/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-mother/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-homeland/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-first-sun/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-creation/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-years/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-first-day/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-wax/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-wind/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-nectar/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-sea/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-shadow/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-long-night/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-way-home/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-wanderer/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-memokeeper/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-solar/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-earth/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-tomb/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-rendezvous/stage.json --check
-python3 formal/tools/extension.py --config formal/data/amphoreus-paean/stage.json --check
+python3 formal/tools/extension.py --config formal/data/amphoreus-paean/stage.json --check --chain
 python3 -m unittest discover -s formal/tests -v
 ```
 
