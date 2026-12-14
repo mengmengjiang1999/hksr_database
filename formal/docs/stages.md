@@ -97,7 +97,8 @@
 | 于长夜重返大地·归途啊，近在咫尺难抵达 | 1 篇，167 条组合记录，17 条剧情定理 | `c82e31e` | [#91](https://github.com/mengmengjiang1999/hksr_database/pull/91)，基于 #90 | [102 项测试、48658 条声明审计通过](amphoreus-way-home-acceptance.md) |
 | 于长夜重返大地·旅者啊，徘徊中忘却失真 | 1 篇，279 条组合记录，16 条剧情定理 | `3f1f4c1` | [#92](https://github.com/mengmengjiang1999/hksr_database/pull/92)，基于 #91 | [102 项测试、48994 条声明审计通过](amphoreus-wanderer-acceptance.md) |
 | 于长夜重返大地·忆者啊，命途长河上溯洄 | 1 篇，89 条组合记录，18 条剧情定理 | `9cee9a8` | [#93](https://github.com/mengmengjiang1999/hksr_database/pull/93)，基于 #92 | [102 项测试、49138 条声明审计通过](amphoreus-memokeeper-acceptance.md) |
-| 于长夜重返大地·烈阳啊，为迷途照明前路 | 1 篇，179 条组合记录，22 条剧情定理 | `lean/04-07-05-solar` | 基于 #93 单独交付 | [102 项测试、49385 条声明审计通过](amphoreus-solar-acceptance.md) |
+| 于长夜重返大地·烈阳啊，为迷途照明前路 | 1 篇，179 条组合记录，22 条剧情定理 | `06e1555` | [#94](https://github.com/mengmengjiang1999/hksr_database/pull/94)，基于 #93 | [102 项测试、49385 条声明审计通过](amphoreus-solar-acceptance.md) |
+| 于长夜重返大地·大地啊，承载万物的苦难 | 1 篇，500 条组合记录，25 条剧情定理 | `lean/04-07-06-earth` | 基于 #94 单独交付 | [102 项测试、49964 条声明审计通过](amphoreus-earth-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 

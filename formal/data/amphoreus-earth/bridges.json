@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "another_wave",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.another_wave",
+      "source_refs": [
+        "q5932L5Ref0",
+        "q5932L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "眼前忆潮散去与再袭疑问",
+      "assumptions": [
+        "不推成永久消除"
+      ]
+    },
+    {
+      "id": "mistaken_identity",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.mistaken_identity",
+      "source_refs": [
+        "q5932L12Ref0",
+        "q5932L254Ref0",
+        "q5932L274Ref0",
+        "q5932L282Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "冒名者与荒笛指称不同",
+      "assumptions": [
+        "由叙述及海瑟音辨认得出，不因自称合并角色"
+      ]
+    },
+    {
+      "id": "apparent_survival",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.apparent_survival",
+      "source_refs": [
+        "q7160L162Ref0",
+        "q5932L19Ref0",
+        "q5932L254Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "陨落消息与丹恒早期判断对读",
+      "assumptions": [
+        "山之民并非荒笛"
+      ]
+    },
+    {
+      "id": "persistence",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.persistence",
+      "source_refs": [
+        "q5932L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "蜕生常规与受干预残留",
+      "assumptions": [
+        "采纳残忆解释"
+      ]
+    },
+    {
+      "id": "universality",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.universality",
+      "source_refs": [
+        "q5932L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "贪图不朽的全称判断",
+      "assumptions": [
+        "限残忆的观点与其指定生灵"
+      ]
+    },
+    {
+      "id": "recall_test",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.recall_test",
+      "source_refs": [
+        "q5932L71Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按预期应识得却不识得时排除此来源",
+      "assumptions": [
+        "明确把不合预期理解为否定条件句后件"
+      ]
+    },
+    {
+      "id": "other_sources",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.other_sources",
+      "source_refs": [
+        "q5932L79Ref0",
+        "q5932L80Ref0",
+        "q5932L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来自荒笛或开拓者为两种可能",
+      "assumptions": [
+        "后者可能性极小不代表不可能"
+      ]
+    },
+    {
+      "id": "puzzle",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.puzzle",
+      "source_refs": [
+        "q5932L107Ref0",
+        "q5932L108Ref0",
+        "q5932L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "出口封堵推出排水",
+      "assumptions": [
+        "机关规则且需确定所指出口"
+      ]
+    },
+    {
+      "id": "different_units",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.different_units",
+      "source_refs": [
+        "q5932L173Ref0",
+        "q5932L174Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五人为人群计数，三为代价计数",
+      "assumptions": [
+        "仅据疑似声影，不推三人"
+      ]
+    },
+    {
+      "id": "solidarity",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.solidarity",
+      "source_refs": [
+        "q5932L212Ref0",
+        "q5932L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "成为命运共同体成员要求同甘共苦",
+      "assumptions": [
+        "旧时谈话中预测损失未必兑现"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.responsibility",
+      "source_refs": [
+        "q5932L237Ref0",
+        "q5932L241Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹枫承担过去责任，时间倒转仍作同一选择",
+      "assumptions": [
+        "另需倒转情境可行"
+      ]
+    },
+    {
+      "id": "other_friends",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.other_friends",
+      "source_refs": [
+        "q5932L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "所选反事实中若换成另外战友仍作相同决定",
+      "assumptions": [
+        "不主张任何战友实际战死"
+      ]
+    },
+    {
+      "id": "reappearance",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.reappearance",
+      "source_refs": [
+        "q5932L279Ref0",
+        "q5932L324Ref0",
+        "q5932L325Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "吉奥刻勒斯重现与荒笛交易条件",
+      "assumptions": [
+        "重现限定忆灵形态"
+      ]
+    },
+    {
+      "id": "lives_in_memory",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.lives_in_memory",
+      "source_refs": [
+        "q5932L341Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不忘即活在记忆里",
+      "assumptions": [
+        "只在荒笛信念状态"
+      ]
+    },
+    {
+      "id": "new_route",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.new_route",
+      "source_refs": [
+        "q5932L350Ref0",
+        "q5932L360Ref0",
+        "q5932L361Ref0",
+        "q5932L362Ref0",
+        "q5932L369Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大地旧命运与代送生灵至星海的承诺",
+      "assumptions": [
+        "需托付且区分主体"
+      ]
+    },
+    {
+      "id": "handover",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.handover",
+      "source_refs": [
+        "q5932L379Ref0",
+        "q5932L382Ref0",
+        "q5932L388Ref0",
+        "q5932L414Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "授予许可、丹恒宣名与后来掌握层岩",
+      "assumptions": [
+        "另据未落入强夺之局"
+      ]
+    },
+    {
+      "id": "participation",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.participation",
+      "source_refs": [
+        "q5932L390Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若未尝试参与再创世则不满足问心无愧",
+      "assumptions": [
+        "只取必要条件"
+      ]
+    },
+    {
+      "id": "resolve",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.resolve",
+      "source_refs": [
+        "q5932L416Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若不受所述阻碍则具坚定之心",
+      "assumptions": [
+        "不逆推出必然救援成功"
+      ]
+    },
+    {
+      "id": "companions",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.companions",
+      "source_refs": [
+        "q5932L462Ref0",
+        "q5932L464Ref0",
+        "q5932L471Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓共鸣、实际找到与全员返回预测",
+      "assumptions": [
+        "区分感知状态与实际相见"
+      ]
+    },
+    {
+      "id": "helpers_at_work",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.helpers_at_work",
+      "source_refs": [
+        "q5932L473Ref0",
+        "q5932L474Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "列举的援助者尽力协助",
+      "assumptions": [
+        "只实例化两位且需人类论域假设"
+      ]
+    },
+    {
+      "id": "different_reports",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.different_reports",
+      "source_refs": [
+        "q5932L472Ref0",
+        "q5932L473Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条分支答复内容对照",
+      "assumptions": [
+        "不推出单一路径听到两段"
+      ]
+    },
+    {
+      "id": "motive_test",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.motive_test",
+      "source_refs": [
+        "q5932L479Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曾接触与记忆丧失和动机猜测",
+      "assumptions": [
+        "隐匿目的另采纳猜测"
+      ]
+    },
+    {
+      "id": "two_scales",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.two_scales",
+      "source_refs": [
+        "q5932L490Ref0",
+        "q5932L491Ref0",
+        "q5932L493Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本世未见与跨记忆问候两个尺度",
+      "assumptions": [
+        "同被捞起的是记忆"
+      ]
+    },
+    {
+      "id": "protection",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.protection",
+      "source_refs": [
+        "q5932L492Ref0",
+        "q5932L495Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保护努力和实际保护效果",
+      "assumptions": [
+        "效果来自海瑟音陈述"
+      ]
+    },
+    {
+      "id": "same_question_different_branches",
+      "lean_definition": "StarRail.AmphoreusEarthChecks.same_question_different_branches",
+      "source_refs": [
+        "q5932LO7Ref0",
+        "q5932LO8Ref0",
+        "q5932L472Ref0",
+        "q5932L473Ref0",
+        "q5932L474Ref0",
+        "q5932LO9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "同文选项位于不同节点，接不同答复后汇合",
+      "assumptions": [
+        "只核快照拓扑"
+      ]
+    }
+  ]
+}
