@@ -192,3 +192,9 @@ import StarRail.PenaconyEnemy2878
 import StarRail.PenaconyEnemy2878Extra
 import StarRail.PenaconyEnemyGraph
 import StarRail.PenaconyEnemyChecks
+import StarRail.PenaconyStage2877
+import StarRail.PenaconyStage2877Extra
+import StarRail.PenaconyStage2781
+import StarRail.PenaconyStage2781Extra
+import StarRail.PenaconyStageGraph
+import StarRail.PenaconyStageChecks
