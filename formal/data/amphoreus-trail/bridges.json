@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "funeral",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.funeral",
+      "source_refs": [
+        "q5055L42Ref0",
+        "q5058LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "上一节克拉特鲁斯未救活缇安与本节葬礼衔接",
+      "assumptions": [
+        "缇安葬礼与缇里西庇俄丝往事分属不同叙事层"
+      ]
+    },
+    {
+      "id": "common_wording",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.common_wording",
+      "source_refs": [
+        "q5006L114Ref0",
+        "q5058L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "梦中预言与阿格莱雅摘引的唯一见证者命题相同",
+      "assumptions": [
+        "采用相同旅途成员域，仅比较内容，不合并说话场景"
+      ]
+    },
+    {
+      "id": "two_questions",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.two_questions",
+      "source_refs": [
+        "q5058L127Ref0",
+        "q5058L128Ref0",
+        "q5058L131Ref0",
+        "q5058L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条黑板追问下均是从听神谕至即将启程约十年",
+      "assumptions": [
+        "重复分支不累加，非囚禁总时长"
+      ]
+    },
+    {
+      "id": "confined_inventor",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.confined_inventor",
+      "source_refs": [
+        "q5058L129Ref0",
+        "q5058L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自出生被囚而仍能学习发明，缇宁说实际用途限于送信",
+      "assumptions": [
+        "仅采纳复现中的讲述"
+      ]
+    },
+    {
+      "id": "unchanged",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.unchanged",
+      "source_refs": [
+        "q5058L212Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任一本次复现中的操作都不改变真实过往",
+      "assumptions": [
+        "操作须在本次复现范围内"
+      ]
+    },
+    {
+      "id": "unknown_helper",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.unknown_helper",
+      "source_refs": [
+        "q5058L212Ref0",
+        "q5058L376Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "曾有人相助且姐妹现已无法辨认那人",
+      "assumptions": [
+        "同一帮助谓词，未能辨认不等于此人不存在"
+      ]
+    },
+    {
+      "id": "knowledge_without_perception",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.knowledge_without_perception",
+      "source_refs": [
+        "q5058L374Ref0",
+        "q5058L375Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "看不见听不见今人与知道将有人重访记忆分开",
+      "assumptions": [
+        "重访只在往昔人物知识范围内"
+      ]
+    },
+    {
+      "id": "self_help",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.self_help",
+      "source_refs": [
+        "q5058L212Ref0",
+        "q5058L377Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "复现中未来自己帮过去自己启程不能推成改写过去",
+      "assumptions": [
+        "以缇宁的复现规则限制操作"
+      ]
+    },
+    {
+      "id": "one_witness",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.one_witness",
+      "source_refs": [
+        "q5058L290Ref0",
+        "q5058L291Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "预言中的再创世生还见证者和觐见奇迹者是同一个人",
+      "assumptions": [
+        "两人均在预言所指人群中，不扩及全宇宙"
+      ]
+    },
+    {
+      "id": "returning_when_lost",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.returning_when_lost",
+      "source_refs": [
+        "q5058L382Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "感到迷失时才触发重访请求",
+      "assumptions": [
+        "没有断言未来自己已经迷失"
+      ]
+    },
+    {
+      "id": "thousand_messengers",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.thousand_messengers",
+      "source_refs": [
+        "q5058L381Ref0",
+        "q5058L396Ref0",
+        "q5058L398Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记忆中转述的千片与纪事中千名信使数量相同",
+      "assumptions": [
+        "仅按数词比较，不额外建立逐个对应或应验全部预言"
+      ]
+    },
+    {
+      "id": "different_commands",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.different_commands",
+      "source_refs": [
+        "q5058L284Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "斜线左右命令内容可辨，不能当成同一句指令",
+      "assumptions": [
+        "按两项候选保留，未选定哪项生效"
+      ]
+    },
+    {
+      "id": "two_dates",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.two_dates",
+      "source_refs": [
+        "q5058L396Ref0",
+        "q5058L399Ref0",
+        "q5058L400Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相邻光历年号差为一百一十，若把百年苦旅限定为年号差一百则冲突",
+      "assumptions": [
+        "按同一起止年号计算，不由年号差推精确历时"
+      ]
+    },
+    {
+      "id": "historical_distance",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.historical_distance",
+      "source_refs": [
+        "q5055L273Ref0",
+        "q5058L400Ref0",
+        "q5058L401Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "人类逐火开启至悬锋终结两条纪事相差一千零六十一个年号",
+      "assumptions": [
+        "沿用同一光历，不换算月份"
+      ]
+    },
+    {
+      "id": "farewell_disagreement",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.farewell_disagreement",
+      "source_refs": [
+        "q5058L406Ref0",
+        "q5058L408Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若善意谎言同样算谎言且知识保真，遐蝶与缇宝的说法不相容",
+      "assumptions": [
+        "同一句明天见、同一评价时点，并采信双方内容"
+      ]
+    },
+    {
+      "id": "living_hope",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.living_hope",
+      "source_refs": [
+        "q5058L411Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每一所指时地都有人期待明天的预言兑现",
+      "assumptions": [
+        "按缇宝所说，见证人可随时空改变"
+      ]
+    },
+    {
+      "id": "hope_is_not_arrival",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.hope_is_not_arrival",
+      "source_refs": [
+        "q5058L412Ref0",
+        "q5058L413Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拥有引领明天的预言不能推出人人都有机会抵达",
+      "assumptions": [
+        "将人的论域限制在翁法罗斯，采信两人陈述"
+      ]
+    },
+    {
+      "id": "tomorrow_scope",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.tomorrow_scope",
+      "source_refs": [
+        "q5058L413Ref0",
+        "q5058L428Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若抵达蕴含有机会且两处同指一个明天，则誓愿中的众人不能覆盖全域",
+      "assumptions": [
+        "进一步采纳预言内容为真才有此限制"
+      ]
+    },
+    {
+      "id": "reuniting",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.reuniting",
+      "source_refs": [
+        "q5058L395Ref0",
+        "q5058L430Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "复现中有条件的重聚愿望与后来重逢约定并列",
+      "assumptions": [
+        "另假定冲破至暗的前件成立，不保证已经重逢"
+      ]
+    },
+    {
+      "id": "mutual_farewell",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.mutual_farewell",
+      "source_refs": [
+        "q5058L431Ref0",
+        "q5058L432Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双向告别中两人的再会愿望分别留在各自语境",
+      "assumptions": [
+        "缇安回应来源未明，不据此推出复活"
+      ]
+    },
+    {
+      "id": "custody",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.custody",
+      "source_refs": [
+        "q5058L442Ref0",
+        "q5058L446Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "继续无所作为时的掌控与预期归还各有条件和时间",
+      "assumptions": [
+        "采纳预测并另设无所作为，不把预期归还当作已经归还"
+      ]
+    },
+    {
+      "id": "separate_prophecies",
+      "lean_definition": "StarRail.AmphoreusTrailChecks.separate_prophecies",
+      "source_refs": [
+        "q5058L502Ref0",
+        "q5058L505Ref0",
+        "q5058L506Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者的死亡试炼与遐蝶相拥后离别分列",
+      "assumptions": [
+        "守住未来预叙，另设相拥，不指认所指生者为开拓者"
+      ]
+    }
+  ]
+}
