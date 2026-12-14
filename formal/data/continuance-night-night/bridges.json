@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "either_correct_conduct_or_perfect_king_suffices",
+      "lean_definition": "StarRail.GrailNight4Checks.either_correct_conduct_or_perfect_king_suffices",
+      "source_refs": [
+        "bw101647L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "圣剑两种充分条件是析取",
+      "assumptions": [
+        "未要求两项同时为真，来源所述规则采用"
+      ]
+    },
+    {
+      "id": "failed_sacred_power_excludes_both_sufficient_conditions",
+      "lean_definition": "StarRail.GrailNight4Checks.failed_sacred_power_excludes_both_sufficient_conditions",
+      "source_refs": [
+        "bw101647L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "失败时逐项排除充分条件",
+      "assumptions": [
+        "同一剑同状态且源规则真，不推其它全部能力"
+      ]
+    },
+    {
+      "id": "missing_reward_prevents_adopted_victory_claim",
+      "lean_definition": "StarRail.GrailNight4Checks.missing_reward_prevents_adopted_victory_claim",
+      "source_refs": [
+        "bw101647L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "武装勇士犒赏缺一不可",
+      "assumptions": [
+        "保留必要方向"
+      ]
+    },
+    {
+      "id": "three_necessities_do_not_suffice_for_victory",
+      "lean_definition": "StarRail.GrailNight4Checks.three_necessities_do_not_suffice_for_victory",
+      "source_refs": [
+        "bw101647L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三条件齐备仍未必已胜",
+      "assumptions": [
+        "共同非空模型、实际准备都真而胜利假"
+      ]
+    },
+    {
+      "id": "actual_arrival_counts_match_earlier_usual_counts",
+      "lean_definition": "StarRail.GrailNight4Checks.actual_arrival_counts_match_earlier_usual_counts",
+      "source_refs": [
+        "bw107885L172Ref0",
+        "bw101647L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后篇实际七对十四与前篇通常数一致",
+      "assumptions": [
+        "不同场景同数字不强同每个人的角色，主角/凛排除问题仍须报名与现场定义"
+      ]
+    },
+    {
+      "id": "alcohol_free_banquet_does_not_assign_trailblazer_age",
+      "lean_definition": "StarRail.GrailNight4Checks.alcohol_free_banquet_does_not_assign_trailblazer_age",
+      "source_refs": [
+        "bw101647L119Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有未成年不指明开拓者年龄",
+      "assumptions": [
+        "实际非空匿名来宾见证；不将饮品命名陈酿当酒精含量"
+      ]
+    },
+    {
+      "id": "titan_majority_exceeds_half_under_population_bridge",
+      "lean_definition": "StarRail.GrailNight4Checks.titan_majority_exceeds_half_under_population_bridge",
+      "source_refs": [
+        "bw101647L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "泰坦大多同行的严格多数读法",
+      "assumptions": [
+        "阈值明确同总体余数且两组无重叠覆盖，未给绝对人数"
+      ]
+    },
+    {
+      "id": "unique_friend_count_excludes_two",
+      "lean_definition": "StarRail.GrailNight4Checks.unique_friend_count_excludes_two",
+      "source_refs": [
+        "bw101647L81Ref0",
+        "bw101647L80Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "王跨过去未来只认一友与问交友不能直接合并",
+      "assumptions": [
+        "采用王计数断言；白厄问句不是第二友实际成立"
+      ]
+    },
+    {
+      "id": "ritual_magic_and_parallel_world_wish_power_are_different_steps",
+      "lean_definition": "StarRail.GrailNight4Checks.ritual_magic_and_parallel_world_wish_power_are_different_steps",
+      "source_refs": [
+        "bw101647L194Ref0",
+        "bw101647L220Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "注入魔力与从平行世界取愿力可相容",
+      "assumptions": [
+        "燃料用于何步骤必须保留，不能只比较魔力/愿力词面"
+      ]
+    },
+    {
+      "id": "capability_claims_and_lack_of_known_method_can_coexist",
+      "lean_definition": "StarRail.GrailNight4Checks.capability_claims_and_lack_of_known_method_can_coexist",
+      "source_refs": [
+        "bw101647L218Ref0",
+        "bw101647L220Ref0",
+        "bw101647L222Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可发动能力不等已知具体操作方法或实际开阵",
+      "assumptions": [
+        "非空方法域与反射知识可达，未知范围为∄已知方法"
+      ]
+    },
+    {
+      "id": "weapon_activation_only_then_supports_second_magic_level",
+      "lean_definition": "StarRail.GrailNight4Checks.weapon_activation_only_then_supports_second_magic_level",
+      "source_refs": [
+        "bw101647L218Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第二法级短暂奇迹需宝具能发动",
+      "assumptions": [
+        "不从作战计划提升为已经展示"
+      ]
+    },
+    {
+      "id": "asking_to_reassign_masters_does_not_spend_magic",
+      "lean_definition": "StarRail.GrailNight4Checks.asking_to_reassign_masters_does_not_spend_magic",
+      "source_refs": [
+        "bw101647L192Ref0",
+        "bw101647L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "询问重定主从不等已投入魔力",
+      "assumptions": [
+        "警告条件可成立但前件尚无；社区梗概叙述作为另层来源"
+      ]
+    },
+    {
+      "id": "spent_magic_and_actual_departure_conflict_only_if_warning_adopted",
+      "lean_definition": "StarRail.GrailNight4Checks.spent_magic_and_actual_departure_conflict_only_if_warning_adopted",
+      "source_refs": [
+        "bw101647L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "耗魔后无法离界需完整条件才与离界冲突",
+      "assumptions": [
+        "采用当前Lancer警告、投入已真、同一储备和无新增能力等持存桥；后节再审新情况"
+      ]
+    }
+  ]
+}
