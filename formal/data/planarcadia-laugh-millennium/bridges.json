@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "school_investigation_requires_principal_permission",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.school_investigation_requires_principal_permission",
+      "source_refs": [
+        "q7697L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "调查应先获同意的规范",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "storage_informant_claim_is_locally_unique",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.storage_informant_claim_is_locally_unique",
+      "source_refs": [
+        "q7697L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一告知者限这些档案存放地",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "no_reply_claim_excludes_reply_to_sent_message",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.no_reply_claim_excludes_reply_to_sent_message",
+      "source_refs": [
+        "q7697L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未回复任何所发消息不是不存在任何回复历史",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "busy_reply_request_allows_message_or_call",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.busy_reply_request_allows_message_or_call",
+      "source_refs": [
+        "q7697L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回消息或电话不要求两项都做",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "another_game_triggers_principal_staying_promise",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.another_game_triggers_principal_staying_promise",
+      "source_refs": [
+        "q7697L48Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "再遇幻月游戏才触发不离开承诺",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "teacher_has_no_heard_further_study_location",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.teacher_has_no_heard_further_study_location",
+      "source_refs": [
+        "q7697L73Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "教师没听说进修地非无地点",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "whiteboard_claims_no_known_old_fact",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.whiteboard_claims_no_known_old_fact",
+      "source_refs": [
+        "q7697L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白板对旧事不知道不等旧事不存在",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "local_event_year_arithmetic_yields_1984",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.local_event_year_arithmetic_yields_1984",
+      "source_refs": [
+        "q7697L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "1999减15为1984，仅事件年算式不证明全部毕业年份",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "old_assignment_rule_limits_to_clerical_work",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.old_assignment_rule_limits_to_clerical_work",
+      "source_refs": [
+        "q7697L166Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧时病弱任命限制不推如今仍病弱",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "physical_recovery_does_not_remove_reported_trauma",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.physical_recovery_does_not_remove_reported_trauma",
+      "source_refs": [
+        "q7697L245Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "身体大多好与心理伤未好可并存",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "happiness_promise_ranges_over_residents",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.happiness_promise_ranges_over_residents",
+      "source_refs": [
+        "q7697L290Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "居民幸福是承诺不保证都实际幸福",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "debate_stage_promise_keeps_desire_condition",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.debate_stage_promise_keeps_desire_condition",
+      "source_refs": [
+        "q7697L295Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "想要舞台才给舞台",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "rejecting_invitation_has_threatened_publicity_cost",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.rejecting_invitation_has_threatened_publicity_cost",
+      "source_refs": [
+        "q7697L298Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拒邀公众形象后果仍威胁性预测",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sole_public_defeat_opportunity_is_speaker_claim",
+      "lean_definition": "StarRail.PlanarcadiaLaugh2Checks.sole_public_defeat_opportunity_is_speaker_claim",
+      "source_refs": [
+        "q7697L299Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一公开击败机会为满愿说法非世界绝对规则",
+      "assumptions": [
+        "显式采用角色/档案内容且保持时点；不得从猜测、宣传或自责推出已证世界史实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
