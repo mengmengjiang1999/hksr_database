@@ -148,7 +148,8 @@
 | 如是，众生欢笑不已·我们赖以生存的隐喻 | 1 篇，60 条组合记录，13 条剧情定理 | `9e0db47` | [#142](https://github.com/mengmengjiang1999/hksr_database/pull/142)，基于 #141 | [114 项测试、67963 条声明审计通过](planarcadia-laugh-metaphors-acceptance.md) |
 | 如是，众生欢笑不已·血清恐惧症 | 1 篇，314 条组合记录，16 条剧情定理 | `4984aec` | [#143](https://github.com/mengmengjiang1999/hksr_database/pull/143)，基于 #142 | [114 项测试、68319 条声明审计通过](planarcadia-laugh-phobia-acceptance.md) |
 | 如是，众生欢笑不已·液态现代性的生成语法 | 1 篇，383 条组合记录，16 条剧情定理 | `b2db919` | [#144](https://github.com/mengmengjiang1999/hksr_database/pull/144)，基于 #143 | [117 项测试、68741 条声明审计通过](planarcadia-laugh-liquid-acceptance.md) |
-| 如是，众生欢笑不已·幸福，或致死的疾病 | 1 篇，341 条组合记录，17 条剧情定理 | `lean/05-03-11-happiness` | 基于 #144 单独交付 | [117 项测试、69123 条声明审计通过](planarcadia-laugh-happiness-acceptance.md) |
+| 如是，众生欢笑不已·幸福，或致死的疾病 | 1 篇，341 条组合记录，17 条剧情定理 | `dc6753a` | [#145](https://github.com/mengmengjiang1999/hksr_database/pull/145)，基于 #144 | [117 项测试、69123 条声明审计通过](planarcadia-laugh-happiness-acceptance.md) |
+| 如是，众生欢笑不已·乐园风雨后 | 1 篇，221 条组合记录，16 条剧情定理 | `lean/05-03-12-storm` | 基于 #145 单独交付 | [117 项测试、69383 条声明审计通过](planarcadia-laugh-storm-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
