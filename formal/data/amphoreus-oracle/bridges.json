@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "testimony",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.testimony",
+      "source_refs": [
+        "q5460L7Ref0",
+        "q5460L9Ref0",
+        "q5460L215Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "坠落目击、卫士检查与白厄公开宣告",
+      "assumptions": [
+        "前两项经克拉特鲁斯转述，未在此推断行凶者"
+      ]
+    },
+    {
+      "id": "mortal_limits",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.mortal_limits",
+      "source_refs": [
+        "q5460L57Ref0",
+        "q5460L84Ref0",
+        "q5430L271Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "血肉、灵魂、人性本源和神性分开",
+      "assumptions": [
+        "按临终回忆、写遗书时和后来传声三个时点采纳"
+      ]
+    },
+    {
+      "id": "final_wish",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.final_wish",
+      "source_refs": [
+        "q5460L66Ref0",
+        "q5460L87Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "想平静离开与判断不能平静离开",
+      "assumptions": [
+        "愿望不等于对将来实际方式的预言"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.inheritance",
+      "source_refs": [
+        "q5460L75Ref0",
+        "q5460L94Ref0",
+        "q5460L95Ref0",
+        "q5419L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿格莱雅预期白厄继承责任与白厄的承诺",
+      "assumptions": [
+        "分别采纳临终预期、遗书要求和早先承诺，不保证完成"
+      ]
+    },
+    {
+      "id": "commission",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.commission",
+      "source_refs": [
+        "q5430L285Ref0",
+        "q5460L194Ref0",
+        "q5460L196Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从委托到神性封存",
+      "assumptions": [
+        "完成来自哈托努斯的独立报告，不是由委托推出"
+      ]
+    },
+    {
+      "id": "hearing",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.hearing",
+      "source_refs": [
+        "q5460L194Ref0",
+        "q5460L197Ref0",
+        "q5460L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能否听到仍未知",
+      "assumptions": [
+        "两侧都不知分别给出能听见与不能听见的可及状态"
+      ]
+    },
+    {
+      "id": "greeting",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.greeting",
+      "source_refs": [
+        "q5460L201Ref0",
+        "q5460L202Ref0",
+        "q5460L203Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "旧友会微笑的条件",
+      "assumptions": [
+        "同时要求世界破碎和目睹白厄率众反抗，未实名化"
+      ]
+    },
+    {
+      "id": "protection_lost",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.protection_lost",
+      "source_refs": [
+        "q5460L215Ref0",
+        "q5460L222Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保护消失与听众的共识",
+      "assumptions": [
+        "取当前城中演讲语境，听众的知识限各自可及状态"
+      ]
+    },
+    {
+      "id": "remaining",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.remaining",
+      "source_refs": [
+        "q5419L167Ref0",
+        "q5460L273Ref0",
+        "q5460L404Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未归还火种与仍需征服的泰坦计数不同",
+      "assumptions": [
+        "接受两段各自时点的说法，刻法勒属于泰坦且与艾格勒相异"
+      ]
+    },
+    {
+      "id": "trust_in_people",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.trust_in_people",
+      "source_refs": [
+        "q5460L281Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "创世付出的唯一性与白厄对公民的承诺",
+      "assumptions": [
+        "取白厄对自身责任的理解，不推创世必然成功"
+      ]
+    },
+    {
+      "id": "decision",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.decision",
+      "source_refs": [
+        "q5460L319Ref0",
+        "q5460L326Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完成逐火后交还决定权",
+      "assumptions": [
+        "只在白厄想象中接收阿格莱雅的条件请求"
+      ]
+    },
+    {
+      "id": "perspectives",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.perspectives",
+      "source_refs": [
+        "q5460L348Ref0",
+        "q5460L350Ref0",
+        "q5460L351Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄自觉改变与昔涟认为未变",
+      "assumptions": [
+        "各自视角分立，未指定同一属性"
+      ]
+    },
+    {
+      "id": "candidates",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.candidates",
+      "source_refs": [
+        "q5460L383Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三百侠盗与诡计神职的唯一候选",
+      "assumptions": [
+        "人数属传说，唯一性限定阿格莱雅信念世界中的命运候选"
+      ]
+    },
+    {
+      "id": "lie_tension",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.lie_tension",
+      "source_refs": [
+        "q5460L386Ref0",
+        "q5460L388Ref0",
+        "q5419L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "谎言永远为假与谎言可能成真的冲突条件",
+      "assumptions": [
+        "须同一对象兼具谎言和假象资格、所有受影响者都相信且旧断言排斥当前一切成真可能"
+      ]
+    },
+    {
+      "id": "public_opinion",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.public_opinion",
+      "source_refs": [
+        "q5460L401Ref0",
+        "q5460L402Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公民全城支持与对谋害者的归因",
+      "assumptions": [
+        "后者仍在公民的信念中，警报尚未解除"
+      ]
+    },
+    {
+      "id": "missing",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.missing",
+      "source_refs": [
+        "q5460L402Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知道凯妮斯所在",
+      "assumptions": [
+        "不否认有一个实际位置"
+      ]
+    },
+    {
+      "id": "hypotheses",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.hypotheses",
+      "source_refs": [
+        "q5460L419Ref0",
+        "q5460L421Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "秘法与金网两种解释",
+      "assumptions": [
+        "分别采纳白厄记得的推测和赛飞儿的判断，不设互斥"
+      ]
+    },
+    {
+      "id": "commitment",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.commitment",
+      "source_refs": [
+        "q5460L409Ref0",
+        "q5460L426Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄只提一项请求，赛飞儿额外承诺牵制盗火者",
+      "assumptions": [
+        "承诺不提升为实际完成"
+      ]
+    },
+    {
+      "id": "repeated_questions",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.repeated_questions",
+      "source_refs": [
+        "q5460LO3Ref0",
+        "q5460LO4Ref0",
+        "q5460L57Ref0",
+        "q5460L127Ref0",
+        "q5460L84Ref0",
+        "q5460L154Ref0",
+        "q5460L176Ref0",
+        "q5460L224Ref0",
+        "q5460L194Ref0",
+        "q5460L242Ref0",
+        "q5460L198Ref0",
+        "q5460L246Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两对分支的关键语句与各自后继相同",
+      "assumptions": [
+        "只比较对应回忆、遗书、封存和听觉疑问"
+      ]
+    },
+    {
+      "id": "three_responses",
+      "lean_definition": "StarRail.AmphoreusOracleChecks.three_responses",
+      "source_refs": [
+        "q5460L176Ref0",
+        "q5460LO7Ref0",
+        "q5460LO8Ref0",
+        "q5460LO9Ref0",
+        "q5460L273Ref0",
+        "q5460L442Ref0",
+        "q5460L611Ref0",
+        "q5460L319Ref0",
+        "q5460L488Ref0",
+        "q5460L657Ref0",
+        "q5460L388Ref0",
+        "q5460L557Ref0",
+        "q5460L726Ref0",
+        "q5460L426Ref0",
+        "q5460L595Ref0",
+        "q5460L764Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "演讲三种回应后仍有相同的四个关键命题",
+      "assumptions": [
+        "按对应分支对齐征服对象、创世决定、谎言和保护承诺"
+      ]
+    }
+  ]
+}
