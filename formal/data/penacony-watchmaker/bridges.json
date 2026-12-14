@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "oath_is_conditional",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.oath_is_conditional",
+      "source_refs": [
+        "q2801L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若食言，梦主誓言的条件后果是受诅咒。",
+      "assumptions": [
+        "只检验誓言内容，不假定曾食言或陈述均真。"
+      ]
+    },
+    {
+      "id": "path_may_outlast_aeon",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.path_may_outlast_aeon",
+      "source_refs": [
+        "q2801L42Ref0",
+        "q2801L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从消亡规则可推出旧日星神留下无主命途。",
+      "assumptions": [
+        "采纳瓦尔特的说法，将该星神陨落解释为消亡。"
+      ]
+    },
+    {
+      "id": "promise_requires_negotiation_result",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.promise_requires_negotiation_result",
+      "source_refs": [
+        "q2801L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "星期日的承诺在谈判结果允许时才适用。",
+      "assumptions": [
+        "需兑现承诺且满足谈判条件，不假设瓦尔特已被归还。"
+      ]
+    },
+    {
+      "id": "adoptive_father",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.adoptive_father",
+      "source_refs": [
+        "q2801L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按歌斐木的身份同一可回指收养者。",
+      "assumptions": [
+        "使用现在的称谓指同一人，不把任职时间提前。"
+      ]
+    },
+    {
+      "id": "last_attempt_and_fall",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.last_attempt_and_fall",
+      "source_refs": [
+        "q2801L109Ref0",
+        "q2801L111Ref0",
+        "q2801L112Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第137次尝试飞起后坠地，随后死亡。",
+      "assumptions": [
+        "取兄妹养鸟旧事的时间标签，排除假设留庭的结局。"
+      ]
+    },
+    {
+      "id": "success_without_redemption",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.success_without_redemption",
+      "source_refs": [
+        "q2801L140Ref0",
+        "q2801L141Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "逐梦客商业成功却没有实现赎回孩子的愿望。",
+      "assumptions": [
+        "只取星期日回述的实际路线。"
+      ]
+    },
+    {
+      "id": "paradise_requires_someone_awake",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.paradise_requires_someone_awake",
+      "source_refs": [
+        "q2801L198Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按星期日的说法，维持乐园需要至少一人持续清醒。",
+      "assumptions": [
+        "维护条件成立，仅推存在，不推唯一性或身份。"
+      ]
+    },
+    {
+      "id": "name_stable_across_transcriptions",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.name_stable_across_transcriptions",
+      "source_refs": [
+        "q2802L157Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "姓名连写的两种切分都保留同一全名。",
+      "assumptions": [
+        "只取两个候选的共同结论。"
+      ]
+    },
+    {
+      "id": "title_does_not_determine_object",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.title_does_not_determine_object",
+      "source_refs": [
+        "q2802L176Ref0",
+        "q2802L245Ref0",
+        "q2802L246Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被称为怀表的罗盘不属于怀表。",
+      "assumptions": [
+        "按叙述连续指向同一件赠礼，区分称谓与类别。"
+      ]
+    },
+    {
+      "id": "ballot_results_mutually_exclusive",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.ballot_results_mutually_exclusive",
+      "source_refs": [
+        "q2802L183Ref0",
+        "q2802L186Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "二比一与全票赞成不能描述同一次投票结果。",
+      "assumptions": [
+        "假设同一场景同一统计对象，全票通过意味着无反对票。"
+      ]
+    },
+    {
+      "id": "ballots_branch_then_rejoin",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.ballots_branch_then_rejoin",
+      "source_refs": [
+        "q2802LO10Ref0",
+        "q2802LO11Ref0",
+        "q2802LO12Ref0",
+        "q2802L183Ref0",
+        "q2802L184Ref0",
+        "q2802L186Ref0",
+        "q2802L187Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "源图分开表决结果，双方同意前行并汇合。",
+      "assumptions": [
+        "核对选项关联的节点、后继与收尾内容。"
+      ]
+    },
+    {
+      "id": "conditional_successor",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.conditional_successor",
+      "source_refs": [
+        "q2802L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若无法全身而退，按承诺由米凯继任。",
+      "assumptions": [
+        "采用钟表匠远行旧事中的条件并假设已兑现。"
+      ]
+    },
+    {
+      "id": "same_moment_per_person",
+      "lean_definition": "StarRail.PenaconyWatchmakerChecks.same_moment_per_person",
+      "source_refs": [
+        "q2802L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每人各有时刻同时下定决心并大胆决定。",
+      "assumptions": [
+        "只在同一人内部共享时刻，不要求所有人同步。"
+      ]
+    }
+  ]
+}
