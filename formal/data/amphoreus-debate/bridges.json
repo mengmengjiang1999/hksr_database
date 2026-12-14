@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "thunder_options",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.thunder_options",
+      "source_refs": [
+        "q5176L21Ref0",
+        "q5176LO5Ref0",
+        "q5176LO6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "听到与未听到雷声不能在同一状态合并采信",
+      "assumptions": [
+        "互斥选项保留，昨晚问句不决定光天化日所指"
+      ]
+    },
+    {
+      "id": "renewed",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.renewed",
+      "source_refs": [
+        "q5176L25Ref0",
+        "q5176L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌传讯与白厄对先前战斗的判断相接",
+      "assumptions": [
+        "只在先前竞技场时段采用白厄结论"
+      ]
+    },
+    {
+      "id": "golden_age",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.golden_age",
+      "source_refs": [
+        "q5176L66Ref0",
+        "q5176L89Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三泰坦消殒后，凯妮斯预期黄金世再临，那刻夏要求结束逐火",
+      "assumptions": [
+        "分别采纳预期和规范的内容，另设消殒"
+      ]
+    },
+    {
+      "id": "tide_tension",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.tide_tension",
+      "source_refs": [
+        "q5176L66Ref0",
+        "q5176L83Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若黑潮仍在且三泰坦消殒，同时采信两方同义的重返说法将冲突",
+      "assumptions": [
+        "强读再临即能重返过去黄金世，非无条件矛盾"
+      ]
+    },
+    {
+      "id": "conditional_opportunity",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.conditional_opportunity",
+      "source_refs": [
+        "q5176L80Ref0",
+        "q5176L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "归还死亡火种且无人通过试炼，只引出消除死亡和重返永生时代的可能",
+      "assumptions": [
+        "沿用那刻夏提问中的两项前件"
+      ]
+    },
+    {
+      "id": "different_status",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.different_status",
+      "source_refs": [
+        "q5176L92Ref0",
+        "q5176L94Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳问句中的前提关系则需要能找到塞纳托斯，另有遐蝶将找到的预告",
+      "assumptions": [
+        "没有认定现已找到"
+      ]
+    },
+    {
+      "id": "pledges",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.pledges",
+      "source_refs": [
+        "q5176L69Ref0",
+        "q5176L96Ref0",
+        "q5176L97Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两人支持、带回火种和公民大会支持分别触发三项承诺",
+      "assumptions": [
+        "三个触发条件都需另设"
+      ]
+    },
+    {
+      "id": "assembly",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.assembly",
+      "source_refs": [
+        "q5176L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "议题变更、决议张贴与公民知情义务同时列出",
+      "assumptions": [
+        "未推定投票通过暂停"
+      ]
+    },
+    {
+      "id": "realm_of_the_dead",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.realm_of_the_dead",
+      "source_refs": [
+        "q5175L321Ref0",
+        "q5176L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若把活死人列为生者且赴冥界算进入死者天地，两节说法会冲突",
+      "assumptions": [
+        "不预先给活死人分配生者身份"
+      ]
+    },
+    {
+      "id": "presentation",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.presentation",
+      "source_refs": [
+        "q5176L121Ref0",
+        "q5176L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "听过英雄谈话与用炼金创造影像分开",
+      "assumptions": [
+        "方法未披露，未从展示推导独立史证"
+      ]
+    },
+    {
+      "id": "princess",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.princess",
+      "source_refs": [
+        "q5176L129Ref0",
+        "q5176L131Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "故乡故事中三百勇士、发现公主遗骸和重生后混有龙魂并列，女王不知混魂",
+      "assumptions": [
+        "限影像中讲述的故事"
+      ]
+    },
+    {
+      "id": "end_of_the_tale",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.end_of_the_tale",
+      "source_refs": [
+        "q5176L132Ref0",
+        "q5176L133Ref0",
+        "q5176L135Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "故事叙述冥河和覆灭，玻吕茜亚不知道后续是什么",
+      "assumptions": [
+        "未补写叙述中断处的后件"
+      ]
+    },
+    {
+      "id": "mortality",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.mortality",
+      "source_refs": [
+        "q5176L164Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凡人终会死亡与珍视之人将离世两种量化分列",
+      "assumptions": [
+        "未将被珍视者指认为具体角色"
+      ]
+    },
+    {
+      "id": "hypothetical_reply",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.hypothetical_reply",
+      "source_refs": [
+        "q5176L157Ref0",
+        "q5176L158Ref0",
+        "q5176L165Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若肯定条件问句且另有复生能力，才可同述愿使用的结果",
+      "assumptions": [
+        "未断言实际传授或复生"
+      ]
+    },
+    {
+      "id": "only_dark_flame",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.only_dark_flame",
+      "source_refs": [
+        "q5176L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "影像中推测十二枚火种仅死亡一枚未点亮",
+      "assumptions": [
+        "在采纳场景推测且对象属于火种的前提下"
+      ]
+    },
+    {
+      "id": "sacrifice_required",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.sacrifice_required",
+      "source_refs": [
+        "q5176L174Ref0",
+        "q5176L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "如双子均未牺牲则不能完成试炼",
+      "assumptions": [
+        "取玻吕茜亚的必要条件解读，不推出只许一人牺牲或牺牲必然成功"
+      ]
+    },
+    {
+      "id": "twins_state",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.twins_state",
+      "source_refs": [
+        "q5176L171Ref0",
+        "q5176L177Ref0",
+        "q5176L179Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "火的重生预言与姐姐已准备、本人仍犹豫并列",
+      "assumptions": [
+        "第179段未完条件不补后果"
+      ]
+    },
+    {
+      "id": "after_trial",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.after_trial",
+      "source_refs": [
+        "q5176L189Ref0",
+        "q5176L190Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "格奈乌斯对试炼有把握仍会忧心之后的事",
+      "assumptions": [
+        "不从信心推已取胜"
+      ]
+    },
+    {
+      "id": "competing_morals",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.competing_morals",
+      "source_refs": [
+        "q5176L149Ref0",
+        "q5176L150Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "卡吕普索猜寓意是等价交换，玻吕茜亚此前相信死者为大",
+      "assumptions": [
+        "不同观点不作同刻事实"
+      ]
+    },
+    {
+      "id": "interpretation",
+      "lean_definition": "StarRail.AmphoreusDebateChecks.interpretation",
+      "source_refs": [
+        "q5176L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "那刻夏自述有三种猜想",
+      "assumptions": [
+        "不补内容或把数量变成已证实结论"
+      ]
+    }
+  ]
+}
