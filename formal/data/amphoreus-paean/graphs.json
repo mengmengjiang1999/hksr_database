@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-paean",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5933",
+      "title": "诸神啊，奏响创世的凯歌",
+      "raw_sha256": "5ab43488a0201ec2633c016e7dbab71aebf6734129fc7668342e12cee1b67ada",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "6d45431f3521af8a94094dc39d8c9f4b3cca4ab2c4722524503c834398ea578c",
+      "roots": [
+        "udzj1wzcecT1758970199081"
+      ],
+      "nodes": [
+        {
+          "id": "udzj1wzcecT1758970199081",
+          "successors": [
+            "g6d6yh07h1iT1766418867832",
+            "jp37qdu8yyiT1766418868278",
+            "kyx3cji161T1766418868564",
+            "pzc85c8efldT1766418868855"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "g6d6yh07h1iT1766418867832",
+          "successors": [
+            "ua2hf3tjp7tT1766418889278"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "jp37qdu8yyiT1766418868278",
+          "successors": [
+            "ua2hf3tjp7tT1766418889278"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "kyx3cji161T1766418868564",
+          "successors": [
+            "ua2hf3tjp7tT1766418889278"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "pzc85c8efldT1766418868855",
+          "successors": [
+            "ua2hf3tjp7tT1766418889278"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "ua2hf3tjp7tT1766418889278",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 6,
+        "edge_count": 8,
+        "roots": [
+          "udzj1wzcecT1758970199081"
+        ],
+        "terminals": [
+          "ua2hf3tjp7tT1766418889278"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "udzj1wzcecT1758970199081": [
+            "udzj1wzcecT1758970199081"
+          ],
+          "g6d6yh07h1iT1766418867832": [
+            "udzj1wzcecT1758970199081",
+            "g6d6yh07h1iT1766418867832"
+          ],
+          "jp37qdu8yyiT1766418868278": [
+            "udzj1wzcecT1758970199081",
+            "jp37qdu8yyiT1766418868278"
+          ],
+          "kyx3cji161T1766418868564": [
+            "udzj1wzcecT1758970199081",
+            "kyx3cji161T1766418868564"
+          ],
+          "pzc85c8efldT1766418868855": [
+            "udzj1wzcecT1758970199081",
+            "pzc85c8efldT1766418868855"
+          ],
+          "ua2hf3tjp7tT1766418889278": [
+            "udzj1wzcecT1758970199081",
+            "g6d6yh07h1iT1766418867832",
+            "ua2hf3tjp7tT1766418889278"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 6,
+    "edges": 8
+  }
+}

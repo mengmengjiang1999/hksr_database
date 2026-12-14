@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "readings",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.readings",
+      "source_refs": [
+        "q5933L2Ref0",
+        "q5933L3Ref0",
+        "q5933L6Ref0",
+        "q5933L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "读数、成功推断与将来要面对的对手",
+      "assumptions": [
+        "不将推断或破壳预期写成事实"
+      ]
+    },
+    {
+      "id": "requested_aid",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.requested_aid",
+      "source_refs": [
+        "q5933L15Ref0",
+        "q5933L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仙舟愿援助与出兵范围分开",
+      "assumptions": [
+        "转述内容须采纳，姬子的问题未断言多舟出兵"
+      ]
+    },
+    {
+      "id": "signal_loss",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.signal_loss",
+      "source_refs": [
+        "q5933L20Ref0",
+        "q5933L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "因果从阵中消失与时刻逼近",
+      "assumptions": [
+        "景元消息和黑天鹅判断不同层"
+      ]
+    },
+    {
+      "id": "records_vs_existence",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.records_vs_existence",
+      "source_refs": [
+        "q5950L557Ref0",
+        "q5933L28Ref0",
+        "q5933L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有矩阵和记录不直接推出生命曾存在",
+      "assumptions": [
+        "并列两项来源与赞达尔否定"
+      ]
+    },
+    {
+      "id": "title_test",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.title_test",
+      "source_refs": [
+        "q5950L570Ref0",
+        "q5933L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "第十三泰坦称谓与从未存在何时相冲",
+      "assumptions": [
+        "须假设前节称谓足以保证同一德谬歌曾真实存在"
+      ]
+    },
+    {
+      "id": "question_only",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.question_only",
+      "source_refs": [
+        "q5933L32Ref0",
+        "q5933L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "质问大墓来由及权杖必须相信都非事实断言",
+      "assumptions": [
+        "核验施事与语力"
+      ]
+    },
+    {
+      "id": "programmed_belief",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.programmed_belief",
+      "source_refs": [
+        "q5933L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采用规范要求，则信念状态可与说话者所称事实不同",
+      "assumptions": [
+        "需采纳应然内容并给定可达的信念世界"
+      ]
+    },
+    {
+      "id": "prerequisite",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.prerequisite",
+      "source_refs": [
+        "q5933L43Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "剔除是铁墓真正完成的必要条件",
+      "assumptions": [
+        "不推出已完成"
+      ]
+    },
+    {
+      "id": "projected_outcome",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.projected_outcome",
+      "source_refs": [
+        "q5933L44Ref0",
+        "q5933L45Ref0",
+        "q5933L48Ref0",
+        "q5933L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "缺失、目标与十三次心跳的预言",
+      "assumptions": [
+        "不换算秒数"
+      ]
+    },
+    {
+      "id": "two_explanations",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.two_explanations",
+      "source_refs": [
+        "q5933L47Ref0",
+        "q5933L50Ref0",
+        "q5933L51Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "畏惧失控与否认恐惧各有对象",
+      "assumptions": [
+        "不替两人裁判真假"
+      ]
+    },
+    {
+      "id": "motive_test",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.motive_test",
+      "source_refs": [
+        "q5933L47Ref0",
+        "q5933L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相同动机指涉的强读冲突",
+      "assumptions": [
+        "须将控制造物的恐惧传递为尘封德谬歌的原因"
+      ]
+    },
+    {
+      "id": "fulfilled_antecedent",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.fulfilled_antecedent",
+      "source_refs": [
+        "q7160L75Ref0",
+        "q5933L63Ref0",
+        "q5933L64Ref0",
+        "q5933L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三条命途再次交汇对应前述条件",
+      "assumptions": [
+        "需对齐情境并接受预测才推出终局"
+      ]
+    },
+    {
+      "id": "separate_scopes",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.separate_scopes",
+      "source_refs": [
+        "q5933L66Ref0",
+        "q5933L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来共同携带过往与当前个人未找回记忆",
+      "assumptions": [
+        "不混同时态和主体"
+      ]
+    },
+    {
+      "id": "parallel_counterfactuals",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.parallel_counterfactuals",
+      "source_refs": [
+        "q5933L69Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄与昔涟两种反事实",
+      "assumptions": [
+        "分别要求选中的假设状态"
+      ]
+    },
+    {
+      "id": "unidentified",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.unidentified",
+      "source_refs": [
+        "q5933L75Ref0",
+        "q5933L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "被呼唤对象与答话者身份分开",
+      "assumptions": [
+        "不强改未知署名"
+      ]
+    },
+    {
+      "id": "corrected_product",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.corrected_product",
+      "source_refs": [
+        "q5933L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "更正乘数后乘积为三百亿三千万，较先前多三千万",
+      "assumptions": [
+        "按发言中给出的数字直算，不作独立角色人口"
+      ]
+    },
+    {
+      "id": "possibilities",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.possibilities",
+      "source_refs": [
+        "q5933L91Ref0",
+        "q5933L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "门径增加与自立律法",
+      "assumptions": [
+        "条件预测与未来愿景"
+      ]
+    },
+    {
+      "id": "shared_words",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.shared_words",
+      "source_refs": [
+        "q5933L113Ref0",
+        "q5933L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "四人共同邀请的内容相同",
+      "assumptions": [
+        "保留独立发言者"
+      ]
+    },
+    {
+      "id": "hymn",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.hymn",
+      "source_refs": [
+        "q5933L142Ref0",
+        "q5933L144Ref0",
+        "q5933L154Ref0",
+        "q5933L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "诗中的遐蝶新生与众人归还火种",
+      "assumptions": [
+        "不推出当前肉身复活"
+      ]
+    },
+    {
+      "id": "open_question",
+      "lean_definition": "StarRail.AmphoreusPaeanChecks.open_question",
+      "source_refs": [
+        "q5933L160Ref0",
+        "q5933L161Ref0",
+        "q5933L162Ref0",
+        "q5933L164Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "创世开篇、认可与听者未决",
+      "assumptions": [
+        "问题不作回答"
+      ]
+    }
+  ]
+}
