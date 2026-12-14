@@ -145,7 +145,8 @@
 | 如是，众生欢笑不已·嚎叫、白噪音，或个人的体验 | 1 篇，84 条组合记录，13 条剧情定理 | `7cd41d9` | [#139](https://github.com/mengmengjiang1999/hksr_database/pull/139)，基于 #138 | [114 项测试、67556 条声明审计通过](planarcadia-laugh-noise-acceptance.md) |
 | 如是，众生欢笑不已·鸣的锣，响的钹 | 1 篇，42 条组合记录，13 条剧情定理 | `57c19fe` | [#140](https://github.com/mengmengjiang1999/hksr_database/pull/140)，基于 #139 | [114 项测试、67633 条声明审计通过](planarcadia-laugh-gong-acceptance.md) |
 | 如是，众生欢笑不已·大量死与侦探小说 | 1 篇，194 条组合记录，16 条剧情定理 | `ccf3f93` | [#141](https://github.com/mengmengjiang1999/hksr_database/pull/141)，基于 #140 | [114 项测试、67865 条声明审计通过](planarcadia-laugh-mystery-acceptance.md) |
-| 如是，众生欢笑不已·我们赖以生存的隐喻 | 1 篇，60 条组合记录，13 条剧情定理 | `lean/05-03-08-metaphors` | 基于 #141 单独交付 | [114 项测试、67963 条声明审计通过](planarcadia-laugh-metaphors-acceptance.md) |
+| 如是，众生欢笑不已·我们赖以生存的隐喻 | 1 篇，60 条组合记录，13 条剧情定理 | `9e0db47` | [#142](https://github.com/mengmengjiang1999/hksr_database/pull/142)，基于 #141 | [114 项测试、67963 条声明审计通过](planarcadia-laugh-metaphors-acceptance.md) |
+| 如是，众生欢笑不已·血清恐惧症 | 1 篇，314 条组合记录，16 条剧情定理 | `lean/05-03-09-phobia` | 基于 #142 单独交付 | [114 项测试、68319 条声明审计通过](planarcadia-laugh-phobia-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
