@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "beast_awake_precludes_gui_escape_in_himeko_claim",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.beast_awake_precludes_gui_escape_in_himeko_claim",
+      "source_refs": [
+        "q8100L17Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "苏醒后归寂也难逃仅姬子主张",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "crossing_hunger_boundary_triggers_irresistibility_claim",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.crossing_hunger_boundary_triggers_irresistibility_claim",
+      "source_refs": [
+        "q8100L20Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "饥饿跨界后醒来不可阻止",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_system_hour_forecasts_put_region_loss_after_seal_break",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.two_system_hour_forecasts_put_region_loss_after_seal_break",
+      "source_refs": [
+        "q8100L53Ref0",
+        "q8100L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "8系统时小于12系统时仅预测内序",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "express_capacity_comparison_covers_only_known_vehicles",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.express_capacity_comparison_covers_only_known_vehicles",
+      "source_refs": [
+        "q8100L55Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "列车最强限定当前已知载具",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "revisable_fate_is_condition_for_pearl_hope",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.revisable_fate_is_condition_for_pearl_hope",
+      "source_refs": [
+        "q8100L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "命运仍可改变的希望条件",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "march_promises_not_to_leave_any_of_these_refugees",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.march_promises_not_to_leave_any_of_these_refugees",
+      "source_refs": [
+        "q8100L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前避难者无遗漏承诺",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "safe_arrival_promise_quantifies_current_passengers",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.safe_arrival_promise_quantifies_current_passengers",
+      "source_refs": [
+        "q8100L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安全到下一站尚是承诺",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "danheng_clearance_promise_requires_departure",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.danheng_clearance_promise_requires_departure",
+      "source_refs": [
+        "q8100L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "起飞时清空航道",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "pearl_message_promise_retains_not_fully_swallowed_guard",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.pearl_message_promise_retains_not_fully_swallowed_guard",
+      "source_refs": [
+        "q8100L148Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "收到信息以世界未全吞为条件",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tavern_permission_requires_fool_status_not_converse",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.tavern_permission_requires_fool_status_not_converse",
+      "source_refs": [
+        "q8100L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "酒馆资格为必要方向",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "picking_up_card_gives_mask_under_huahuo_claim",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.picking_up_card_gives_mask_under_huahuo_claim",
+      "source_refs": [
+        "q8100L187Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拾名片得面具",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "new_fool_classification_is_limited_to_current_mask_recipients",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.new_fool_classification_is_limited_to_current_mask_recipients",
+      "source_refs": [
+        "q8100L188Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "算作愚者不直接反推必获入馆许可",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "nameless_self_navigation_preserves_bound_reflexive_entity",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.nameless_self_navigation_preserves_bound_reflexive_entity",
+      "source_refs": [
+        "q8100L212Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每位无名客为其自身领航员",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "creation_disappearance_remains_relayed_conditional",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.creation_disappearance_remains_relayed_conditional",
+      "source_refs": [
+        "q8100L216Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "愿力消失为转述未知消息源",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "remaining_friends_have_time_only_with_no_rush_guard",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.remaining_friends_have_time_only_with_no_rush_guard",
+      "source_refs": [
+        "q8100L240Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "骰子保证仍有时间有条件",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "one_on_die_generates_war_furnace_route_in_its_claim",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.one_on_die_generates_war_furnace_route_in_its_claim",
+      "source_refs": [
+        "q8100L257Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "点数1条件航路",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "two_on_die_preserves_one_hour_drink_alternatives",
+      "lean_definition": "StarRail.PlanarcadiaChips1Checks.two_on_die_preserves_one_hour_drink_alternatives",
+      "source_refs": [
+        "q8100L258Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "点数2一小时饮品二择一",
+      "assumptions": [
+        "须显式采纳该说话者内容；预测、资格、承诺与现实结果分离。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
