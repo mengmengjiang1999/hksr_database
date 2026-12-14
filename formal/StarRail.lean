@@ -1069,3 +1069,7 @@ import StarRail.CityChallenge7103402
 import StarRail.CityChallenge7103402Extra
 import StarRail.CityChallenge7Graph
 import StarRail.CityChallenge7Checks
+import StarRail.HeroStatue177795
+import StarRail.HeroStatue177795Extra
+import StarRail.HeroStatue1Graph
+import StarRail.HeroStatue1Checks

@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "oath_content_agrees_while_source_speakers_differ",
+      "lean_definition": "StarRail.HeroStatue1Checks.oath_content_agrees_while_source_speakers_differ",
+      "source_refs": [
+        "bw77795L47Ref0",
+        "bw77795L46Ref0",
+        "q5695L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "誓言内容相同但署名各自保留",
+      "assumptions": [
+        "仅内容公式相等，不由之推出白厄=卡厄斯兰那或同次言语"
+      ]
+    },
+    {
+      "id": "conditional_pledge_requires_the_stated_condition",
+      "lean_definition": "StarRail.HeroStatue1Checks.conditional_pledge_requires_the_stated_condition",
+      "source_refs": [
+        "bw77795L47Ref0",
+        "bw77795L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "续接倘若句的承诺必须给条件",
+      "assumptions": [
+        "明确选择conditional候选，能超越命运不由源残句自动成立"
+      ]
+    },
+    {
+      "id": "the_conditional_reading_does_not_grant_an_unconditional_content",
+      "lean_definition": "StarRail.HeroStatue1Checks.the_conditional_reading_does_not_grant_an_unconditional_content",
+      "source_refs": [
+        "bw77795L47Ref0",
+        "bw77795L46Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "条件读法不蕴含无条件誓言内容",
+      "assumptions": [
+        "关系为空仅作非蕴含见证，非声称真实白厄没有能力"
+      ]
+    },
+    {
+      "id": "different_oath_attributions_do_not_identify_two_people",
+      "lean_definition": "StarRail.HeroStatue1Checks.different_oath_attributions_do_not_identify_two_people",
+      "source_refs": [
+        "bw77795L47Ref0",
+        "bw77795L46Ref0",
+        "q5695L45Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两份署名可并存于来源层",
+      "assumptions": [
+        "String 非空模型，两个名字明确不同；未假设任一抄录绝对正确"
+      ]
+    },
+    {
+      "id": "weakened_skill_can_still_be_used_without_an_exclusivity_bridge",
+      "lean_definition": "StarRail.HeroStatue1Checks.weakened_skill_can_still_be_used_without_an_exclusivity_bridge",
+      "source_refs": [
+        "bw77795L24Ref0",
+        "q5695L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "施放与削弱不是逻辑否定",
+      "assumptions": [
+        "同一候选模型里同一技能可同时被削弱和使用"
+      ]
+    },
+    {
+      "id": "treating_weakened_as_unusable_is_an_extra_conflict_assumption",
+      "lean_definition": "StarRail.HeroStatue1Checks.treating_weakened_as_unusable_is_an_extra_conflict_assumption",
+      "source_refs": [
+        "bw77795L24Ref0",
+        "q5695L23Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不可再施放需要额外机制假设",
+      "assumptions": [
+        "两处状态对齐、采纳贡献者内容、削弱即不可用才导出矛盾"
+      ]
+    },
+    {
+      "id": "contributor_reports_are_not_automatic_world_facts",
+      "lean_definition": "StarRail.HeroStatue1Checks.contributor_reports_are_not_automatic_world_facts",
+      "source_refs": [
+        "bw77795L152Ref0",
+        "bw77795LT40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "灰字镜头和梗概不升级事实",
+      "assumptions": [
+        "显式来源ascription可成立而受伤内容为假"
+      ]
+    },
+    {
+      "id": "a_past_wound_and_rapid_healing_have_a_nonempty_joint_reading",
+      "lean_definition": "StarRail.HeroStatue1Checks.a_past_wound_and_rapid_healing_have_a_nonempty_joint_reading",
+      "source_refs": [
+        "bw77795L152Ref0",
+        "bw77795L154Ref0",
+        "bw77795L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受伤与之后愈合共享非空解释",
+      "assumptions": [
+        "仅贡献者解释候选，星神域非空；未以视频确认身份"
+      ]
+    },
+    {
+      "id": "the_commentary_does_not_require_a_permanent_wound",
+      "lean_definition": "StarRail.HeroStatue1Checks.the_commentary_does_not_require_a_permanent_wound",
+      "source_refs": [
+        "bw77795L152Ref0",
+        "bw77795L154Ref0",
+        "bw77795L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "伤口迅速愈合不要求永久伤害",
+      "assumptions": [
+        "同一个模型两时间状态，当前仍有伤口为假"
+      ]
+    },
+    {
+      "id": "healing_cannot_be_read_as_never_having_been_injured",
+      "lean_definition": "StarRail.HeroStatue1Checks.healing_cannot_be_read_as_never_having_been_injured",
+      "source_refs": [
+        "bw77795L152Ref0",
+        "bw77795L154Ref0",
+        "bw77795L153Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "似乎从未有过不等于历史无伤",
+      "assumptions": [
+        "若另强加过去从未伤与已采用受伤才冲突；未采纳猜测为事实"
+      ]
+    },
+    {
+      "id": "the_summary_names_a_glance_recipient_only_after_content_adoption",
+      "lean_definition": "StarRail.HeroStatue1Checks.the_summary_names_a_glance_recipient_only_after_content_adoption",
+      "source_refs": [
+        "bw77795L54Ref0",
+        "bw77795LT36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "目标白厄来自梗概明确句",
+      "assumptions": [
+        "D54只给瞥视发出者；目标命题需单独采用T36"
+      ]
+    },
+    {
+      "id": "linking_targeted_and_untargeted_glances_requires_a_relation_bridge",
+      "lean_definition": "StarRail.HeroStatue1Checks.linking_targeted_and_untargeted_glances_requires_a_relation_bridge",
+      "source_refs": [
+        "bw77795L54Ref0",
+        "bw77795LT36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "一元瞥视和二元目标关系显式桥接",
+      "assumptions": [
+        "保留不同谓词arity，不假装两原句逐字相同"
+      ]
+    },
+    {
+      "id": "the_prophecy_has_at_most_one_eligible_visitor_under_adoption",
+      "lean_definition": "StarRail.HeroStatue1Checks.the_prophecy_has_at_most_one_eligible_visitor_under_adoption",
+      "source_refs": [
+        "bw77795L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能觐见者量词的唯一性",
+      "assumptions": [
+        "先选择未知声音转述的神谕内容，再单独采用预言；非从发言事实推出"
+      ]
+    },
+    {
+      "id": "prophecy_transcription_does_not_establish_eligibility",
+      "lean_definition": "StarRail.HeroStatue1Checks.prophecy_transcription_does_not_establish_eligibility",
+      "source_refs": [
+        "bw77795L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "记录预言不推出实际具备觐见能力",
+      "assumptions": [
+        "反例模型人域空，仅为非蕴含见证，不声称实际世界无人"
+      ]
+    },
+    {
+      "id": "cycle_number_matches_the_existing_formal_source",
+      "lean_definition": "StarRail.HeroStatue1Checks.cycle_number_matches_the_existing_formal_source",
+      "source_refs": [
+        "bw77795L65Ref0",
+        "q5695L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "独立修订的33550336与原公式相符",
+      "assumptions": [
+        "同数同量，未据两网页当两份独立游戏见证"
+      ]
+    },
+    {
+      "id": "ninety_nine_percent_is_not_a_hundred",
+      "lean_definition": "StarRail.HeroStatue1Checks.ninety_nine_percent_is_not_a_hundred",
+      "source_refs": [
+        "bw77795L181Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "显示99不等于实验完成100",
+      "assumptions": [
+        "仅显示数的整数比较，不解释真实实验连续物理完成度"
+      ]
+    },
+    {
+      "id": "the_outstanding_factor_is_unique_but_input_groups_are_not_singleton",
+      "lean_definition": "StarRail.HeroStatue1Checks.the_outstanding_factor_is_unique_but_input_groups_are_not_singleton",
+      "source_refs": [
+        "bw77795L168Ref0",
+        "bw77795L167Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一突出因子与十二组输入区分",
+      "assumptions": [
+        "因子与组分开，不把唯一突出变为总共只有一个输入"
+      ]
+    },
+    {
+      "id": "synopsis_battle_outcome_needs_an_explicit_interpretation_bridge",
+      "lean_definition": "StarRail.HeroStatue1Checks.synopsis_battle_outcome_needs_an_explicit_interpretation_bridge",
+      "source_refs": [
+        "bw77795L152Ref0",
+        "bw77795LT40Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "概要明确纳努克，灰句只说一尊星神",
+      "assumptions": [
+        "两种关系内容连接需命名/意义桥，不能自动把未定星神身份填满"
+      ]
+    }
+  ]
+}
