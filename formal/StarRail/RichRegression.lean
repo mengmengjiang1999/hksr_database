@@ -44,6 +44,22 @@ theorem candidate_has_reflexive_epistemic_alternatives : EpistemicallyReflexive 
   intro agent state
   trivial
 
+/-- Each accessible state assigns one reopening time. The speaker knows
+there is such a time, but no particular time is known to be the answer. -/
+theorem knowing_there_is_a_time_without_knowing_when :
+    let w := { candidate with
+      relation := fun state name args => name = "reopens" ∧ args = [state] }
+    let when := Formula.pred "reopens" [.var "t"]
+    (Formula.knows speaker (.existsE "time" "t" when)).Holds w emptyAssignment false ∧
+    (Formula.neg (.existsE "time" "t" (.knows speaker when))).Holds w emptyAssignment false := by
+  constructor
+  · intro state _
+    exact ⟨state, trivial, rfl, rfl⟩
+  · rintro ⟨time, _, known⟩
+    have a : [time] = [true] := (known true trivial).2
+    have b : [time] = [false] := (known false trivial).2
+    exact (by decide : [true] ≠ [false]) (a.symm.trans b)
+
 def futureAct (force : Force) : SpeechAct :=
   ⟨force, speaker, none, completed⟩
 

@@ -9,15 +9,15 @@ namespace StarRail.LuofuWind1913Extra
 open StarRail.Rich
 
 def q1913LO1 : StarRail.Rich.Formula :=
-  .neg (.knows (.const "开拓者") (.existsE "原因" "r" (.pred "导致/2" [(.var "r"), (.const "短信发送失败")])))
+  .neg (.existsE "原因" "r" (.knows (.const "开拓者") (.pred "导致/2" [(.var "r"), (.const "短信发送失败")])))
 
 def q1913LO1Record : SourceReading :=
   { id := "q1913LO1",
     sourceRefs := ["q1913LO1Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1913L:node:2tz2f5lgwpdT1703059010286", "interpretation:player-option", "selected:2tz2f5lgwpdT1703059010286"⟩,
-    reading := "?!K开拓者:E原因,r:导致 $r 短信发送失败", status := .modeledUnknown,
+    reading := "?!E原因,r:K开拓者:导致 $r 短信发送失败", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K开拓者:E原因,r:导致 $r 短信发送失败", content := q1913LO1 }] }
+    alternatives := [{ id := "selected", reason := "?!E原因,r:K开拓者:导致 $r 短信发送失败", content := q1913LO1 }] }
 
 theorem q1913LO1_contents_closed : q1913LO1Record.ContentsClosed := by decide
 

@@ -165,15 +165,15 @@ def q1910L13Record : SourceReading :=
 theorem q1910L13_contents_closed : q1910L13Record.ContentsClosed := by decide
 
 def q1910L14 : StarRail.Rich.Formula :=
-  .conj (.neg (.knows (.const "开拓小队") (.existsE "事态" "x" (.pred "实际变数/2" [(.const "罗浮"), (.var "x")])))) (.ascription .obligation (.const "无署名") (none) (.pred "仔细勘察/2" [(.const "开拓小队"), (.const "罗浮变故")]))
+  .conj (.neg (.existsE "事态" "x" (.knows (.const "开拓小队") (.pred "实际变数/2" [(.const "罗浮"), (.var "x")])))) (.ascription .obligation (.const "无署名") (none) (.pred "仔细勘察/2" [(.const "开拓小队"), (.const "罗浮变故")]))
 
 def q1910L14Record : SourceReading :=
   { id := "q1910L14",
     sourceRefs := ["q1910L14Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1910L:node:mjl82vmpy8fT1702948846027", "narrator", "node:mjl82vmpy8fT1702948846027"⟩,
-    reading := "?!K开拓小队:E事态,x:实际变数 罗浮 $x&D:仔细勘察 开拓小队 罗浮变故", status := .modeledUnknown,
+    reading := "?!E事态,x:K开拓小队:实际变数 罗浮 $x&D:仔细勘察 开拓小队 罗浮变故", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K开拓小队:E事态,x:实际变数 罗浮 $x&D:仔细勘察 开拓小队 罗浮变故", content := q1910L14 }] }
+    alternatives := [{ id := "selected", reason := "?!E事态,x:K开拓小队:实际变数 罗浮 $x&D:仔细勘察 开拓小队 罗浮变故", content := q1910L14 }] }
 
 theorem q1910L14_contents_closed : q1910L14Record.ContentsClosed := by decide
 
@@ -516,15 +516,15 @@ def q1910L43Record : SourceReading :=
 theorem q1910L43_contents_closed : q1910L43Record.ContentsClosed := by decide
 
 def q1910L44 : StarRail.Rich.Formula :=
-  .conj (.pred "已除/1" [(.const "当前魔阴身敌人")]) (.neg (.knows (.const "云骑军士卒") (.existsE "危险程度" "d" (.pred "附近凶险程度/1" [(.var "d")]))))
+  .conj (.pred "已除/1" [(.const "当前魔阴身敌人")]) (.neg (.existsE "危险程度" "d" (.knows (.const "云骑军士卒") (.pred "附近凶险程度/1" [(.var "d")]))))
 
 def q1910L44Record : SourceReading :=
   { id := "q1910L44",
     sourceRefs := ["q1910L44Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1910L:node:4uxwrs5sh9T1702948909451", "reported:云骑军士卒", "node:4uxwrs5sh9T1702948909451"⟩,
-    reading := "?已除 当前魔阴身敌人&!K:E危险程度,d:附近凶险程度 $d", status := .modeledUnknown,
+    reading := "?已除 当前魔阴身敌人&!E危险程度,d:K:附近凶险程度 $d", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?已除 当前魔阴身敌人&!K:E危险程度,d:附近凶险程度 $d", content := q1910L44 }] }
+    alternatives := [{ id := "selected", reason := "?已除 当前魔阴身敌人&!E危险程度,d:K:附近凶险程度 $d", content := q1910L44 }] }
 
 theorem q1910L44_contents_closed : q1910L44Record.ContentsClosed := by decide
 

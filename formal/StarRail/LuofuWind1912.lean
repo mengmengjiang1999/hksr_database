@@ -945,15 +945,15 @@ def q1912L84Record : SourceReading :=
 theorem q1912L84_contents_closed : q1912L84Record.ContentsClosed := by decide
 
 def q1912L85 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.neg (.pred "方便透露/2" [(.const "素裳"), (.const "仙舟事变")])) (.pred "接到救援命令/1" [(.const "素裳")])) (.neg (.knows (.const "素裳") (.existsE "事变" "x" (.pred "发生/2" [(.const "仙舟"), (.var "x")]))))) (.ascription .request (.const "素裳") (none) (.pred "跟随/2" [(.const "丹恒与罗刹"), (.const "素裳")]))
+  .conj (.conj (.conj (.neg (.pred "方便透露/2" [(.const "素裳"), (.const "仙舟事变")])) (.pred "接到救援命令/1" [(.const "素裳")])) (.neg (.existsE "事变" "x" (.knows (.const "素裳") (.pred "发生/2" [(.const "仙舟"), (.var "x")]))))) (.ascription .request (.const "素裳") (none) (.pred "跟随/2" [(.const "丹恒与罗刹"), (.const "素裳")]))
 
 def q1912L85Record : SourceReading :=
   { id := "q1912L85",
     sourceRefs := ["q1912L85Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1912L:node:sis1h3vlfenT1703057765990", "reported:素裳", "node:sis1h3vlfenT1703057765990"⟩,
-    reading := "?!方便透露 素裳 仙舟事变&接到救援命令 素裳&!K素裳:E事变,x:发生 仙舟 $x&R:跟随 丹恒与罗刹 素裳", status := .modeledUnknown,
+    reading := "?!方便透露 素裳 仙舟事变&接到救援命令 素裳&!E事变,x:K素裳:发生 仙舟 $x&R:跟随 丹恒与罗刹 素裳", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!方便透露 素裳 仙舟事变&接到救援命令 素裳&!K素裳:E事变,x:发生 仙舟 $x&R:跟随 丹恒与罗刹 素裳", content := q1912L85 }] }
+    alternatives := [{ id := "selected", reason := "?!方便透露 素裳 仙舟事变&接到救援命令 素裳&!E事变,x:K素裳:发生 仙舟 $x&R:跟随 丹恒与罗刹 素裳", content := q1912L85 }] }
 
 theorem q1912L85_contents_closed : q1912L85Record.ContentsClosed := by decide
 

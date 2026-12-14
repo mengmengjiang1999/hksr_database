@@ -17,6 +17,46 @@ def fixture():
 
 
 class ReadingTests(unittest.TestCase):
+    def test_unknown_answers_are_quantified_outside_knowledge(self):
+        # These lines ask which answer, how much, or when. An existential
+        # inside knowledge would instead ask whether any answer exists.
+        cases = {
+            "jarilo-winter/261": {"68": ["关系"]},
+            "jarilo-winter/391": {"8": ["过程"], "9": ["意图"], "38": ["原因"], "41": ["身份", "货物"]},
+            "jarilo-winter/1925": {"O18": ["把握程度"], "85": ["事件"], "103": ["时长"]},
+            "jarilo-sun/258": {"216": ["现状"]},
+            "jarilo-sun/272": {"4": ["办法"], "T1": ["办法"]},
+            "jarilo-sun/395": {"105": ["意义"]},
+            "luofu-windswept/1910": {"14": ["事态"], "44": ["危险程度"]},
+            "luofu-windswept/1911": {"59": ["生计", "时间"], "287": ["活动"]},
+            "luofu-windswept/1912": {"85": ["事变"]},
+            "luofu-windswept/1913": {"O1": ["原因"], "62": ["价格"]},
+        }
+
+        def unknowns(node):
+            if node["op"] == "not" and node["arg"]["op"] == "exists":
+                quant = node["arg"]
+                if quant["body"]["op"] == "knows":
+                    yield quant["sort"]
+            for key in ("left", "right", "arg", "body"):
+                if key in node and "op" in node[key]:
+                    yield from unknowns(node[key])
+
+        data = Path(__file__).resolve().parents[1] / "data"
+        for task, rows in cases.items():
+            lines = readings.annotations((data / (task + ".txt")).read_text())
+            for key, sorts in rows.items():
+                with self.subTest(task=task, key=key):
+                    text = lines[key][0].removeprefix("?")
+                    formula = readings.parse(text, "甲", readings.empty_pack())
+                    self.assertEqual(list(unknowns(formula)), sorts)
+
+    def test_unknown_existence_remains_expressible(self):
+        formula = readings.parse("!K甲:E人,x:在场 $x", "甲", readings.empty_pack())
+        self.assertEqual(formula["op"], "not")
+        self.assertEqual(formula["arg"]["op"], "knows")
+        self.assertEqual(formula["arg"]["body"]["op"], "exists")
+
     def test_state_labels_cannot_silently_capture_variables(self):
         for bad in ("F时刻,t:@$t:在 甲 酒店", "@$t:在 甲 酒店",
                     "@第$t日:在 甲 酒店", "@%当天:在 甲 酒店", "@:在 甲 酒店"):

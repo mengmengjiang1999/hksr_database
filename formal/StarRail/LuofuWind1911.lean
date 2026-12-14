@@ -740,15 +740,15 @@ def q1911L58Record : SourceReading :=
 theorem q1911L58_contents_closed : q1911L58Record.ContentsClosed := by decide
 
 def q1911L59 : StarRail.Rich.Formula :=
-  .conj (.neg (.knows (.const "忧心生计的货运工人") (.existsE "生计" "x" (.pred "依靠/2" [(.const "工人们"), (.var "x")])))) (.neg (.knows (.const "忧心生计的货运工人") (.existsE "时间" "t" (.pred "解封时间/2" [(.const "港口"), (.var "t")]))))
+  .conj (.neg (.existsE "生计" "x" (.knows (.const "忧心生计的货运工人") (.pred "依靠/2" [(.const "工人们"), (.var "x")])))) (.neg (.existsE "时间" "t" (.knows (.const "忧心生计的货运工人") (.pred "解封时间/2" [(.const "港口"), (.var "t")]))))
 
 def q1911L59Record : SourceReading :=
   { id := "q1911L59",
     sourceRefs := ["q1911L59Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1911L:node:31l01agv3uaT1703043927880", "reported:忧心生计的货运工人", "node:31l01agv3uaT1703043927880"⟩,
-    reading := "?!K:E生计,x:依靠 工人们 $x&!K:E时间,t:解封时间 港口 $t", status := .modeledUnknown,
+    reading := "?!E生计,x:K:依靠 工人们 $x&!E时间,t:K:解封时间 港口 $t", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K:E生计,x:依靠 工人们 $x&!K:E时间,t:解封时间 港口 $t", content := q1911L59 }] }
+    alternatives := [{ id := "selected", reason := "?!E生计,x:K:依靠 工人们 $x&!E时间,t:K:解封时间 港口 $t", content := q1911L59 }] }
 
 theorem q1911L59_contents_closed : q1911L59Record.ContentsClosed := by decide
 
@@ -3418,15 +3418,15 @@ def q1911L286Record : SourceReading :=
 theorem q1911L286_contents_closed : q1911L286Record.ContentsClosed := by decide
 
 def q1911L287 : StarRail.Rich.Formula :=
-  .conj (.conj (.pred "离开/2" [(.const "开拓小队"), (.const "司辰宫")]) (.pred "暂时休憩/1" [(.const "开拓小队")])) (.neg (.knows (.const "开拓小队") (.existsE "活动" "x" (.at "此刻" (.pred "正在做/2" [(.const "丹恒"), (.var "x")])))))
+  .conj (.conj (.pred "离开/2" [(.const "开拓小队"), (.const "司辰宫")]) (.pred "暂时休憩/1" [(.const "开拓小队")])) (.neg (.existsE "活动" "x" (.knows (.const "开拓小队") (.at "此刻" (.pred "正在做/2" [(.const "丹恒"), (.var "x")])))))
 
 def q1911L287Record : SourceReading :=
   { id := "q1911L287",
     sourceRefs := ["q1911L287Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q1911L:node:xnmoxa1qjyT1703054807058", "narrator", "node:xnmoxa1qjyT1703054807058"⟩,
-    reading := "?离开 开拓小队 司辰宫&暂时休憩 开拓小队&!K开拓小队:E活动,x:@此刻:正在做 丹恒 $x", status := .modeledUnknown,
+    reading := "?离开 开拓小队 司辰宫&暂时休憩 开拓小队&!E活动,x:K开拓小队:@此刻:正在做 丹恒 $x", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?离开 开拓小队 司辰宫&暂时休憩 开拓小队&!K开拓小队:E活动,x:@此刻:正在做 丹恒 $x", content := q1911L287 }] }
+    alternatives := [{ id := "selected", reason := "?离开 开拓小队 司辰宫&暂时休憩 开拓小队&!E活动,x:K开拓小队:@此刻:正在做 丹恒 $x", content := q1911L287 }] }
 
 theorem q1911L287_contents_closed : q1911L287Record.ContentsClosed := by decide
 

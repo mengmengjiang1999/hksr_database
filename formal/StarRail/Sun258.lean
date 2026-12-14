@@ -2635,15 +2635,15 @@ def q258L215Record : SourceReading :=
 theorem q258L215_contents_closed : q258L215Record.ContentsClosed := by decide
 
 def q258L216 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.neg (.knows (.const "杰帕德") (.existsE "现状" "x" (.pred "现状/2" [(.const "布洛妮娅"), (.var "x")])))) (.neg (.pred "离开/2" [(.const "布洛妮娅"), (.const "克里珀堡")]))) (.ascription .hearsay (.const "杰帕德") (none) (.ascription .assertion (.const "大守护者") (none) (.pred "已回来/1" [(.const "布洛妮娅")])))) (.neg (.pred "告知其他/2" [(.const "大守护者"), (.const "杰帕德")]))
+  .conj (.conj (.conj (.neg (.existsE "现状" "x" (.knows (.const "杰帕德") (.pred "现状/2" [(.const "布洛妮娅"), (.var "x")])))) (.neg (.pred "离开/2" [(.const "布洛妮娅"), (.const "克里珀堡")]))) (.ascription .hearsay (.const "杰帕德") (none) (.ascription .assertion (.const "大守护者") (none) (.pred "已回来/1" [(.const "布洛妮娅")])))) (.neg (.pred "告知其他/2" [(.const "大守护者"), (.const "杰帕德")]))
 
 def q258L216Record : SourceReading :=
   { id := "q258L216",
     sourceRefs := ["q258L216Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q258L:node:7t5a69equ2dT1705037604729", "reported:杰帕德", "node:7t5a69equ2dT1705037604729"⟩,
-    reading := "?!K杰帕德:E现状,x:现状 布洛妮娅 $x&!离开 布洛妮娅 克里珀堡&H:S大守护者:已回来 布洛妮娅&!告知其他 大守护者 杰帕德", status := .modeledUnknown,
+    reading := "?!E现状,x:K杰帕德:现状 布洛妮娅 $x&!离开 布洛妮娅 克里珀堡&H:S大守护者:已回来 布洛妮娅&!告知其他 大守护者 杰帕德", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K杰帕德:E现状,x:现状 布洛妮娅 $x&!离开 布洛妮娅 克里珀堡&H:S大守护者:已回来 布洛妮娅&!告知其他 大守护者 杰帕德", content := q258L216 }] }
+    alternatives := [{ id := "selected", reason := "?!E现状,x:K杰帕德:现状 布洛妮娅 $x&!离开 布洛妮娅 克里珀堡&H:S大守护者:已回来 布洛妮娅&!告知其他 大守护者 杰帕德", content := q258L216 }] }
 
 theorem q258L216_contents_closed : q258L216Record.ContentsClosed := by decide
 

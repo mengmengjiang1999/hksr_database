@@ -100,7 +100,7 @@ def q391L7Record : SourceReading :=
 theorem q391L7_contents_closed : q391L7Record.ContentsClosed := by decide
 
 def q391L8 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.conj (.neg (.ascription .intention (.const "桑博") (none) (.pred "带下/2" [(.const "桑博"), (.const "上层小姑娘")]))) (.pred "浓重/1" [(.const "当时烟雾")])) (.pred "昏沉/1" [(.const "桑博")])) (.pred "带到/3" [(.const "桑博"), (.const "上层小姑娘"), (.const "地下")])) (.neg (.knows (.const "桑博") (.existsE "过程" "p" (.pred "导致/2" [(.var "p"), (.const "带下上层小姑娘")]))))
+  .conj (.conj (.conj (.conj (.neg (.ascription .intention (.const "桑博") (none) (.pred "带下/2" [(.const "桑博"), (.const "上层小姑娘")]))) (.pred "浓重/1" [(.const "当时烟雾")])) (.pred "昏沉/1" [(.const "桑博")])) (.pred "带到/3" [(.const "桑博"), (.const "上层小姑娘"), (.const "地下")])) (.neg (.existsE "过程" "p" (.knows (.const "桑博") (.pred "导致/2" [(.var "p"), (.const "带下上层小姑娘")]))))
 
 def q391L8Record : SourceReading :=
   { id := "q391L8",
@@ -113,15 +113,15 @@ def q391L8Record : SourceReading :=
 theorem q391L8_contents_closed : q391L8Record.ContentsClosed := by decide
 
 def q391L9 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.conj (.neg (.knows (.const "？？？") (.existsE "意图" "x" (.pred "想做/2" [(.const "桑博"), (.var "x")])))) (.ascription .question (.const "？？？") (none) (.existsE "关系" "r" (.pred "关联/3" [(.var "r"), (.const "桑博"), (.const "上层事务")])))) (.ascription .question (.const "？？？") (none) (.existsE "动机" "m" (.pred "促使/3" [(.var "m"), (.const "桑博"), (.const "涉入上层事务")])))) (.ascription .evaluation (.const "？？？") (none) (.pred "显眼/1" [(.const "桑博")]))) (.ascription .question (.const "？？？") (none) (.pred "想被盯上/2" [(.const "桑博"), (.const "地火")]))
+  .conj (.conj (.conj (.conj (.neg (.existsE "意图" "x" (.knows (.const "？？？") (.pred "想做/2" [(.const "桑博"), (.var "x")])))) (.ascription .question (.const "？？？") (none) (.existsE "关系" "r" (.pred "关联/3" [(.var "r"), (.const "桑博"), (.const "上层事务")])))) (.ascription .question (.const "？？？") (none) (.existsE "动机" "m" (.pred "促使/3" [(.var "m"), (.const "桑博"), (.const "涉入上层事务")])))) (.ascription .evaluation (.const "？？？") (none) (.pred "显眼/1" [(.const "桑博")]))) (.ascription .question (.const "？？？") (none) (.pred "想被盯上/2" [(.const "桑博"), (.const "地火")]))
 
 def q391L9Record : SourceReading :=
   { id := "q391L9",
     sourceRefs := ["q391L9Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q391L:node:333xj329a2fT1704873500794", "reported:？？？", "node:333xj329a2fT1704873500794"⟩,
-    reading := "?!K:E意图,x:想做 桑博 $x&Q:E关系,r:关联 $r 桑博 上层事务&Q:E动机,m:促使 $m 桑博 涉入上层事务&V:显眼 桑博&Q:想被盯上 桑博 地火", status := .modeledUnknown,
+    reading := "?!E意图,x:K:想做 桑博 $x&Q:E关系,r:关联 $r 桑博 上层事务&Q:E动机,m:促使 $m 桑博 涉入上层事务&V:显眼 桑博&Q:想被盯上 桑博 地火", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K:E意图,x:想做 桑博 $x&Q:E关系,r:关联 $r 桑博 上层事务&Q:E动机,m:促使 $m 桑博 涉入上层事务&V:显眼 桑博&Q:想被盯上 桑博 地火", content := q391L9 }] }
+    alternatives := [{ id := "selected", reason := "?!E意图,x:K:想做 桑博 $x&Q:E关系,r:关联 $r 桑博 上层事务&Q:E动机,m:促使 $m 桑博 涉入上层事务&V:显眼 桑博&Q:想被盯上 桑博 地火", content := q391L9 }] }
 
 theorem q391L9_contents_closed : q391L9Record.ContentsClosed := by decide
 
@@ -477,15 +477,15 @@ def q391L37Record : SourceReading :=
 theorem q391L37_contents_closed : q391L37Record.ContentsClosed := by decide
 
 def q391L38 : StarRail.Rich.Formula :=
-  .conj (.conj (.neg (.knows (.const "娜塔莎") (.existsE "原因" "r" (.pred "下达封锁令原因/2" [(.const "筑城者"), (.var "r")])))) (.possible (.const "娜塔莎") (.pred "突然解除/1" [(.const "地下封锁")]))) (.ascription .prediction (.const "娜塔莎") (none) (.implies (.pred "解除/1" [(.const "地下封锁")]) (.pred "完成最想做之事/2" [(.const "开拓小队"), (.const "地火")])))
+  .conj (.conj (.neg (.existsE "原因" "r" (.knows (.const "娜塔莎") (.pred "下达封锁令原因/2" [(.const "筑城者"), (.var "r")])))) (.possible (.const "娜塔莎") (.pred "突然解除/1" [(.const "地下封锁")]))) (.ascription .prediction (.const "娜塔莎") (none) (.implies (.pred "解除/1" [(.const "地下封锁")]) (.pred "完成最想做之事/2" [(.const "开拓小队"), (.const "地火")])))
 
 def q391L38Record : SourceReading :=
   { id := "q391L38",
     sourceRefs := ["q391L38Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q391L:node:2x7xry19vshT1704873722787", "reported:娜塔莎", "node:2x7xry19vshT1704873722787"⟩,
-    reading := "?!K:E原因,r:下达封锁令原因 筑城者 $r&Y:突然解除 地下封锁&P:(解除 地下封锁>完成最想做之事 开拓小队 地火)", status := .modeledUnknown,
+    reading := "?!E原因,r:K:下达封锁令原因 筑城者 $r&Y:突然解除 地下封锁&P:(解除 地下封锁>完成最想做之事 开拓小队 地火)", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?!K:E原因,r:下达封锁令原因 筑城者 $r&Y:突然解除 地下封锁&P:(解除 地下封锁>完成最想做之事 开拓小队 地火)", content := q391L38 }] }
+    alternatives := [{ id := "selected", reason := "?!E原因,r:K:下达封锁令原因 筑城者 $r&Y:突然解除 地下封锁&P:(解除 地下封锁>完成最想做之事 开拓小队 地火)", content := q391L38 }] }
 
 theorem q391L38_contents_closed : q391L38Record.ContentsClosed := by decide
 
@@ -516,15 +516,15 @@ def q391L40Record : SourceReading :=
 theorem q391L40_contents_closed : q391L40Record.ContentsClosed := by decide
 
 def q391L41 : StarRail.Rich.Formula :=
-  .conj (.conj (.conj (.conj (.pred "神秘/1" [(.const "桑博")]) (.neg (.knows (.const "娜塔莎") (.existsE "身份" "x" (.pred "真实身份/2" [(.const "桑博"), (.var "x")]))))) (.ascription .hearsay (.const "娜塔莎") (none) (.ascription .assertion (.const "桑博") (none) (.pred "职业/2" [(.const "桑博"), (.const "倒货商")])))) (.neg (.knows (.const "娜塔莎") (.existsE "货物" "x" (.pred "供倒卖/2" [(.const "地下"), (.var "x")]))))) (.pred "有门路/1" [(.const "桑博")])
+  .conj (.conj (.conj (.conj (.pred "神秘/1" [(.const "桑博")]) (.neg (.existsE "身份" "x" (.knows (.const "娜塔莎") (.pred "真实身份/2" [(.const "桑博"), (.var "x")]))))) (.ascription .hearsay (.const "娜塔莎") (none) (.ascription .assertion (.const "桑博") (none) (.pred "职业/2" [(.const "桑博"), (.const "倒货商")])))) (.neg (.existsE "货物" "x" (.knows (.const "娜塔莎") (.pred "供倒卖/2" [(.const "地下"), (.var "x")]))))) (.pred "有门路/1" [(.const "桑博")])
 
 def q391L41Record : SourceReading :=
   { id := "q391L41",
     sourceRefs := ["q391L41Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q391L:node:6771pgnegtoT1704937774977", "reported:娜塔莎", "node:6771pgnegtoT1704937774977"⟩,
-    reading := "?神秘 桑博&!K:E身份,x:真实身份 桑博 $x&H:S桑博:职业 桑博 倒货商&!K:E货物,x:供倒卖 地下 $x&有门路 桑博", status := .modeledUnknown,
+    reading := "?神秘 桑博&!E身份,x:K:真实身份 桑博 $x&H:S桑博:职业 桑博 倒货商&!E货物,x:K:供倒卖 地下 $x&有门路 桑博", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "?神秘 桑博&!K:E身份,x:真实身份 桑博 $x&H:S桑博:职业 桑博 倒货商&!K:E货物,x:供倒卖 地下 $x&有门路 桑博", content := q391L41 }] }
+    alternatives := [{ id := "selected", reason := "?神秘 桑博&!E身份,x:K:真实身份 桑博 $x&H:S桑博:职业 桑博 倒货商&!E货物,x:K:供倒卖 地下 $x&有门路 桑博", content := q391L41 }] }
 
 theorem q391L41_contents_closed : q391L41Record.ContentsClosed := by decide
 
