@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "recording_keeps_the_original_clock",
+      "lean_definition": "StarRail.LuofuWindChecks.recording_keeps_the_original_clock",
+      "source_refs": [
+        "q1909L95Ref0",
+        "q1912L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回放和原通信都将星核爆发定位到通信前 45 系统时。",
+      "assumptions": [
+        "比较内容，回放的参照点仍为原通信。"
+      ]
+    },
+    {
+      "id": "same_tally_on_two_paths",
+      "lean_definition": "StarRail.LuofuWindChecks.same_tally_on_two_paths",
+      "source_refs": [
+        "q1909LO14Ref0",
+        "q1909LO15Ref0",
+        "q1909L218Ref0",
+        "q1909L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不伸手和困惑两条分支的计票结果相同。",
+      "assumptions": [
+        "仅对齐票数和决议，保留选择差别。"
+      ]
+    },
+    {
+      "id": "any_vote_has_majority_and_five_ballots",
+      "lean_definition": "StarRail.LuofuWindChecks.any_vote_has_majority_and_five_ballots",
+      "source_refs": [
+        "q1909LO13Ref0",
+        "q1909L217Ref0",
+        "q1909L218Ref0",
+        "q1909L219Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三种投票路径均为五票、多数赞成并决议前往仙舟。",
+      "assumptions": [
+        "采纳各自分支的姬子报票内容，不把决定当作抵达。"
+      ]
+    },
+    {
+      "id": "collapsing_vote_paths_is_inconsistent",
+      "lean_definition": "StarRail.LuofuWindChecks.collapsing_vote_paths_is_inconsistent",
+      "source_refs": [
+        "q1909L217Ref0",
+        "q1909L218Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种报票的赞成票数不可共用同一计票状态。",
+      "assumptions": [
+        "以同一状态、同一对象的票数同时取 4 与 3 模拟误合并。"
+      ]
+    },
+    {
+      "id": "hunters_conflict_if_intention_implies_wish",
+      "lean_definition": "StarRail.LuofuWindChecks.hunters_conflict_if_intention_implies_wish",
+      "source_refs": [
+        "q1917LO15Ref0",
+        "q1917L56Ref0",
+        "q1917L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若星核猎手的意图一定是其愿望，卡芙卡所言与任务叙述可能冲突。",
+      "assumptions": [
+        "采纳否认和得知的内容，假定知识可推出事实，指涉相同的主体和目标。"
+      ]
+    },
+    {
+      "id": "hunters_compatible_with_distinct_attitudes",
+      "lean_definition": "StarRail.LuofuWindChecks.hunters_compatible_with_distinct_attitudes",
+      "source_refs": [
+        "q1917L56Ref0",
+        "q1917L86Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "知识有事实性且意图与愿望不同的相容见证。",
+      "assumptions": [
+        "只为这两条解读提供示例解释，未确认实际动机。"
+      ]
+    },
+    {
+      "id": "tree_conflict_requires_access_assumptions",
+      "lean_definition": "StarRail.LuofuWindChecks.tree_conflict_requires_access_assumptions",
+      "source_refs": [
+        "q1917L201Ref0",
+        "q1917L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "景元关于建木不可抵达和星核已投入根底的说法有条件冲突。",
+      "assumptions": [
+        "同一封锁条件下，且每个投入者必曾朝建木前进、投入必表明本人成功抵达。"
+      ]
+    },
+    {
+      "id": "sufficient_input_entails_answer",
+      "lean_definition": "StarRail.LuofuWindChecks.sufficient_input_entails_answer",
+      "source_refs": [
+        "q1916L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "穷观阵的普遍解答能力需要充分信息。",
+      "assumptions": [
+        "接受青雀的能力陈述并给定问题和信息充足前提。"
+      ]
+    },
+    {
+      "id": "matrix_need_not_answer_without_input",
+      "lean_definition": "StarRail.LuofuWindChecks.matrix_need_not_answer_without_input",
+      "source_refs": [
+        "q1916L56Ref0",
+        "q1916L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "存在一个输入充分且能作答的问题，同时星核定位仍可条件不足。",
+      "assumptions": [
+        "选取两个不同问题，分别赋予不同的输入和可答性。"
+      ]
+    },
+    {
+      "id": "hearing_requires_presence",
+      "lean_definition": "StarRail.LuofuWindChecks.hearing_requires_presence",
+      "source_refs": [
+        "q1914L154Ref0",
+        "q1916L152Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遵守承诺时，列车组三人未到场则不能开审。",
+      "assumptions": [
+        "前提是兑现符玄的承诺，不能将操作准备就绪视为已经开始。"
+      ]
+    },
+    {
+      "id": "free_consultation_still_charges_for_medicine",
+      "lean_definition": "StarRail.LuofuWindChecks.free_consultation_still_charges_for_medicine",
+      "source_refs": [
+        "q1914L264Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "符合承诺条件时免费诊察，药费按八折收取。",
+      "assumptions": [
+        "采纳白露承诺内容并假定列车组受伤。"
+      ]
+    },
+    {
+      "id": "cutting_supply_alone_is_insufficient_evidence",
+      "lean_definition": "StarRail.LuofuWindChecks.cutting_supply_alone_is_insufficient_evidence",
+      "source_refs": [
+        "q1919L152Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "必要条件不保证反向蕴含。",
+      "assumptions": [
+        "只采纳胜机需要切断补给的规则，反例不声称实际战斗失败。"
+      ]
+    }
+  ]
+}
