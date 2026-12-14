@@ -788,3 +788,7 @@ import StarRail.PlanarcadiaCircus5108848
 import StarRail.PlanarcadiaCircus5108848Extra
 import StarRail.PlanarcadiaCircus5Graph
 import StarRail.PlanarcadiaCircus5Checks
+import StarRail.Equilibrium12099
+import StarRail.Equilibrium12099Extra
+import StarRail.Equilibrium1Graph
+import StarRail.Equilibrium1Checks

@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "stage": "equilibrium-first",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:2099",
+      "title": "「均衡」的试炼·壹",
+      "raw_sha256": "1a1a327c3580f4416226ba24ee59559acb8b9c4fef286b0909e9bd37b63ff838",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "f55c1208631bb2dd34aeef119e125afc46afc7fb21d55d0a1ba5ffa6654c5b90",
+      "roots": [
+        "ejl3l8nqyveT1703234968334"
+      ],
+      "nodes": [
+        {
+          "id": "ejl3l8nqyveT1703234968334",
+          "successors": [
+            "6vqruyv86y7T1703234982320",
+            "tq8hcsm2vxgT1703234983027",
+            "5ubakuugbpiT1703234983749"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "6vqruyv86y7T1703234982320",
+          "successors": [
+            "2a1nb8h76f3T1703235005227"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "tq8hcsm2vxgT1703234983027",
+          "successors": [
+            "2a1nb8h76f3T1703235005227"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "5ubakuugbpiT1703234983749",
+          "successors": [
+            "2a1nb8h76f3T1703235005227"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "2a1nb8h76f3T1703235005227",
+          "successors": [
+            "6fkxbom0qT1703235024203",
+            "knxjk9zwq8T1703235025162",
+            "63w5jflekm3T1703235025899",
+            "x2a2bvkaumT1703235027155",
+            "81snzxps2mtT1703235140803"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "6fkxbom0qT1703235024203",
+          "successors": [
+            "x2a2bvkaumT1703235027155",
+            "81snzxps2mtT1703235140803"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "knxjk9zwq8T1703235025162",
+          "successors": [
+            "x2a2bvkaumT1703235027155",
+            "81snzxps2mtT1703235140803"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "63w5jflekm3T1703235025899",
+          "successors": [
+            "x2a2bvkaumT1703235027155",
+            "81snzxps2mtT1703235140803"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "x2a2bvkaumT1703235027155",
+          "successors": [
+            "oceahm7y8pT1703235244683"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "81snzxps2mtT1703235140803",
+          "successors": [
+            "oceahm7y8pT1703235244683"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "oceahm7y8pT1703235244683",
+          "successors": [
+            "fyxyd780zgmT1703235262962"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "fyxyd780zgmT1703235262962",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 12,
+        "edge_count": 20,
+        "roots": [
+          "ejl3l8nqyveT1703234968334"
+        ],
+        "terminals": [
+          "fyxyd780zgmT1703235262962"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "ejl3l8nqyveT1703234968334": [
+            "ejl3l8nqyveT1703234968334"
+          ],
+          "6vqruyv86y7T1703234982320": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320"
+          ],
+          "tq8hcsm2vxgT1703234983027": [
+            "ejl3l8nqyveT1703234968334",
+            "tq8hcsm2vxgT1703234983027"
+          ],
+          "5ubakuugbpiT1703234983749": [
+            "ejl3l8nqyveT1703234968334",
+            "5ubakuugbpiT1703234983749"
+          ],
+          "2a1nb8h76f3T1703235005227": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227"
+          ],
+          "6fkxbom0qT1703235024203": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227",
+            "6fkxbom0qT1703235024203"
+          ],
+          "knxjk9zwq8T1703235025162": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227",
+            "knxjk9zwq8T1703235025162"
+          ],
+          "63w5jflekm3T1703235025899": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227",
+            "63w5jflekm3T1703235025899"
+          ],
+          "x2a2bvkaumT1703235027155": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227",
+            "x2a2bvkaumT1703235027155"
+          ],
+          "81snzxps2mtT1703235140803": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227",
+            "81snzxps2mtT1703235140803"
+          ],
+          "oceahm7y8pT1703235244683": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227",
+            "x2a2bvkaumT1703235027155",
+            "oceahm7y8pT1703235244683"
+          ],
+          "fyxyd780zgmT1703235262962": [
+            "ejl3l8nqyveT1703234968334",
+            "6vqruyv86y7T1703234982320",
+            "2a1nb8h76f3T1703235005227",
+            "x2a2bvkaumT1703235027155",
+            "oceahm7y8pT1703235244683",
+            "fyxyd780zgmT1703235262962"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 12,
+    "edges": 20
+  }
+}
