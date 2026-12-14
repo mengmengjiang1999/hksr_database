@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "instructions_repeat_across_both_scene_labels",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.instructions_repeat_across_both_scene_labels",
+      "source_refs": [
+        "bw107569L2Ref0",
+        "bw107569L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两个场景中的任务提示保留同一要求",
+      "assumptions": [
+        "比较提示中的规范内容，未合并场景。"
+      ]
+    },
+    {
+      "id": "strict_error_cannot_be_exactly_four_percent",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.strict_error_cannot_be_exactly_four_percent",
+      "source_refs": [
+        "bw107569L24Ref0",
+        "bw107569L26Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "严格小于百分之四与精确百分之四不兼容",
+      "assumptions": [
+        "以正分母比值解释严格界限。后句简称未按精确数值采纳。"
+      ]
+    },
+    {
+      "id": "redoing_the_picture_is_not_the_original_in_pearls_account",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.redoing_the_picture_is_not_the_original_in_pearls_account",
+      "source_refs": [
+        "bw107569L28Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来重画仍被视为赝品",
+      "assumptions": [
+        "采用真珠的假设并给定千年后重画。"
+      ]
+    },
+    {
+      "id": "each_painters_work_has_a_unique_occasion",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.each_painters_work_has_a_unique_occasion",
+      "source_refs": [
+        "bw107569L29Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "创作契机的唯一性限定于所说的作品",
+      "assumptions": [
+        "采纳绘世的陈述及作品分类。"
+      ]
+    },
+    {
+      "id": "scope_of_the_model_limit",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.scope_of_the_model_limit",
+      "source_refs": [
+        "bw107569L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对模型极限的评价有对象范围",
+      "assumptions": [
+        "采纳真珠的评价，给定绝境爆发的情感力量。"
+      ]
+    },
+    {
+      "id": "consecutive_lines_agree_on_the_breach_condition",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.consecutive_lines_agree_on_the_breach_condition",
+      "source_refs": [
+        "bw107569L65Ref0",
+        "bw107569L66Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "保密约定前后两段表达同一条件承诺",
+      "assumptions": [
+        "仅比较条件句，未确认违约。"
+      ]
+    },
+    {
+      "id": "bargaining_is_only_possible",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.bargaining_is_only_possible",
+      "source_refs": [
+        "bw107569L90Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可以谈判保留可能世界",
+      "assumptions": [
+        "采纳虚照的说法并假定有商人一面。"
+      ]
+    },
+    {
+      "id": "both_maintenance_reports_say_two_points",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.both_maintenance_reports_say_two_points",
+      "source_refs": [
+        "bw107569L102Ref0",
+        "bw107569L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次报告均给出增量两点",
+      "assumptions": [
+        "只比较报告内容，未转换为百分比。"
+      ]
+    },
+    {
+      "id": "losing_either_requirement_prevents_continuation",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.losing_either_requirement_prevents_continuation",
+      "source_refs": [
+        "bw107569L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "任一必要条件缺失即排除持续",
+      "assumptions": [
+        "采用虚照所述的必要条件。"
+      ]
+    },
+    {
+      "id": "neither_requirement_nor_the_pair_is_sufficient",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.neither_requirement_nor_the_pair_is_sufficient",
+      "source_refs": [
+        "bw107569L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "具备双条件仍可结束游戏",
+      "assumptions": [
+        "构建古兽和幻月都存在而游戏不再持续的模型。"
+      ]
+    },
+    {
+      "id": "confidentiality_answers_have_different_display_conditions",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.confidentiality_answers_have_different_display_conditions",
+      "source_refs": [
+        "bw107569LO31Ref0",
+        "bw107569LO32Ref0",
+        "bw107569LO33Ref0",
+        "bw107569L269Ref0",
+        "bw107569L271Ref0",
+        "bw107569L273Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三种机密对应不同显示条件",
+      "assumptions": [
+        "比较条件公式，未假定三种询问都发生或逻辑互斥。"
+      ]
+    },
+    {
+      "id": "sufficient_essence_gives_control_in_the_speakers_claim",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.sufficient_essence_gives_control_in_the_speakers_claim",
+      "source_refs": [
+        "bw107569L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "足量提炼在该说法下足以控制兽蜕",
+      "assumptions": [
+        "采纳亚婆离主张并给定足量提炼。"
+      ]
+    },
+    {
+      "id": "awakening_report_still_conditions_access_to_wisdom",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.awakening_report_still_conditions_access_to_wisdom",
+      "source_refs": [
+        "bw107569L351Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "报告苏醒与取得智慧的前提分开",
+      "assumptions": [
+        "采纳亚婆离的陈述并另给连接条件。"
+      ]
+    },
+    {
+      "id": "concession_requires_the_proposed_substitution_in_this_argument",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.concession_requires_the_proposed_substitution_in_this_argument",
+      "source_refs": [
+        "bw107569L367Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "接受要求的承诺有指定替代前提",
+      "assumptions": [
+        "采用亚婆离的承诺并给定整个前提。"
+      ]
+    },
+    {
+      "id": "expulsion_is_the_same_conditional_prediction",
+      "lean_definition": "StarRail.PlanarcadiaBeast2Checks.expulsion_is_the_same_conditional_prediction",
+      "source_refs": [
+        "bw107569L370Ref0",
+        "bw107569L371Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "逐客预测在相邻两段保留同一条件",
+      "assumptions": [
+        "核对前件仍为闹事，不从预测推出已经逐客。"
+      ]
+    }
+  ]
+}
