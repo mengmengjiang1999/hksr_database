@@ -821,3 +821,7 @@ import StarRail.Market11900
 import StarRail.Market11900Extra
 import StarRail.Market1Graph
 import StarRail.Market1Checks
+import StarRail.Market21901
+import StarRail.Market21901Extra
+import StarRail.Market2Graph
+import StarRail.Market2Checks
