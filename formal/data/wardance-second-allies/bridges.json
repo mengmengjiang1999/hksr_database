@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "hoolays_appearance_triggers_troops_subdual_plan",
+      "lean_definition": "StarRail.WardanceB10Checks.hoolays_appearance_triggers_troops_subdual_plan",
+      "source_refs": [
+        "q4195L8Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "出现后尽力制伏方案",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "false_ceremony_is_not_publicly_broadcast_or_point_scoring_match",
+      "lean_definition": "StarRail.WardanceB10Checks.false_ceremony_is_not_publicly_broadcast_or_point_scoring_match",
+      "source_refs": [
+        "q4195L16Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前死斗不公开直播与真正仪典区分",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "march_retains_named_defender_role",
+      "lean_definition": "StarRail.WardanceB10Checks.march_retains_named_defender_role",
+      "source_refs": [
+        "q4195L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三月仍是同一代守剑士",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "all_secrets_claim_belongs_to_earlier_captor_conversation",
+      "lean_definition": "StarRail.WardanceB10Checks.all_secrets_claim_belongs_to_earlier_captor_conversation",
+      "source_refs": [
+        "q4195L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全知秘密声称位于受挟回溯",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "sole_cure_claim_is_captors_prior_statement",
+      "lean_definition": "StarRail.WardanceB10Checks.sole_cure_claim_is_captors_prior_statement",
+      "source_refs": [
+        "q4195L63Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一疗法仅呼雷主张非医学定理",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "historical_medical_advice_is_not_present_battle_statement",
+      "lean_definition": "StarRail.WardanceB10Checks.historical_medical_advice_is_not_present_battle_statement",
+      "source_refs": [
+        "q4195L74Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "更早建议不战不混当前对话",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "earlier_dialogue_separates_patient_mortality_and_continued_warrior_commitment",
+      "lean_definition": "StarRail.WardanceB10Checks.earlier_dialogue_separates_patient_mortality_and_continued_warrior_commitment",
+      "source_refs": [
+        "q4195L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "医疗不能免所有病死不等医生失败",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "hidden_secret_is_jiaoqius_post_attack_report",
+      "lean_definition": "StarRail.WardanceB10Checks.hidden_secret_is_jiaoqius_post_attack_report",
+      "source_refs": [
+        "q4195L88Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "仍藏秘密为受袭后表述",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "self_dosing_and_body_distribution_are_reported_without_dose_amount",
+      "lean_definition": "StarRail.WardanceB10Checks.self_dosing_and_body_distribution_are_reported_without_dose_amount",
+      "source_refs": [
+        "q4195L89Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已投颠踬散但未给剂量",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "anticipated_effect_and_current_slowing_have_distinct_time_labels",
+      "lean_definition": "StarRail.WardanceB10Checks.anticipated_effect_and_current_slowing_have_distinct_time_labels",
+      "source_refs": [
+        "q4195L89Ref0",
+        "q4195L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "药效预计与当前变慢不同场景",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "slowing_is_not_the_same_claim_as_guaranteed_victory",
+      "lean_definition": "StarRail.WardanceB10Checks.slowing_is_not_the_same_claim_as_guaranteed_victory",
+      "source_refs": [
+        "q4195L103Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "变慢不是赢的充分条件",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "difficult_to_kill_is_distinct_from_impossible_to_subdue",
+      "lean_definition": "StarRail.WardanceB10Checks.difficult_to_kill_is_distinct_from_impossible_to_subdue",
+      "source_refs": [
+        "q4195L104Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "难杀不等不可制伏",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "eventual_defeat_is_hoolays_admission",
+      "lean_definition": "StarRail.WardanceB10Checks.eventual_defeat_is_hoolays_admission",
+      "source_refs": [
+        "q4195L107Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "后战败由呼雷承认",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "defeat_and_slowing_can_hold_without_death",
+      "lean_definition": "StarRail.WardanceB10Checks.defeat_and_slowing_can_hold_without_death",
+      "source_refs": [
+        "q4195L107Ref0",
+        "q4195L102Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "慢且败但不死模型",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "captors_all_secrets_boast_is_not_factive_omniscience",
+      "lean_definition": "StarRail.WardanceB10Checks.captors_all_secrets_boast_is_not_factive_omniscience",
+      "source_refs": [
+        "q4195L57Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "声称掌握一切秘密不推出事实全知",
+      "assumptions": [
+        "近期回溯/更早回忆/当前战斗分离；不因投毒叙述补未披露剂量或死亡。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
