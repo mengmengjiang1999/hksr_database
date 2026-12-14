@@ -6,7 +6,7 @@
 
 组合语义与跨句推理的阶段进展见 [阶段提交记录](docs/stages.md)、[A：唯一性/评分](docs/semantic-stage-a.md)、[B：操作/授权](docs/semantic-stage-b.md)、[C：共享解释](docs/semantic-stage-c.md)。新增RichCore/RichRecords保留量词、模态、话语内容、来源和候选分组；新算子或局部案例通过不表示全章补齐。
 
-六任务对白已逐项回填：**1422段、1615覆盖单元、1026条新增组合记录**。旧177条未决保留历史，并关联新账本的明确处置；原文未知与歧义保留结构化表达，不编造答案。[对白回填验证](docs/clause-validation.md)记录66测试与1719声明公理审计结果。玩家选项、模板简介及分支联合解释仍由下一章节验收阶段处理。
+六任务已完成当前归档的语义处置：**1422段对白、109个非空玩家选项、12个模板区块，共1851覆盖单元**。1026条对白组合记录、111条附加记录与原有10个案例进入Lean。旧177条未决保留历史并关联新处置；原文未知与歧义保留结构化表达，不编造答案。[六任务验收](docs/chapter-acceptance.md)记录76测试、1995声明公理审计、共享规则模型与两处源图缺口。列车过渡《星间流浪》及雅利洛章节在接续阶段处理。
 
 ## 本轮范围
 
@@ -90,6 +90,8 @@ python3 formal/tools/coverage.py
 python3 formal/tools/rich_model.py --check
 python3 formal/tools/semantic_bridges.py --check
 python3 formal/tools/clauses.py --check --require-complete
+python3 formal/tools/supplement.py --check
+python3 formal/tools/chapter_graph.py --check
 python3 -m unittest discover -s formal/tests -v
 ```
 

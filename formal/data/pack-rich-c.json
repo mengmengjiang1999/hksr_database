@@ -508,7 +508,6 @@
     "producedOddAnglePhotos": 2,
     "propertyOf": 2,
     "proposedBy": 2,
-    "protect": 1,
     "providedBy": 2,
     "provokesTrain": 1,
     "psychologicalSuggestion": 1,
@@ -521,7 +520,6 @@
     "reachesFurtherFuture": 1,
     "reachesFuture": 1,
     "reactsTo": 2,
-    "ready": 2,
     "reasonFor": 2,
     "reasonForStop": 2,
     "recallsContent": 2,
@@ -695,7 +693,9 @@
     "worthyOfTrain": 1,
     "wroteDuring": 3,
     "wroteMultiple": 2,
-    "young": 1
+    "young": 1,
+    "readyFor": 2,
+    "isProtected": 1
   },
   "measures": {
     "beddingLayerCount": 1,
@@ -6646,7 +6646,7 @@
                 },
                 "right": {
                   "op": "pred",
-                  "name": "protect",
+                  "name": "isProtected",
                   "args": [
                     {
                       "const": "科员研究"
@@ -6967,7 +6967,7 @@
                 },
                 "right": {
                   "op": "pred",
-                  "name": "protect",
+                  "name": "isProtected",
                   "args": [
                     {
                       "const": "科员研究"
@@ -21040,7 +21040,7 @@
       "adoption_basis": "按本 Wiki 节点与选项位置解释无说话者前缀文本；玩家选项、叙述与随机文本不自动跨分支合取。",
       "formula": {
         "op": "pred",
-        "name": "ready",
+        "name": "readyFor",
         "args": [
           {
             "const": "开拓者"
@@ -21820,7 +21820,7 @@
         "addressee": null,
         "body": {
           "op": "pred",
-          "name": "ready",
+          "name": "readyFor",
           "args": [
             {
               "const": "开拓者"

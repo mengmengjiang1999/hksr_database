@@ -15,3 +15,11 @@ import StarRail.ClausesA
 import StarRail.ClausesB
 import StarRail.ClausesC
 import StarRail.ClausesD
+import StarRail.ExtraA
+import StarRail.ExtraB
+import StarRail.ExtraC
+import StarRail.ExtraD
+import StarRail.ChapterGraph
+import StarRail.ChapterRules
+import StarRail.Quantities
+import StarRail.ChapterCases

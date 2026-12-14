@@ -1,0 +1,1272 @@
+{
+  "schema_version": 1,
+  "sources": [
+    "mihoyo_wiki:2200",
+    "mihoyo_wiki:2199"
+  ],
+  "review_metadata": {
+    "reviewer": "assistant /root/clauses_a",
+    "date": "2026-12-14",
+    "method": "逐个审读27个非空玩家选项与4个template_prose块；选项均带selected分支，任务叙述重复内容增加精确来源，不当独立证据。",
+    "limits": "本方案未证明graph路径可达性；选择变量应在章节解释中提供，所有选项不能自动合取成一次游玩。"
+  },
+  "blocks": [
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0000/data/text",
+      "kind": "template_prose",
+      "sha256": "9b7773cc8ad13e0332ca5e8b32615eb49eb74561a4e256cf0c51247552622d9a",
+      "units": [
+        {
+          "id": "caExtra2200N0P0Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P1Unit",
+          "start": 4,
+          "end": 10,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P2Unit",
+          "start": 11,
+          "end": 15,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P3Unit",
+          "start": 16,
+          "end": 23,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P4Unit",
+          "start": 24,
+          "end": 28,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P5Unit",
+          "start": 29,
+          "end": 33,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P6Unit",
+          "start": 34,
+          "end": 38,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P7Unit",
+          "start": 39,
+          "end": 40,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P8Unit",
+          "start": 41,
+          "end": 45,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P9Unit",
+          "start": 46,
+          "end": 88,
+          "status": "formalized",
+          "note": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。叙事中的行动与当前被指加害者全称；优雅、残酷与谜题比喻是叙述评价，不推出全宇宙敌人消灭。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N0P9"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "caExtra2200N0P10Unit",
+          "start": 89,
+          "end": 113,
+          "status": "modeled_unknown",
+          "note": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。“似乎”仅相容可能；目的内容未披露。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N0P10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "caExtra2200N0P11Unit",
+          "start": 114,
+          "end": 138,
+          "status": "nontruth",
+          "note": "重复文学叙事功能的修辞问句。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "重复文学叙事功能的修辞问句。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P12Unit",
+          "start": 139,
+          "end": 141,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2200N0P13Unit",
+          "start": 142,
+          "end": 157,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0001/data/content/0000/content",
+      "kind": "template_prose",
+      "sha256": "09ad2fa7029b5370b2b2421f37ea578da27bab06ce81bcc72bac394e96d8aa36",
+      "units": [
+        {
+          "id": "caExtra2200N1P0Unit",
+          "start": 0,
+          "end": 13,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P1Unit",
+          "start": 14,
+          "end": 27,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P2Unit",
+          "start": 28,
+          "end": 41,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P3Unit",
+          "start": 42,
+          "end": 55,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P4Unit",
+          "start": 56,
+          "end": 69,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P5Unit",
+          "start": 70,
+          "end": 83,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P6Unit",
+          "start": 84,
+          "end": 97,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P7Unit",
+          "start": 98,
+          "end": 111,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P8Unit",
+          "start": 112,
+          "end": 125,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P9Unit",
+          "start": 126,
+          "end": 139,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2200N1P10Unit",
+          "start": 140,
+          "end": 153,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356/option",
+      "kind": "player_option",
+      "sha256": "4d63c95092e724822525d9a6ac6c55f28934ca87088cfc0f02155cd1cb14d98b",
+      "units": [
+        {
+          "id": "caExtra2200N2Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "地点提问，不从提问推出全面失忆。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N2"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557/option",
+      "kind": "player_option",
+      "sha256": "e862df5e12976b6a1a0b3d922b3a2e267d8d6f210d8fe75e30ef32f898a064a5",
+      "units": [
+        {
+          "id": "caExtra2200N3Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "名字确认问句；可源于辨认或残响，不自行推出已记得全部过去。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N3"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740/option",
+      "kind": "player_option",
+      "sha256": "add7c66db87fee33f80f69019d218ac725cee8ce6ec60859a7c8cece4458b8f6",
+      "units": [
+        {
+          "id": "caExtra2200N4Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "身份提问，未断言眼前人不存在或已知不是卡芙卡。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N4"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:gqm7a2thua8T1702470843842/option",
+      "kind": "player_option",
+      "sha256": "fee8ffad426f5285c5f3fed433cf2781603e2b4d5434367a16d679318623d21d",
+      "units": [
+        {
+          "id": "caExtra2200N5Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "大概喜欢是带保留的态度自述。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N5"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:n6r8z865czT1702470876393/option",
+      "kind": "player_option",
+      "sha256": "393827ffeab4193e00d05624ad215960f67fdc1025b55126567aa41c04f3db68",
+      "units": [
+        {
+          "id": "caExtra2200N6Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "拒绝预期未来的意愿自述，不证明未来不可达。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N6"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:esqjnvobnj6T1702470893687/option",
+      "kind": "player_option",
+      "sha256": "248f4675fafa64b5a0f355df3af19245602a9043060d93527cc345085e06d963",
+      "units": [
+        {
+          "id": "caExtra2200N7Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "询问卡芙卡计划目的地，具体地点未给。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N7"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:b2m360yj8cuT1702470930799/option",
+      "kind": "player_option",
+      "sha256": "785d6e1b837e80012c6c7adaa147e8e56433e77d9db6678584854f2135aecacf",
+      "units": [
+        {
+          "id": "caExtra2200N8Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "相邻离开场景中挽留请求；不产生卡芙卡实际留下的后件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2200N8"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:chbpagoivtaT1702470943483/option",
+      "kind": "player_option",
+      "sha256": "490bb5b81e3d070bf387f7951e25ed14e11af732361a52d9ad25a918b92f4251",
+      "units": [
+        {
+          "id": "caExtra2200N9Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "告别话语；没有独立描述命题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "告别话语；没有独立描述命题。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ndoiuhq999T1702470955487/option",
+      "kind": "player_option",
+      "sha256": "e42fe5b49e43ef1bedfefdbce3c0f4e8f728222e7a57aa8298c005157b0a871e",
+      "units": [
+        {
+          "id": "caExtra2200N10Unit",
+          "start": 0,
+          "end": 5,
+          "status": "nontruth",
+          "note": "呼唤名字，未完成确定断言。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "呼唤名字，未完成确定断言。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0000/data/text",
+      "kind": "template_prose",
+      "sha256": "726888c3ccd043c71e1364eddd231f758c2ddc7a1f4aac99888c393b7b7b8d08",
+      "units": [
+        {
+          "id": "caExtra2199N11P0Unit",
+          "start": 0,
+          "end": 3,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P1Unit",
+          "start": 4,
+          "end": 10,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P2Unit",
+          "start": 11,
+          "end": 15,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P3Unit",
+          "start": 16,
+          "end": 23,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P4Unit",
+          "start": 24,
+          "end": 28,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P5Unit",
+          "start": 29,
+          "end": 33,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P6Unit",
+          "start": 34,
+          "end": 38,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P7Unit",
+          "start": 39,
+          "end": 40,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P8Unit",
+          "start": 41,
+          "end": 45,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P9Unit",
+          "start": 46,
+          "end": 117,
+          "status": "modeled_unknown",
+          "note": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。似乎有女人声音残响；不知道现在能否清晰回忆同时排除知道能与知道不能，不把未知当作确定不能。女人指称仍未直接恒等卡芙卡。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N11P9"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "caExtra2199N11P10Unit",
+          "start": 118,
+          "end": 141,
+          "status": "formalized",
+          "note": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。回响引语作为记忆内劝告，不当叙述者保证不后悔。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N11P10"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "caExtra2199N11P11Unit",
+          "start": 142,
+          "end": 185,
+          "status": "formalized",
+          "note": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。决定听从与外观印象，不由看起来不坏证明绝对善恶。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N11P11"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "caExtra2199N11P12Unit",
+          "start": 186,
+          "end": 204,
+          "status": "formalized",
+          "note": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。按该来源话轮分解内容；保留说话者、时点与分支，不自动提升为现实事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N11P12"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        },
+        {
+          "id": "caExtra2199N11P13Unit",
+          "start": 205,
+          "end": 207,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        },
+        {
+          "id": "caExtra2199N11P14Unit",
+          "start": 208,
+          "end": 252,
+          "status": "nontruth",
+          "note": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务简介元数据或奖励/开放等级界面信息；属于游戏呈现层，不当作剧情世界事实。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0001/data/content/0000/content",
+      "kind": "template_prose",
+      "sha256": "8b383c55006eb300718eaec81237651af882a86236adda98885da8d52da4207b",
+      "units": [
+        {
+          "id": "caExtra2199N12P0Unit",
+          "start": 0,
+          "end": 12,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2199N12P1Unit",
+          "start": 13,
+          "end": 25,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2199N12P2Unit",
+          "start": 26,
+          "end": 36,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2199N12P3Unit",
+          "start": 37,
+          "end": 48,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2199N12P4Unit",
+          "start": 49,
+          "end": 53,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        },
+        {
+          "id": "caExtra2199N12P5Unit",
+          "start": 54,
+          "end": 70,
+          "status": "nontruth",
+          "note": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "任务过程导航列表；指示任务目标，不单凭标题把目标升为已完成事件。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:m168fd7lmtT1703250403183/option",
+      "kind": "player_option",
+      "sha256": "0692f3615128e59fee7fb4db3aec0c7fdb7acc59cbb6c50e59ebb9dcedb837fb",
+      "units": [
+        {
+          "id": "caExtra2199N13Unit",
+          "start": 0,
+          "end": 10,
+          "status": "formalized",
+          "note": "主角字面自述所有回忆内容为空；可夸张或不诚实，不能自动与报名字构成现实矛盾。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N13"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3q8w30iht5qT1703254215009/option",
+      "kind": "player_option",
+      "sha256": "08d1672dac97dda5b6be052a4873b67737c2e49ea067e12fe08003e243127504",
+      "units": [
+        {
+          "id": "caExtra2199N14Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "自报名称是话语内容，不推名字来自过去记忆；此转录使用占位名称。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N14"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:x4trvhvjwnT1703254237840/option",
+      "kind": "player_option",
+      "sha256": "9112e74119529568db86a4528726103349c9c6bde75d77cd12e7f51823a6b29a",
+      "units": [
+        {
+          "id": "caExtra2199N15Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "请求解释军团称谓，不是它是否存在的否定断言。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N15"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:lfbf4zjn15T1703254250287/option",
+      "kind": "player_option",
+      "sha256": "9579b26951a5597441942ceeb0cb4284ff224cebceb2c423589ff245e72ce3b5",
+      "units": [
+        {
+          "id": "caExtra2199N16Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "请求解释人名/职务，不能推出所有员工不认识站长。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N16"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:tcysq48h6ecT1703254269670/option",
+      "kind": "player_option",
+      "sha256": "20018c79ece63ca08e0da544e5abdeae50d1534a711d9caf0874010bad540eee",
+      "units": [
+        {
+          "id": "caExtra2199N17Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "目的地建议问题，未指定具体地点。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N17"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:krjyaj42nqjT1703254299467/option",
+      "kind": "player_option",
+      "sha256": "6ed3283903bf4cd0211f70041b92fe40a8fd4d66ea2b9111439b92b87eadafe1",
+      "units": [
+        {
+          "id": "caExtra2199N18Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "救援者身份问题。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N18"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:uelu4zzwbs8T1703254314660/option",
+      "kind": "player_option",
+      "sha256": "8a3363bbfecbc2c1198038cb7646853ba3d6c034917e5bf22b21d252db2a31f4",
+      "units": [
+        {
+          "id": "caExtra2199N19Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "对列车称谓求解释。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N19"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720/option",
+      "kind": "player_option",
+      "sha256": "c3762d6f96207a53dd537e89c7125f6edc4d6c98f4fec874b20ff98e25a27089",
+      "units": [
+        {
+          "id": "caExtra2199N20Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "催促离开，不证明行动已完成。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N20"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:5c85o2nu2siT1703254494736/option",
+      "kind": "player_option",
+      "sha256": "3b6ce1b85855a7b5126881338558a8fd15a479abe09e4650142953e1a57c8ec4",
+      "units": [
+        {
+          "id": "caExtra2199N21Unit",
+          "start": 0,
+          "end": 3,
+          "status": "formalized",
+          "note": "回答前句“真的是这儿的人吗”；自述成员身份与制服推断分开。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N21"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:99jy9vd30ftT1703254499465/option",
+      "kind": "player_option",
+      "sha256": "fd9f033d9618872c2de847dccec444fbb43c2e05610f19a7a6e6310dd22064fe",
+      "units": [
+        {
+          "id": "caExtra2199N22Unit",
+          "start": 0,
+          "end": 6,
+          "status": "formalized",
+          "note": "在身份问题语境里无法回忆是否空间站成员，非全域记忆全部为空。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N22"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:hmx33kfcmcaT1703254505837/option",
+      "kind": "player_option",
+      "sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43",
+      "units": [
+        {
+          "id": "caExtra2199N23Unit",
+          "start": 0,
+          "end": 2,
+          "status": "nontruth",
+          "note": "沉默选项。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [],
+            "bridges": [],
+            "discourse": "沉默选项。"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837/option",
+      "kind": "player_option",
+      "sha256": "2095c6282ba8d3b984acf6f8970707a33837249b870687b6f235d0043b891427",
+      "units": [
+        {
+          "id": "caExtra2199N24Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "成功与否为问句，不能用作电梯运行证据。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N24"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:altn23eytgpT1703255425649/option",
+      "kind": "player_option",
+      "sha256": "1c2be019f3f84a4ea1d01c491dfbb8e4d915e05b2a0eb8223226ca739dfa41f0",
+      "units": [
+        {
+          "id": "caExtra2199N25Unit",
+          "start": 0,
+          "end": 4,
+          "status": "formalized",
+          "note": "询问归责，不能推出三月七确实弄坏设备。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N25"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:rlf822her2T1703255507057/option",
+      "kind": "player_option",
+      "sha256": "336512dcebc7b3718a36f113ed8ccc493a09a32dc70912d33411ef3118e769b1",
+      "units": [
+        {
+          "id": "caExtra2199N26Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "对绕路的疑问评价，不改变出口开放状态。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N26"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gw568sn5t98T1703255516603/option",
+      "kind": "player_option",
+      "sha256": "da89d7aea00ccac34e0fee8ed9a3a754c6ea833abc7951493a23e7f1568cecbd",
+      "units": [
+        {
+          "id": "caExtra2199N27Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "同意当前路线指示，不扩成永远服从阿兰的无条件全称。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N27"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:45qieemif5lT1703255551235/option",
+      "kind": "player_option",
+      "sha256": "90f62ceae29189ad05c3662b51b5c06305837cc4697ac87d27ecd20cecf0e3cf",
+      "units": [
+        {
+          "id": "caExtra2199N28Unit",
+          "start": 0,
+          "end": 7,
+          "status": "formalized",
+          "note": "请求阿兰信任，不声明已经信任或必然毫发无伤。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N28"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:may8w5954vT1703255562449/option",
+      "kind": "player_option",
+      "sha256": "22accfdc8b4ccf9707d9429cfe39140059f7e29658da9396c340b46923847958",
+      "units": [
+        {
+          "id": "caExtra2199N29Unit",
+          "start": 0,
+          "end": 5,
+          "status": "formalized",
+          "note": "安慰减少顾虑，不抹除阿兰实际伤势或职责。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N29"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:005wqq0dczvyaT1703255572163/option",
+      "kind": "player_option",
+      "sha256": "d9d845b446e8bf11f4a7d0d1ec589c429dce71cb10715ac7ab2a04b1750e009f",
+      "units": [
+        {
+          "id": "caExtra2199N30Unit",
+          "start": 0,
+          "end": 9,
+          "status": "formalized",
+          "note": "提出搀扶，不把提议当阿兰已接受或已经搀扶。",
+          "resolved_by": {
+            "legacy": [],
+            "rich": [
+              "caExtra2199N30"
+            ],
+            "bridges": [],
+            "discourse": null
+          }
+        }
+      ]
+    }
+  ]
+}

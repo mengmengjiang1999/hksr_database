@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "shutdownPredictionAndExitExperience",
+      "source_refs": [
+        "cdRef2_6",
+        "cdRef2_19"
+      ],
+      "lean_definition": "StarRail.ChapterCases.fallible_prediction_and_exit_have_joint_model",
+      "status": "candidate_interpretation",
+      "reading": "黑塔预计关闭瞬间无感，而退出描写有牵拉/翻身体验；在显式对齐为同一关闭事件后，预测内容不成立与两个来源表述可以同时成立。",
+      "assumptions": [
+        "ShutdownSensationBridge将退出感受对应到所预测的本次关闭；原文自然语言的事件共指须审读，不能仅靠字符串自动决定。",
+        "ascription prediction只记录预测，不保证实现；不得把预测错误直接标作世界观逻辑矛盾。",
+        "局部候选证明针对两条实际生成公式；不将所有其他角色主张一并当作现实事实。"
+      ]
+    },
+    {
+      "id": "noninterventionPromiseRunBoundary",
+      "source_refs": [
+        "cdRef1_15",
+        "cdRef2_18",
+        "cdRef6_0"
+      ],
+      "lean_definition": "StarRail.ChapterCases.later_upgrade_need_not_violate_run_scoped_promise",
+      "status": "candidate_interpretation",
+      "reading": "本次Alpha测试后续不干涉的承诺不自动禁止该轮结束后的版本升级。若另有明确本轮内干涉，则可与已兑现承诺比较。",
+      "assumptions": [
+        "选择runScoped候选；原文接下来没有明示截止点，indefiniteAfterPromise候选另行保留。",
+        "例子中的1/3/4只表示候选时序，不是原文给定的绝对时刻。",
+        "source promise不能推出PromiseKept；满足承诺作为单独的测试前提。"
+      ]
+    },
+    {
+      "id": "shutdownWithinPromiseInterpretation",
+      "source_refs": [
+        "cdRef1_15",
+        "cdRef2_18",
+        "cdRef2_19"
+      ],
+      "lean_definition": "StarRail.ChapterCases.generated_content_exposes_shutdown_interpretation_choice",
+      "status": "candidate_interpretation",
+      "reading": "选择本轮范围读法后，同一轮内终止是否违背已兑现承诺取决于终止是否属于干涉；两种意义明确保留。",
+      "assumptions": [
+        "noninterventionContent与实际PromiseKept解释由chosen_content_iff_promise_kept证明等价，Time域为全部整数而非空集。",
+        "原文承诺截止点不明示；本定理选runScoped候选，并不排除indefiniteAfterPromise。",
+        "终止测试是否属于干涉不是Lean自动确定的语言事实；布尔参数分别展示两种解释后果。"
+      ]
+    }
+  ]
+}

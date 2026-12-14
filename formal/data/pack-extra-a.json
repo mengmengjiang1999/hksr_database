@@ -1,0 +1,2091 @@
+{
+  "schema_version": 1,
+  "relations": {
+    "deicticObjectIs": 2,
+    "guideEvacuation": 1,
+    "performQuickly": 1,
+    "leave": 2,
+    "beCareful": 1,
+    "opportuneArrival": 1,
+    "punctual": 2,
+    "foreseenBy": 2,
+    "willOccur": 1,
+    "causes": 2,
+    "specifiedIn": 2,
+    "caused": 2,
+    "fight": 2,
+    "needFight": 2,
+    "important": 1,
+    "allowEnjoyment": 2,
+    "boring": 1,
+    "placeIn": 2,
+    "wants": 2,
+    "perform": 2,
+    "walksAt": 2,
+    "mocks": 2,
+    "eliminates": 2,
+    "pursues": 2,
+    "arrivedVia": 3,
+    "currentlyUsefulFor": 2,
+    "belongsTo": 2,
+    "currentlyNeededBy": 2,
+    "looksYoung": 1,
+    "famous": 1,
+    "capableOf": 2,
+    "namesShortLivedMember": 1,
+    "becameWeakAt": 2,
+    "greaterThanLuredForce": 1,
+    "canLure": 2,
+    "canDelay": 2,
+    "arrivedAt": 2,
+    "created": 2,
+    "true": 1,
+    "depicts": 2,
+    "portrait": 1,
+    "sculpture": 1,
+    "inUniverse": 1,
+    "destroyedBy": 2,
+    "interestedIn": 2,
+    "hasIdentity": 2,
+    "whiteBeard": 1,
+    "memberOf": 2,
+    "before": 2,
+    "provokedTwoGeniusesAsQuickly": 2,
+    "fated": 1,
+    "ambush": 2,
+    "locatedBehind": 2,
+    "operates": 2,
+    "transportsTo": 3,
+    "concernedAbout": 2,
+    "useBy": 2,
+    "incredible": 1,
+    "recentlyRead": 2,
+    "showTo": 3,
+    "catalogues": 2,
+    "manyInterestingEntries": 1,
+    "exampleEntry": 2,
+    "inCrosshair": 2,
+    "rateableBy": 2,
+    "curiousAbout": 2,
+    "wantsToKnow": 2,
+    "onRoute": 1,
+    "try": 2,
+    "targetAt": 2,
+    "locatedAt": 2,
+    "emergesFromHiding": 1,
+    "wantedBy": 2,
+    "acquiredFrom": 3,
+    "targetOf": 2,
+    "canLocate": 2,
+    "canPass": 2,
+    "useful": 1,
+    "currentThoughtOf": 2,
+    "metPerson": 2,
+    "namesAfter": 3,
+    "repeatedlySaw": 2,
+    "locatedAhead": 2,
+    "manyAt": 2,
+    "stop": 1,
+    "ambushed": 1,
+    "surrounded": 1,
+    "thorough": 1,
+    "orderedBy": 2,
+    "accordingTo": 2,
+    "heardNameBefore": 2,
+    "willEncounter": 2,
+    "presentAt": 2,
+    "findBy": 3,
+    "manyBizarreObjects": 1,
+    "hidesUsing": 3,
+    "readForLong": 2,
+    "hasLead": 2,
+    "requiredFor": 2,
+    "acquired": 2,
+    "investigate": 2,
+    "locatedIn": 2,
+    "leftBy": 2,
+    "shownOn": 2,
+    "trap": 1,
+    "publiclyDisplayed": 1,
+    "roomKind": 2,
+    "usefulFor": 2,
+    "foundIn": 3,
+    "comeTo": 2,
+    "efficient": 1,
+    "hasPlan": 2,
+    "hack": 2,
+    "partOf": 2,
+    "affectedBy": 2,
+    "searchTarget": 1,
+    "hackedBy": 2,
+    "remainedStationary": 2,
+    "found": 2,
+    "mechanismOf": 2,
+    "insideArea": 2,
+    "lessNoticeable": 2,
+    "salient": 1,
+    "exposed": 1,
+    "simplerThan": 2,
+    "harderToExposeThan": 2,
+    "mottoOf": 2,
+    "beyondCurtain": 2,
+    "newlyAppeared": 1,
+    "strange": 1,
+    "crossAndInspect": 2,
+    "dieAt": 2,
+    "actQuickly": 1,
+    "reachesToward": 2,
+    "storyProtagonist": 1,
+    "preparationsReady": 1,
+    "embarkOnJourney": 1,
+    "wake": 1,
+    "coverFor": 2,
+    "moreImportantThan": 2,
+    "preparedLongFor": 2,
+    "unsealedBy": 2,
+    "take": 2,
+    "scattersAcross": 3,
+    "ordinaryCollectionFor": 2,
+    "canExtract": 2,
+    "moreSkilledAt": 3,
+    "prepare": 2,
+    "choose": 2,
+    "changesManyThings": 1,
+    "giveNewName": 2,
+    "appears": 1,
+    "selectedForRun": 1,
+    "remembers": 2,
+    "reluctantToGive": 2,
+    "takesFromOthers": 2,
+    "needsLongDeliberation": 2,
+    "decided": 2,
+    "urge": 2,
+    "verySignificant": 1,
+    "chooseOnBehalf": 3,
+    "confused": 1,
+    "reasonHere": 2,
+    "nextActionFor": 2,
+    "familiarWith": 2,
+    "shouldTrust": 2,
+    "leaveAloneAt": 3,
+    "ponder": 2,
+    "doubtSelf": 1,
+    "encountersMany": 2,
+    "in": 2,
+    "hasCompanion": 2,
+    "likeFamilyTo": 2,
+    "begins": 2,
+    "troubles": 2,
+    "resolved": 1,
+    "futureFor": 2,
+    "likes": 2,
+    "lessImportantThanSelfEstimate": 1,
+    "remember": 2,
+    "hasDirection": 1,
+    "reaches": 2,
+    "reachesByOwnWill": 2,
+    "nextDestination": 1,
+    "goTo": 2,
+    "preparesFor": 2,
+    "remainingTalkDuration": 1,
+    "arrivesSoon": 1,
+    "meet": 2,
+    "waitBriefly": 1,
+    "leaveSoon": 1,
+    "findsSoon": 2,
+    "follow": 2,
+    "availableTo": 2,
+    "makeRegretfulChoice": 2,
+    "elapsedSleepDuration": 2,
+    "hears": 2,
+    "alive": 1,
+    "locatedInFront": 2,
+    "fake": 1,
+    "prepareArtificialRespiration": 2,
+    "performArtificialRespiration": 2,
+    "faceNear": 2,
+    "awake": 1,
+    "unhurt": 1,
+    "hearsClearly": 2,
+    "remembersName": 2,
+    "recallName": 2,
+    "nameOf": 2,
+    "emanatorOf": 2,
+    "nearby": 2,
+    "scatteredSoldier": 1,
+    "mostDangerousAmong": 2,
+    "eliminatedSoonBy": 2,
+    "worry": 1,
+    "pinkHair": 1,
+    "shortStature": 1,
+    "girl": 1,
+    "cute": 1,
+    "lacksAuthority": 1,
+    "named": 2,
+    "returnTo": 2,
+    "evacuatedInTime": 1,
+    "worryAbout": 2,
+    "resolve": 2,
+    "occasionalBriefStop": 2,
+    "standAside": 2,
+    "seenBefore": 2,
+    "returnedTo": 2,
+    "returnTogether": 3,
+    "bringBack": 3,
+    "roams": 2,
+    "carryForDefense": 2,
+    "isAdvice": 1,
+    "protect": 2,
+    "looksAround": 2,
+    "voiceRemainsInMemory": 2,
+    "canRecallClearlyNow": 2,
+    "choosesToListen": 2,
+    "appearsNotBadTo": 2,
+    "accompanies": 2,
+    "called": 2,
+    "displayedThroughout": 2,
+    "uses": 2,
+    "leftUnused": 1,
+    "collectsFor": 2,
+    "continueLooking": 2,
+    "leaveQuickly": 1,
+    "roamedTo": 2,
+    "attack": 2,
+    "considersReport": 2,
+    "safe": 1,
+    "looksAt": 2,
+    "nodsTo": 2,
+    "confident": 1,
+    "tryConfidently": 2,
+    "rideDownTo": 3,
+    "knowsRoute": 2,
+    "deceives": 2,
+    "continueQuestioning": 2,
+    "escortBack": 2,
+    "amnesiac": 1,
+    "injured": 1,
+    "reachesFromHere": 2,
+    "usesElevator": 1,
+    "appearsNear": 1,
+    "broken": 1,
+    "present": 1,
+    "knowsManyOddThings": 1,
+    "canRepair": 2,
+    "presentHere": 1,
+    "explainsEarlierArrival": 3,
+    "causeOfElevatorIssueKnown": 1,
+    "causeOf": 2,
+    "meetUp": 2,
+    "arrivedInTime": 1,
+    "canResolveNow": 2,
+    "rescued": 2,
+    "together": 2,
+    "commissionedSupport": 3,
+    "coincidental": 1,
+    "accordingToAgreement": 1,
+    "explainsTargeting": 3,
+    "observedAttackTarget": 3,
+    "explainsInvasion": 2,
+    "suspicious": 1,
+    "shortlyBefore": 2,
+    "immediate": 1,
+    "coverRetreat": 2,
+    "carelessAtEnd": 1,
+    "blameSelf": 1,
+    "hidesAt": 2,
+    "purposeOf": 2,
+    "calmDecision": 1,
+    "organizeCounterattack": 1,
+    "knowsHowToUse": 2,
+    "canStartNow": 1,
+    "commissionedFind": 3,
+    "givenBy": 3,
+    "givenTo": 2,
+    "canUnlock": 2,
+    "provesIdentity": 2,
+    "useSoon": 2,
+    "startUnlock": 1,
+    "holds": 2,
+    "canUnlockAt": 3,
+    "useExit": 2,
+    "usesToInvade": 3,
+    "prioritize": 2,
+    "detour": 2,
+    "accompany": 2,
+    "hinders": 2,
+    "stayAt": 2,
+    "arrivedSuccessfully": 2,
+    "relock": 2,
+    "canRelockFrom": 2,
+    "arrivedTogether": 3,
+    "hindersWithDanHeng": 2,
+    "handle": 2,
+    "careForSelf": 1,
+    "worriedAbout": 2,
+    "sharedIntent": 2,
+    "goQuicklyTogether": 2,
+    "passable": 1,
+    "goalOf": 2,
+    "inCollection": 2,
+    "hasInformationAccess": 2,
+    "closed": 1,
+    "canDelayForPositiveDuration": 2,
+    "sees": 2,
+    "shiny": 1,
+    "lightCone": 1,
+    "hasLightCone": 1,
+    "withinIPC": 1,
+    "purchasedLicense": 2,
+    "paidHighPriceFor": 2,
+    "obtainedByMethod": 3,
+    "legitimateProvenance": 1,
+    "disclosureLimit": 2,
+    "carry": 2,
+    "fewEncountered": 2,
+    "troubleSoon": 1,
+    "moreThanBefore": 2,
+    "dangerous": 1,
+    "entered": 2,
+    "chosenCasually": 1,
+    "destinationFor": 2,
+    "stillHappens": 1,
+    "explains": 2,
+    "extentOfRemembered": 2,
+    "remainingFor": 2,
+    "minorTechnique": 1,
+    "placementGoal": 3,
+    "intendedDestination": 2,
+    "describes": 2,
+    "successful": 1,
+    "damagedBy": 2,
+    "troublesome": 1,
+    "issuedBy": 2,
+    "followInstruction": 2,
+    "trust": 2,
+    "overthink": 2,
+    "supportWithShoulder": 2
+  },
+  "measures": {
+    "ageYears": 1,
+    "historicalMemberCount": 1,
+    "naturalDeathMemberCount": 1,
+    "approximationTolerance": 1,
+    "lifetimeDays": 1,
+    "monthsSinceLogin": 2,
+    "evacuatedCount": 1,
+    "notEvacuatedCount": 1,
+    "populationCount": 1,
+    "additionalReinforcementCount": 1
+  },
+  "sorts": [
+    "AcquisitionMethod",
+    "Action",
+    "Aeon",
+    "Artwork",
+    "Card",
+    "Cause",
+    "ChoiceOpportunity",
+    "ClubMember",
+    "Companion",
+    "Coordinate",
+    "Creature",
+    "Curio",
+    "CurrentDisplayedCurio",
+    "CurrentRouteInstruction",
+    "CurrentStationMonitoringSystem",
+    "Description",
+    "Destination",
+    "Document",
+    "DoomsdayBeast",
+    "Duration",
+    "Entity",
+    "Entry",
+    "Evacuee",
+    "Event",
+    "Finder",
+    "ForceGroup",
+    "Goal",
+    "Gun",
+    "HertaCollection",
+    "Holder",
+    "Identity",
+    "Information",
+    "InspectedTerminal",
+    "LocalAggressor",
+    "LocalLightCone",
+    "Location",
+    "LordRavager",
+    "MemoryContent",
+    "MemoryExtent",
+    "Method",
+    "MonitoringSystem",
+    "Name",
+    "Object",
+    "ObservedUse",
+    "Operator",
+    "Person",
+    "PersonalExperienceMemory",
+    "Plan",
+    "PriorRelevantMission",
+    "PriorStellaronAcquisition",
+    "Puzzle",
+    "RecreationalAction",
+    "RelevantEvent",
+    "RelevantInvader",
+    "RelevantOtherObject",
+    "RelevantOtherPerson",
+    "RelevantReturn",
+    "RemainingRequirement",
+    "RequiredClue",
+    "Researcher",
+    "Route",
+    "Space",
+    "StationRegion",
+    "Stellaron",
+    "Technique",
+    "Thought",
+    "Time",
+    "TodayMissionGoal",
+    "Weapon",
+    "Woman",
+    "Youth"
+  ],
+  "records": [
+    {
+      "id": "caExtra2200N0P9",
+      "source_refs": [
+        "caExtra2200N0P9Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:node:00",
+        "perspective": "narrator",
+        "branch": "template-summary:tab:0000/part:0000/data/text"
+      },
+      "status": "formalized",
+      "reading": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。叙事中的行动与当前被指加害者全称；优雅、残酷与谜题比喻是叙述评价，不推出全宇宙敌人消灭。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "walksAt",
+          "args": [
+            {
+              "const": "卡芙卡"
+            },
+            {
+              "const": "入侵现场"
+            }
+          ]
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "mocks",
+            "args": [
+              {
+                "const": "卡芙卡"
+              },
+              {
+                "const": "受害者"
+              }
+            ]
+          },
+          "right": {
+            "op": "forall",
+            "sort": "LocalAggressor",
+            "var": "aggressor",
+            "body": {
+              "op": "pred",
+              "name": "eliminates",
+              "args": [
+                {
+                  "const": "卡芙卡"
+                },
+                {
+                  "var": "aggressor"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N0P10",
+      "source_refs": [
+        "caExtra2200N0P10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:node:00",
+        "perspective": "narrator",
+        "branch": "template-summary:tab:0000/part:0000/data/text"
+      },
+      "status": "modeled_unknown",
+      "reading": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。“似乎”仅相容可能；目的内容未披露。",
+      "formula": {
+        "op": "possible",
+        "agent": {
+          "const": "叙述者"
+        },
+        "body": {
+          "op": "exists",
+          "sort": "Goal",
+          "var": "goal",
+          "body": {
+            "op": "pred",
+            "name": "pursues",
+            "args": [
+              {
+                "const": "星核猎手二人"
+              },
+              {
+                "var": "goal"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N2",
+      "source_refs": [
+        "caExtra2200N2Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "地点提问，不从提问推出全面失忆。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Location",
+          "var": "loc",
+          "body": {
+            "op": "pred",
+            "name": "locatedAt",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "var": "loc"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N3",
+      "source_refs": [
+        "caExtra2200N3Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "名字确认问句；可源于辨认或残响，不自行推出已记得全部过去。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "eq",
+          "left": {
+            "description": "眼前女人"
+          },
+          "right": {
+            "const": "卡芙卡"
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N4",
+      "source_refs": [
+        "caExtra2200N4Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "身份提问，未断言眼前人不存在或已知不是卡芙卡。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Identity",
+          "var": "identity",
+          "body": {
+            "op": "pred",
+            "name": "hasIdentity",
+            "args": [
+              {
+                "description": "眼前女人"
+              },
+              {
+                "var": "identity"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N5",
+      "source_refs": [
+        "caExtra2200N5Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:gqm7a2thua8T1702470843842/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "大概喜欢是带保留的态度自述。",
+      "formula": {
+        "op": "ascription",
+        "force": "conjecture",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "likes",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "卡芙卡描述的未来"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N6",
+      "source_refs": [
+        "caExtra2200N6Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:n6r8z865czT1702470876393/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "拒绝预期未来的意愿自述，不证明未来不可达。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "wants",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "卡芙卡描述的未来"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N7",
+      "source_refs": [
+        "caExtra2200N7Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:esqjnvobnj6T1702470893687/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "询问卡芙卡计划目的地，具体地点未给。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Location",
+          "var": "loc",
+          "body": {
+            "op": "pred",
+            "name": "intendedDestination",
+            "args": [
+              {
+                "const": "卡芙卡"
+              },
+              {
+                "var": "loc"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2200N8",
+      "source_refs": [
+        "caExtra2200N8Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2200:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:b2m360yj8cuT1702470930799/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "相邻离开场景中挽留请求；不产生卡芙卡实际留下的后件。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "leave",
+            "args": [
+              {
+                "const": "卡芙卡"
+              },
+              {
+                "const": "空间站"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N11P9",
+      "source_refs": [
+        "caExtra2199N11P9Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:node:08",
+        "perspective": "narrator",
+        "branch": "template-summary:tab:0000/part:0000/data/text"
+      },
+      "status": "modeled_unknown",
+      "reading": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。似乎有女人声音残响；不知道现在能否清晰回忆同时排除知道能与知道不能，不把未知当作确定不能。女人指称仍未直接恒等卡芙卡。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "looksAround",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "周围奇物"
+            }
+          ]
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "possible",
+            "agent": {
+              "const": "叙述者"
+            },
+            "body": {
+              "op": "exists",
+              "sort": "Woman",
+              "var": "woman",
+              "body": {
+                "op": "pred",
+                "name": "voiceRemainsInMemory",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "var": "woman"
+                  }
+                ]
+              }
+            }
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "not",
+              "arg": {
+                "op": "knows",
+                "agent": {
+                  "const": "开拓者"
+                },
+                "body": {
+                  "op": "pred",
+                  "name": "canRecallClearlyNow",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    },
+                    {
+                      "const": "女人声音"
+                    }
+                  ]
+                }
+              }
+            },
+            "right": {
+              "op": "not",
+              "arg": {
+                "op": "knows",
+                "agent": {
+                  "const": "开拓者"
+                },
+                "body": {
+                  "op": "not",
+                  "arg": {
+                    "op": "pred",
+                    "name": "canRecallClearlyNow",
+                    "args": [
+                      {
+                        "const": "开拓者"
+                      },
+                      {
+                        "const": "女人声音"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N11P10",
+      "source_refs": [
+        "caExtra2199N11P10Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:node:08",
+        "perspective": "narrator",
+        "branch": "template-summary:tab:0000/part:0000/data/text"
+      },
+      "status": "formalized",
+      "reading": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。回响引语作为记忆内劝告，不当叙述者保证不后悔。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "description": "记忆中的女声"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "ChoiceOpportunity",
+          "var": "opportunity",
+          "body": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "availableTo",
+              "args": [
+                {
+                  "var": "opportunity"
+                },
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "not",
+              "arg": {
+                "op": "pred",
+                "name": "makeRegretfulChoice",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "var": "opportunity"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N11P11",
+      "source_refs": [
+        "caExtra2199N11P11Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:node:08",
+        "perspective": "narrator",
+        "branch": "template-summary:tab:0000/part:0000/data/text"
+      },
+      "status": "formalized",
+      "reading": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。决定听从与外观印象，不由看起来不坏证明绝对善恶。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "pred",
+          "name": "choosesToListen",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "三月七"
+            }
+          ]
+        },
+        "right": {
+          "op": "and",
+          "left": {
+            "op": "pred",
+            "name": "choosesToListen",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "丹恒"
+              }
+            ]
+          },
+          "right": {
+            "op": "and",
+            "left": {
+              "op": "pred",
+              "name": "appearsNotBadTo",
+              "args": [
+                {
+                  "const": "三月七"
+                },
+                {
+                  "const": "开拓者"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "appearsNotBadTo",
+              "args": [
+                {
+                  "const": "丹恒"
+                },
+                {
+                  "const": "开拓者"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N11P12",
+      "source_refs": [
+        "caExtra2199N11P12Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:node:08",
+        "perspective": "narrator",
+        "branch": "template-summary:tab:0000/part:0000/data/text"
+      },
+      "status": "formalized",
+      "reading": "模板任务描述重复对白中的叙述；复用同一内容结构并增加该模板精确来源，不把重复出现当独立佐证。按该来源话轮分解内容；保留说话者、时点与分支，不自动提升为现实事实。",
+      "formula": {
+        "op": "and",
+        "left": {
+          "op": "exists",
+          "sort": "Companion",
+          "var": "companion",
+          "body": {
+            "op": "pred",
+            "name": "accompanies",
+            "args": [
+              {
+                "var": "companion"
+              },
+              {
+                "const": "开拓者"
+              }
+            ]
+          }
+        },
+        "right": {
+          "op": "ascription",
+          "force": "request",
+          "speaker": {
+            "const": "叙述者"
+          },
+          "addressee": null,
+          "body": {
+            "op": "pred",
+            "name": "leave",
+            "args": [
+              {
+                "const": "开拓者"
+              },
+              {
+                "const": "当前房间"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N13",
+      "source_refs": [
+        "caExtra2199N13Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:m168fd7lmtT1703250403183/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "主角字面自述所有回忆内容为空；可夸张或不诚实，不能自动与报名字构成现实矛盾。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "MemoryContent",
+          "var": "memory",
+          "body": {
+            "op": "not",
+            "arg": {
+              "op": "pred",
+              "name": "remembers",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "var": "memory"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N14",
+      "source_refs": [
+        "caExtra2199N14Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:3q8w30iht5qT1703254215009/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "自报名称是话语内容，不推名字来自过去记忆；此转录使用占位名称。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "named",
+          "args": [
+            {
+              "const": "当前主角"
+            },
+            {
+              "const": "开拓者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N15",
+      "source_refs": [
+        "caExtra2199N15Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:x4trvhvjwnT1703254237840/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "请求解释军团称谓，不是它是否存在的否定断言。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Description",
+          "var": "description",
+          "body": {
+            "op": "pred",
+            "name": "describes",
+            "args": [
+              {
+                "var": "description"
+              },
+              {
+                "const": "反物质军团"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N16",
+      "source_refs": [
+        "caExtra2199N16Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:lfbf4zjn15T1703254250287/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "请求解释人名/职务，不能推出所有员工不认识站长。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Description",
+          "var": "description",
+          "body": {
+            "op": "pred",
+            "name": "describes",
+            "args": [
+              {
+                "var": "description"
+              },
+              {
+                "const": "艾丝妲站长"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N17",
+      "source_refs": [
+        "caExtra2199N17Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:tcysq48h6ecT1703254269670/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "目的地建议问题，未指定具体地点。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Location",
+          "var": "loc",
+          "body": {
+            "op": "ascription",
+            "force": "obligation",
+            "speaker": {
+              "const": "开拓者"
+            },
+            "addressee": null,
+            "body": {
+              "op": "pred",
+              "name": "goTo",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "var": "loc"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N18",
+      "source_refs": [
+        "caExtra2199N18Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:krjyaj42nqjT1703254299467/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "救援者身份问题。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Identity",
+          "var": "identity",
+          "body": {
+            "op": "pred",
+            "name": "hasIdentity",
+            "args": [
+              {
+                "const": "当前救援二人"
+              },
+              {
+                "var": "identity"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N19",
+      "source_refs": [
+        "caExtra2199N19Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:uelu4zzwbs8T1703254314660/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "对列车称谓求解释。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "exists",
+          "sort": "Description",
+          "var": "description",
+          "body": {
+            "op": "pred",
+            "name": "describes",
+            "args": [
+              {
+                "var": "description"
+              },
+              {
+                "const": "星穹列车"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N20",
+      "source_refs": [
+        "caExtra2199N20Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "催促离开，不证明行动已完成。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "leaveQuickly",
+          "args": [
+            {
+              "const": "同行者"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N21",
+      "source_refs": [
+        "caExtra2199N21Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:5c85o2nu2siT1703254494736/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "回答前句“真的是这儿的人吗”；自述成员身份与制服推断分开。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "memberOf",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "空间站"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N22",
+      "source_refs": [
+        "caExtra2199N22Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:99jy9vd30ftT1703254499465/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "在身份问题语境里无法回忆是否空间站成员，非全域记忆全部为空。",
+      "formula": {
+        "op": "ascription",
+        "force": "assertion",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "and",
+          "left": {
+            "op": "not",
+            "arg": {
+              "op": "knows",
+              "agent": {
+                "const": "开拓者"
+              },
+              "body": {
+                "op": "pred",
+                "name": "memberOf",
+                "args": [
+                  {
+                    "const": "开拓者"
+                  },
+                  {
+                    "const": "空间站"
+                  }
+                ]
+              }
+            }
+          },
+          "right": {
+            "op": "not",
+            "arg": {
+              "op": "knows",
+              "agent": {
+                "const": "开拓者"
+              },
+              "body": {
+                "op": "not",
+                "arg": {
+                  "op": "pred",
+                  "name": "memberOf",
+                  "args": [
+                    {
+                      "const": "开拓者"
+                    },
+                    {
+                      "const": "空间站"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N24",
+      "source_refs": [
+        "caExtra2199N24Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "成功与否为问句，不能用作电梯运行证据。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "successful",
+          "args": [
+            {
+              "const": "当前电梯启动尝试"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N25",
+      "source_refs": [
+        "caExtra2199N25Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:altn23eytgpT1703255425649/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "询问归责，不能推出三月七确实弄坏设备。",
+      "formula": {
+        "op": "ascription",
+        "force": "question",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "damagedBy",
+          "args": [
+            {
+              "const": "中央电梯"
+            },
+            {
+              "const": "三月七"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N26",
+      "source_refs": [
+        "caExtra2199N26Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:rlf822her2T1703255507057/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "对绕路的疑问评价，不改变出口开放状态。",
+      "formula": {
+        "op": "ascription",
+        "force": "evaluation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "troublesome",
+          "args": [
+            {
+              "const": "只走最上层电梯口的绕路"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N27",
+      "source_refs": [
+        "caExtra2199N27Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:gw568sn5t98T1703255516603/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "同意当前路线指示，不扩成永远服从阿兰的无条件全称。",
+      "formula": {
+        "op": "ascription",
+        "force": "promise",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "forall",
+          "sort": "CurrentRouteInstruction",
+          "var": "instruction",
+          "body": {
+            "op": "implies",
+            "left": {
+              "op": "pred",
+              "name": "issuedBy",
+              "args": [
+                {
+                  "var": "instruction"
+                },
+                {
+                  "const": "阿兰"
+                }
+              ]
+            },
+            "right": {
+              "op": "pred",
+              "name": "followInstruction",
+              "args": [
+                {
+                  "const": "开拓者"
+                },
+                {
+                  "var": "instruction"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N28",
+      "source_refs": [
+        "caExtra2199N28Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:45qieemif5lT1703255551235/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "请求阿兰信任，不声明已经信任或必然毫发无伤。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "pred",
+          "name": "trust",
+          "args": [
+            {
+              "const": "阿兰"
+            },
+            {
+              "const": "列车救援组"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N29",
+      "source_refs": [
+        "caExtra2199N29Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:may8w5954vT1703255562449/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "安慰减少顾虑，不抹除阿兰实际伤势或职责。",
+      "formula": {
+        "op": "ascription",
+        "force": "request",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": null,
+        "body": {
+          "op": "not",
+          "arg": {
+            "op": "pred",
+            "name": "overthink",
+            "args": [
+              {
+                "const": "阿兰"
+              },
+              {
+                "const": "是否同行"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "caExtra2199N30",
+      "source_refs": [
+        "caExtra2199N30Ref"
+      ],
+      "scope": {
+        "timeline": "hsr-mainline-1.0",
+        "phase": "q2199:option-selection",
+        "perspective": "interpretation:selected-player-option",
+        "branch": "tab:0000/part:0002/node:005wqq0dczvyaT1703255572163/option:selected"
+      },
+      "adoption_basis": "只有该玩家选项被选中时才采用这次话语发生；选项可用不等于所有选项都被说出，玩家自述也不自动升为世界事实。",
+      "status": "formalized",
+      "reading": "提出搀扶，不把提议当阿兰已接受或已经搀扶。",
+      "formula": {
+        "op": "ascription",
+        "force": "invitation",
+        "speaker": {
+          "const": "开拓者"
+        },
+        "addressee": {
+          "const": "阿兰"
+        },
+        "body": {
+          "op": "pred",
+          "name": "supportWithShoulder",
+          "args": [
+            {
+              "const": "开拓者"
+            },
+            {
+              "const": "阿兰"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "caExtra2200N0P9Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "在入侵现场优雅踱步的女人如同一道谜题，她嘲弄着受害者的同时又残酷地将加害者消灭殆尽。",
+      "start": 46,
+      "end": 88,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N0P10Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "通讯里神秘的协助者透露出两人似乎怀抱着某种目的。",
+      "start": 89,
+      "end": 113,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N2Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:ccovyeqrd2jT1702470734356/option",
+      "quote": "这…是…哪里？",
+      "start": 0,
+      "end": 7,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N3Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:90kfhcq3i1kT1702470755557/option",
+      "quote": "卡芙…卡？",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N4Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:4ifna1izy7fT1702470772740/option",
+      "quote": "…你是…谁？",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N5Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:gqm7a2thua8T1702470843842/option",
+      "quote": "喜欢…大概。",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N6Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:n6r8z865czT1702470876393/option",
+      "quote": "我不要…",
+      "start": 0,
+      "end": 4,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N7Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:esqjnvobnj6T1702470893687/option",
+      "quote": "你要去哪…",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2200N8Ref",
+      "source_key": "mihoyo_wiki:2200",
+      "locator": "tab:0000/part:0002/node:b2m360yj8cuT1702470930799/option",
+      "quote": "不，不要…",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "095f27a57debd4ebc8e391070264b65affb1303d72725d3c1b6611ba625be272",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N11P9Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "目光从陌生的天花板上移开后，你看着周围的各色「奇物」，脑袋中似乎残留着一个女人的声音，只是现在的情况不允许你确定自己是否能马上清晰地回忆起她。",
+      "start": 46,
+      "end": 117,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N11P10Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "「当你有机会做出选择的时候，不要让自己后悔。」",
+      "start": 118,
+      "end": 141,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N11P11Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "于是你选择先听这「三月七」与刚刚那位已经离开的「丹恒」的话，至少，他们看着不像是坏人。",
+      "start": 142,
+      "end": 185,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N11P12Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0000/data/text",
+      "quote": "好了，现在路上有了伴，先离开这里吧。",
+      "start": 186,
+      "end": 204,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N13Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:m168fd7lmtT1703250403183/option",
+      "quote": "我…什么都不记得了。",
+      "start": 0,
+      "end": 10,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N14Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:3q8w30iht5qT1703254215009/option",
+      "quote": "我叫开拓者",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N15Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:x4trvhvjwnT1703254237840/option",
+      "quote": "反物质军团？",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N16Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:lfbf4zjn15T1703254250287/option",
+      "quote": "艾丝妲站长？",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N17Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:tcysq48h6ecT1703254269670/option",
+      "quote": "我应该去哪…",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N18Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:krjyaj42nqjT1703254299467/option",
+      "quote": "你们是谁？",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N19Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:uelu4zzwbs8T1703254314660/option",
+      "quote": "星穹列车？",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N20Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:nfmbxg48k6kT1703254324720/option",
+      "quote": "那快走吧。",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N21Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:5c85o2nu2siT1703254494736/option",
+      "quote": "我是。",
+      "start": 0,
+      "end": 3,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N22Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:99jy9vd30ftT1703254499465/option",
+      "quote": "我不记得了。",
+      "start": 0,
+      "end": 6,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N24Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gnzrlcidbe5T1703255418837/option",
+      "quote": "成功了？",
+      "start": 0,
+      "end": 4,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N25Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:altn23eytgpT1703255425649/option",
+      "quote": "弄坏了？",
+      "start": 0,
+      "end": 4,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N26Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:rlf822her2T1703255507057/option",
+      "quote": "这么麻烦？",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N27Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:gw568sn5t98T1703255516603/option",
+      "quote": "都听你的。",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N28Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:45qieemif5lT1703255551235/option",
+      "quote": "相信我们就好。",
+      "start": 0,
+      "end": 7,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N29Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:may8w5954vT1703255562449/option",
+      "quote": "不用想太多",
+      "start": 0,
+      "end": 5,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    },
+    {
+      "id": "caExtra2199N30Ref",
+      "source_key": "mihoyo_wiki:2199",
+      "locator": "tab:0000/part:0002/node:005wqq0dczvyaT1703255572163/option",
+      "quote": "要不我借你个肩膀？",
+      "start": 0,
+      "end": 9,
+      "source_sha256": "2ea887d512e96b0f65677826ceb434677ada1910682ce2ffbce8800c7baf4147",
+      "source_speaker": null
+    }
+  ]
+}

@@ -503,7 +503,7 @@ def cdReading0_46Record : SourceReading :=
 theorem cdReading0_46_contents_closed : cdReading0_46Record.ContentsClosed := by decide
 
 def cdReading0_47 : StarRail.Rich.Formula :=
-  .ascription .assertion (.const "开拓者") (none) (.conj (.pred "brieflyAppeared" [(.const "模拟克里珀")]) (.pred "left" [(.const "模拟克里珀")]))
+  .ascription .assertion (.const "开拓者") (none) (.conj (.pred "brieflyAppeared" [(.const "模拟克里珀")]) (.pred "leftCurrentScene" [(.const "模拟克里珀")]))
 
 def cdReading0_47Record : SourceReading :=
   { id := "cdReading0_47",
@@ -684,16 +684,19 @@ def cdReading1_14Record : SourceReading :=
 
 theorem cdReading1_14_contents_closed : cdReading1_14Record.ContentsClosed := by decide
 
-def cdReading1_15 : StarRail.Rich.Formula :=
+def cdReading1_15_runScoped : StarRail.Rich.Formula :=
   .conj (.ascription .evaluation (.const "黑塔") (none) (.pred "overhasty" [(.const "黑塔")])) (.conj (.ascription .promise (.const "黑塔") (none) (.forallE "Time" "t" (.implies (.conj (.pred "afterPromise" [(.var "t")]) (.pred "withinRun" [(.var "t"), (.const "本次Alpha测试")])) (.neg (.pred "interferesAt" [(.const "黑塔"), (.const "模拟宇宙"), (.var "t")]))))) (.ascription .permission (.const "黑塔") (none) (.pred "playAtWill" [(.const "开拓者"), (.const "模拟宇宙")])))
+
+def cdReading1_15_indefiniteAfterPromise : StarRail.Rich.Formula :=
+  .conj (.ascription .evaluation (.const "黑塔") (none) (.pred "overhasty" [(.const "黑塔")])) (.conj (.ascription .promise (.const "黑塔") (none) (.forallE "Time" "t" (.implies (.pred "afterPromise" [(.var "t")]) (.neg (.pred "interferesAt" [(.const "黑塔"), (.const "模拟宇宙"), (.var "t")]))))) (.ascription .permission (.const "黑塔") (none) (.pred "playAtWill" [(.const "开拓者"), (.const "模拟宇宙")])))
 
 def cdReading1_15Record : SourceReading :=
   { id := "cdReading1_15",
     sourceRefs := ["cdRef1_15"],
     scope := ⟨"hsr-mainline-1.0", "q2241:scene-1:entry-15", "reported:黑塔", "tab:0000/part:0002/node:bc5ylnxh1ubT1704367258040/dialogue:source-entry:15"⟩,
-    reading := "不干涉承诺只在本次测试后续时段；随后给予自由游玩许可。", status := .formalized,
+    reading := "不干涉承诺只在本次测试后续时段；随后给予自由游玩许可。 原文未明示承诺截止点，范围保留两种读法；终止测试是否干涉也需另行解释。", status := .candidateReadings,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "不干涉承诺只在本次测试后续时段；随后给予自由游玩许可。", content := cdReading1_15 }] }
+    alternatives := [{ id := "runScoped", reason := "将接下来解释为本轮Alpha测试剩余时段；不禁止之后升级。", content := cdReading1_15_runScoped }, { id := "indefiniteAfterPromise", reason := "接下来不明示截止点，保留承诺后持续不干涉的较宽读法。", content := cdReading1_15_indefiniteAfterPromise }] }
 
 theorem cdReading1_15_contents_closed : cdReading1_15Record.ContentsClosed := by decide
 
@@ -802,7 +805,7 @@ def cdReading2_9Record : SourceReading :=
 theorem cdReading2_9_contents_closed : cdReading2_9Record.ContentsClosed := by decide
 
 def cdReading2_10 : StarRail.Rich.Formula :=
-  .conj (.at "initial-identification" (.ascription .assertion (.const "黑塔") (none) (.pred "arrived" [(.const "模拟克里珀")]))) (.conj (.ascription .assertion (.const "黑塔") (none) (.conj (.existsE "SimulatedAeon" "a" (.conj (.pred "arrived" [(.var "a")]) (.neg (.eq (.var "a") (.const "模拟克里珀"))))) (.neg (.pred "currentArriver" [(.const "模拟克里珀")])))) (.conj (.pred "voiceFaded" [(.const "黑塔")]) (.at "simulated-experience" (.conj (.pred "seemsFrozen" [(.const "黑塔话语")]) (.pred "seemsLessReal" [(.const "模拟宇宙")])))))
+  .conj (.at "initial-identification" (.ascription .assertion (.const "黑塔") (none) (.pred "arrivedAtCurrentEncounter" [(.const "模拟克里珀")]))) (.conj (.ascription .assertion (.const "黑塔") (none) (.conj (.existsE "SimulatedAeon" "a" (.conj (.pred "arrivedAtCurrentEncounter" [(.var "a")]) (.neg (.eq (.var "a") (.const "模拟克里珀"))))) (.neg (.pred "currentArriver" [(.const "模拟克里珀")])))) (.conj (.pred "voiceFaded" [(.const "黑塔")]) (.at "simulated-experience" (.conj (.pred "seemsFrozen" [(.const "黑塔话语")]) (.pred "seemsLessReal" [(.const "模拟宇宙")])))))
 
 def cdReading2_10Record : SourceReading :=
   { id := "cdReading2_10",
@@ -908,16 +911,19 @@ def cdReading2_17Record : SourceReading :=
 
 theorem cdReading2_17_contents_closed : cdReading2_17Record.ContentsClosed := by decide
 
-def cdReading2_18 : StarRail.Rich.Formula :=
+def cdReading2_18_runScoped : StarRail.Rich.Formula :=
   .ascription .assertion (.const "开拓者") (none) (.ascription .promise (.const "黑塔") (none) (.forallE "Time" "t" (.implies (.conj (.pred "afterPromise" [(.var "t")]) (.pred "withinRun" [(.var "t"), (.const "本次Alpha测试")])) (.neg (.pred "interferesAt" [(.const "黑塔"), (.const "模拟宇宙"), (.var "t")])))))
+
+def cdReading2_18_indefiniteAfterPromise : StarRail.Rich.Formula :=
+  .ascription .assertion (.const "开拓者") (none) (.ascription .promise (.const "黑塔") (none) (.forallE "Time" "t" (.implies (.pred "afterPromise" [(.var "t")]) (.neg (.pred "interferesAt" [(.const "黑塔"), (.const "模拟宇宙"), (.var "t")])))))
 
 def cdReading2_18Record : SourceReading :=
   { id := "cdReading2_18",
     sourceRefs := ["cdRef2_18", "cdRef1_15"],
     scope := ⟨"hsr-mainline-1.0", "q2241:scene-2:entry-18", "interpretation:source-entry-and-simulation", "tab:0000/part:0002/node:9lzdgu7o10vT1704367342696/dialogue:source-entry:18"⟩,
-    reading := "玩家引用先前不干涉承诺；并非直接证明发生违约。", status := .formalized,
+    reading := "玩家引用先前不干涉承诺；并非直接证明发生违约。 原文未明示承诺截止点，范围保留两种读法；终止测试是否干涉也需另行解释。", status := .candidateReadings,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "玩家引用先前不干涉承诺；并非直接证明发生违约。", content := cdReading2_18 }] }
+    alternatives := [{ id := "runScoped", reason := "将接下来解释为本轮Alpha测试剩余时段；不禁止之后升级。", content := cdReading2_18_runScoped }, { id := "indefiniteAfterPromise", reason := "接下来不明示截止点，保留承诺后持续不干涉的较宽读法。", content := cdReading2_18_indefiniteAfterPromise }] }
 
 theorem cdReading2_18_contents_closed : cdReading2_18Record.ContentsClosed := by decide
 
@@ -1013,7 +1019,7 @@ def cdReading7_0Record : SourceReading :=
 theorem cdReading7_0_contents_closed : cdReading7_0Record.ContentsClosed := by decide
 
 def cdReading8_0 : StarRail.Rich.Formula :=
-  .conj (.ascription .assertion (.const "黑塔") (none) (.pred "agreesWith" [(.const "当前玩家说法")])) (.ascription .prediction (.const "黑塔") (none) (.intLt (.measure "timeSpent" [(.const "Alpha")]) (.measure "timeSpent" [(.const "新版")])))
+  .conj (.ascription .assertion (.const "黑塔") (none) (.pred "agreesWith" [(.const "黑塔"), (.const "当前玩家说法")])) (.ascription .prediction (.const "黑塔") (none) (.intLt (.measure "timeSpent" [(.const "Alpha")]) (.measure "timeSpent" [(.const "新版")])))
 
 def cdReading8_0Record : SourceReading :=
   { id := "cdReading8_0",
