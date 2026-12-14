@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-encounter",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:7503",
+      "title": "故事啊，完篇于初遇之时",
+      "raw_sha256": "4193e55a8dd8040188b8743069fcb844dc1166ae588921ca6b3e9454b9786466",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "32cba49b7e83b82956da1f85fcf146c05d6667613659f2f5b3d3963965cfa736",
+      "roots": [
+        "qugmdt41c9T1779523300504"
+      ],
+      "nodes": [
+        {
+          "id": "qugmdt41c9T1779523300504",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "qugmdt41c9T1779523300504"
+        ],
+        "terminals": [
+          "qugmdt41c9T1779523300504"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "qugmdt41c9T1779523300504": [
+            "qugmdt41c9T1779523300504"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}

@@ -109,7 +109,8 @@
 | 成为昨日的明天·英雄啊，归以凡身向侵晨 | 1 篇，1289 条组合记录，14 条剧情定理 | `585ad60` | [#103](https://github.com/mengmengjiang1999/hksr_database/pull/103)，基于 #102 | [107 项测试、54040 条声明审计通过](amphoreus-mortals-acceptance.md) |
 | 成为昨日的明天·纸页啊，镌留记忆的涟漪 | 1 篇，413 条组合记录，14 条剧情定理 | `059cdb9` | [#104](https://github.com/mengmengjiang1999/hksr_database/pull/104)，基于 #103 | [107 项测试、54489 条声明审计通过](amphoreus-pages-acceptance.md) |
 | 成为昨日的明天·银辇啊，挽别那人间史诗 | 1 篇，803 条组合记录，14 条剧情定理 | `641604f` | [#105](https://github.com/mengmengjiang1999/hksr_database/pull/105)，基于 #104 | [107 项测试、55328 条声明审计通过](amphoreus-chariot-acceptance.md) |
-| 成为昨日的明天·落英啊，残芳纷飞留归躅 | 1 篇，421 条组合记录，13 条剧情定理 | `lean/04-08-07-petals` | 基于 #105 单独交付 | [107 项测试、55784 条声明审计通过](amphoreus-petals-acceptance.md) |
+| 成为昨日的明天·落英啊，残芳纷飞留归躅 | 1 篇，421 条组合记录，13 条剧情定理 | `afcfc4d` | [#106](https://github.com/mengmengjiang1999/hksr_database/pull/106)，基于 #105 | [107 项测试、55784 条声明审计通过](amphoreus-petals-acceptance.md) |
+| 成为昨日的明天·故事啊，完篇于初遇之时 | 1 篇，35 条组合记录，12 条剧情定理 | `lean/04-08-08-encounter` | 基于 #106 单独交付 | [107 项测试、55841 条声明审计通过](amphoreus-encounter-acceptance.md) |
 
 [第一版验证报告](validation.md)记录当时的模型范围；其中“未提交”是该次验证时状态，之后已以上表PR #1交付。原文未知的原因、身份、未完后件不会被凭空填造；只有建模工作本身完成并经过复核，才能通过章节完成门槛。
 
