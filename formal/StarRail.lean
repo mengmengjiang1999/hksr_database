@@ -332,3 +332,7 @@ import StarRail.AmphoreusSpindle5160
 import StarRail.AmphoreusSpindle5160Extra
 import StarRail.AmphoreusSpindleGraph
 import StarRail.AmphoreusSpindleChecks
+import StarRail.AmphoreusOlive5186
+import StarRail.AmphoreusOlive5186Extra
+import StarRail.AmphoreusOliveGraph
+import StarRail.AmphoreusOliveChecks
