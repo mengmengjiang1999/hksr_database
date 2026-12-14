@@ -230,3 +230,7 @@ import StarRail.PenaconyBells3698
 import StarRail.PenaconyBells3698Extra
 import StarRail.PenaconyBellsGraph
 import StarRail.PenaconyBellsChecks
+import StarRail.PenaconyStranger3699
+import StarRail.PenaconyStranger3699Extra
+import StarRail.PenaconyStrangerGraph
+import StarRail.PenaconyStrangerChecks
