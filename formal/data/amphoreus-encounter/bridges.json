@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "awakening_identity_needs_growth_bridge",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.awakening_identity_needs_growth_bridge",
+      "source_refs": [
+        "q7503L7Ref0",
+        "q6562L563Ref0",
+        "q6664L365Ref0",
+        "q6664L366Ref0",
+        "q6664L367Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回环迷迷与当前继承者可经明确成长身份桥接连接",
+      "assumptions": [
+        "需迷迷=德谬歌，未把原始人类并入；同时保留回环时点 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "reliance_has_no_third_self_person",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.reliance_has_no_third_self_person",
+      "source_refs": [
+        "q7503L31Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒你我只依靠同一二人共同体",
+      "assumptions": [
+        "revisions.json修正独立自己，未新增第三角色 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "each_reunion_like_first",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.each_reunion_like_first",
+      "source_refs": [
+        "q7503L38Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每次所指重逢都有初见评价",
+      "assumptions": [
+        "评价不推不同重逢是同一个事件 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "love_breaks_only_referred_cycles",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.love_breaks_only_referred_cycles",
+      "source_refs": [
+        "q7503L39Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "爱冲破的是叙述所指轮回",
+      "assumptions": [
+        "评价非全宇宙物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "asking_location_does_not_supply_location",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.asking_location_does_not_supply_location",
+      "source_refs": [
+        "q7503L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "问身处何地不提供实际地点答案",
+      "assumptions": [
+        "显式反例模型，仅证明不可推出 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "heavy_door_question_does_not_prove_passage",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.heavy_door_question_does_not_prove_passage",
+      "source_refs": [
+        "q7503L18Ref0",
+        "q7503L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "沉重门的发言及可否通过问题不证明能通过",
+      "assumptions": [
+        "未虚构门已打不开或已打开 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "request_to_time_does_not_prove_help",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.request_to_time_does_not_prove_help",
+      "source_refs": [
+        "q7503L20Ref0",
+        "q7503L21Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "道路破碎发言和岁月求助不证明已获帮助",
+      "assumptions": [
+        "显式非事实性反例 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "child_prediction_does_not_prove_rescue",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.child_prediction_does_not_prove_rescue",
+      "source_refs": [
+        "q7503L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "孩童英雄保护预言不证明实际救援",
+      "assumptions": [
+        "嵌套记忆作用域保留，匿名孩童未补身份 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "exhortation_does_not_prove_belief",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.exhortation_does_not_prove_belief",
+      "source_refs": [
+        "q7503L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "要坚信的请求不证明女孩已经坚信",
+      "assumptions": [
+        "请求不同于接收者信念事实 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "civilization_inference_not_factive",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.civilization_inference_not_factive",
+      "source_refs": [
+        "q7503L35Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒依据建筑推文明仍是信念层",
+      "assumptions": [
+        "显式允许非事实信念模型，不宣告文明实际不存在 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "possible_hostility_not_actual",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.possible_hostility_not_actual",
+      "source_refs": [
+        "q7503L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可能敌意不意味着当前实际敌意",
+      "assumptions": [
+        "双状态见证，替代状态敌意成立且当前不成立 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "remembered_darkening_not_present_darkening",
+      "lean_definition": "StarRail.AmphoreusEncounterChecks.remembered_darkening_not_present_darkening",
+      "source_refs": [
+        "q7503L25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "孩童回忆中天暗不推出当前天暗",
+      "assumptions": [
+        "双状态见证，回忆与当下不自动同一 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
