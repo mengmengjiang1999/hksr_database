@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-senate",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5204",
+      "title": "公民啊，倾听那汹涌潮声",
+      "raw_sha256": "31e004bbd8a7e2311f81099b908100c013a4e44a4acc29434aa6d614b1020ce6",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "08563e33844325003a646a97baa3e6d3f8cbccdf0b8c4f2acc04d61433ba09ae",
+      "roots": [
+        "8srhmo3fykxT1744226265198"
+      ],
+      "nodes": [
+        {
+          "id": "8srhmo3fykxT1744226265198",
+          "successors": [
+            "r1faznwc3wcT1744693482988",
+            "4ufoftd7plqT1744693486448"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "r1faznwc3wcT1744693482988",
+          "successors": [
+            "unx6a7mlimT1744693510846"
+          ],
+          "reselect_marker": false
+        },
+        {
+          "id": "4ufoftd7plqT1744693486448",
+          "successors": [],
+          "reselect_marker": false
+        },
+        {
+          "id": "unx6a7mlimT1744693510846",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 4,
+        "edge_count": 3,
+        "roots": [
+          "8srhmo3fykxT1744226265198"
+        ],
+        "terminals": [
+          "4ufoftd7plqT1744693486448",
+          "unx6a7mlimT1744693510846"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "8srhmo3fykxT1744226265198": [
+            "8srhmo3fykxT1744226265198"
+          ],
+          "r1faznwc3wcT1744693482988": [
+            "8srhmo3fykxT1744226265198",
+            "r1faznwc3wcT1744693482988"
+          ],
+          "4ufoftd7plqT1744693486448": [
+            "8srhmo3fykxT1744226265198",
+            "4ufoftd7plqT1744693486448"
+          ],
+          "unx6a7mlimT1744693510846": [
+            "8srhmo3fykxT1744226265198",
+            "r1faznwc3wcT1744693482988",
+            "unx6a7mlimT1744693510846"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 4,
+    "edges": 3
+  }
+}

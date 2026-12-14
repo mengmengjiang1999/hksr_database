@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "viewpoint",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.viewpoint",
+      "source_refs": [
+        "q5204L31Ref0",
+        "q5204LO1Ref0",
+        "q5204LO2Ref0",
+        "q5204L121Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十五门扉时与最后一枚陶片均指向那刻夏",
+      "assumptions": [
+        "落座与稍候是两种备选，分别取条件"
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.hypothesis",
+      "source_refs": [
+        "q5204L17Ref0",
+        "q5204L18Ref0",
+        "q5204L20Ref0",
+        "q5204L21Ref0",
+        "q5204L22Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "轮回是先前提出的猜想，英雄旅途相似仅勾勒蓝图",
+      "assumptions": [
+        "那刻夏关于半神的预言与证据强度分开"
+      ]
+    },
+    {
+      "id": "evidence",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.evidence",
+      "source_refs": [
+        "q5204L23Ref0",
+        "q5204L24Ref0",
+        "q5182L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "以冥海相拥检验那刻夏给出的判据",
+      "assumptions": [
+        "需另认定遐蝶来自过去，且该次拥抱属于跨世冥海重逢"
+      ]
+    },
+    {
+      "id": "witnesses",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.witnesses",
+      "source_refs": [
+        "q5204L169Ref0",
+        "q5204L171Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶称完成证明，那刻夏相信答案显然",
+      "assumptions": [
+        "后者仅在他的信念可及状态成立"
+      ]
+    },
+    {
+      "id": "rescue",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.rescue",
+      "source_refs": [
+        "q5204L83Ref0",
+        "q5204L84Ref0",
+        "q5204L85Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "救下学生与后来被黑潮吞没",
+      "assumptions": [
+        "莉维娅须属于当时学生，两个时间点分列"
+      ]
+    },
+    {
+      "id": "pledge",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.pledge",
+      "source_refs": [
+        "q5204L106Ref0",
+        "q5204L129Ref0",
+        "q5204L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "白厄代为承诺与阿格莱雅不另作承诺",
+      "assumptions": [
+        "不把拒绝当场承诺扩为拒守结果"
+      ]
+    },
+    {
+      "id": "mentor",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.mentor",
+      "source_refs": [
+        "q5204L142Ref0",
+        "q5204L149Ref0",
+        "q5204L154Ref0",
+        "q5204L155Ref0",
+        "q5204L158Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "师生重逢与敬拜学派的角色要求",
+      "assumptions": [
+        "不判导师已复活，在真理前再见有求索条件"
+      ]
+    },
+    {
+      "id": "one_vote",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.one_vote",
+      "source_refs": [
+        "q5204L112Ref0",
+        "q5204L116Ref0",
+        "q5204L121Ref0",
+        "q5204L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "平票后由最后一票打破平局",
+      "assumptions": [
+        "票差为继续减暂停，每人一票、最后一人投继续且没有其他计数变动"
+      ]
+    },
+    {
+      "id": "no_defeat",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.no_defeat",
+      "source_refs": [
+        "q5204L112Ref0",
+        "q5204L116Ref0",
+        "q5204L173Ref0",
+        "q5204L175Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相同计数规则下暂停不可能占多数",
+      "assumptions": [
+        "暂停占多数要求继续减暂停的票差为负"
+      ]
+    },
+    {
+      "id": "resolution",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.resolution",
+      "source_refs": [
+        "q5176L100Ref0",
+        "q5204L185Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "大会以暂停为议题，决定继续逐火",
+      "assumptions": [
+        "议题和结果分开，张贴决议保留预测层"
+      ]
+    },
+    {
+      "id": "scrutiny",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.scrutiny",
+      "source_refs": [
+        "q5204L173Ref0",
+        "q5204L192Ref0",
+        "q5204L193Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "支持逐火与要求挑战决议",
+      "assumptions": [
+        "对决策依据的质疑不能推出本人没有投继续"
+      ]
+    },
+    {
+      "id": "only_speaker",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.only_speaker",
+      "source_refs": [
+        "q5204L207Ref0",
+        "q5204L208Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能担保愿景的在场者只可能是那刻夏",
+      "assumptions": [
+        "接受那刻夏的说法，不推保证必然兑现"
+      ]
+    },
+    {
+      "id": "heirs",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.heirs",
+      "source_refs": [
+        "q5204L18Ref0",
+        "q5204L213Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "半神成为新泰坦与黄金裔继承",
+      "assumptions": [
+        "明确限制火种持有者和同火种继承者"
+      ]
+    },
+    {
+      "id": "promise_scope",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.promise_scope",
+      "source_refs": [
+        "q5204L211Ref0",
+        "q5204L214Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "重塑众人与庇护万物的保证范围",
+      "assumptions": [
+        "分列己方众人与受刻法勒庇护之物"
+      ]
+    },
+    {
+      "id": "authorization",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.authorization",
+      "source_refs": [
+        "q5204L219Ref0",
+        "q5204L226Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "授意实验与不知情的冲突",
+      "assumptions": [
+        "需认定授意意味着知道所否认的行为，且同时采纳双方口供"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.responsibility",
+      "source_refs": [
+        "q5204L219Ref0",
+        "q5204L226Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全体授意与元老院无关的冲突",
+      "assumptions": [
+        "仅当该实验算入凯妮斯所否认的罪行且授意算关联"
+      ]
+    },
+    {
+      "id": "prior_assessment",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.prior_assessment",
+      "source_refs": [
+        "q5176L4Ref0",
+        "q5204L223Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前判断不会放任与后来指控包庇",
+      "assumptions": [
+        "两次说的渎神行为、范围和时段须一致，且包庇算放任"
+      ]
+    },
+    {
+      "id": "authority",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.authority",
+      "source_refs": [
+        "q5204L232Ref0",
+        "q5204L236Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "主持者唯一与公民共同审判",
+      "assumptions": [
+        "仅限定当前在场者的主持权，参与审判另计"
+      ]
+    },
+    {
+      "id": "pending",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.pending",
+      "source_refs": [
+        "q5204L237Ref0",
+        "q5204L238Ref0",
+        "q5204L239Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "受理指控与公开检察义务",
+      "assumptions": [
+        "第七践行时前责成检察以备后审，不当作已经判罪"
+      ]
+    },
+    {
+      "id": "sentence",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.sentence",
+      "source_refs": [
+        "q5204L242Ref0",
+        "q5204L243Ref0",
+        "q5204L253Ref0",
+        "q5204L256Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "争取赦免的机会与宣判结果",
+      "assumptions": [
+        "听取欢呼不保证从轻，宣判也不证明已执行"
+      ]
+    },
+    {
+      "id": "seating",
+      "lean_definition": "StarRail.AmphoreusSenateChecks.seating",
+      "source_refs": [
+        "q5204L64Ref0",
+        "q5204LO1Ref0",
+        "q5204LO2Ref0",
+        "q5204L65Ref0",
+        "q5204L66Ref0",
+        "q5204L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "落座分支接到正式投票，稍候分支无出边",
+      "assumptions": [
+        "仅验证源图，不推断稍候会改变故事结果"
+      ]
+    }
+  ]
+}

@@ -364,3 +364,7 @@ import StarRail.AmphoreusMeadows5182
 import StarRail.AmphoreusMeadows5182Extra
 import StarRail.AmphoreusMeadowsGraph
 import StarRail.AmphoreusMeadowsChecks
+import StarRail.AmphoreusSenate5204
+import StarRail.AmphoreusSenate5204Extra
+import StarRail.AmphoreusSenateGraph
+import StarRail.AmphoreusSenateChecks
