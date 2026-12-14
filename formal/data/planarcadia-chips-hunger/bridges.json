@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "old_navigator_listened_to_people_of_his_period",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.old_navigator_listened_to_people_of_his_period",
+      "source_refs": [
+        "q8101L6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "我见旧时领航行为不覆盖当前归寂",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "early_return_requires_finishing_pearl_commission",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.early_return_requires_finishing_pearl_commission",
+      "source_refs": [
+        "q8101L24Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "完成任务是返程必要不充分",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "refugee_unknown_next_event_preserves_each_person_scope",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.refugee_unknown_next_event_preserves_each_person_scope",
+      "source_refs": [
+        "q8101L42Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每乘客未知未来事件不当共同已知事件",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "calming_limit_is_not_a_claim_of_complete_cure",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.calming_limit_is_not_a_claim_of_complete_cure",
+      "source_refs": [
+        "q8101L49Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "调律临时安抚不等于认清现状",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "return_home_forecast_requires_end_of_crisis",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.return_home_forecast_requires_end_of_crisis",
+      "source_refs": [
+        "q8101L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "返乡保留危机消除条件",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "some_passenger_relative_remains_at_home",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.some_passenger_relative_remains_at_home",
+      "source_refs": [
+        "q8101L56Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "家乡亲人存在见证不指所有乘客都有亲人留守",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "company_responsibility_is_conditional_obligation",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.company_responsibility_is_conditional_obligation",
+      "source_refs": [
+        "q8101L61Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "公司责任是角色提出规范",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "safe_arrival_only_enables_attracting_attention",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.safe_arrival_only_enables_attracting_attention",
+      "source_refs": [
+        "q8101L68Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "安全抵达只推有能力引关注",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "aid_prediction_needs_actual_attention_separately",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.aid_prediction_needs_actual_attention_separately",
+      "source_refs": [
+        "q8101L68Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "能力和实际关注不自动桥接",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "trade_priority_is_relayed_norm_not_current_control_proof",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.trade_priority_is_relayed_norm_not_current_control_proof",
+      "source_refs": [
+        "q8101L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "贸易优先权转述不认真实世界法律",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "himeko_support_is_for_current_decisions",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.himeko_support_is_for_current_decisions",
+      "source_refs": [
+        "q8101L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前决策支持承诺",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "stop_meeting_rule_is_normative",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.stop_meeting_rule_is_normative",
+      "source_refs": [
+        "q8101L109Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "列车停靠商议是规范不是每次都已做到",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "timestamp_report_is_about_before_arrival",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.timestamp_report_is_about_before_arrival",
+      "source_refs": [
+        "q8101L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "时间戳信息不当实时安全证明",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "onward_invitation_requires_readiness",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.onward_invitation_requires_readiness",
+      "source_refs": [
+        "q8101L123Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "出发邀请需准备好",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "power_parasitism_conjecture_preserves_persons_own_vulnerability",
+      "lean_definition": "StarRail.PlanarcadiaChips2Checks.power_parasitism_conjecture_preserves_persons_own_vulnerability",
+      "source_refs": [
+        "q8101L130Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自指随人绑定非独立自己实体",
+      "assumptions": [
+        "显式采用场景与言语内容；不将能力、义务、预测自动实现。 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
