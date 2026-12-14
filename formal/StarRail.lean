@@ -520,3 +520,7 @@ import StarRail.AmphoreusPages6620
 import StarRail.AmphoreusPages6620Extra
 import StarRail.AmphoreusPagesGraph
 import StarRail.AmphoreusPagesChecks
+import StarRail.AmphoreusChariot6659
+import StarRail.AmphoreusChariot6659Extra
+import StarRail.AmphoreusChariotGraph
+import StarRail.AmphoreusChariotChecks
