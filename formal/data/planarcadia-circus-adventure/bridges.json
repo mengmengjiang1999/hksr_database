@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "closing_distance",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.closing_distance",
+      "source_refs": [
+        "bw107639L51Ref0",
+        "bw107639L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两次临近报数减少八光年。",
+      "assumptions": [
+        "同一潜藏区域，分开两个读数时点。"
+      ]
+    },
+    {
+      "id": "a_companion_who_realized_the_substitution_would_disprove_the_boast",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.a_companion_who_realized_the_substitution_would_disprove_the_boast",
+      "source_refs": [
+        "bw107639L75Ref0",
+        "bw107639L76Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若有共同旅伴且途中知晓即算发现，虚照与开拓者的说法冲突。",
+      "assumptions": [
+        "采纳两句，另设共同成员并对齐发现和心照不宣的含义。"
+      ]
+    },
+    {
+      "id": "only_the_two_successive_intervals_are_added",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.only_the_two_successive_intervals_are_added",
+      "source_refs": [
+        "bw107639L95Ref0",
+        "bw107639L96Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "引诱和再等待两段合计二万五千年。",
+      "assumptions": [
+        "仅加总虚照所述两个连续区间，不延伸为完整战争史。"
+      ]
+    },
+    {
+      "id": "the_two_guesses_form_one_alternative",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.the_two_guesses_form_one_alternative",
+      "source_refs": [
+        "bw107639L105Ref0",
+        "bw107639L106Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种猜测共享一条析取。",
+      "assumptions": [
+        "按上下两句连读。"
+      ]
+    },
+    {
+      "id": "the_worst_case_needs_both_a_hypothesis_and_a_severity_premise",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.the_worst_case_needs_both_a_hypothesis_and_a_severity_premise",
+      "source_refs": [
+        "bw107639L105Ref0",
+        "bw107639L106Ref0",
+        "bw107639L107Ref0",
+        "bw107639L108Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "在最坏情形下，两种猜想均可经命途合一的条件通向陨落预言。",
+      "assumptions": [
+        "采纳完整猜想与预言，给定最坏情形，另对齐理解欢愉和面具同化两个简写。"
+      ]
+    },
+    {
+      "id": "the_next_trial_follows_the_eight_reported_ones",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.the_next_trial_follows_the_eight_reported_ones",
+      "source_refs": [
+        "bw107639L150Ref0",
+        "bw107639L151Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "按锦囊推测的下一道试炼序号恰比所述已受次数多一。",
+      "assumptions": [
+        "采用绯英转述的爻光说法与绯英猜测，假定打开锦囊。"
+      ]
+    },
+    {
+      "id": "recovering_sundays_conclusion_requires_eliminating_the_stellaron",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.recovering_sundays_conclusion_requires_eliminating_the_stellaron",
+      "source_refs": [
+        "bw107639L176Ref0",
+        "bw107639L177Ref0",
+        "bw107639L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从仅有两途径和同谐介入推出经星期日介入。",
+      "assumptions": [
+        "需要另外排除星核途径。"
+      ]
+    },
+    {
+      "id": "unknown_status_alone_does_not_close_the_other_route",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.unknown_status_alone_does_not_close_the_other_route",
+      "source_refs": [
+        "bw107639L176Ref0",
+        "bw107639L177Ref0",
+        "bw107639L178Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "单凭消耗且状态不明无法推出只余一个途径。",
+      "assumptions": [
+        "给出星核仍可介入的反模型，未把星期日的结论本身预设为真。"
+      ]
+    },
+    {
+      "id": "the_pursuit_counts_differ",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.the_pursuit_counts_differ",
+      "source_refs": [
+        "bw107639L202Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两项追寻计数的数值差十二。",
+      "assumptions": [
+        "采用疑似希佩之声的说法，未把星系和分家视为同一单位或判定身份。"
+      ]
+    },
+    {
+      "id": "not_mortal_does_not_establish_divinity",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.not_mortal_does_not_establish_divinity",
+      "source_refs": [
+        "bw107639L209Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "非凡人不推出是星神。",
+      "assumptions": [
+        "采用虚照判断并给出二者都假的模型。"
+      ]
+    },
+    {
+      "id": "the_song_retains_the_promise_condition",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.the_song_retains_the_promise_condition",
+      "source_refs": [
+        "bw107639L224Ref0",
+        "bw107639L225Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两段合读仍有欢愉条件。",
+      "assumptions": [
+        "按同一承诺跨行补足。"
+      ]
+    },
+    {
+      "id": "residue_requires_prior_ingestion",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.residue_requires_prior_ingestion",
+      "source_refs": [
+        "bw107639L277Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "满愿残渣若在场，依该说法遗体曾入兽口。",
+      "assumptions": [
+        "采用来源的条件判断，未填入经手者。"
+      ]
+    },
+    {
+      "id": "seeing_the_undigested_does_not_require_summoning_a_soul",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.seeing_the_undigested_does_not_require_summoning_a_soul",
+      "source_refs": [
+        "bw107639L280Ref0",
+        "bw107639L281Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能召魂与未消化残渣可同时判断。",
+      "assumptions": [
+        "分别给出人和所见残渣，采纳两句。"
+      ]
+    },
+    {
+      "id": "even_one_lie_since_the_start_would_contradict_the_claim",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.even_one_lie_since_the_start_would_contradict_the_claim",
+      "source_refs": [
+        "bw107639L316Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开场以来若存在一次谎言即与零次自述不符。",
+      "assumptions": [
+        "同一统计范围，另确立至少一次。"
+      ]
+    },
+    {
+      "id": "the_warning_ranges_over_escape_attempts",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.the_warning_ranges_over_escape_attempts",
+      "source_refs": [
+        "bw107639L378Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不能逃离限于所说的尝试对象。",
+      "assumptions": [
+        "采纳场上解释并满足量词域与前件。"
+      ]
+    },
+    {
+      "id": "teamwork_as_a_necessary_condition",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.teamwork_as_a_necessary_condition",
+      "source_refs": [
+        "bw107639L397Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "齐心协力是让人信服的必要条件。",
+      "assumptions": [
+        "采用开拓者判断及未齐心前提，不倒转条件。"
+      ]
+    },
+    {
+      "id": "silver_wolfs_two_clauses_support_a_role_only",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.silver_wolfs_two_clauses_support_a_role_only",
+      "source_refs": [
+        "bw107639L415Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "银狼援用无人亲见的理由自认可以客串。",
+      "assumptions": [
+        "采纳同一发言的两部分，不等同于实际身份。"
+      ]
+    },
+    {
+      "id": "the_intended_protection_is_for_those_going_to_the_front",
+      "lean_definition": "StarRail.PlanarcadiaCircus3Checks.the_intended_protection_is_for_those_going_to_the_front",
+      "source_refs": [
+        "bw107639L440Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "真珠防护意图覆盖本次赴前线者。",
+      "assumptions": [
+        "采用意图并给出相应人员资格，未断言实际获赠。"
+      ]
+    }
+  ]
+}
