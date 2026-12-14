@@ -356,3 +356,7 @@ import StarRail.AmphoreusDewdrop5179
 import StarRail.AmphoreusDewdrop5179Extra
 import StarRail.AmphoreusDewdropGraph
 import StarRail.AmphoreusDewdropChecks
+import StarRail.AmphoreusFerryman5180
+import StarRail.AmphoreusFerryman5180Extra
+import StarRail.AmphoreusFerrymanGraph
+import StarRail.AmphoreusFerrymanChecks

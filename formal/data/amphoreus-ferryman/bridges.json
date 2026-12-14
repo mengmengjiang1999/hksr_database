@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "speed",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.speed",
+      "source_refs": [
+        "q5180L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "赛飞儿获神速与瞬间来去有触发条件",
+      "assumptions": [
+        "采用遐蝶的说明，另设条件满足"
+      ]
+    },
+    {
+      "id": "temporary_fusion",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.temporary_fusion",
+      "source_refs": [
+        "q5163L118Ref0",
+        "q5180L30Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "短暂融合不推出彻底融合",
+      "assumptions": [
+        "采用两段陈述并保留适性不佳时的观察"
+      ]
+    },
+    {
+      "id": "still_missing",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.still_missing",
+      "source_refs": [
+        "q5180L30Ref0",
+        "q5180L32Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "信徒千年未寻获与临终感受招引不矛盾",
+      "assumptions": [
+        "召唤仅作为可能"
+      ]
+    },
+    {
+      "id": "accounts",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.accounts",
+      "source_refs": [
+        "q5180L64Ref0",
+        "q5180L65Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两种民间说法各有人持有，不要求同一人同时相信",
+      "assumptions": [
+        "也不要求持有人一定不同"
+      ]
+    },
+    {
+      "id": "butterfly",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.butterfly",
+      "source_refs": [
+        "q5180L64Ref0",
+        "q5180L65Ref0",
+        "q5180L67Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "亡语蝶执念说与信使说分列，听见低语可据遐蝶推断接近死者世界",
+      "assumptions": [
+        "不要求两种说法同时成立"
+      ]
+    },
+    {
+      "id": "stranded",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.stranded",
+      "source_refs": [
+        "q5180L100Ref0",
+        "q5180L125Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶认定所见是魂灵，赛飞儿称其困在生前片段",
+      "assumptions": [
+        "只限此处魂灵"
+      ]
+    },
+    {
+      "id": "return_to_present",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.return_to_present",
+      "source_refs": [
+        "q5180L169Ref0",
+        "q5180L309Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "交流和过路分别要求返回现在",
+      "assumptions": [
+        "特指当前奇迹视域条件"
+      ]
+    },
+    {
+      "id": "scholar",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.scholar",
+      "source_refs": [
+        "q5180L321Ref0",
+        "q5180L322Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "宫廷学者此前仅推测，随后因回应而确认",
+      "assumptions": [
+        "迷迷的猜想不覆盖本人澄清"
+      ]
+    },
+    {
+      "id": "death_or_obstruction",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.death_or_obstruction",
+      "source_refs": [
+        "q5180L184Ref0",
+        "q5180L400Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若斥候所说带来死亡等于勇士所说引发恶咒，两种归因冲突",
+      "assumptions": [
+        "需同指恶龙且死因谓词等价，未无条件采用"
+      ]
+    },
+    {
+      "id": "separate_effects",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.separate_effects",
+      "source_refs": [
+        "q5180L400Ref0",
+        "q5180L525Ref0",
+        "q5180L536Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "致死、使死者不能往生、龙陨阻河三者分列",
+      "assumptions": [
+        "阻河为遐蝶推测，未据阻河断言所有人肉身未死"
+      ]
+    },
+    {
+      "id": "custody",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.custody",
+      "source_refs": [
+        "q5179L89Ref0",
+        "q5180L431Ref0",
+        "q5180L432Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "女王把遐蝶交给阿蒙内特与阿蒙内特从冰原带回遐蝶是不同关系",
+      "assumptions": [
+        "各自在相应回忆中采信"
+      ]
+    },
+    {
+      "id": "rescue_limit",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.rescue_limit",
+      "source_refs": [
+        "q5180L545Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "唯一性仅限女王能救下的幸存者",
+      "assumptions": [
+        "没有断言世上只有该女婴幸存"
+      ]
+    },
+    {
+      "id": "guardian",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.guardian",
+      "source_refs": [
+        "q5180L547Ref0",
+        "q5180L549Ref0",
+        "q5180L552Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿蒙内特承诺像母亲一样照料女孩并为其取名",
+      "assumptions": [
+        "未据此推断生母"
+      ]
+    },
+    {
+      "id": "resistance",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.resistance",
+      "source_refs": [
+        "q5180L618Ref0",
+        "q5180L619Ref0",
+        "q5180L635Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌纠正抵抗方向，解除困扰的愿景以战胜塞纳托斯为条件",
+      "assumptions": [
+        "另设能战胜的前件"
+      ]
+    },
+    {
+      "id": "lost_friends",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.lost_friends",
+      "source_refs": [
+        "q5180L716Ref0",
+        "q5180L719Ref0",
+        "q5180L778Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "逆流初遇亡故亲友与两位亡魂不能在人间留影分列",
+      "assumptions": [
+        "首次只修饰此种相遇，不限逆流总次数"
+      ]
+    },
+    {
+      "id": "completed_gift",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.completed_gift",
+      "source_refs": [
+        "q5184L111Ref0",
+        "q5180L725Ref0",
+        "q5180L727Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "起先缇安未能完成的礼物，后来以三人名义宣布完成",
+      "assumptions": [
+        "分别采用不同阶段的内容，另设遐蝶到场，未假定两界交流方式"
+      ]
+    },
+    {
+      "id": "fire_bearers",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.fire_bearers",
+      "source_refs": [
+        "q5180L792Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "房内人物若非开拓者，按叙述为持有或将持有灾厄火种的黄金裔",
+      "assumptions": [
+        "仅限此处人物范围，不据此删除迷迷"
+      ]
+    },
+    {
+      "id": "hears_possibility",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.hears_possibility",
+      "source_refs": [
+        "q5180L806Ref0",
+        "q5180L807Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "万敌收悉告知与遐蝶设想下一世的可能性分开",
+      "assumptions": [
+        "收到消息不能推出内容已确定"
+      ]
+    },
+    {
+      "id": "interpretation",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.interpretation",
+      "source_refs": [
+        "q5180L828Ref0",
+        "q5180L829Ref0",
+        "q5180L831Ref0",
+        "q5180L977Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶对前世与妹妹神职的判断和死龙称姐姐分别有据",
+      "assumptions": [
+        "称谓不单独推出全部对应关系"
+      ]
+    },
+    {
+      "id": "awakening",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.awakening",
+      "source_refs": [
+        "q5180L833Ref0",
+        "q5180L834Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此处阻止往生之物被判为神性残躯，取火需唤醒玻吕刻斯",
+      "assumptions": [
+        "采纳遐蝶说法，不逆推唤醒即成功"
+      ]
+    },
+    {
+      "id": "waiting",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.waiting",
+      "source_refs": [
+        "q5180L889Ref0",
+        "q5180L890Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "尚未到实际炼成时刻不能据此知道结果",
+      "assumptions": [
+        "只用必要条件"
+      ]
+    },
+    {
+      "id": "limits",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.limits",
+      "source_refs": [
+        "q5180L950Ref0",
+        "q5180L953Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "阿蒙内特对停滞的警告和遐蝶对剥离有限生命权利的否定并列",
+      "assumptions": [
+        "另设剥夺死亡，不把无权读为无能力"
+      ]
+    },
+    {
+      "id": "literal_crossing",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.literal_crossing",
+      "source_refs": [
+        "q5180LT1Ref9",
+        "q5180L987Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若人皆不能渡且乘龙返冥界也算渡达，描述与强读法相冲突",
+      "assumptions": [
+        "遐蝶属于人且任务概述算实际抵达"
+      ]
+    },
+    {
+      "id": "assisted_crossing",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.assisted_crossing",
+      "source_refs": [
+        "q5180L987Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "构造局部解释，遐蝶能被载过而不能自行渡过，弱读可满足",
+      "assumptions": [
+        "限此句渡河与预告内容，两个范围都含遐蝶"
+      ]
+    },
+    {
+      "id": "urgency",
+      "lean_definition": "StarRail.AmphoreusFerrymanChecks.urgency",
+      "source_refs": [
+        "q5180LT1Ref9",
+        "q5180L1012Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未来将尽的警告带不立即动身条件，概述另记遐蝶最终取得权能",
+      "assumptions": [
+        "条件成立时只取遐蝶所担心的结果，不推开拓者已消散"
+      ]
+    }
+  ]
+}
