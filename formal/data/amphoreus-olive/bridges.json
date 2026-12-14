@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "citizen",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.citizen",
+      "source_refs": [
+        "q5186L1Ref0",
+        "q5186L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来古士自报名号、职务，宣称捍卫正直公民的表达权",
+      "assumptions": [
+        "匿名接待者依后续自报身份解读"
+      ]
+    },
+    {
+      "id": "perception",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.perception",
+      "source_refs": [
+        "q5186L5Ref0",
+        "q5186L9Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若来古士属安提基色拉人则适用灵魂感知说",
+      "assumptions": [
+        "只采用来古士对族群的概括"
+      ]
+    },
+    {
+      "id": "listening",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.listening",
+      "source_refs": [
+        "q5186L10Ref0",
+        "q5186L11Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "来古士提出有条件中断探听，那刻夏要求保留金线",
+      "assumptions": [
+        "采信探听说，保留请求与有条件承诺分开"
+      ]
+    },
+    {
+      "id": "summit",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.summit",
+      "source_refs": [
+        "q5186L19Ref0",
+        "q5186L259Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "每次上云崖前思考问题不排除首次登顶",
+      "assumptions": [
+        "登上云崖不等于登至山巅"
+      ]
+    },
+    {
+      "id": "responds",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.responds",
+      "source_refs": [
+        "q5186L33Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "可回应的泰坦尚未走到最终终结",
+      "assumptions": [
+        "只取条件的逆否命题"
+      ]
+    },
+    {
+      "id": "silence_is_insufficient",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.silence_is_insufficient",
+      "source_refs": [
+        "q5186L21Ref0",
+        "q5186L23Ref0",
+        "q5186L25Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若采纳那刻夏之说，不能从沉默或宣告陨落断定刻法勒已至终结",
+      "assumptions": [
+        "并读三方陈述，区分过程与终态"
+      ]
+    },
+    {
+      "id": "scribe",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.scribe",
+      "source_refs": [
+        "q5186L54Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "书吏说法下，追求死亡荣耀者若非悬锋人即属哀地里亚人",
+      "assumptions": [
+        "限定书吏的概括"
+      ]
+    },
+    {
+      "id": "last_meeting",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.last_meeting",
+      "source_refs": [
+        "q5186L111Ref0",
+        "q5186L115Ref0",
+        "q5186L118Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实验成功不能推出姐姐重回人世，只得最后一见",
+      "assumptions": [
+        "仅采纳那刻夏回忆中的陈述"
+      ]
+    },
+    {
+      "id": "only_solver",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.only_solver",
+      "source_refs": [
+        "q5186L135Ref0",
+        "q5186L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "瑟希斯承认所知有限，同时将那刻夏视为唯一解题者",
+      "assumptions": [
+        "按当前人选范围"
+      ]
+    },
+    {
+      "id": "fifteen",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.fifteen",
+      "source_refs": [
+        "q5160L577Ref0",
+        "q5186L167Ref0",
+        "q5186L169Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凯妮斯说的转折、瑟希斯指的死期与先前复述均为十五日夜",
+      "assumptions": [
+        "仅比较数值，不设共同起点，不推凯妮斯知道死期"
+      ]
+    },
+    {
+      "id": "possible_senses",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.possible_senses",
+      "source_refs": [
+        "q5186L168Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没有死亡与死亡泰坦不支配是不同命题",
+      "assumptions": [
+        "分别检查愿景的两种解读"
+      ]
+    },
+    {
+      "id": "political_claims",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.political_claims",
+      "source_refs": [
+        "q5186L185Ref0",
+        "q5186L189Ref0",
+        "q5186L190Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凯妮斯不确定阿格莱雅会否越界，那刻夏在谈判中声称只等时机",
+      "assumptions": [
+        "仅为两个说话方表达的内容"
+      ]
+    },
+    {
+      "id": "political_conditions",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.political_conditions",
+      "source_refs": [
+        "q5186L202Ref0",
+        "q5186L207Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "扳倒阿格莱雅需要支持，惨痛背叛又无力应对才引出一蹶不振的预测",
+      "assumptions": [
+        "两个前件均为另设"
+      ]
+    },
+    {
+      "id": "correction",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.correction",
+      "source_refs": [
+        "q5186L222Ref0",
+        "q5186L223Ref0",
+        "q5186L224Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若交出那刻夏，损失火种的更正数比初报多一枚，另有遐蝶站队预告",
+      "assumptions": [
+        "数字为先后两版，不相加，不断言已交出或已获支持"
+      ]
+    },
+    {
+      "id": "city",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.city",
+      "source_refs": [
+        "q5186L243Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "掌握刻法勒火种者也掌握奥赫玛",
+      "assumptions": [
+        "按那刻夏的政治论断读"
+      ]
+    },
+    {
+      "id": "testimony",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.testimony",
+      "source_refs": [
+        "q5186L286Ref0",
+        "q5186L287Ref0",
+        "q5186L312Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "瑟希斯不记得交谈，所见人物自称卡吕普索",
+      "assumptions": [
+        "外貌相像不作为身份等式"
+      ]
+    },
+    {
+      "id": "competing_evidence",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.competing_evidence",
+      "source_refs": [
+        "q5186L332Ref0",
+        "q5186L333Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "格奈乌斯的最坏猜测与玻吕茜亚感到魂息的证言并列",
+      "assumptions": [
+        "限定所见往事，可能世界不同于谈话场景"
+      ]
+    },
+    {
+      "id": "rejected_plan",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.rejected_plan",
+      "source_refs": [
+        "q5186L343Ref0",
+        "q5186L344Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使求证成功可取回身体，那刻夏也表示不走该方案",
+      "assumptions": [
+        "另设求证成功，不断言已经取回"
+      ]
+    },
+    {
+      "id": "replacement",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.replacement",
+      "source_refs": [
+        "q5186L345Ref0",
+        "q5186L346Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凡人取代泰坦的可行性仍处于那刻夏的信念与可能性之中",
+      "assumptions": [
+        "不给现实指定成功个体"
+      ]
+    },
+    {
+      "id": "succession_rule",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.succession_rule",
+      "source_refs": [
+        "q5186L377Ref0",
+        "q5186L379Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "丹恒区分泰坦与星神，并在通过试炼时推导黄金裔晋升及接权",
+      "assumptions": [
+        "另设黄金裔身份和通过试炼"
+      ]
+    },
+    {
+      "id": "perspective",
+      "lean_definition": "StarRail.AmphoreusOliveChecks.perspective",
+      "source_refs": [
+        "q5186LO1Ref0",
+        "q5186LO7Ref0",
+        "q5186LO8Ref0",
+        "q5186LO15Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "选项两段首尾分别属于那刻夏和丹恒",
+      "assumptions": [
+        "按视角切换解析，未另设玩家人物"
+      ]
+    }
+  ]
+}
