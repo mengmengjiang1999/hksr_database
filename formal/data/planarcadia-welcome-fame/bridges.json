@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "family_owns_properties_on_specified_street",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.family_owns_properties_on_specified_street",
+      "source_refs": [
+        "q7089L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当前整条街地产所有权，不扩大银河资产",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "presidency_triggers_dedicated_media_promise",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.presidency_triggers_dedicated_media_promise",
+      "source_refs": [
+        "q7089L36Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "社长就任触发专属媒体承诺",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "assigned_task_is_covered_by_employee_promise",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.assigned_task_is_covered_by_employee_promise",
+      "source_refs": [
+        "q7089L59Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "员工对所有任务的承诺不是全能事实",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "unknown_disappearance_reason_excludes_known_witness",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.unknown_disappearance_reason_excludes_known_witness",
+      "source_refs": [
+        "q7089L93Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不知为何不见是无已知原因",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "universal_choices_do_not_assert_escape_from_fate",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.universal_choices_do_not_assert_escape_from_fate",
+      "source_refs": [
+        "q7089L111Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "人人有选择不等人人脱命",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "free_person_entry_creates_variable",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.free_person_entry_creates_variable",
+      "source_refs": [
+        "q7089L113Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "自在且入局才产生变数",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "ominous_trailblazer_case_keeps_antecedent",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.ominous_trailblazer_case_keeps_antecedent",
+      "source_refs": [
+        "q7089L114Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "凶卦条件不当已发生灾祸",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "auspicious_trailblazer_case_keeps_antecedent",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.auspicious_trailblazer_case_keeps_antecedent",
+      "source_refs": [
+        "q7089L115Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "吉卦条件与凶卦不合取实际发生",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "himeko_can_decline_on_sundays_behalf",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.himeko_can_decline_on_sundays_behalf",
+      "source_refs": [
+        "q7089L133Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不便拒绝时领航员可代拒",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "collapse_prediction_scoped_to_world_ruin",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.collapse_prediction_scoped_to_world_ruin",
+      "source_refs": [
+        "q7089L139Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "世界倾覆条件不当实际全灭",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "forged_artifact_only_possibly_restores_mind",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.forged_artifact_only_possibly_restores_mind",
+      "source_refs": [
+        "q7089L148Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "刃造物仅也许暂时恢复心智",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "tingyun_help_request_permission_keeps_need",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.tingyun_help_request_permission_keeps_need",
+      "source_refs": [
+        "q7089L159Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "有需要可请求不是无限必满足",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "blade_appearance_implies_hunter_activity_in_danheng_account",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.blade_appearance_implies_hunter_activity_in_danheng_account",
+      "source_refs": [
+        "q7089L204Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "刃出现意味着猎手行动仍丹恒判断",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "missing_invitation_blocks_legendary_entry",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.missing_invitation_blocks_legendary_entry",
+      "source_refs": [
+        "q7089L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未受邀单独阻止入馆",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    },
+    {
+      "id": "missing_path_also_blocks_legendary_entry",
+      "lean_definition": "StarRail.PlanarcadiaWelcome7Checks.missing_path_also_blocks_legendary_entry",
+      "source_refs": [
+        "q7089L242Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "没找到路径也单独阻止入馆，或不可误成且",
+      "assumptions": [
+        "保留范围、条件、模态与说话者；都市传说不当已验证物理规则 提取言语内容须显式Holds前提；不从发言推出世界真值。"
+      ]
+    }
+  ]
+}
