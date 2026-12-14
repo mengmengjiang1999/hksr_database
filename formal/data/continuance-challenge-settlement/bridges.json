@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "repeated_conditions_match_the_offer",
+      "lean_definition": "StarRail.CityChallenge5Checks.repeated_conditions_match_the_offer",
+      "source_refs": [
+        "bw103400L77Ref0",
+        "bw102144L237Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对照两次协议的目标、判败双向条件、赔偿、分成和保密两条。",
+      "assumptions": [
+        "只比较抽出的条款结构，不合并两次叙述的场景。"
+      ]
+    },
+    {
+      "id": "gross_expenditure_meets_the_original_amount",
+      "lean_definition": "StarRail.CityChallenge5Checks.gross_expenditure_meets_the_original_amount",
+      "source_refs": [
+        "bw103400L66Ref0",
+        "bw103400L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "原账户已清空，支出等于协议原目标。",
+      "assumptions": [
+        "按大禽报告并采纳协议目标数额。"
+      ]
+    },
+    {
+      "id": "new_income_counts_if_generated_during_the_challenge",
+      "lean_definition": "StarRail.CityChallenge5Checks.new_income_counts_if_generated_during_the_challenge",
+      "source_refs": [
+        "bw103400L70Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "挑战期间产生的收益增加待花额。",
+      "assumptions": [
+        "对指定收益须另证产生时间。"
+      ]
+    },
+    {
+      "id": "the_center_of_the_estimate_reproduces_the_spoken_shortfall",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_center_of_the_estimate_reproduces_the_spoken_shortfall",
+      "source_refs": [
+        "bw103400L74Ref0",
+        "bw103400L77Ref0",
+        "bw103400L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "十万的近似中心按甲方千分之五百分配，吻合口报五万。",
+      "assumptions": [
+        "采用约数中心，不断言实际收入精确到个位。"
+      ]
+    },
+    {
+      "id": "offset_leaves_the_net_below_target",
+      "lean_definition": "StarRail.CityChallenge5Checks.offset_leaves_the_net_below_target",
+      "source_refs": [
+        "bw103400L66Ref0",
+        "bw103400L77Ref0",
+        "bw103400L81Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "五万作为未花增量抵扣后，净额不足原目标。",
+      "assumptions": [
+        "显式采用第五条抵扣读法并假定其余净变动为零。"
+      ]
+    },
+    {
+      "id": "the_verdict_requires_timeout_if_the_review_excludes_all_breaches",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_verdict_requires_timeout_if_the_review_excludes_all_breaches",
+      "source_refs": [
+        "bw103400L37Ref0",
+        "bw103400L68Ref0",
+        "bw103400L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若主办审核排除全部违约且判败适用协议，则还必须有超时。",
+      "assumptions": [
+        "审核范围与判决效力均需桥接，不能从未违规直接推出成功。"
+      ]
+    },
+    {
+      "id": "early_release_does_not_miss_a_latest_day",
+      "lean_definition": "StarRail.CityChallenge5Checks.early_release_does_not_miss_a_latest_day",
+      "source_refs": [
+        "bw103400L74Ref0",
+        "bw103400L77Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "提前首发没有超过最迟发布日。",
+      "assumptions": [
+        "以结算当天为结束日，并把昨日上线视作约定首发。"
+      ]
+    },
+    {
+      "id": "the_reported_debt_is_the_full_liability_not_the_shortfall",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_reported_debt_is_the_full_liability_not_the_shortfall",
+      "source_refs": [
+        "bw103400L77Ref0",
+        "bw103400L81Ref0",
+        "bw103400L82Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "主办报出的负债等于整笔失败偿还额，大于消费差额。",
+      "assumptions": [
+        "不从负债推出已经转账。"
+      ]
+    },
+    {
+      "id": "loss_of_the_train_is_in_the_edited_material",
+      "lean_definition": "StarRail.CityChallenge5Checks.loss_of_the_train_is_in_the_edited_material",
+      "source_refs": [
+        "bw103400L212Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "列车消失属于虚构剪辑素材。",
+      "assumptions": [
+        "只取素材内姬子的证言。"
+      ]
+    },
+    {
+      "id": "the_workload_totals_one_thousand",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_workload_totals_one_thousand",
+      "source_refs": [
+        "bw103400L261Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "已剪一部与余下九百九十九部合计一千。",
+      "assumptions": [
+        "以同一轮剪辑任务计。"
+      ]
+    },
+    {
+      "id": "a_conflict_requires_the_old_exit_rule_to_still_apply",
+      "lean_definition": "StarRail.CityChallenge5Checks.a_conflict_requires_the_old_exit_rule_to_still_apply",
+      "source_refs": [
+        "bw103400L184Ref0",
+        "bw103400L261Ref0",
+        "bw103400L265Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "出口说法冲突需要旧条件延续。",
+      "assumptions": [
+        "假设找到出口，且接替后仍须把同一任务剩余数清零才能离开。"
+      ]
+    },
+    {
+      "id": "pooling_does_not_change_the_sum",
+      "lean_definition": "StarRail.CityChallenge5Checks.pooling_does_not_change_the_sum",
+      "source_refs": [
+        "bw103400L321Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三等分保持三人总余额。",
+      "assumptions": [
+        "按知更鸟意向假设无手续费、余数或其他调整。"
+      ]
+    },
+    {
+      "id": "the_announced_prize_matches_the_all_eliminated_case",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_announced_prize_matches_the_all_eliminated_case",
+      "source_refs": [
+        "bw103400L331Ref0",
+        "bw103400L332Ref0",
+        "bw103400L334Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "全员猜错时的奖励上限吻合。",
+      "assumptions": [
+        "知更鸟猜中、对手全数被淘汰并按人计。"
+      ]
+    },
+    {
+      "id": "the_announced_cap_matches_the_all_correct_case",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_announced_cap_matches_the_all_correct_case",
+      "source_refs": [
+        "bw103400L331Ref0",
+        "bw103400L333Ref0",
+        "bw103400L334Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "对手全员猜中时的赔付上限吻合。",
+      "assumptions": [
+        "知更鸟猜错且按每位猜中者计。"
+      ]
+    },
+    {
+      "id": "the_public_post_repeats_the_loss_condition",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_public_post_repeats_the_loss_condition",
+      "source_refs": [
+        "bw103400L333Ref0",
+        "bw103400L394Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "宣传帖的猜错赔付条件与当面说明一致。",
+      "assumptions": [
+        "比较义务内容，不推断支付已发生。"
+      ]
+    },
+    {
+      "id": "elimination_needs_both_guesses",
+      "lean_definition": "StarRail.CityChallenge5Checks.elimination_needs_both_guesses",
+      "source_refs": [
+        "bw103400L394Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "淘汰取决于知更鸟猜中和该参与者猜错。",
+      "assumptions": [
+        "采用公开帖条件，指定竞猜者。"
+      ]
+    },
+    {
+      "id": "the_echo_requires_activation",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_echo_requires_activation",
+      "source_refs": [
+        "bw103400L358Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "启动遗音后才应用旧筹谋失败与疑虑的陈述。",
+      "assumptions": [
+        "采纳录音并给出启动条件。"
+      ]
+    },
+    {
+      "id": "suggestion_is_predicted_for_listeners",
+      "lean_definition": "StarRail.CityChallenge5Checks.suggestion_is_predicted_for_listeners",
+      "source_refs": [
+        "bw103400L365Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "暗示预言限于聆听指定歌声的听者。",
+      "assumptions": [
+        "采纳歌斐木的预测并给出聆听事实。"
+      ]
+    },
+    {
+      "id": "the_description_of_an_echo_does_not_require_its_existence",
+      "lean_definition": "StarRail.CityChallenge5Checks.the_description_of_an_echo_does_not_require_its_existence",
+      "source_refs": [
+        "bw103400L372Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "歌声产物的描述不证明实际产生了新存在。",
+      "assumptions": [
+        "仅对给定产物作条件推导，保留存在可能性。"
+      ]
+    }
+  ]
+}
