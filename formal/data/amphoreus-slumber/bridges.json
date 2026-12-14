@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "remaining",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.remaining",
+      "source_refs": [
+        "q5163L7Ref0",
+        "q5163L40Ref0",
+        "q5163L41Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "拟分离五项，按已列举四项还差一项，剩下理性是问句",
+      "assumptions": [
+        "四项按已分离读，理智和理性在此视为同一项"
+      ]
+    },
+    {
+      "id": "divergent_feelings",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.divergent_feelings",
+      "source_refs": [
+        "q5163L43Ref0",
+        "q5163L44Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若这场离别在域内且只感宁静排除哀伤，则两种评价不相容",
+      "assumptions": [
+        "额外把个体感受与离别的性质相联"
+      ]
+    },
+    {
+      "id": "fulfillment",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.fulfillment",
+      "source_refs": [
+        "q5163L49Ref0",
+        "q5163L50Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "格奈乌斯认为旅程改变世界与自己，并在终点回望时感到尽兴",
+      "assumptions": [
+        "在影像中采纳他的自述"
+      ]
+    },
+    {
+      "id": "existence",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.existence",
+      "source_refs": [
+        "q5163L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "双子曾经存在的事实不可抹消，另有陪伴承诺",
+      "assumptions": [
+        "不能推出肉身永生"
+      ]
+    },
+    {
+      "id": "new_life",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.new_life",
+      "source_refs": [
+        "q5163L113Ref0",
+        "q5163L115Ref0",
+        "q5163L117Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新世界播花、开启冥界门、给予第二次生命是承诺，偿付代价是计划",
+      "assumptions": [
+        "未指定实际代价或是否完成"
+      ]
+    },
+    {
+      "id": "repeated_exchange",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.repeated_exchange",
+      "source_refs": [
+        "q5176L158Ref0",
+        "q5176L164Ref0",
+        "q5176L165Ref0",
+        "q5163L107Ref0",
+        "q5163L109Ref0",
+        "q5163L110Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回忆的三句问答与上一节对应内容一致",
+      "assumptions": [
+        "解开内外场景标签比较，不新增事件"
+      ]
+    },
+    {
+      "id": "identity_questions",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.identity_questions",
+      "source_refs": [
+        "q5163L78Ref0",
+        "q5163L79Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶询问来者是否为姐姐与是否为自己",
+      "assumptions": [
+        "未把疑问当作身份断言"
+      ]
+    },
+    {
+      "id": "different_moments",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.different_moments",
+      "source_refs": [
+        "q5163L18Ref0",
+        "q5163L19Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶辨认神性化身并回想此前托付",
+      "assumptions": [
+        "此前托付与观看时刻分开"
+      ]
+    },
+    {
+      "id": "incomplete_fusion",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.incomplete_fusion",
+      "source_refs": [
+        "q5163L118Ref0",
+        "q5163L140Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "那刻夏称记忆源于刻法勒即卡厄斯的灵魂，看到影像不要求已彻底融合",
+      "assumptions": [
+        "采纳角色自述，尚非独立史证"
+      ]
+    },
+    {
+      "id": "cycle",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.cycle",
+      "source_refs": [
+        "q5163L119Ref0",
+        "q5163L120Ref0",
+        "q5163L122Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "英雄成神、历史轮回与再创世的解释在同一组信念中",
+      "assumptions": [
+        "成神前的标签只限定早先行走大地"
+      ]
+    },
+    {
+      "id": "identity_and_location",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.identity_and_location",
+      "source_refs": [
+        "q5163L23Ref0",
+        "q5163L24Ref0",
+        "q5163L124Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "即使承认过往身份仍待查去向，另知去向才可应用定位推理",
+      "assumptions": [
+        "不由遐蝶疑问推出同一"
+      ]
+    },
+    {
+      "id": "clue",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.clue",
+      "source_refs": [
+        "q5163L125Ref0",
+        "q5163L126Ref0",
+        "q5163L132Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "斯缇科西亚符合故事特征，贤者之石被预言将助寻找",
+      "assumptions": [
+        "不证明已找到塞纳托斯"
+      ]
+    },
+    {
+      "id": "proof_obligation",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.proof_obligation",
+      "source_refs": [
+        "q5163L21Ref0",
+        "q5163L141Ref0",
+        "q5163L145Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "相信部分猜想已证实仍有余下取证要求，约定取证后再讨论",
+      "assumptions": [
+        "区分那刻夏的自我判断与论证条件"
+      ]
+    },
+    {
+      "id": "previous_rescue",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.previous_rescue",
+      "source_refs": [
+        "q5163L147Ref0",
+        "q5163L148Ref0",
+        "q5163L149Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "此前被救且失去灵魂、现今放弃肉身与瑟希斯的无法回生论分时并列",
+      "assumptions": [
+        "此前得救不证明当前仍可回生"
+      ]
+    },
+    {
+      "id": "outcomes",
+      "lean_definition": "StarRail.AmphoreusSlumberChecks.outcomes",
+      "source_refs": [
+        "q5163L134Ref0",
+        "q5163L154Ref0",
+        "q5163L155Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "猜错时拟承认失败，猜想应验才引出登神改造世界的能力判断",
+      "assumptions": [
+        "两条件分列，不断言任何一个已经满足"
+      ]
+    }
+  ]
+}

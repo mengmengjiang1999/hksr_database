@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "stage": "amphoreus-slumber",
+  "graphs": [
+    {
+      "source_key": "mihoyo_wiki:5163",
+      "title": "断梦啊，从夙世捎来启迪",
+      "raw_sha256": "41365a274f16c97ed5b1c7da3afe52cf7adc76031d84e558f783fc0ad3cd97b3",
+      "graph_locator": "tab:0000/part:0002",
+      "exported_graph_sha256": "3654b6fd87bba6521b36e6344ab8d78b3d8f87b499234ae5a19b9c3442ee281b",
+      "roots": [
+        "8srhmo3fykxT1744226265198"
+      ],
+      "nodes": [
+        {
+          "id": "8srhmo3fykxT1744226265198",
+          "successors": [],
+          "reselect_marker": false
+        }
+      ],
+      "audit": {
+        "node_count": 1,
+        "edge_count": 0,
+        "roots": [
+          "8srhmo3fykxT1744226265198"
+        ],
+        "terminals": [
+          "8srhmo3fykxT1744226265198"
+        ],
+        "unreachable": [],
+        "cycles": [],
+        "reselect_count": 0,
+        "source_gaps": [],
+        "paths": {
+          "8srhmo3fykxT1744226265198": [
+            "8srhmo3fykxT1744226265198"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "nodes": 1,
+    "edges": 0
+  }
+}
