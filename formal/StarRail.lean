@@ -508,3 +508,7 @@ import StarRail.AmphoreusExpedition6561
 import StarRail.AmphoreusExpedition6561Extra
 import StarRail.AmphoreusExpeditionGraph
 import StarRail.AmphoreusExpeditionChecks
+import StarRail.AmphoreusWitch6562
+import StarRail.AmphoreusWitch6562Extra
+import StarRail.AmphoreusWitchGraph
+import StarRail.AmphoreusWitchChecks
