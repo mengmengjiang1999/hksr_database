@@ -352,3 +352,7 @@ import StarRail.AmphoreusVoyage5184
 import StarRail.AmphoreusVoyage5184Extra
 import StarRail.AmphoreusVoyageGraph
 import StarRail.AmphoreusVoyageChecks
+import StarRail.AmphoreusDewdrop5179
+import StarRail.AmphoreusDewdrop5179Extra
+import StarRail.AmphoreusDewdropGraph
+import StarRail.AmphoreusDewdropChecks

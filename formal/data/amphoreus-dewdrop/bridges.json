@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "shared_description",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.shared_description",
+      "source_refs": [
+        "q5184LT1Ref9",
+        "q5179LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "父任务与嵌套任务的摘要公式一致",
+      "assumptions": [
+        "仅任务描述段逐字相同，未重复计数事件"
+      ]
+    },
+    {
+      "id": "perspective",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.perspective",
+      "source_refs": [
+        "q5179LO1Ref0",
+        "q5179LO5Ref0",
+        "q5179LO6Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "早先回忆选项属于遐蝶，恢复同行后改由开拓者回应",
+      "assumptions": [
+        "依据说话者和场景切换复核"
+      ]
+    },
+    {
+      "id": "conditions",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.conditions",
+      "source_refs": [
+        "q5179L45Ref0",
+        "q5179L100Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "未接纳死亡会妨碍融入城邦，能好好活下去要求理解死亡之理",
+      "assumptions": [
+        "仅采纳长老所述，前件分别假定"
+      ]
+    },
+    {
+      "id": "emotion",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.emotion",
+      "source_refs": [
+        "q5179L144Ref0",
+        "q5179L146Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若只余敬畏排除临终遗憾，叙述与遐蝶总结不相容",
+      "assumptions": [
+        "另设情绪排他且同一时刻，未认定二者天然矛盾"
+      ]
+    },
+    {
+      "id": "harmless_contact",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.harmless_contact",
+      "source_refs": [
+        "q5179L160Ref0",
+        "q5179L163Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "早先树庭偶然接触无伤害不足以推出遐蝶现在认为诅咒已好",
+      "assumptions": [
+        "只检验观察与当前判断"
+      ]
+    },
+    {
+      "id": "former_hope",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.former_hope",
+      "source_refs": [
+        "q5179L162Ref0",
+        "q5179L164Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "过去的希望和如今对开拓者灵魂的推断分处不同信念时点",
+      "assumptions": [
+        "未据解释确证此前死亡时刻"
+      ]
+    },
+    {
+      "id": "same_prediction",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.same_prediction",
+      "source_refs": [
+        "q5058L505Ref0",
+        "q5058L506Ref0",
+        "q5179L173Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "以相同对象解释，缇宁所解预言与缇宝转述的两句预言内容吻合",
+      "assumptions": [
+        "同一预言中的相拥，不扩大为所有拥抱"
+      ]
+    },
+    {
+      "id": "new_interpretation",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.new_interpretation",
+      "source_refs": [
+        "q5179L175Ref0",
+        "q5179L176Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "遐蝶当时相信宿命贯穿一生，如今有另作解释的机会",
+      "assumptions": [
+        "未断言预言已失效"
+      ]
+    },
+    {
+      "id": "inscription_solution",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.inscription_solution",
+      "source_refs": [
+        "q5179L245Ref0",
+        "q5179L247Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若左铭文说右假、右铭文说双方都真，唯一可取左真右假",
+      "assumptions": [
+        "前提分别将铭文真值与其内容双向关联"
+      ]
+    },
+    {
+      "id": "right_cannot_guide",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.right_cannot_guide",
+      "source_refs": [
+        "q5179L243Ref0",
+        "q5179L245Ref0",
+        "q5179L247Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "必要条件排除了右侧可引路的读法",
+      "assumptions": [
+        "不由左真倒推它一定能引路"
+      ]
+    },
+    {
+      "id": "puzzle_paths",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.puzzle_paths",
+      "source_refs": [
+        "q5179LO15Ref0",
+        "q5179LO19Ref0",
+        "q5179LO20Ref0",
+        "q5179LO21Ref0",
+        "q5179LO22Ref0",
+        "q5179L250Ref0",
+        "q5179L258Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "实际左右两支分别接到正确记录和绕回记录",
+      "assumptions": [
+        "按原始节点与选项次序核验"
+      ]
+    },
+    {
+      "id": "narrative_check",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.narrative_check",
+      "source_refs": [
+        "q5179L245Ref0",
+        "q5179L247Ref0",
+        "q5179L250Ref0",
+        "q5179L258Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "推导的真假配对和两支剧情结果吻合",
+      "assumptions": [
+        "跨分支并读两条结果以作核对，不当作同一路径"
+      ]
+    },
+    {
+      "id": "repeated_bet",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.repeated_bet",
+      "source_refs": [
+        "q5179L385Ref0",
+        "q5179L422Ref0",
+        "q5179L459Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "三条分支中的赌注内容及谈判语境一致",
+      "assumptions": [
+        "仅一次回叙"
+      ]
+    },
+    {
+      "id": "agreement",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.agreement",
+      "source_refs": [
+        "q5179L385Ref0",
+        "q5179L387Ref0",
+        "q5179L474Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "签订意向、输后要做的三件事和后来承认无意履行分列",
+      "assumptions": [
+        "只在假设输掉赌局时展开条件承诺"
+      ]
+    },
+    {
+      "id": "choice_prediction",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.choice_prediction",
+      "source_refs": [
+        "q5179L380Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "不再迷茫才可据预测推出同样选择",
+      "assumptions": [
+        "不先认定赛飞儿已作出选择"
+      ]
+    },
+    {
+      "id": "soul_stages",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.soul_stages",
+      "source_refs": [
+        "q5184L213Ref0",
+        "q5179L493Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "先前魂息未离体与后来灵魂接近消散可以分别描述",
+      "assumptions": [
+        "未把离体与消散视为同一谓词"
+      ]
+    },
+    {
+      "id": "deal",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.deal",
+      "source_refs": [
+        "q5179L508Ref0",
+        "q5179L510Ref0",
+        "q5179L512Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "从九成再降十个百分点至八成，与接价一致，另有一瓶蜜露",
+      "assumptions": [
+        "全付是更早提议，各次价格不累加，未推已经付款"
+      ]
+    },
+    {
+      "id": "updated_meeting",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.updated_meeting",
+      "source_refs": [
+        "q5179LT1Ref9",
+        "q5179L532Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "新约定改去城门，摘要概括为城外相见",
+      "assumptions": [
+        "不把浴场和城门合成同时生效的计划"
+      ]
+    },
+    {
+      "id": "blanket",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.blanket",
+      "source_refs": [
+        "q5179L554Ref0",
+        "q5179L563Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "开拓者的猜测与赛飞儿在信中自述吻合",
+      "assumptions": [
+        "两处的自己分别按视角解释，未引入独立目击证据"
+      ]
+    },
+    {
+      "id": "crossing",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.crossing",
+      "source_refs": [
+        "q5179L577Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "神话中的亡者顺利渡河须有相应银币",
+      "assumptions": [
+        "只检验神话前提"
+      ]
+    },
+    {
+      "id": "ritual",
+      "lean_definition": "StarRail.AmphoreusDewdropChecks.ritual",
+      "source_refs": [
+        "q5179L578Ref0",
+        "q5179L587Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "本次赛飞儿代垫，不向同行者真收费",
+      "assumptions": [
+        "按仪式处理，未推出神话失实"
+      ]
+    }
+  ]
+}
