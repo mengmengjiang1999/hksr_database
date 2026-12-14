@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "bridges": [
+    {
+      "id": "summary_matches_the_quest",
+      "lean_definition": "StarRail.Equilibrium1Checks.summary_matches_the_quest",
+      "source_refs": [
+        "q2099L12Ref0",
+        "q2099LT1Ref9"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "说明模板与任务中转述一致。",
+      "assumptions": [
+        "仅比较两处叙事内容，不叠加奖励。"
+      ]
+    },
+    {
+      "id": "both_goals_in_their_original_order",
+      "lean_definition": "StarRail.Equilibrium1Checks.both_goals_in_their_original_order",
+      "source_refs": [
+        "q2099L11Ref0",
+        "q2099L13Ref0",
+        "q2099LT2Ref0",
+        "q2099LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "导航模板按序给出前往和通过两个目标。",
+      "assumptions": [
+        "比较请求内容，不断言达成。"
+      ]
+    },
+    {
+      "id": "the_detailed_condition_implies_the_brief",
+      "lean_definition": "StarRail.Equilibrium1Checks.the_detailed_condition_implies_the_brief",
+      "source_refs": [
+        "q2099L4Ref0",
+        "q2099L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "长条件蕴含任务简述的强敌与厚赏。",
+      "assumptions": [
+        "采纳无名声音的说法，以同一开拓者和试炼通过条件计算。"
+      ]
+    },
+    {
+      "id": "passing_entails_the_extra_puzzle_claim",
+      "lean_definition": "StarRail.Equilibrium1Checks.passing_entails_the_extra_puzzle_claim",
+      "source_refs": [
+        "q2099L4Ref0",
+        "q2099L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "通过还会使谜题更难。",
+      "assumptions": [
+        "须另给通过目标的内容已实现。"
+      ]
+    },
+    {
+      "id": "no_better_reward_blocks_the_antecedent",
+      "lean_definition": "StarRail.Equilibrium1Checks.no_better_reward_blocks_the_antecedent",
+      "source_refs": [
+        "q2099L12Ref0",
+        "q2099L13Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "若未有更好奖励则不能同时认定已通过。",
+      "assumptions": [
+        "仅按相同旅程及采纳简述的条件规则推理。"
+      ]
+    },
+    {
+      "id": "no_answer_is_repeated",
+      "lean_definition": "StarRail.Equilibrium1Checks.no_answer_is_repeated",
+      "source_refs": [
+        "q2099L6Ref0",
+        "q2099L7Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "两条无回应叙述相同。",
+      "assumptions": [
+        "未把沉默视为同意。"
+      ]
+    },
+    {
+      "id": "recurrence_forecasts_agree",
+      "lean_definition": "StarRail.Equilibrium1Checks.recurrence_forecasts_agree",
+      "source_refs": [
+        "q2099L5Ref0",
+        "q2099L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "回音和末尾陌生声音的再遇预测一致。",
+      "assumptions": [
+        "不推发言人身份相同。"
+      ]
+    },
+    {
+      "id": "all_objectives_can_be_given_without_success",
+      "lean_definition": "StarRail.Equilibrium1Checks.all_objectives_can_be_given_without_success",
+      "source_refs": [
+        "q2099L11Ref0",
+        "q2099L13Ref0",
+        "q2099LT2Ref0",
+        "q2099LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "导航要求可以在尚未通过时给出。",
+      "assumptions": [
+        "以请求成立但目标未达的模型检验。"
+      ]
+    },
+    {
+      "id": "the_summary_does_not_recover_the_puzzle_condition",
+      "lean_definition": "StarRail.Equilibrium1Checks.the_summary_does_not_recover_the_puzzle_condition",
+      "source_refs": [
+        "q2099L4Ref0",
+        "q2099L12Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "简述不足以推出谜题必更难。",
+      "assumptions": [
+        "给出通过且奖励增加但谜题没有变难的反模型。"
+      ]
+    },
+    {
+      "id": "a_local_return_to_normal_allows_the_worlds_to_change",
+      "lean_definition": "StarRail.Equilibrium1Checks.a_local_return_to_normal_allows_the_worlds_to_change",
+      "source_refs": [
+        "q2099L14Ref0"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "当地恢复正常可以与诸界改变同时成立。",
+      "assumptions": [
+        "区分周遭与诸界，单独采纳陌生声音的判断。"
+      ]
+    },
+    {
+      "id": "the_location_and_trial_match_the_display",
+      "lean_definition": "StarRail.Equilibrium1Checks.the_location_and_trial_match_the_display",
+      "source_refs": [
+        "q2099L11Ref0",
+        "q2099L13Ref0",
+        "q2099LT1Ref1",
+        "q2099LT1Ref3",
+        "q2099LT2Ref0",
+        "q2099LT2Ref1"
+      ],
+      "status": "candidate_interpretation",
+      "reading": "试炼壹及地点与两项导航目标相符。",
+      "assumptions": [
+        "地点来自目标，区域与名称按模板字段人工核录。"
+      ]
+    }
+  ]
+}
