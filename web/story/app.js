@@ -21,7 +21,7 @@ const statusName = {candidate:'疑似冲突',compatible:'可相容',conditional:
 const typeName = {theorem:'定理',def:'定义',structure:'结构'};
 const kindName = {dialogue:'对白',player_option:'选项 / 标签',template_prose:'页面文本'};
 const reviews = ['待复核','需补证','已复核'];
-const examples = ['阿格莱雅的卒年','拍卖会的26亿差额','星和穹'];
+const examples = ['阿格莱雅的卒年','拍卖会的26亿差额','三月七是怎么上车的？'];
 let data, queryResult, pendingQuestion, draft = '', comparison, routeId = 0, panelId = 0, stack = [];
 let reviewFilter = '', reviewState = '', keyword = '';
 const findCase = id => data.cases.find(c => c.id === id);

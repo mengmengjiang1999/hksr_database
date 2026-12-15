@@ -57,35 +57,6 @@
     ]
   },
   {
-    "id": "avatar",
-    "title": "星和穹是两个人，还是同一开拓者的形象？",
-    "status": "compatible",
-    "summary": "按玩家形象规则，少女载体和少年载体都指向同一位开拓者。选定后，罗浮的称呼和黄泉初梦中的两种回忆都跟随这一选择。",
-    "assumptions": [
-      "同一次游玩以空间站首次启用时选定的形象为准，之后保持固定。",
-      "黄泉回忆中，少女载体对应并肩而立，少年载体对应刀剑相向。"
-    ],
-    "keywords": [
-      "星和穹",
-      "主角",
-      "开拓者",
-      "玩家形象",
-      "少女载体",
-      "少年载体",
-      "性别选择",
-      "换形象",
-      "空间站",
-      "黄泉",
-      "初梦"
-    ],
-    "proofs": [
-      "StarRail.PenaconyArrivalChecks.one_trailblazer_after_selection",
-      "StarRail.PenaconyArrivalChecks.same_avatar_in_luofu_and_dream",
-      "StarRail.PenaconyArrivalChecks.common_reminder_distinct_memories",
-      "StarRail.PenaconyArrivalChecks.station_variants_exclusive"
-    ]
-  },
-  {
     "id": "march",
     "title": "景元说舰上全是云骑，那三月七呢？",
     "status": "conditional",

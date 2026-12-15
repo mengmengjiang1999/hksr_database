@@ -202,7 +202,7 @@ class FullStoryServerTests(unittest.TestCase):
 
     def test_real_questions_reach_reviewed_evidence(self):
         with TestClient(server.create_app(index.DATABASE)) as client:
-            for query, case_id in (("阿格莱雅什么时候死的", "aglaea"), ("星和穹", "avatar"),
+            for query, case_id in (("阿格莱雅什么时候死的", "aglaea"), ("平均气温", "warming"),
                                    ("拍卖会差了多少", "auction")):
                 with self.subTest(query=query):
                     result = client.get("/api/search", params={"q": query}).json()
