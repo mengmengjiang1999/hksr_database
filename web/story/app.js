@@ -22,7 +22,7 @@ const typeName = {theorem:'定理',def:'定义',structure:'结构'};
 const kindName = {dialogue:'对白',player_option:'选项 / 标签',template_prose:'页面文本'};
 const reviews = ['待复核','需补证','已复核'];
 const examples = ['阿格莱雅的卒年','拍卖会的26亿差额','星和穹'];
-let data, queryResult, draft = '', comparison, routeId = 0, panelId = 0, stack = [];
+let data, queryResult, pendingQuestion, draft = '', comparison, routeId = 0, panelId = 0, stack = [];
 let reviewFilter = '', reviewState = '', keyword = '';
 const findCase = id => data.cases.find(c => c.id === id);
 const getNote = id => {
@@ -34,18 +34,25 @@ const href = (route, params) => esc('#' + route + '?' + new URLSearchParams(para
 const blank = text => `<p class="empty">${esc(text)}</p>`;
 const waiting = '<p class="wait" role="status">正在查阅…</p>';
 const problem = '读取失败，请检查本地服务是否仍在运行。';
-async function api(url, body) {
+async function api(url, body, signal) {
   const res = await fetch('/api/' + url, body ? {
-    method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)
-  } : {});
+    method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body), signal
+  } : {signal});
   if (!res.ok) throw Error(String(res.status));
   return res.json();
 }
 function searchBar(q='') {
+  // The first submit button receives Enter. The local option is always available.
+  const online = data.deepseek === true;
+  const ask = `<button type="submit" id="ask" ${online?'':'class="secondary" disabled'}>问 DeepSeek ${online?arrow:''}</button>`;
+  const local = `<button type="submit" id="local-search" ${online?'class="secondary"':''}>本地检索 ${online?'':arrow}</button>`;
   return `<form id="search" role="search">
-    ${icon('search')}<input aria-label="检索剧情" name="q" type="search" required maxlength="180"
-      value="${esc(q)}" placeholder="输入角色、台词或问题，如「阿格莱雅什么时候死的？」" autocomplete="off">
-    <button>检索${arrow}</button></form>`;
+    ${icon('search')}<input aria-label="检索剧情" aria-describedby="search-help" name="q" type="search" required maxlength="180"
+      value="${esc(q)}" placeholder="输入角色、台词或剧情问题" autocomplete="off">
+    ${online?ask+local:local+ask}</form>
+    <p id="search-help">${online
+      ? '<strong>回车即问 DeepSeek</strong>，会向其发送问题、筛选出的原文、已有 Lean 解读与前提。本地检索仅在本机运行。'
+      : '未配置 DeepSeek。回车使用本地检索，问题仅在本机处理。'}</p>`;
 }
 function card(c) {
   const note = getNote(c.id);
@@ -54,15 +61,15 @@ function card(c) {
     <strong>${esc(c.title)}</strong><span class="summary">${esc(c.summary)}</span>
     <span class="row tail"><span>${icon('proof')}${c.proofs.length} 条 Lean 定理</span>${arrow}</span></button>`;
 }
-function home() {
+function home(q='') {
   const m = data.meta;
   const stats = [['book',m.chapters,'章节'],['file',m.sources,'剧情来源'],
                  ['chat',m.dialogue,'对白段落'],['proof',m.theorems,'关联定理']];
   main.innerHTML = `<section class="hero"><div class="wrap">
     <div class="overline">${icon('star')}崩坏：星穹铁道 <i></i> V${esc(m.through)}</div>
     <h1>查阅剧情，核对线索</h1>
-    ${searchBar()}
-    <div class="prompts">试试搜索 ${examples.map(q=>`<a href="${href('search',{q})}">${q}</a>`).join('')}</div>
+    ${searchBar(q)}
+    <div class="prompts">本地示例 ${examples.map(q=>`<a href="${href('search',{q})}">${q}</a>`).join('')}</div>
     </div></section>
     <div class="wrap">
       <div class="stats">${stats.map(([id,n,title]) => `<div>${icon(id)}<b>${fmt(n)}</b>${title}</div>`).join('')}</div>
@@ -146,19 +153,150 @@ function dialogueAnswer({prompt, replies}) {
     <button class="link" data-pass="${replies[0].id}">查看第 ${esc(prompt.label)}–${esc(replies.at(-1).label)} 段上下文 ${arrow}</button>
   </section>`;
 }
+function searchPage(q) {
+  main.innerHTML = `<div class="wrap narrow"><div class="compact">${searchBar(q)}</div>
+    <div id="answer-area" aria-live="polite"></div><div id="results"></div></div>`;
+}
+function planDetail(plan) {
+  if (!plan) return '';
+  const intents = {fact:'剧情事实',time:'时间',cause:'原因与经过',comparison:'对比',consistency:'一致性'};
+  const fields = [
+    ['问题类型', intents[plan.intent] || '未分类'],
+    ['相关对象', plan.entities.join('、')], ['关键词', plan.keywords.join('、')], ['检索用语', plan.rewrites.join('　/　')]
+  ];
+  return `<details class="plan"><summary>查看检索思路</summary><dl>
+    ${fields.filter(([,v])=>v).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></details>`;
+}
+function claimSummary(claims) {
+  // Repeated references keep a stable number throughout this answer.
+  const passages = new Map(), proofs = new Map();
+  const body = claims.map(claim=>{
+    const refs = new Set(), checks = new Set();
+    for (const s of claim.supports) {
+      if (!passages.has(s.id)) passages.set(s.id, {...s, n:passages.size+1, quotes:new Set()});
+      const ref = passages.get(s.id);
+      ref.quotes.add(s.quote);
+      refs.add(ref);
+    }
+    for (const p of claim.proofs) {
+      if (!proofs.has(p.name)) proofs.set(p.name, {...p, n:proofs.size+1});
+      checks.add(proofs.get(p.name));
+    }
+    return `<p class="claim">${checks.size?'<span class="condition-label">条件解读</span>':''}${esc(claim.text)}${[...refs].map(s=>{
+      const label = esc(`原文 ${s.n} · 《${s.title}》第 ${s.label} 段`);
+      return `<button class="citation" data-pass="${esc(s.id)}" aria-label="${label}" title="${label}">${s.n}</button>`;
+    }).join('')}${[...checks].map(p=>
+      `<button class="citation" data-proof="${esc(p.name)}" title="${esc(p.reading)}">定理 ${p.n}</button>`
+    ).join('')}</p>`;
+  }).join('');
+  return `<div class="answer-body">${body}</div>
+    <p class="scope">${proofs.size
+      ? '所引定理在构建时已通过 Lean 核验，仅在给定前提下成立。回答本身未经 Lean 验证。'
+      : 'DeepSeek 根据原文整理了这段回答，未引用 Lean 定理。请结合原文语境核对。'}</p>
+    <details class="citations">
+      <summary>查看 ${passages.size} 处原文${proofs.size?'、'+proofs.size+' 条定理及前提':''}</summary>
+      ${[...passages.values()].map(s=>`<button class="entry" data-pass="${esc(s.id)}">
+        <small>${icon('book')} 原文 ${s.n} · 《${esc(s.title)}》第 ${esc(s.label)} 段 ${arrow}</small>
+        ${[...s.quotes].map(quote=>`<span>${esc(quote)}</span>`).join('')}</button>`).join('')}
+      ${[...proofs.values()].map(p=>`<div class="theorem">
+        <button class="entry" data-proof="${esc(p.name)}">
+          <small>${icon('proof')} 定理 ${p.n} · 查看证明 ${arrow}</small>
+          <span>${esc(p.reading)}</span><code>${esc(p.name)}</code>
+        </button>
+        ${p.assumptions.length?`<div class="conditions">成立前提${assumptions(p.assumptions)}</div>`:''}
+      </div>`).join('')}
+    </details>`;
+}
+const revise = '<button type="button" id="revise" class="link">修改问题</button>';
+function answerCard(result, q) {
+  const claims = result.status==='answered' ? result.claims.filter(c=>c.supports.length) : [];
+  const labels = {uncertain:'现有证据不足', disabled:'DeepSeek 未配置', error:'DeepSeek 暂不可用', invalid:'返回内容未通过检查'};
+  const status = result.status==='answered' && !claims.length ? 'uncertain' : result.status;
+  return `<section id="model-answer" class="answer" data-status="${esc(status)}">
+    <div class="row"><small>${icon('chat')} DeepSeek 问答</small>${revise}</div>
+    <h2>${esc(q)}</h2>
+    ${claims.length?claimSummary(claims):`
+      <p class="uncovered"><b>${esc(labels[status] || labels.uncertain)}</b>
+      ${esc(result.message || '可缩小问题范围，补充人物、地点或任务名后再问。')}</p>`}
+    ${planDetail(result.plan)}
+  </section>`;
+}
+function localRequest(q, offset=0, signal) {
+  return api('search?' + new URLSearchParams({q,offset}), null, signal);
+}
+// Only the search form may call this function. History always links to a local lookup.
+async function askQuestion(q) {
+  if (pendingQuestion || data.deepseek !== true) return;
+  const id = ++routeId;
+  const controller = new AbortController();
+  pendingQuestion = {q, controller};
+  const hash = '#search?' + new URLSearchParams({q});
+  if (location.hash !== hash) history.pushState(null, '', hash);
+  window.scrollTo(0,0);
+  searchPage(q);
+  $('#ask').disabled = true;
+  $('#answer-area').innerHTML = `<section id="model-answer" class="answer" data-status="loading">
+    <div class="row"><small>${icon('chat')} DeepSeek 问答</small>${revise}</div>
+    <p class="thinking" role="status">正在检索本地原文，等待 DeepSeek 整理回答…</p></section>`;
+  const {signal} = controller;
+  try {
+    let result;
+    try {
+      result = await api('ask', {question:q}, signal);
+      if (signal.aborted || id!==routeId) return;
+      $('#answer-area').innerHTML = answerCard(result, q);
+    } catch {
+      if (signal.aborted || id!==routeId) return;
+      result = {status:'error',message:'未能获取回答，已改用本地检索。'};
+      $('#answer-area').innerHTML = answerCard(result, q);
+    }
+    if (result.status==='disabled') {
+      data.deepseek = false;
+      $('.compact').innerHTML = searchBar(q);
+    }
+    const local = result.local || await localRequest(q, 0, signal);
+    if (!signal.aborted && id===routeId) renderResults(local, q, 0, true);
+  } catch {
+    if (!signal.aborted && id===routeId) $('#results').innerHTML = blank(problem);
+  } finally {
+    if (pendingQuestion?.controller === controller) {
+      pendingQuestion = null;
+      $('#ask').disabled = !data.deepseek;
+    }
+  }
+}
+function stopQuestion() {
+  pendingQuestion?.controller.abort();
+  pendingQuestion = null;
+}
+function editQuestion() {
+  if (!pendingQuestion) return;
+  stopQuestion();
+  $('#ask').disabled = !data.deepseek;
+  $('#answer-area').innerHTML = '<p class="hint">修改问题后可重新提问，或直接在本机查找。</p>';
+}
 async function search(q, offset, id) {
-  main.innerHTML = `<div class="wrap narrow"><div class="compact">${searchBar(q)}</div><div id="results">${waiting}</div></div>`;
-  const result = await api('search?' + new URLSearchParams({q,offset}));
-  if (id !== routeId) return;
+  searchPage(q);
+  $('#results').innerHTML = waiting;
+  const result = await localRequest(q,offset);
+  if (id===routeId) renderResults(result, q, offset);
+}
+function renderResults(result, q, offset, afterQuestion=false) {
   queryResult = {...result,q,offset};
   const first = result.cases[0];
   const show = result.passages.length ? 'passages' : result.sources.length ? 'sources' : result.proofs.length ? 'proofs' : 'passages';
-  $('#results').innerHTML = `${result.exchange ? dialogueAnswer(result.exchange) : first?`<section class="answer">
+  const related = cases => cases.map(c=>`<button class="related" data-case="${esc(c.id)}">${esc(c.title)} ${arrow}</button>`).join('');
+  const overview = afterQuestion || offset ? `
+    <h2 class="check-heading">本地查证</h2>
+    ${result.exchange ? dialogueAnswer(result.exchange) : ''}
+    ${first?'<p class="hint">以下案例仅供查证，是否与提问相关还需核对。</p>'+related(result.cases):''}`
+    : result.exchange ? dialogueAnswer(result.exchange) : first ? `<section class="answer">
     <div class="row"><small>相关案例　·　人工整理</small>${statusTag(first)}</div>
     <h2>${esc(first.title)}</h2><p>${esc(first.summary)}</p><p class="premise">前提之一　${esc(first.assumptions[0])}</p>
-    <button data-case="${first.id}" class="link">核对全部前提、原文和证明 ${arrow}</button></section>
-    ${result.cases.slice(1).map(c=>`<button class="related" data-case="${c.id}">${esc(c.title)} ${arrow}</button>`).join('')}`:
-      result.mode==='related'?'<p class="hint">没有找到能直接回答这个问题的问答或案例。下方仅列出检索线索。</p>':''}
+    <button data-case="${esc(first.id)}" class="link">核对全部前提、原文和证明 ${arrow}</button></section>
+    ${related(result.cases.slice(1))}` :
+      result.mode==='related'?'<p class="hint">没有找到能直接回答这个问题的问答或案例。下方仅列出检索线索。</p>':'';
+  $('#results').innerHTML = `${overview}
     <div class="tabs">
       <button data-tab="passages">${({literal:'原文',citation:'引用原文',related:'相关段落'})[result.mode]} ${fmt(result.total)}</button>
       <button data-tab="proofs">Lean 检查 ${fmt(result.proofs.length)}</button>
@@ -204,7 +342,9 @@ function showLeads() {
 function help() {
   const m = data.meta;
   return `<h2>如何查证一条说法</h2>
-    <h3>检索剧情</h3><p>输入角色、原句、任务名或证据编号，也可以输入简短问题。能对应到剧情中的直接问答时会展示原话。其他结果来自字词检索和人工整理的案例，可能包含剧透。</p>
+    <h3>本地检索</h3><p>输入角色、原句、任务名或证据编号，也可以输入简短问题。能对应到剧情中的直接问答时会展示原话。其他结果来自字词检索和人工整理的案例，可能包含剧透。</p>
+    <h3>问 DeepSeek</h3><p>配置后，点击「问 DeepSeek」或在搜索框按回车，会将本次问题、筛选出的剧情原文、已有 Lean 解读与前提发送给 DeepSeek。请勿提交敏感内容。每次提问独立处理，回答需自行核对。未配置时，回车只检索本机索引。</p>
+    <p>本地检索、示例链接、翻页、复核和文案比对均不会调用模型。复制提问后的地址或刷新页面，只会打开相应的本地检索结果。</p>
     <h3>核对原文与证明</h3><p>点开段落查看前后文、逐段解读和关联声明。点开定理可查前提、原文引句和 Lean 源码。是否接受这些读法，需要回到剧情本身判断。选项和相邻段落不一定在同一条剧情分支。</p>
     <h3>记录复核</h3><p>在案例底部保存个人笔记。复核标记只存于本浏览器的当前站点，清理站点数据会删除记录。个人复核不改变 Lean 证明。</p>
     <h3>比对新文案</h3><p>在「文案比对」粘贴短句。程序按字词找近似表达，不会自动把新句子翻译成 Lean。没有匹配不能证明一致。</p>
@@ -271,6 +411,7 @@ async function openPanel(type, key, scroll=0) {
 
 async function route() {
   const id = ++routeId;
+  stopQuestion();
   if (dialog.open) dialog.close();
   const [page,params] = location.hash.slice(1).split('?');
   const args = new URLSearchParams(params);
@@ -297,7 +438,7 @@ $('#back').onclick = () => {
 dialog.onclose = () => {
   stack=[]; panelId++;
   if ($('#cases')) filterCases();
-  else if ($('.hero')) home();
+  else if ($('.hero')) home($('#search input').value);
 };
 dialog.addEventListener('click', e=>{ if (e.target===dialog) dialog.close(); });
 function updateDraft(text) {
@@ -314,6 +455,12 @@ document.addEventListener('click', e=>{
   for (const k of ['case','help','proof','pass']) if (k in d) return openPanel(k,d[k]);
   if ('filter' in d) { reviewFilter=d.filter; showReviews(); }
   if (d.tab) renderTab(d.tab);
+  if (node.id==='revise') {
+    editQuestion();
+    const input=$('#search input');
+    input.focus();
+    input.select();
+  }
   if (node.id==='example') {
     $('#draft').value='阿格莱雅卒于光历4030年。';
     updateDraft($('#draft').value);
@@ -322,6 +469,7 @@ document.addEventListener('click', e=>{
 });
 document.addEventListener('input', e=>{
   const el = e.target;
+  if (el.name==='q' && pendingQuestion && el.value.trim()!==pendingQuestion.q) editQuestion();
   if (el.id==='draft') updateDraft(el.value);
   if (el.id==='keyword') {keyword=el.value; filterCases();}
   if (el.id==='progress') {reviewState=el.value; filterCases();}
@@ -332,7 +480,12 @@ document.addEventListener('submit', async e=>{
   const fields=new FormData(form);
   if (form.id==='search') {
     const q=fields.get('q').trim();
-    if (q) location.hash='search?'+new URLSearchParams({q});
+    if (!q) {form.elements.q.focus(); return;}
+    if (e.submitter?.id==='ask' && data.deepseek===true) return askQuestion(q);
+    stopQuestion();
+    const hash='#search?'+new URLSearchParams({q});
+    if (location.hash===hash) route();
+    else location.hash=hash;
   }
   if (form.id==='notes') {
     try {
