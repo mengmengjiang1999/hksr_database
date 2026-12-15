@@ -40,23 +40,27 @@ def seed(db):
     ])
 
 
+def make_snapshot(root):
+    path = root / "story #1.sqlite3"
+    lean = root / "formal/StarRail/Sample.lean"
+    lean.parent.mkdir(parents=True)
+    lean.write_text("theorem same_year : True := by\n  trivial\ndef other := 1\n", encoding="utf-8")
+    with closing(sqlite3.connect(path)) as db, db:
+        db.execute("PRAGMA foreign_keys=ON")
+        seed(db)
+        with patch.object(index, "ROOT", root):
+            index.save_proofs(db, {THEOREM}, {THEOREM})
+        index.finish(db, [CASE], {})
+    return path
+
+
 class StoryServerTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         directory = tempfile.TemporaryDirectory()
         cls.addClassCleanup(directory.cleanup)
-        root = Path(directory.name).resolve()
-        cls.root = root
-        cls.path = root / "story #1.sqlite3"
-        lean = root / "formal/StarRail/Sample.lean"
-        lean.parent.mkdir(parents=True)
-        lean.write_text("theorem same_year : True := by\n  trivial\ndef other := 1\n", encoding="utf-8")
-        with closing(sqlite3.connect(cls.path)) as db, db:
-            db.execute("PRAGMA foreign_keys=ON")
-            seed(db)
-            with patch.object(index, "ROOT", root):
-                index.save_proofs(db, {THEOREM}, {THEOREM})
-            index.finish(db, [CASE], {})
+        cls.root = Path(directory.name).resolve()
+        cls.path = make_snapshot(cls.root)
         cls.client = TestClient(server.create_app(cls.path))
         cls.addClassCleanup(cls.client.close)
 

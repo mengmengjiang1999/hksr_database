@@ -2,17 +2,21 @@
 from contextlib import closing
 import sqlite3
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from . import search
+from . import questions, search
 from .index import DATABASE, ROOT
 
 
 class Manuscript(BaseModel):
     text: str = Field(min_length=1, max_length=8192)
+
+
+class Question(BaseModel):
+    question: str = Field(min_length=1, max_length=180)
 
 
 def connect(path):
@@ -22,7 +26,7 @@ def connect(path):
     return closing(conn)
 
 
-def create_app(path=DATABASE):
+def create_app(path=DATABASE, *, model=None):
     app = FastAPI(openapi_url=None)
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"])
     web = ROOT / "web/story"
@@ -51,7 +55,20 @@ def create_app(path=DATABASE):
     @app.get("/api/catalog")
     def catalog():
         with connect(path) as conn:
-            return search.catalog(conn)
+            return dict(search.catalog(conn), deepseek=model is not None)
+
+    @app.post("/api/ask")
+    def ask(payload: Question, request: Request):
+        origin = request.headers.get("origin")
+        if origin and origin != str(request.base_url).rstrip("/"):
+            raise HTTPException(403)
+        if request.headers.get("content-type", "").split(";")[0].strip().lower() != "application/json":
+            raise HTTPException(415)
+        question = payload.question.strip()
+        if not question:
+            raise HTTPException(422, "Empty question")
+        with connect(path) as conn:
+            return questions.ask(conn, question, model)
 
     @app.get("/api/search")
     def query(q: str = Query(min_length=1, max_length=180), offset: int = Query(0, ge=0, le=1000000)):
