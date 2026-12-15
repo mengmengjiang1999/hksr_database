@@ -1328,9 +1328,9 @@ def q5001LO102Record : SourceReading :=
   { id := "q5001LO102",
     sourceRefs := ["q5001LO102Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5001L:node:944wjfrblcfT1740831660349", "interpretation:player-option", "selected:944wjfrblcfT1740831660349"⟩,
-    reading := "玩家战斗编队说法，不据此新增现实角色或拆开星穹", status := .formalized,
+    reading := "人数指玩家的战斗编队", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "玩家战斗编队说法，不据此新增现实角色或拆开星穹", content := q5001LO102 }] }
+    alternatives := [{ id := "selected", reason := "人数指玩家的战斗编队", content := q5001LO102 }] }
 
 theorem q5001LO102_contents_closed : q5001LO102Record.ContentsClosed := by decide
 

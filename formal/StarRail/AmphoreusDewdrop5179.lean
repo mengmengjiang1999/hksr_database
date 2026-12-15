@@ -4591,9 +4591,9 @@ def q5179L373Record : SourceReading :=
   { id := "q5179L373",
     sourceRefs := ["q5179L373Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:yoibtihgmyT1744453646076", "narrator", "node:yoibtihgmyT1744453646076"⟩,
-    reading := "少女为赛飞儿，非玩家形象星", status := .formalized,
+    reading := "少女指赛飞儿", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "少女为赛飞儿，非玩家形象星", content := q5179L373 }] }
+    alternatives := [{ id := "selected", reason := "少女指赛飞儿", content := q5179L373 }] }
 
 theorem q5179L373_contents_closed : q5179L373Record.ContentsClosed := by decide
 
@@ -5059,9 +5059,9 @@ def q5179L410Record : SourceReading :=
   { id := "q5179L410",
     sourceRefs := ["q5179L410Ref0", "q5179L373Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:4jakrxohriT1744453646389", "narrator", "node:4jakrxohriT1744453646389"⟩,
-    reading := "少女为赛飞儿，非玩家形象星", status := .formalized,
+    reading := "少女指赛飞儿", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "少女为赛飞儿，非玩家形象星", content := q5179L410 }] }
+    alternatives := [{ id := "selected", reason := "少女指赛飞儿", content := q5179L410 }] }
 
 theorem q5179L410_contents_closed : q5179L410Record.ContentsClosed := by decide
 
@@ -5527,9 +5527,9 @@ def q5179L447Record : SourceReading :=
   { id := "q5179L447",
     sourceRefs := ["q5179L447Ref0", "q5179L373Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5179L:node:07vkhcu4dnwiT1744453646675", "narrator", "node:07vkhcu4dnwiT1744453646675"⟩,
-    reading := "少女为赛飞儿，非玩家形象星", status := .formalized,
+    reading := "少女指赛飞儿", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "少女为赛飞儿，非玩家形象星", content := q5179L447 }] }
+    alternatives := [{ id := "selected", reason := "少女指赛飞儿", content := q5179L447 }] }
 
 theorem q5179L447_contents_closed : q5179L447Record.ContentsClosed := by decide
 

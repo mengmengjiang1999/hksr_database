@@ -938,9 +938,9 @@ def q7119L74Record : SourceReading :=
   { id := "q7119L74",
     sourceRefs := ["q7119L74Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q7119L:node:v4mtmi3nafdT1774691414092", "reported:黑天鹅", "node:v4mtmi3nafdT1774691414092"⟩,
-    reading := "他/她是同一开拓者形象，不新增两个人", status := .formalized,
+    reading := "他和她都指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "他/她是同一开拓者形象，不新增两个人", content := q7119L74 }] }
+    alternatives := [{ id := "selected", reason := "他和她都指开拓者", content := q7119L74 }] }
 
 theorem q7119L74_contents_closed : q7119L74Record.ContentsClosed := by decide
 

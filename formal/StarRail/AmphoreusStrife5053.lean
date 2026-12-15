@@ -639,9 +639,9 @@ def q5053L61Record : SourceReading :=
   { id := "q5053L61",
     sourceRefs := ["q5053L61Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5053L:node:hufwefa6ztaT1741252086622", "narrator", "node:hufwefa6ztaT1741252086622"⟩,
-    reading := "叙述我=丹恒；玩家形象不改变开拓者身份", status := .formalized,
+    reading := "叙述中的“我”指丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "叙述我=丹恒；玩家形象不改变开拓者身份", content := q5053L61 }] }
+    alternatives := [{ id := "selected", reason := "叙述中的“我”指丹恒", content := q5053L61 }] }
 
 theorem q5053L61_contents_closed : q5053L61Record.ContentsClosed := by decide
 
@@ -743,9 +743,9 @@ def q5053L72Record : SourceReading :=
   { id := "q5053L72",
     sourceRefs := ["q5053L72Ref0", "q5053L61Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5053L:node:2whfhxptu6mT1741252558056", "narrator", "node:2whfhxptu6mT1741252558056"⟩,
-    reading := "叙述我=丹恒；玩家形象不改变开拓者身份", status := .formalized,
+    reading := "叙述中的“我”指丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "叙述我=丹恒；玩家形象不改变开拓者身份", content := q5053L72 }] }
+    alternatives := [{ id := "selected", reason := "叙述中的“我”指丹恒", content := q5053L72 }] }
 
 theorem q5053L72_contents_closed : q5053L72Record.ContentsClosed := by decide
 
@@ -1120,9 +1120,9 @@ def q5053L108Record : SourceReading :=
   { id := "q5053L108",
     sourceRefs := ["q5053L108Ref0", "q5053L61Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5053L:node:oaieeynsaynT1741253766059", "narrator", "node:oaieeynsaynT1741253766059"⟩,
-    reading := "叙述我=丹恒；玩家形象不改变开拓者身份", status := .formalized,
+    reading := "叙述中的“我”指丹恒", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "叙述我=丹恒；玩家形象不改变开拓者身份", content := q5053L108 }] }
+    alternatives := [{ id := "selected", reason := "叙述中的“我”指丹恒", content := q5053L108 }] }
 
 theorem q5053L108_contents_closed : q5053L108Record.ContentsClosed := by decide
 

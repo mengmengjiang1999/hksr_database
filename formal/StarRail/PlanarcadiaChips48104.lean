@@ -2498,9 +2498,9 @@ def q8104L211Record : SourceReading :=
   { id := "q8104L211",
     sourceRefs := ["q8104L211Ref0"],
     scope := ⟨"hsr-mainline-4.5", "q8104L:node:r8xfss1fjugT1789819723234", "reported:吉米仔", "node:r8xfss1fjugT1789819723234"⟩,
-    reading := "她/他仅固定玩家形象替换，不建两人", status := .formalized,
+    reading := "她和他都指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "她/他仅固定玩家形象替换，不建两人", content := q8104L211 }] }
+    alternatives := [{ id := "selected", reason := "她和他都指开拓者", content := q8104L211 }] }
 
 theorem q8104L211_contents_closed : q8104L211Record.ContentsClosed := by decide
 

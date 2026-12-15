@@ -4227,9 +4227,9 @@ def q7182L353Record : SourceReading :=
   { id := "q7182L353",
     sourceRefs := ["q7182L353Ref0"],
     scope := ⟨"hsr-mainline-4.1", "q7182L:node:5lke3s56m43T1775735061708", "reported:三月七", "node:5lke3s56m43T1775735061708"⟩,
-    reading := "源为星形象台词；不新增第二开拓者或无源穹替代台词", status := .formalized,
+    reading := "“两个可可爱爱的小姑娘”适用于少女载体分支", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "源为星形象台词；不新增第二开拓者或无源穹替代台词", content := q7182L353 }] }
+    alternatives := [{ id := "selected", reason := "“两个可可爱爱的小姑娘”适用于少女载体分支", content := q7182L353 }] }
 
 theorem q7182L353_contents_closed : q7182L353Record.ContentsClosed := by decide
 
@@ -5280,9 +5280,9 @@ def q7182L445Record : SourceReading :=
   { id := "q7182L445",
     sourceRefs := ["q7182L445Ref0"],
     scope := ⟨"hsr-mainline-4.1", "q7182L:node:krjyqur3auT1775735931172", "reported:不死途", "node:krjyqur3auT1775735931172"⟩,
-    reading := "姑娘/小伙子为同一主角两个形象称呼，不两人", status := .formalized,
+    reading := "“姑娘”和“小伙子”都称呼开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "姑娘/小伙子为同一主角两个形象称呼，不两人", content := q7182L445 }] }
+    alternatives := [{ id := "selected", reason := "“姑娘”和“小伙子”都称呼开拓者", content := q7182L445 }] }
 
 theorem q7182L445_contents_closed : q7182L445Record.ContentsClosed := by decide
 

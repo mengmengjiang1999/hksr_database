@@ -670,19 +670,19 @@
       "source_key": "mihoyo_wiki:2197",
       "locator": "tab:0000/part:0002/node:qbcuat608kcT1704293219009/option",
       "kind": "player_option",
-      "sha256": "56cd8ee6685c815565340ce90509488dd63587421c9345b2baaf793e40ef943c",
+      "sha256": "448831b6206a70552e7ce17101115aa7e850846ac673ca42115c32fb6fd3b317",
       "units": [
         {
           "id": "cbExtra2197Option03Unit",
           "start": 0,
-          "end": 7,
+          "end": 8,
           "status": "nontruth",
-          "note": "女开拓者星的性别/角色分支标签；呈现可选路径，不声称星穹两个角色同时作为当前玩家。",
+          "note": "玩家使用少女载体时进入此分支。",
           "resolved_by": {
             "legacy": [],
             "rich": [],
             "bridges": [],
-            "discourse": "女开拓者星的性别/角色分支标签；呈现可选路径，不声称星穹两个角色同时作为当前玩家。"
+            "discourse": "玩家使用少女载体时进入此分支。"
           }
         }
       ]
@@ -760,19 +760,19 @@
       "source_key": "mihoyo_wiki:2197",
       "locator": "tab:0000/part:0002/node:chgc6myutwqT1704293429368/option",
       "kind": "player_option",
-      "sha256": "d1ba46f535fc56c8075e06612c29def44f4319bec772592c1ac7431788222a81",
+      "sha256": "e9c6e14d286aced40d9ce0f3f4e33ec1b8c5d7a360696cf23e50e37fee0c30d9",
       "units": [
         {
           "id": "cbExtra2197Option07Unit",
           "start": 0,
-          "end": 7,
+          "end": 8,
           "status": "nontruth",
-          "note": "男开拓者穹的性别/角色分支标签，与星分支互斥的呈现选择，不造双主角同时存在。",
+          "note": "玩家使用少年载体时进入此分支。",
           "resolved_by": {
             "legacy": [],
             "rich": [],
             "bridges": [],
-            "discourse": "男开拓者穹的性别/角色分支标签，与星分支互斥的呈现选择，不造双主角同时存在。"
+            "discourse": "玩家使用少年载体时进入此分支。"
           }
         }
       ]

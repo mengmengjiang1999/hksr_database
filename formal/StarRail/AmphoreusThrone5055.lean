@@ -1666,9 +1666,9 @@ def q5055L142Record : SourceReading :=
   { id := "q5055L142",
     sourceRefs := ["q5055L142Ref0"],
     scope := ⟨"hsr-mainline-3.1", "q5055L:node:kl1bdq0woaT1741345272110", "reported:万敌", "node:kl1bdq0woaT1741345272110"⟩,
-    reading := "两位均无名客，非星穹二人", status := .formalized,
+    reading := "“开拓者们”指丹恒与开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "两位均无名客，非星穹二人", content := q5055L142 }] }
+    alternatives := [{ id := "selected", reason := "“开拓者们”指丹恒与开拓者", content := q5055L142 }] }
 
 theorem q5055L142_contents_closed : q5055L142Record.ContentsClosed := by decide
 

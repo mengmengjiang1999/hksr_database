@@ -2098,9 +2098,9 @@ def q7942L174Record : SourceReading :=
   { id := "q7942L174",
     sourceRefs := ["q7942L174Ref0"],
     scope := ⟨"hsr-mainline-4.2", "q7942L:node:80gdkq4xt46T1786810963397", "reported:不死途", "node:80gdkq4xt46T1786810963397"⟩,
-    reading := "小子/小姑娘为同一开拓者形象可替换称呼，不新增两人。", status := .formalized,
+    reading := "“小子”和“小姑娘”都称呼开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "小子/小姑娘为同一开拓者形象可替换称呼，不新增两人。", content := q7942L174 }] }
+    alternatives := [{ id := "selected", reason := "“小子”和“小姑娘”都称呼开拓者", content := q7942L174 }] }
 
 theorem q7942L174_contents_closed : q7942L174Record.ContentsClosed := by decide
 

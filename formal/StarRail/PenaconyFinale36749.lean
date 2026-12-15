@@ -1289,9 +1289,9 @@ def q6749L108Record : SourceReading :=
   { id := "q6749L108",
     sourceRefs := ["q6749L108Ref0"],
     scope := ⟨"hsr-mainline-3.8", "q6749L:node:9xxxok1h5cuT1722431822236", "reported:知更鸟", "node:9xxxok1h5cuT1722431822236"⟩,
-    reading := "另一个为单一开拓者，星穹不分两人", status := .formalized,
+    reading := "另一位游客是开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "另一个为单一开拓者，星穹不分两人", content := q6749L108 }] }
+    alternatives := [{ id := "selected", reason := "另一位游客是开拓者", content := q6749L108 }] }
 
 theorem q6749L108_contents_closed : q6749L108Record.ContentsClosed := by decide
 

@@ -1458,9 +1458,9 @@ def q7089L115Record : SourceReading :=
   { id := "q7089L115",
     sourceRefs := ["q7089L115Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q7089L:node:72ymvhdotrT1773579300224", "reported:爻光", "node:72ymvhdotrT1773579300224"⟩,
-    reading := "原文M#他是未清理的代词标记，不引入穹专属分支或另一名角色", status := .formalized,
+    reading := "M#他是开拓者的代词标记", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "原文M#他是未清理的代词标记，不引入穹专属分支或另一名角色", content := q7089L115 }] }
+    alternatives := [{ id := "selected", reason := "M#他是开拓者的代词标记", content := q7089L115 }] }
 
 theorem q7089L115_contents_closed : q7089L115Record.ContentsClosed := by decide
 
@@ -1536,9 +1536,9 @@ def q7089L121Record : SourceReading :=
   { id := "q7089L121",
     sourceRefs := ["q7089L121Ref0", "q7089L115Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q7089L:node:gp7issqk149T1773579300375", "reported:爻光", "node:gp7issqk149T1773579300375"⟩,
-    reading := "原文M#他是未清理的代词标记，不引入穹专属分支或另一名角色", status := .formalized,
+    reading := "S爻光:(开拓者卦象为吉>(总体卦象涨落于 巽 坎&利涉大川&总体卦运 吉))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "原文M#他是未清理的代词标记，不引入穹专属分支或另一名角色", content := q7089L121 }] }
+    alternatives := [{ id := "selected", reason := "S爻光:(开拓者卦象为吉>(总体卦象涨落于 巽 坎&利涉大川&总体卦运 吉))", content := q7089L121 }] }
 
 theorem q7089L121_contents_closed : q7089L121Record.ContentsClosed := by decide
 
@@ -1614,9 +1614,9 @@ def q7089L127Record : SourceReading :=
   { id := "q7089L127",
     sourceRefs := ["q7089L127Ref0", "q7089L115Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q7089L:node:anmncawpzlhT1773579311334", "reported:爻光", "node:anmncawpzlhT1773579311334"⟩,
-    reading := "原文M#他是未清理的代词标记，不引入穹专属分支或另一名角色", status := .formalized,
+    reading := "S爻光:(开拓者卦象为吉>(总体卦象涨落于 巽 坎&利涉大川&总体卦运 吉))", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "原文M#他是未清理的代词标记，不引入穹专属分支或另一名角色", content := q7089L127 }] }
+    alternatives := [{ id := "selected", reason := "S爻光:(开拓者卦象为吉>(总体卦象涨落于 巽 坎&利涉大川&总体卦运 吉))", content := q7089L127 }] }
 
 theorem q7089L127_contents_closed : q7089L127Record.ContentsClosed := by decide
 

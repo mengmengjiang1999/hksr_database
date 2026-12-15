@@ -278,9 +278,9 @@ def q5181L24Record : SourceReading :=
   { id := "q5181L24",
     sourceRefs := ["q5181L24Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5181L:node:p1aukmp2qs9T1744457381703", "narrator", "node:p1aukmp2qs9T1744457381703"⟩,
-    reading := "少女为遐蝶，非玩家形象星", status := .formalized,
+    reading := "少女指遐蝶", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "少女为遐蝶，非玩家形象星", content := q5181L24 }] }
+    alternatives := [{ id := "selected", reason := "少女指遐蝶", content := q5181L24 }] }
 
 theorem q5181L24_contents_closed : q5181L24Record.ContentsClosed := by decide
 

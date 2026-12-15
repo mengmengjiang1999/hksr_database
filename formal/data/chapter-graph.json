@@ -5,11 +5,11 @@
   "semantic_inputs": [
     {
       "path": "formal/data/space-station-a.json",
-      "sha256": "e180ab9569ce3ad99b8d84288141ece51b00a939d0f1ffc7dc99865498d60b0d"
+      "sha256": "a251d7a2ab18534de5b50aca37f45e23e85e20436ee90ba5338269edac09977b"
     },
     {
       "path": "formal/data/space-station-b.json",
-      "sha256": "822e239da570a8e5b66953c0c401ddc4fa056e21f1eb82635d2798b24b55cf60"
+      "sha256": "0788e199e5871d3063657bb9fb30fa765b1961cbc569031b679acb2a0e5a6e47"
     },
     {
       "path": "formal/data/space-station-c.json",
@@ -25,11 +25,11 @@
     },
     {
       "path": "formal/data/pack-rich-a.json",
-      "sha256": "1a1bc91ae83a0253c499839bfcac432c8c4c4edf4a069a16b6e1ca7ba3640ba1"
+      "sha256": "bc6efaa88f93eeb26a860c5e073a9021de0e358285534bb7b660e4807d5b5f54"
     },
     {
       "path": "formal/data/pack-rich-b.json",
-      "sha256": "a266025b8a0177eebacec904e3d686cf6a28939160972f401e1b005c7756958b"
+      "sha256": "f38d9294b6ed036fdcf6f20a281ace0f2f80d640275e47ff2180011f32f64ebf"
     },
     {
       "path": "formal/data/pack-rich-c.json",
@@ -45,7 +45,7 @@
     },
     {
       "path": "formal/data/pack-extra-b.json",
-      "sha256": "18c0dd08db84525ca84cc9f518b75924b9368e64d09b35ec1eb53ae9a8e6172b"
+      "sha256": "487052e887ac31a0f602277ac59acc048525cf8329640c708b8ac1b5b92b0f87"
     },
     {
       "path": "formal/data/pack-extra-c.json",
@@ -12648,9 +12648,9 @@
     {
       "source_key": "mihoyo_wiki:2197",
       "title": "阴影从未离去",
-      "raw_sha256": "3903ea7e8f9461bcce35d2e767b0129792dc4f25126cb040abacf06454172472",
+      "raw_sha256": "f2ef124131045a6f10eb48c7b0afc05cea632f94fd4f768f74785ed8875b39ba",
       "graph_locator": "tab:0000/part:0002",
-      "exported_graph_sha256": "a07fcd365660a0cd822fde01886d2414cafddbe1f06c44c3c92e6b87704542ff",
+      "exported_graph_sha256": "caa11826e98077528bbbf04dcfab42d0d515625a43b791aca53e5d2d9c2bed84",
       "roots": [
         "qcqajytqfb8T1704291424948"
       ],
@@ -13930,8 +13930,8 @@
         {
           "id": "qbcuat608kcT1704293219009",
           "locator": "tab:0000/part:0002/node:qbcuat608kcT1704293219009",
-          "option": "女开拓者【星】",
-          "option_sha256": "56cd8ee6685c815565340ce90509488dd63587421c9345b2baaf793e40ef943c",
+          "option": "女开拓者【玩家】",
+          "option_sha256": "448831b6206a70552e7ce17101115aa7e850846ac673ca42115c32fb6fd3b317",
           "dialogue_sha256": "eb2e9447a538d7518d659799b09b733f984faae8c3c859167872ea72c21ba079",
           "successors": [
             "07e6fa4xt68pT1704293259166",
@@ -13950,7 +13950,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "reported:丹恒",
-                "branch": "avatar:星/option:qbcuat608kcT1704293219009"
+                "branch": "avatar:少女载体/option:qbcuat608kcT1704293219009"
               },
               "matching_refs": [
                 "q2197ref027"
@@ -13998,7 +13998,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "reported:丹恒",
-                "branch": "avatar:星/option:07e6fa4xt68pT1704293259166"
+                "branch": "avatar:少女载体/option:07e6fa4xt68pT1704293259166"
               },
               "matching_refs": [
                 "q2197ref028"
@@ -14012,7 +14012,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "reported:丹恒",
-                "branch": "avatar:星/option:07e6fa4xt68pT1704293259166"
+                "branch": "avatar:少女载体/option:07e6fa4xt68pT1704293259166"
               },
               "matching_refs": [
                 "q2197ref028"
@@ -14026,7 +14026,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "narrator",
-                "branch": "avatar:星/option:07e6fa4xt68pT1704293259166"
+                "branch": "avatar:少女载体/option:07e6fa4xt68pT1704293259166"
               },
               "matching_refs": [
                 "q2197ref029"
@@ -14117,7 +14117,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "narrator",
-                "branch": "avatar:星/option:5153wepi5xlT1704293281185"
+                "branch": "avatar:少女载体/option:5153wepi5xlT1704293281185"
               },
               "matching_refs": [
                 "q2197ref030"
@@ -14208,7 +14208,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "narrator",
-                "branch": "avatar:星/option:4vn8y2l6pdrT1704293289227"
+                "branch": "avatar:少女载体/option:4vn8y2l6pdrT1704293289227"
               },
               "matching_refs": [
                 "q2197ref031"
@@ -14222,7 +14222,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "reported:丹恒",
-                "branch": "avatar:星/option:4vn8y2l6pdrT1704293289227"
+                "branch": "avatar:少女载体/option:4vn8y2l6pdrT1704293289227"
               },
               "matching_refs": [
                 "q2197ref032"
@@ -14335,8 +14335,8 @@
         {
           "id": "chgc6myutwqT1704293429368",
           "locator": "tab:0000/part:0002/node:chgc6myutwqT1704293429368",
-          "option": "男开拓者【穹】",
-          "option_sha256": "d1ba46f535fc56c8075e06612c29def44f4319bec772592c1ac7431788222a81",
+          "option": "男开拓者【玩家】",
+          "option_sha256": "e9c6e14d286aced40d9ce0f3f4e33ec1b8c5d7a360696cf23e50e37fee0c30d9",
           "dialogue_sha256": "8da52d3961b04e218db975d587f4e12b013de89c82fa9fef953b4acd6653e182",
           "successors": [
             "igu0agdc6ceT1704293451645",
@@ -14355,7 +14355,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "reported:三月七",
-                "branch": "avatar:穹/option:chgc6myutwqT1704293429368"
+                "branch": "avatar:少年载体/option:chgc6myutwqT1704293429368"
               },
               "matching_refs": [
                 "q2197ref036"
@@ -14403,7 +14403,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "narrator",
-                "branch": "avatar:穹/option:igu0agdc6ceT1704293451645"
+                "branch": "avatar:少年载体/option:igu0agdc6ceT1704293451645"
               },
               "matching_refs": [
                 "q2197ref033"
@@ -14493,7 +14493,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "narrator",
-                "branch": "avatar:穹/option:mw6w1e89uoT1704293474892"
+                "branch": "avatar:少年载体/option:mw6w1e89uoT1704293474892"
               },
               "matching_refs": [
                 "q2197ref034"
@@ -14583,7 +14583,7 @@
                 "timeline": "hsr-mainline-1.0",
                 "phase": "空间站入侵-战后苏醒",
                 "perspective": "narrator",
-                "branch": "avatar:穹/option:s9axsydjioT1704293485298"
+                "branch": "avatar:少年载体/option:s9axsydjioT1704293485298"
               },
               "matching_refs": [
                 "q2197ref035"

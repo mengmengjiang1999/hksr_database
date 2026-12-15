@@ -4149,9 +4149,9 @@ def bw101646L372Record : SourceReading :=
   { id := "bw101646L372",
     sourceRefs := ["bw101646L372Ref0"],
     scope := ⟨"hsr-mainline-4.4", "bw101646L:node:bw000437", "reported:开拓者", "node:bw000437"⟩,
-    reading := "公子或小姐只同一开拓者称谓，不创造两人", status := .formalized,
+    reading := "“公子”和“小姐”都称呼开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "公子或小姐只同一开拓者称谓，不创造两人", content := bw101646L372 }] }
+    alternatives := [{ id := "selected", reason := "“公子”和“小姐”都称呼开拓者", content := bw101646L372 }] }
 
 theorem bw101646L372_contents_closed : bw101646L372Record.ContentsClosed := by decide
 

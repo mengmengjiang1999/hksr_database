@@ -2267,9 +2267,9 @@ def q8139L185Record : SourceReading :=
   { id := "q8139L185",
     sourceRefs := ["q8139L185Ref0"],
     scope := ⟨"hsr-mainline-4.5", "q8139L:node:qemjgzxgh2T1790933324798", "reported:社会学家", "node:qemjgzxgh2T1790933324798"⟩,
-    reading := "先生/女士为同一主角形象兼容称呼，不是两人", status := .formalized,
+    reading := "“先生”和“女士”都称呼开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "先生/女士为同一主角形象兼容称呼，不是两人", content := q8139L185 }] }
+    alternatives := [{ id := "selected", reason := "“先生”和“女士”都称呼开拓者", content := q8139L185 }] }
 
 theorem q8139L185_contents_closed : q8139L185Record.ContentsClosed := by decide
 

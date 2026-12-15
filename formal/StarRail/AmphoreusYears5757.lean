@@ -3395,9 +3395,9 @@ def q5757L275Record : SourceReading :=
   { id := "q5757L275",
     sourceRefs := ["q5757L275Ref0"],
     scope := ⟨"hsr-mainline-3.5", "q5757L:node:710shf8kyqfT1755086143223", "reported:昔涟", "node:710shf8kyqfT1755086143223"⟩,
-    reading := "源她}为未渲染代词尾，不另造星或穹", status := .formalized,
+    reading := "“她}”含未渲染的代词标记", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "源她}为未渲染代词尾，不另造星或穹", content := q5757L275 }] }
+    alternatives := [{ id := "selected", reason := "“她}”含未渲染的代词标记", content := q5757L275 }] }
 
 theorem q5757L275_contents_closed : q5757L275Record.ContentsClosed := by decide
 

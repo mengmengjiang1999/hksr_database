@@ -652,9 +652,9 @@ def q6995LO50Record : SourceReading :=
   { id := "q6995LO50",
     sourceRefs := ["q6995LO50Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q6995L:node:lxhx2y8zcvT1772025687817", "interpretation:player-option", "selected:lxhx2y8zcvT1772025687817"⟩,
-    reading := "角色借当前负世岁月称号的自夸，不把玩家形象分成两人", status := .formalized,
+    reading := "开拓者借负世岁月的称号自夸", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "角色借当前负世岁月称号的自夸，不把玩家形象分成两人", content := q6995LO50 }] }
+    alternatives := [{ id := "selected", reason := "开拓者借负世岁月的称号自夸", content := q6995LO50 }] }
 
 theorem q6995LO50_contents_closed : q6995LO50Record.ContentsClosed := by decide
 

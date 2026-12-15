@@ -249,9 +249,9 @@ def q5486L20Record : SourceReading :=
   { id := "q5486L20",
     sourceRefs := ["q5486L20Ref0"],
     scope := ⟨"hsr-mainline-3.3", "q5486L:node:2tscev9nvyhT1748359235098", "reported:迷迷", "node:2tscev9nvyhT1748359235098"⟩,
-    reading := "源她不另设女主实体，仍同一开拓者", status := .formalized,
+    reading := "“她”指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "源她不另设女主实体，仍同一开拓者", content := q5486L20 }] }
+    alternatives := [{ id := "selected", reason := "“她”指开拓者", content := q5486L20 }] }
 
 theorem q5486L20_contents_closed : q5486L20Record.ContentsClosed := by decide
 

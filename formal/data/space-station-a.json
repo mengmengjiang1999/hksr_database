@@ -2984,7 +2984,7 @@
         "left": "银狼操作终端.事件序",
         "right": "开拓者载体出现.事件序"
       },
-      "adoption_basis": "后续启用载体的星/穹分支支持将少女/少年指称为开拓者载体；保留互斥选项，不设定两人同时出现。"
+      "adoption_basis": "玩家从少女载体和少年载体中选择一种。"
     },
     {
       "id": "q2200StellaronInserted",
@@ -3012,7 +3012,7 @@
         "predicate": "植入星核于",
         "object": "开拓者"
       },
-      "adoption_basis": "同段明确主语卡芙卡及动作植入；对象为此前激活的星/穹载体，统一角色名开拓者。"
+      "adoption_basis": "卡芙卡将星核植入玩家选定的载体。"
     },
     {
       "id": "q2200FirstStellaronGift",
@@ -4704,7 +4704,7 @@
     },
     {
       "source_ref": "q2200Ref53",
-      "reason": "互斥载体选项；当前采用角色级开拓者，不形式化性别或同时启用两个载体。"
+      "reason": "玩家选择少女载体或少年载体，选定的形象在本次游玩中保持不变。"
     },
     {
       "source_ref": "q2200Ref55",
@@ -4917,7 +4917,7 @@
     "semantic_status": "assistant_reviewed_and_cross_checked_requires_human_review",
     "branch_policy": "共同叙述段为shared；可选回答保存完整node id；同一线性节点中的可选调查/等待以node id + optional子域标记。不将选择顺序当事件全序。",
     "time_policy": "phase是审核的事件阶段，不是发布日期；数字单位写在key及reading中。绝对钟面时间与系统时相对单位不混算。",
-    "identity_policy": "匿名来源保留原文speaker；实体跨节点消歧仅用明确上下文及adoption_basis。星/穹统一角色名开拓者，不断言同时存在。",
+    "identity_policy": "匿名来源保留原文speaker；实体跨节点消歧仅用明确上下文及adoption_basis。玩家选定载体后，角色为开拓者。",
     "predicate_policy": "位于、成员属于、职务、能力、状态、持有等关系复用。没有唯一性、传递性或互斥性公理；例如受伤与清醒可共存。",
     "rules_policy": "有限实例/角色级规则，不宣称包含全称量化；未出现当前前提时，不为获得推导而虚构前提。",
     "guarantee_boundary": "约束相容仅表明选定来源/阶段/分支解释可满足；不证明全空间站剧情一致，不证明证言真实或全部自然语言已形式化。",
@@ -4974,7 +4974,7 @@
         "90kfhcq3i1kT1702470755557",
         "4ifna1izy7fT1702470772740"
       ],
-      "review": "监控/存储调查、黑入后定位、视野盲区规则、光幕、星核封印、载体选择及植入。可选检查与等待彩蛋独立分支；载体星/穹不同时断言两个人存在。"
+      "review": "监控/存储调查、黑入后定位、视野盲区规则、光幕、星核封印、载体选择及植入。可选检查与等待彩蛋独立分支。"
     },
     {
       "source_key": "mihoyo_wiki:2200",

@@ -756,9 +756,9 @@ def q8103L59Record : SourceReading :=
   { id := "q8103L59",
     sourceRefs := ["q8103L59Ref0"],
     scope := ⟨"hsr-mainline-4.5", "q8103L:node:qhf0u7mh7fsT1789820715301", "reported:真珠", "node:qhf0u7mh7fsT1789820715301"⟩,
-    reading := "她为单一开拓者玩家形象称谓，不建独立女性开拓者", status := .formalized,
+    reading := "“她”指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "她为单一开拓者玩家形象称谓，不建独立女性开拓者", content := q8103L59 }] }
+    alternatives := [{ id := "selected", reason := "“她”指开拓者", content := q8103L59 }] }
 
 theorem q8103L59_contents_closed : q8103L59Record.ContentsClosed := by decide
 

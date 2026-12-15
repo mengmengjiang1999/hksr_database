@@ -1588,9 +1588,9 @@ def ca2200n04n066Record : SourceReading :=
   { id := "ca2200n04n066",
     sourceRefs := ["ca2200n04n066Ref"],
     scope := ⟨"hsr-mainline-1.0", "q2200:node:04", "reported:银狼", "node:sti3q8o39oT1702470282923"⟩,
-    reading := "“那个”未披露具体星/穹；指示项随语境解释，不能固化为星。", status := .modeledUnknown,
+    reading := "“那个”没有指明玩家选定的载体。", status := .modeledUnknown,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "“那个”未披露具体星/穹；指示项随语境解释，不能固化为星。", content := ca2200n04n066 }] }
+    alternatives := [{ id := "selected", reason := "“那个”没有指明玩家选定的载体。", content := ca2200n04n066 }] }
 
 theorem ca2200n04n066_contents_closed : ca2200n04n066Record.ContentsClosed := by decide
 

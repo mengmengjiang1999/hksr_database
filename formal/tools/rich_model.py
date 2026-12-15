@@ -98,9 +98,9 @@ def formula(value, data, bound=frozenset()):
     op = value.get("op")
     if op == "avatar_is":
         fields(value, {"op", "avatar"})
-        if value["avatar"] not in ("星", "穹"):
+        if value["avatar"] not in ("少女载体", "少年载体"):
             raise ValueError("unknown player avatar")
-        return ".avatarIs ." + ("xing" if value["avatar"] == "星" else "qiong")
+        return ".avatarIs ." + ("xing" if value["avatar"] == "少女载体" else "qiong")
     if op == "pred":
         fields(value, {"op", "name", "args"})
         signature(data["relations"], value["name"], value["args"])

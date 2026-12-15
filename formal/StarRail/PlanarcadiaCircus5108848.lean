@@ -4370,9 +4370,9 @@ def bw108848L367Record : SourceReading :=
   { id := "bw108848L367",
     sourceRefs := ["bw108848L367Ref0"],
     scope := ⟨"hsr-mainline-4.7", "bw108848L:node:bw000452", "reported:银狼", "node:bw000452"⟩,
-    reading := "保留原主动受动歧义与未来，未把另一个我强认星穹或某特定人", status := .formalized,
+    reading := "预言保留主动与被动两种可能，“另一个我”的身份未定", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "保留原主动受动歧义与未来，未把另一个我强认星穹或某特定人", content := bw108848L367 }] }
+    alternatives := [{ id := "selected", reason := "预言保留主动与被动两种可能，“另一个我”的身份未定", content := bw108848L367 }] }
 
 theorem bw108848L367_contents_closed : bw108848L367Record.ContentsClosed := by decide
 

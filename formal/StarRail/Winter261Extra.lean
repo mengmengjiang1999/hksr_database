@@ -496,9 +496,9 @@ def q261LO44Record : SourceReading :=
   { id := "q261LO44",
     sourceRefs := ["q261LO44Ref0"],
     scope := ⟨"hsr-mainline-1.0", "q261L:node:689qw94pwlT1704871477255", "interpretation:player-option", "selected:689qw94pwlT1704871477255"⟩,
-    reading := "该选项仅向选用星形象的玩家显示", status := .formalized,
+    reading := "仅选择少女载体的玩家可见此选项", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "该选项仅向选用星形象的玩家显示", content := q261LO44 }] }
+    alternatives := [{ id := "selected", reason := "仅选择少女载体的玩家可见此选项", content := q261LO44 }] }
 
 theorem q261LO44_contents_closed : q261LO44Record.ContentsClosed := by decide
 

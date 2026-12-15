@@ -210,9 +210,9 @@ def q4281L17Record : SourceReading :=
   { id := "q4281L17",
     sourceRefs := ["q4281L17Ref0"],
     scope := ⟨"hsr-mainline-2.6", "q4281L:node:51wcb3cayefT1729690611288", "reported:三月七", "node:51wcb3cayefT1729690611288"⟩,
-    reading := "她指同一开拓者，不据此固定星形象", status := .formalized,
+    reading := "“她”指开拓者，不能据此推定玩家选择的载体", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "她指同一开拓者，不据此固定星形象", content := q4281L17 }] }
+    alternatives := [{ id := "selected", reason := "“她”指开拓者，不能据此推定玩家选择的载体", content := q4281L17 }] }
 
 theorem q4281L17_contents_closed : q4281L17Record.ContentsClosed := by decide
 

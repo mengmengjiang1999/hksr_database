@@ -2576,9 +2576,9 @@ def q2877L219Record : SourceReading :=
   { id := "q2877L219",
     sourceRefs := ["q2877L219Ref0"],
     scope := ⟨"hsr-mainline-2.2", "q2877L:node:mgqh68xkbqbT1716104333584", "reported:星期日", "node:mgqh68xkbqbT1716104333584"⟩,
-    reading := "接童年问句的比喻性条件推测；星星不是玩家形象“星”或额外人物", status := .formalized,
+    reading := "回应童年问句的比喻性推测", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "接童年问句的比喻性条件推测；星星不是玩家形象“星”或额外人物", content := q2877L219 }] }
+    alternatives := [{ id := "selected", reason := "回应童年问句的比喻性推测", content := q2877L219 }] }
 
 theorem q2877L219_contents_closed : q2877L219Record.ContentsClosed := by decide
 

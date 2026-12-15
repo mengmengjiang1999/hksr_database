@@ -2589,9 +2589,9 @@ def bw102178L216Record : SourceReading :=
   { id := "bw102178L216",
     sourceRefs := ["bw102178L216Ref0"],
     scope := ⟨"hsr-mainline-4.5", "bw102178L:node:bw000232", "reported:解说阿兵", "node:bw000232"⟩,
-    reading := "原F她/M他仅同一开拓者玩家形象指代", status := .formalized,
+    reading := "她和他都指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "原F她/M他仅同一开拓者玩家形象指代", content := bw102178L216 }] }
+    alternatives := [{ id := "selected", reason := "她和他都指开拓者", content := bw102178L216 }] }
 
 theorem bw102178L216_contents_closed : bw102178L216Record.ContentsClosed := by decide
 
