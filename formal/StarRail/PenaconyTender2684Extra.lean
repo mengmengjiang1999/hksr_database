@@ -1484,9 +1484,9 @@ def q2684LO118Record : SourceReading :=
   { id := "q2684LO118",
     sourceRefs := ["q2684LO118Ref0"],
     scope := ⟨"hsr-mainline-2.0", "q2684L:node:jeyv11eue1eT1714297335613", "interpretation:player-option", "selected:jeyv11eue1eT1714297335613"⟩,
-    reading := "同一开拓者的固定少年载体形象；本节点无对白，下一节点已合流", status := .formalized,
+    reading := "少年载体的合影分支，无对白，随后进入第450段", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "同一开拓者的固定少年载体形象；本节点无对白，下一节点已合流", content := q2684LO118 }] }
+    alternatives := [{ id := "selected", reason := "少年载体的合影分支，无对白，随后进入第450段", content := q2684LO118 }] }
 
 theorem q2684LO118_contents_closed : q2684LO118Record.ContentsClosed := by decide
 
@@ -1497,9 +1497,9 @@ def q2684LO119Record : SourceReading :=
   { id := "q2684LO119",
     sourceRefs := ["q2684LO119Ref0"],
     scope := ⟨"hsr-mainline-2.0", "q2684L:node:7fg17kkj3pT1714297334432", "interpretation:player-option", "selected:7fg17kkj3pT1714297334432"⟩,
-    reading := "同一开拓者的固定少女载体形象；本节点无对白，下一节点已合流", status := .formalized,
+    reading := "少女载体的合影分支，无对白，随后进入第450段", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "同一开拓者的固定少女载体形象；本节点无对白，下一节点已合流", content := q2684LO119 }] }
+    alternatives := [{ id := "selected", reason := "少女载体的合影分支，无对白，随后进入第450段", content := q2684LO119 }] }
 
 theorem q2684LO119_contents_closed : q2684LO119Record.ContentsClosed := by decide
 

@@ -67,9 +67,9 @@ def q6997L6Record : SourceReading :=
   { id := "q6997L6",
     sourceRefs := ["q6997L6Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q6997L:node:rofg8070kpjT1772180838141", "reported:噗噗", "node:rofg8070kpjT1772180838141"⟩,
-    reading := "她/他仅同一玩家形象代词，不生两人", status := .formalized,
+    reading := "她和他都指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "她/他仅同一玩家形象代词，不生两人", content := q6997L6 }] }
+    alternatives := [{ id := "selected", reason := "她和他都指开拓者", content := q6997L6 }] }
 
 theorem q6997L6_contents_closed : q6997L6Record.ContentsClosed := by decide
 

@@ -405,9 +405,9 @@ def bw107639L34Record : SourceReading :=
   { id := "bw107639L34",
     sourceRefs := ["bw107639L34Ref0"],
     scope := ⟨"hsr-mainline-4.7", "bw107639L:node:bw000039", "reported:银狼", "bwiki-display-selection:274d722222f0f668"⟩,
-    reading := "另一我身份未自动作玩家形象或两开拓者", status := .formalized,
+    reading := "@投饵与虚照分身:(P银狼:另一银狼可能突然击败阿哈与古兽&R银狼:众人小心)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "另一我身份未自动作玩家形象或两开拓者", content := bw107639L34 }] }
+    alternatives := [{ id := "selected", reason := "@投饵与虚照分身:(P银狼:另一银狼可能突然击败阿哈与古兽&R银狼:众人小心)", content := bw107639L34 }] }
 
 theorem bw107639L34_contents_closed : bw107639L34Record.ContentsClosed := by decide
 
@@ -5020,9 +5020,9 @@ def bw107639L421Record : SourceReading :=
   { id := "bw107639L421",
     sourceRefs := ["bw107639L421Ref0"],
     scope := ⟨"hsr-mainline-4.7", "bw107639L:node:bw000457", "reported:银狼", "node:bw000457"⟩,
-    reading := "另一银狼不用玩家形象规则，不把星穹拆人", status := .formalized,
+    reading := "@虚照解释愿力与演出预演:(S银狼:另一自己很强)", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "另一银狼不用玩家形象规则，不把星穹拆人", content := bw107639L421 }] }
+    alternatives := [{ id := "selected", reason := "@虚照解释愿力与演出预演:(S银狼:另一自己很强)", content := bw107639L421 }] }
 
 theorem bw107639L421_contents_closed : bw107639L421Record.ContentsClosed := by decide
 
@@ -5683,9 +5683,9 @@ def bw107639L476Record : SourceReading :=
   { id := "bw107639L476",
     sourceRefs := ["bw107639L476Ref0", "bw107639L477Ref0"],
     scope := ⟨"hsr-mainline-4.7", "bw107639L:node:bw000518", "reported:字幕", "node:bw000518"⟩,
-    reading := "她的局部称谓未显名，不擅指定性别玩家形象", status := .formalized,
+    reading := "“她”所指未明", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "她的局部称谓未显名，不擅指定性别玩家形象", content := bw107639L476 }] }
+    alternatives := [{ id := "selected", reason := "“她”所指未明", content := bw107639L476 }] }
 
 theorem bw107639L476_contents_closed : bw107639L476Record.ContentsClosed := by decide
 

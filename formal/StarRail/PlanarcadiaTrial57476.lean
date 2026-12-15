@@ -2407,9 +2407,9 @@ def q7476L193Record : SourceReading :=
   { id := "q7476L193",
     sourceRefs := ["q7476L193Ref0"],
     scope := ⟨"hsr-mainline-4.1", "q7476L:node:83t8olqlas2T1778351177017", "reported:菲尔德专员", "node:83t8olqlas2T1778351177017"⟩,
-    reading := "她们仅星形象，不设两个开拓者", status := .formalized,
+    reading := "“她们”适用于少女载体分支", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "她们仅星形象，不设两个开拓者", content := q7476L193 }] }
+    alternatives := [{ id := "selected", reason := "“她们”适用于少女载体分支", content := q7476L193 }] }
 
 theorem q7476L193_contents_closed : q7476L193Record.ContentsClosed := by decide
 

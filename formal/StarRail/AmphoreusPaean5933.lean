@@ -327,9 +327,9 @@ def q5933L27Record : SourceReading :=
   { id := "q5933L27",
     sourceRefs := ["q5933L27Ref0", "q5933L26Ref0"],
     scope := ⟨"hsr-mainline-3.6", "q5933L:node:udzj1wzcecT1758970199081", "reported:那刻夏", "node:udzj1wzcecT1758970199081"⟩,
-    reading := "；她仅此处指代，不另建女性开拓者实体", status := .formalized,
+    reading := "“她”指前句的救世主", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "；她仅此处指代，不另建女性开拓者实体", content := q5933L27 }] }
+    alternatives := [{ id := "selected", reason := "“她”指前句的救世主", content := q5933L27 }] }
 
 theorem q5933L27_contents_closed : q5933L27Record.ContentsClosed := by decide
 

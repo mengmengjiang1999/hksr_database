@@ -1,6 +1,6 @@
 # 《崩坏：星穹铁道》剧情知识库与一致性研究
 
-[按章节查剧情](formal/docs/story-index.md) · [看一致性案例](formal/docs/story-index.md#值得对照的案例) · [复核 Lean 证明](#复核-lean-证明) · [运行本地问答](#运行本地问答)
+[按章节查剧情](formal/docs/story-index.md) · [看一致性案例](formal/docs/story-index.md#值得对照的案例) · [复核 Lean 证明](#复核-lean-证明) · [在本地查原文和比对文案](docs/local-story-explorer.md) · [运行本地问答](#运行本地问答)
 
 写同人、整理时间线时，我常会碰到两个问题。**这句话是谁在什么情况下说的？它和另一段剧情真的矛盾吗？**
 
@@ -8,6 +8,8 @@
 
 - **[剧情知识库](app/)** 从本地资料中检索原文。回答里的每条主张都附上出处，可以展开查看相关片段和上下文。证据不足时只回答有依据的部分，或返回 `uncertain`。
 - **[Lean 4 主线模型](formal/README.md)** 把说话者、时间、分支和推理前提写进模型，检查哪些说法能同时成立，哪些说法在特定条件下会冲突。
+
+已有主线归档时，可以在[崩坏星穹铁道剧情一致性核验](docs/local-story-explorer.md)里同时查原文、逐段解读和 Lean 证明。也可以[启用 DeepSeek 问答](docs/local-story-explorer.md#用-deepseek-提问)，让模型解析整句问题，根据本地检索到的原文和相关定理整理答案。首次构建需要本地快照，公开仓库不含全文数据库。
 
 ## 一致性检查怎么做
 
@@ -40,8 +42,6 @@
 [纪年证据与其他解释](formal/docs/amphoreus-sea-acceptance.md) · [Lean 中的两种推算](formal/StarRail/AmphoreusSeaChecks.lean#L102-L131)
 
 </details>
-
-分支也会改变结论。例如，玩家在空间站为同一位开拓者选择少女载体（星）或少年载体（穹）。[形象一经选择，同一次游玩中保持不变](formal/docs/penacony-arrival-acceptance.md#同一开拓者的固定形象)。核对后续称呼和回忆时，只采用这次选择对应的文本。
 
 ## 主线覆盖范围
 

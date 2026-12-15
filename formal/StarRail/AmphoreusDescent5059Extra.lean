@@ -1432,9 +1432,9 @@ def q5059LO120Record : SourceReading :=
   { id := "q5059LO120",
     sourceRefs := ["q5059LO120Ref0"],
     scope := ⟨"hsr-mainline-3.0", "q5059L:node:sg0runljdjT1741415173086", "interpretation:player-option", "selected:sg0runljdjT1741415173086"⟩,
-    reading := "按“兄弟”推断前段是少年载体，后段是少女载体。原文未标载体；不推出亲属关系", status := .formalized,
+    reading := "按“兄弟”推定前段对应少年载体，后段对应少女载体。问句未确认亲属关系。", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "按“兄弟”推断前段是少年载体，后段是少女载体。原文未标载体；不推出亲属关系", content := q5059LO120 }] }
+    alternatives := [{ id := "selected", reason := "按“兄弟”推定前段对应少年载体，后段对应少女载体。问句未确认亲属关系。", content := q5059LO120 }] }
 
 theorem q5059LO120_contents_closed : q5059LO120Record.ContentsClosed := by decide
 

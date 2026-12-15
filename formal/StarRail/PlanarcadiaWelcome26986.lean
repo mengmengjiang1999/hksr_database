@@ -392,9 +392,9 @@ def q6986L33Record : SourceReading :=
   { id := "q6986L33",
     sourceRefs := ["q6986L33Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q6986L:node:5qm1hyksg6T1771082546953", "reported:十分激动的民众", "node:5qm1hyksg6T1771082546953"⟩,
-    reading := "姐姐哥哥仅同一玩家角色形象指代", status := .formalized,
+    reading := "“姐姐”和“哥哥”都指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "姐姐哥哥仅同一玩家角色形象指代", content := q6986L33 }] }
+    alternatives := [{ id := "selected", reason := "“姐姐”和“哥哥”都指开拓者", content := q6986L33 }] }
 
 theorem q6986L33_contents_closed : q6986L33Record.ContentsClosed := by decide
 
@@ -4110,9 +4110,9 @@ def q6986L345Record : SourceReading :=
   { id := "q6986L345",
     sourceRefs := ["q6986L345Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q6986L:node:piz3983jauT1771128903723", "reported:海报上的鳄鱼", "node:piz3983jauT1771128903723"⟩,
-    reading := "小妹妹老兄为同一玩家形象可变称呼，不生两个人", status := .formalized,
+    reading := "“小妹妹”和“老兄”都称呼开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "小妹妹老兄为同一玩家形象可变称呼，不生两个人", content := q6986L345 }] }
+    alternatives := [{ id := "selected", reason := "“小妹妹”和“老兄”都称呼开拓者", content := q6986L345 }] }
 
 theorem q6986L345_contents_closed : q6986L345Record.ContentsClosed := by decide
 

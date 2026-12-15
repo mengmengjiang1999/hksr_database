@@ -5774,9 +5774,9 @@ def q7094L462Record : SourceReading :=
   { id := "q7094L462",
     sourceRefs := ["q7094L462Ref0"],
     scope := ⟨"hsr-mainline-4.0", "q7094L:node:uni7k9ho6ycT1773830175217", "narrator", "node:uni7k9ho6ycT1773830175217"⟩,
-    reading := "英俊美丽仅外观形容，不生双主角", status := .formalized,
+    reading := "“英俊”和“美丽”描述开拓者的外貌", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "英俊美丽仅外观形容，不生双主角", content := q7094L462 }] }
+    alternatives := [{ id := "selected", reason := "“英俊”和“美丽”描述开拓者的外貌", content := q7094L462 }] }
 
 theorem q7094L462_contents_closed : q7094L462Record.ContentsClosed := by decide
 

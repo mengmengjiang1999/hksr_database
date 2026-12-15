@@ -301,9 +301,9 @@ def q4542L26Record : SourceReading :=
   { id := "q4542L26",
     sourceRefs := ["q4542L26Ref0"],
     scope := ⟨"hsr-mainline-2.6", "q4542L:node:yaixkx60ehT1733303456745", "narrator", "node:yaixkx60ehT1733303456745"⟩,
-    reading := "他/她同一开拓者玩家形象，不建两个人", status := .formalized,
+    reading := "他和她都指开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "他/她同一开拓者玩家形象，不建两个人", content := q4542L26 }] }
+    alternatives := [{ id := "selected", reason := "他和她都指开拓者", content := q4542L26 }] }
 
 theorem q4542L26_contents_closed : q4542L26Record.ContentsClosed := by decide
 

@@ -496,9 +496,9 @@ def q5185L41Record : SourceReading :=
   { id := "q5185L41",
     sourceRefs := ["q5185L41Ref0"],
     scope := ⟨"hsr-mainline-3.2", "q5185L:node:qz95n3bh4u8T1744458073229", "reported:黑塔", "node:qz95n3bh4u8T1744458073229"⟩,
-    reading := "自身外貌选择非星穹玩家形象条件", status := .formalized,
+    reading := "I黑塔:使用自身外貌精神体 黑塔&当地无熟人 黑塔", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "自身外貌选择非星穹玩家形象条件", content := q5185L41 }] }
+    alternatives := [{ id := "selected", reason := "I黑塔:使用自身外貌精神体 黑塔&当地无熟人 黑塔", content := q5185L41 }] }
 
 theorem q5185L41_contents_closed : q5185L41Record.ContentsClosed := by decide
 

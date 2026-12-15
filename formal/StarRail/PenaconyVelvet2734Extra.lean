@@ -145,9 +145,9 @@ def q2734LO11Record : SourceReading :=
   { id := "q2734LO11",
     sourceRefs := ["q2734LO11Ref0"],
     scope := ⟨"hsr-mainline-2.1", "q2734L:node:1gldfaun12oT1715146710064", "interpretation:player-option", "selected:1gldfaun12oT1715146710064"⟩,
-    reading := "红字样式是源UI差异，不创造另一开拓者", status := .formalized,
+    reading := "红字是界面样式差异", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "红字样式是源UI差异，不创造另一开拓者", content := q2734LO11 }] }
+    alternatives := [{ id := "selected", reason := "红字是界面样式差异", content := q2734LO11 }] }
 
 theorem q2734LO11_contents_closed : q2734LO11Record.ContentsClosed := by decide
 

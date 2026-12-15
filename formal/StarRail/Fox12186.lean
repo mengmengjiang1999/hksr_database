@@ -2881,9 +2881,9 @@ def q2186L243Record : SourceReading :=
   { id := "q2186L243",
     sourceRefs := ["q2186L243Ref0"],
     scope := ⟨"hsr-mainline-1.5", "q2186L:node:j897m3mq2k9T1703827036784", "narrator", "node:j897m3mq2k9T1703827036784"⟩,
-    reading := "镜像不新建另一星穹玩家人格", status := .formalized,
+    reading := "镜中形象伸手拉入镜中世界 开拓者", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "镜像不新建另一星穹玩家人格", content := q2186L243 }] }
+    alternatives := [{ id := "selected", reason := "镜中形象伸手拉入镜中世界 开拓者", content := q2186L243 }] }
 
 theorem q2186L243_contents_closed : q2186L243Record.ContentsClosed := by decide
 

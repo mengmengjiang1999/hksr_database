@@ -1497,9 +1497,9 @@ def q2781L118Record : SourceReading :=
   { id := "q2781L118",
     sourceRefs := ["q2781L118Ref0"],
     scope := ⟨"hsr-mainline-2.2", "q2781L:node:suiu0u4br9T1715526866992", "reported:被迫扮演怪物的甜猿泰山", "node:suiu0u4br9T1715526866992"⟩,
-    reading := "猩为广告台词，不是玩家形象星", status := .formalized,
+    reading := "“猩”是广告用语", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "猩为广告台词，不是玩家形象星", content := q2781L118 }] }
+    alternatives := [{ id := "selected", reason := "“猩”是广告用语", content := q2781L118 }] }
 
 theorem q2781L118_contents_closed : q2781L118Record.ContentsClosed := by decide
 
@@ -4500,9 +4500,9 @@ def q2781L350Record : SourceReading :=
   { id := "q2781L350",
     sourceRefs := ["q2781L350Ref0"],
     scope := ⟨"hsr-mainline-2.2", "q2781L:node:hvh9e3s5hpT1715530337719", "reported:银枝", "node:hvh9e3s5hpT1715530337719"⟩,
-    reading := "同一开拓者固定形象，两种招呼不并为三人", status := .formalized,
+    reading := "银枝向开拓者与流萤两人打招呼", status := .formalized,
     incomplete := none,
-    alternatives := [{ id := "selected", reason := "同一开拓者固定形象，两种招呼不并为三人", content := q2781L350 }] }
+    alternatives := [{ id := "selected", reason := "银枝向开拓者与流萤两人打招呼", content := q2781L350 }] }
 
 theorem q2781L350_contents_closed : q2781L350Record.ContentsClosed := by decide
 

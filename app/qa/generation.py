@@ -76,6 +76,17 @@ class DeepSeekGenerationAdapter:
                 }],
             },
         }
+        return self.complete_json(user_payload, prompt=prompt, timeout_seconds=timeout_seconds)
+
+    def complete_json(
+        self,
+        user_payload: Mapping[str, Any],
+        *,
+        prompt: str,
+        timeout_seconds: float,
+        max_tokens: int = DEFAULT_GENERATION_MAX_TOKENS,
+    ) -> Mapping[str, Any]:
+        """Send one JSON request without imposing the legacy answer schema."""
         payload = {
             "model": self.model,
             "messages": [
@@ -85,7 +96,7 @@ class DeepSeekGenerationAdapter:
             "response_format": {"type": "json_object"},
             "thinking": {"type": "disabled"},
             "temperature": 0,
-            "max_tokens": DEFAULT_GENERATION_MAX_TOKENS,
+            "max_tokens": max_tokens,
             "stream": False,
         }
         client = self._client or httpx.Client(timeout=timeout_seconds)
