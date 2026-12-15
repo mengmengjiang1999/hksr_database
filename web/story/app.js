@@ -138,19 +138,27 @@ async function read(source,offset,id) {
     ${paging('read',{source},offset,offset+rows.length<info.size)}</div>`;
 }
 
+function dialogueAnswer({prompt, replies}) {
+  return `<section class="answer exchange">
+    <small>剧情原文　·　《${esc(prompt.title)}》</small>
+    <h2>${esc(prompt.text)}</h2>
+    ${replies.map(p=>`<p>${esc(p.text)}</p>`).join('')}
+    <button class="link" data-pass="${replies[0].id}">查看第 ${esc(prompt.label)}–${esc(replies.at(-1).label)} 段上下文 ${arrow}</button>
+  </section>`;
+}
 async function search(q, offset, id) {
   main.innerHTML = `<div class="wrap narrow"><div class="compact">${searchBar(q)}</div><div id="results">${waiting}</div></div>`;
   const result = await api('search?' + new URLSearchParams({q,offset}));
   if (id !== routeId) return;
   queryResult = {...result,q,offset};
   const first = result.cases[0];
-  const show = result.passages.length ? 'passages' : result.sources.length ? 'sources' : 'proofs';
-  $('#results').innerHTML = `${first?`<section class="answer">
+  const show = result.passages.length ? 'passages' : result.sources.length ? 'sources' : result.proofs.length ? 'proofs' : 'passages';
+  $('#results').innerHTML = `${result.exchange ? dialogueAnswer(result.exchange) : first?`<section class="answer">
     <div class="row"><small>相关案例　·　人工整理</small>${statusTag(first)}</div>
     <h2>${esc(first.title)}</h2><p>${esc(first.summary)}</p><p class="premise">前提之一　${esc(first.assumptions[0])}</p>
     <button data-case="${first.id}" class="link">核对全部前提、原文和证明 ${arrow}</button></section>
     ${result.cases.slice(1).map(c=>`<button class="related" data-case="${c.id}">${esc(c.title)} ${arrow}</button>`).join('')}`:
-      '<p class="hint">没有匹配的精选案例。可以从原文或 Lean 检查继续查证。</p>'}
+      result.mode==='related'?'<p class="hint">没有找到能直接回答这个问题的问答或案例。下方仅列出检索线索。</p>':''}
     <div class="tabs">
       <button data-tab="passages">${({literal:'原文',citation:'引用原文',related:'相关段落'})[result.mode]} ${fmt(result.total)}</button>
       <button data-tab="proofs">Lean 检查 ${fmt(result.proofs.length)}</button>
@@ -162,7 +170,8 @@ function renderTab(name) {
   const r = queryResult;
   document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.tab===name)));
   if (name==='passages') {
-    $('#matches').innerHTML = `${r.mode==='related'?'<p class="hint">未找到完整字串，以下按相关案例的引用和相近措辞排序。相关性需要人工判断。</p>':''}
+    $('#matches').innerHTML = `${r.exchange ? '<p class="hint">先列出角色的原话，再列出措辞相近的段落。</p>' :
+      r.mode==='related' && r.cases.length ? '<p class="hint">未找到完整字串，以下按相关案例的引用和相近措辞排序。相关性需要人工判断。</p>':''}
       <div class="entries">${r.passages.map(p=>passageRow(p,r.q)).join('') || blank('未找到匹配的段落。')}</div>
       ${paging('search',{q:r.q},r.offset,r.more)}`;
   } else if (name==='proofs') {
@@ -195,7 +204,7 @@ function showLeads() {
 function help() {
   const m = data.meta;
   return `<h2>如何查证一条说法</h2>
-    <h3>检索剧情</h3><p>输入角色、原句、任务名或证据编号，也可以输入简短问题。优先查完整字串，未命中时按相近措辞和相关案例找线索。案例由人工整理，可能包含剧透。</p>
+    <h3>检索剧情</h3><p>输入角色、原句、任务名或证据编号，也可以输入简短问题。能对应到剧情中的直接问答时会展示原话。其他结果来自字词检索和人工整理的案例，可能包含剧透。</p>
     <h3>核对原文与证明</h3><p>点开段落查看前后文、逐段解读和关联声明。点开定理可查前提、原文引句和 Lean 源码。是否接受这些读法，需要回到剧情本身判断。选项和相邻段落不一定在同一条剧情分支。</p>
     <h3>记录复核</h3><p>在案例底部保存个人笔记。复核标记只存于本浏览器的当前站点，清理站点数据会删除记录。个人复核不改变 Lean 证明。</p>
     <h3>比对新文案</h3><p>在「文案比对」粘贴短句。程序按字词找近似表达，不会自动把新句子翻译成 Lean。没有匹配不能证明一致。</p>

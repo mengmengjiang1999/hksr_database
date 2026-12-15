@@ -20,6 +20,7 @@ DECLS = """SELECT f.name,f.reading,c.kind,
  (SELECT count(*) FROM proof_refs r WHERE r.name=f.name) refs
  FROM proofs f JOIN code c ON f.name=c.name """
 PAGE = 20
+QUESTION = re.compile(r"怎么|怎样|如何|为什么|何时|何处|什么|哪|多少|谁|[吗呢？?]")
 
 
 def catalog(db):
@@ -35,8 +36,23 @@ def cases(db):
 
 
 def related_cases(db, question):
+    terms = set(tokens(question)) if QUESTION.search(question) else set()
+    # A character's name is not evidence about the event. Preserve it for
+    # ranking, but require a topical match for questions about that speaker.
+    topic = question
+    if terms:
+        for (speaker,) in db.execute("""SELECT DISTINCT speaker FROM passages
+                WHERE length(speaker)>=2 AND instr(?,speaker) ORDER BY length(speaker) DESC""",
+                                     (question,)):
+            topic = topic.replace(speaker, " ")
+    topic_terms = set(tokens(topic)) if terms else set()
+
     def score(case):
         parts = [case["title"], *case["keywords"]]
+        if terms:
+            known = set(tokens(" ".join(parts)))
+            if not topic_terms.intersection(known) or len(terms & known) * 2 < len(terms):
+                return 0
         best = max(SequenceMatcher(None, question, part).find_longest_match().size for part in parts)
         if best < 2 or (best == 2 and not any(
                 part in question or question in part for part in parts)):
@@ -45,6 +61,41 @@ def related_cases(db, question):
 
     ranked = [(score(case), case) for case in cases(db)]
     return [case for n, case in sorted(ranked, key=lambda pair: -pair[0]) if n >= 3][:4]
+
+
+def question_form(text):
+    """Normalize a question addressed to a character, retaining its event."""
+    text = re.sub(r"[\s，、。？！,?!]", "", text)
+    text = re.sub(r"^(?:请问|想问一下)", "", text)
+    text = re.sub(r"(?:的呢|的|呢|啊|呀)$", "", text)
+    text = re.sub(r"(?:最初|当初)?是?(?:如何|怎样|怎么)", "怎么", text)
+    text = re.sub(r"怎么(?:出现在|来到|登上|加入|上了?|到)(?:星穹)?列车(?:组|上)?", "怎么上车", text)
+    return text
+
+
+def find_exchange(db, query):
+    """Match a player's question to the named speaker's consecutive replies."""
+    if not QUESTION.search(query):
+        return None
+    form = question_form(query)
+    for row in db.execute("""
+            SELECT q.id, q.text, a.speaker, a.source, a.position
+            FROM passages a JOIN passages q ON q.source=a.source AND q.position=a.position-1
+            WHERE a.kind='dialogue' AND q.kind='dialogue' AND q.speaker=''
+              AND length(a.speaker)>=2 AND instr(?,a.speaker)
+              AND instr(q.text,'你') AND (instr(q.text,'？') OR instr(q.text,'?'))
+            ORDER BY a.id""", (form,)):
+        prompt_id, prompt, speaker, source, start = row
+        if question_form(prompt) != form.replace(speaker, "你", 1):
+            continue
+        replies = []
+        for item in rows(db, PASSAGES + """WHERE p.source=? AND p.position>=?
+                          ORDER BY p.position LIMIT 3""", (source, start)):
+            if item["kind"] != "dialogue" or item["speaker"] != speaker:
+                break
+            replies.append(item)
+        return dict(prompt=by_id(db, [prompt_id])[0], replies=replies)
+    return None
 
 
 def tokens(q):
@@ -80,8 +131,9 @@ def by_id(db, ids):
 def search(db, query, offset=0):
     q = query.strip()
     if not q:
-        return dict(cases=[], passages=[], proofs=[], sources=[], total=0, more=False, mode="literal")
-    matches = related_cases(db, re.sub(r"\s", "", q)) if len(q) > 1 else []
+        return dict(cases=[], exchange=None, passages=[], proofs=[], sources=[], total=0, more=False, mode="literal")
+    exchange = find_exchange(db, q)
+    matches = related_cases(db, re.sub(r"\s", "", q)) if not exchange and len(q) > 1 else []
     focused = [name for case in matches[:1] for name in case["proofs"]]
     sources = rows(db, """SELECT key, title, chapter, kind FROM sources
                    WHERE instr(title,?) OR instr(chapter,?) OR key=? OR key LIKE ?
@@ -101,17 +153,20 @@ def search(db, query, offset=0):
     else:
         mode = "related"
         terms = tokens(q)
-        ids = ranked_ids(db, terms, 160)
         linked = refs_for(db, focused)
+        if exchange:
+            # Expand from actual replies, not guessed biographical facts.
+            linked = [p["id"] for p in exchange["replies"]]
+            terms = tokens(" ".join(p["text"] for p in exchange["replies"]))
+        ids = ranked_ids(db, terms, 160)
         records = by_id(db, list(dict.fromkeys(linked + ids)))
 
-        def score(p):
-            hits = sum(t in p["text"] or t == p["speaker"] for t in terms)
-            return (p["id"] in linked, hits, p["checks"])
-
-        minimum = min(len(terms), max(2, len(terms) // 3))
-        eligible = [p for p in records if p["id"] in linked or score(p)[1] >= minimum]
-        eligible.sort(key=score, reverse=True)
+        hits = {p["id"]: sum(t in p["text"] or t == p["speaker"] for t in terms) for p in records}
+        minimum = 6 if exchange else min(len(terms), max(2, len(terms) // 3))
+        eligible = [p for p in records if p["id"] in linked or hits[p["id"]] >= minimum]
+        # For a matched exchange keep replies in dialogue order, followed by FTS hits.
+        if not exchange:
+            eligible.sort(key=lambda p: (p["id"] in linked, hits[p["id"]], p["checks"]), reverse=True)
         total = len(eligible)
         passages = eligible[offset:offset+PAGE]
     direct = rows(db, DECLS + """WHERE instr(lower(f.name),lower(?)) OR instr(f.reading,?)
@@ -125,7 +180,7 @@ def search(db, query, offset=0):
                       [p["id"] for p in passages])
     featured = [dict(db.execute(DECLS + "WHERE f.name=?", (name,)).fetchone()) for name in focused]
     proofs = {p["name"]: p for p in featured + direct + linked}
-    return dict(cases=matches, sources=sources, passages=passages, proofs=list(proofs.values()),
+    return dict(cases=matches, exchange=exchange, sources=sources, passages=passages, proofs=list(proofs.values()),
                 total=total, more=total > offset + PAGE, mode=mode)
 
 

@@ -110,6 +110,7 @@ details+details,.task+.task,.entry+.entry { border-top:1px solid #eae9e4 }
 .answer,.lead,#manuscript { margin:18px 0; padding:25px 30px }
 .answer { border-top:3px solid #c9a564 }
 .answer h2 { font-size:23px; margin:10px 0 }
+.exchange .link { margin-top:14px }
 .answer p,.lead p,#panel p { line-height:1.96 }
 .related { display:block; padding:0 0 18px; text-align:left }
 .entry { display:flex; width:100%; background:white; text-align:left; flex-direction:column; align-items:stretch; gap:6px; padding:18px 22px; overflow-wrap:anywhere }

@@ -82,6 +82,23 @@ class StoryServerTests(unittest.TestCase):
         self.assertIn(THEOREM, {p["name"] for p in result["proofs"]})
         self.assertIn(1, {p["id"] for p in result["passages"]})
 
+    def test_dialogue_match_needs_subject_and_consecutive_responses(self):
+        with closing(sqlite3.connect(":memory:")) as db:
+            db.row_factory = sqlite3.Row
+            seed(db)
+            db.executemany("UPDATE passages SET speaker=?,text=? WHERE id=?", [
+                ("", "你是怎么找到我的呢？", 3),
+                ("丹恒", "丹恒：跟着脚印。", 4),
+                ("丹恒", "丹恒：就在这里。", 5),
+                ("", "下一步呢？", 6),
+                ("丹恒", "丹恒：继续找。", 7),
+            ])
+            exchange = search.find_exchange(db, "丹恒是如何找到我的？")
+            self.assertEqual(exchange["prompt"]["id"], 3)
+            self.assertEqual([r["id"] for r in exchange["replies"]], [4, 5])
+            self.assertIsNone(search.find_exchange(db, "三月七是如何找到我的？"))
+            self.assertIsNone(search.find_exchange(db, "丹恒是什么时候找到我的？"))
+
     def test_exact_ids_retrieve_cited_passages(self):
         for key, expected in (("q5778L197", {1}), (THEOREM, {1, 2})):
             result = self.query(key)
@@ -164,6 +181,21 @@ class StoryServerTests(unittest.TestCase):
 
 @unittest.skipUnless(index.DATABASE.is_file(), "local story snapshot has not been built")
 class FullStoryServerTests(unittest.TestCase):
+    def test_boarding_question_shows_the_conversation_not_the_stopover_case(self):
+        with TestClient(server.create_app(index.DATABASE)) as client:
+            for question in ("三月七是如何出现在星穹列车上的", "三月七是怎么上车的？", "三月七如何登上星穹列车？"):
+                result = client.get("/api/search", params={"q": question}).json()
+                self.assertEqual(result["cases"], [])
+                exchange = result["exchange"]
+                self.assertEqual(exchange["prompt"]["source"], "mihoyo_wiki:2240")
+                self.assertEqual([r["label"] for r in exchange["replies"]], ["41", "42"])
+                self.assertIn("被列车捞", exchange["replies"][1]["text"])
+                self.assertEqual(result["passages"][:2], exchange["replies"])
+            for question in ("三月七什么时候上车？", "丹恒怎么上车的？", "三月七喜欢吃什么？"):
+                result = client.get("/api/search", params={"q": question}).json()
+                self.assertIsNone(result["exchange"])
+                self.assertEqual(result["cases"], [])
+
     def test_real_questions_reach_reviewed_evidence(self):
         with TestClient(server.create_app(index.DATABASE)) as client:
             for query, case_id in (("阿格莱雅什么时候死的", "aglaea"), ("星和穹", "avatar"),
