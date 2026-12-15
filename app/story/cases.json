@@ -1,0 +1,413 @@
+[
+  {
+    "id": "aglaea",
+    "title": "阿格莱雅的卒年和第三次围城对得上吗？",
+    "status": "candidate",
+    "summary": "碑文记载阿格莱雅卒于光历4029年。从凯撒遇刺起算五十年，围城在4010年，早了19年，若改从隔离后的谈话起算，则在4210年，晚了181年。",
+    "assumptions": [
+      "围城与碑文说的是同一轮回中同一人的同一次死亡。",
+      "碑文年份与年距都准确，五十年只考虑这两个起点。",
+      "第二种算法假设隔离始于光历3960年。"
+    ],
+    "keywords": [
+      "阿格莱雅什么时候死的",
+      "死亡时间",
+      "卒年",
+      "碑文",
+      "第三次围城",
+      "翁法罗斯",
+      "凯撒遇刺",
+      "光历4029年",
+      "4010",
+      "4210"
+    ],
+    "proofs": [
+      "StarRail.AmphoreusSeaChecks.no_shared_siege_date",
+      "StarRail.AmphoreusSeaChecks.siege_intervals",
+      "StarRail.AmphoreusSeaChecks.alternative_interval"
+    ]
+  },
+  {
+    "id": "auction",
+    "title": "不要钱挑战的拍卖账上为何差了26亿？",
+    "status": "candidate",
+    "summary": "第二晚还剩135亿信用点，扣掉27亿和8亿两笔成交款应剩100亿，开拓者却报出74亿，差了26亿。最后一笔成交价恰好是74亿。",
+    "assumptions": [
+      "三笔成交款和所报余额都属于同一场挑战的同一账户。",
+      "只有在报出74亿前没有其他净收支时，才构成账面矛盾。"
+    ],
+    "keywords": [
+      "不要钱挑战",
+      "亏成首富",
+      "拍卖会",
+      "信用点",
+      "26亿",
+      "二十六亿",
+      "135亿",
+      "74亿",
+      "109亿",
+      "钱去哪了",
+      "余额差额"
+    ],
+    "proofs": [
+      "StarRail.CityChallenge4Checks.second_day_balance_leaves_an_unexplained_gap",
+      "StarRail.CityChallenge4Checks.no_other_net_change_would_be_inconsistent",
+      "StarRail.CityChallenge4Checks.final_bid_and_price_equal_the_reported_remainder",
+      "StarRail.CityChallenge4Checks.the_three_sales_total_ten_point_nine_billion"
+    ]
+  },
+  {
+    "id": "avatar",
+    "title": "星和穹是两个人，还是同一开拓者的形象？",
+    "status": "compatible",
+    "summary": "按玩家形象规则，少女载体和少年载体都指向同一位开拓者。选定后，罗浮的称呼和黄泉初梦中的两种回忆都跟随这一选择。",
+    "assumptions": [
+      "同一次游玩以空间站首次启用时选定的形象为准，之后保持固定。",
+      "黄泉回忆中，少女载体对应并肩而立，少年载体对应刀剑相向。"
+    ],
+    "keywords": [
+      "星和穹",
+      "主角",
+      "开拓者",
+      "玩家形象",
+      "少女载体",
+      "少年载体",
+      "性别选择",
+      "换形象",
+      "空间站",
+      "黄泉",
+      "初梦"
+    ],
+    "proofs": [
+      "StarRail.PenaconyArrivalChecks.one_trailblazer_after_selection",
+      "StarRail.PenaconyArrivalChecks.same_avatar_in_luofu_and_dream",
+      "StarRail.PenaconyArrivalChecks.common_reminder_distinct_memories",
+      "StarRail.PenaconyArrivalChecks.station_variants_exclusive"
+    ]
+  },
+  {
+    "id": "march",
+    "title": "景元说舰上全是云骑，那三月七呢？",
+    "status": "conditional",
+    "summary": "若景元只指登记观众，未登记的参赛或安保来客可以在场。若指舰上所有人，还得证实三月七当时在舰且并非云骑，才能判定冲突。",
+    "assumptions": [
+      "核对“全员”指舰上所有人还是登记观众。",
+      "另找证据核对三月七当时的位置和身份。"
+    ],
+    "keywords": [
+      "三月七",
+      "景元",
+      "全员云骑",
+      "云骑军",
+      "演武仪典",
+      "观众",
+      "罗浮",
+      "竞锋舰"
+    ],
+    "proofs": [
+      "StarRail.WardanceB13Checks.literal_all_personnel_reading_conflicts_only_with_explicit_outside_role_bridge",
+      "StarRail.WardanceB13Checks.registered_audience_reading_allows_nonregistered_guarding_guest",
+      "StarRail.WardanceB13Checks.audience_reading_only_types_registered_audience_slots"
+    ]
+  },
+  {
+    "id": "warming",
+    "title": "雅利洛已经回暖，为什么仍不宜居？",
+    "status": "compatible",
+    "summary": "平均气温回升与当前仍不宜居可以同时成立。仅凭平均值的变化，推不出每个地方都升温，更推不出气温已经达到宜居水平。",
+    "assumptions": [
+      "区分平均气温的变化和当地的实际温度。",
+      "判断是否已宜居还需要温度数值及宜居条件。"
+    ],
+    "keywords": [
+      "雅利洛",
+      "贝洛伯格",
+      "回暖",
+      "平均气温",
+      "升温",
+      "温度",
+      "寒潮",
+      "恢复宜居"
+    ],
+    "proofs": [
+      "StarRail.Market1Checks.warming_and_not_yet_habitable_can_coexist"
+    ]
+  },
+  {
+    "id": "success",
+    "title": "雅利洛接受公司扶持的成功率是63%吗？",
+    "status": "conditional",
+    "summary": "63%是公司技术扶持项目的总体统计，托帕经手的项目成功率超过八成。两组数据都无法单独确定雅利洛这一个项目的成功概率。",
+    "assumptions": [
+      "核对两个统计口径分别包含哪些项目。",
+      "用历史比例估计雅利洛的概率，还要说明项目为何可比。"
+    ],
+    "keywords": [
+      "雅利洛",
+      "托帕",
+      "公司",
+      "技术扶持",
+      "项目成功率",
+      "63%",
+      "百分之六十三",
+      "八成",
+      "80%",
+      "概率"
+    ],
+    "proofs": [
+      "StarRail.Market3Checks.aggregate_does_not_fix_this_world_probability",
+      "StarRail.Market3Checks.reported_statistic_is_aggregate"
+    ]
+  },
+  {
+    "id": "rate",
+    "title": "每系统时花5.62亿能花完135亿吗？",
+    "status": "candidate",
+    "summary": "135亿平摊到24个系统时，每系统时应花5.625亿。若严格按口播的5.62亿计算，合计134.88亿，还剩1200万信用点。",
+    "assumptions": [
+      "用同一场不要钱挑战第二晚的余额和剩余时长计算。",
+      "核对口播是精确均速还是省略尾数的近似值。"
+    ],
+    "keywords": [
+      "不要钱挑战",
+      "亏成首富",
+      "口播",
+      "均速",
+      "每小时",
+      "平均花费",
+      "系统时",
+      "5.62亿",
+      "5.625亿",
+      "135亿",
+      "1200万",
+      "一千二百万"
+    ],
+    "proofs": [
+      "StarRail.CityChallenge3Checks.repeating_the_announced_rate_for_twenty_four_units_falls_short",
+      "StarRail.CityChallenge3Checks.the_second_evening_reconciles_with_the_original_target"
+    ]
+  },
+  {
+    "id": "tie",
+    "title": "赛车并列夺冠，押不同队能一起赢吗？",
+    "status": "conditional",
+    "summary": "两队并列冠军，两人各押一队，若押中任一冠军就算赢，两人都中。若要猜中完整赛果，两张单队票都没中。",
+    "assumptions": [
+      "先核对同步冲线时的排名规则。",
+      "再核对竞猜要求押中一支冠军队，还是猜中全部冠军。"
+    ],
+    "keywords": [
+      "不要钱挑战",
+      "并列冠军",
+      "全员冠军",
+      "同步冲线",
+      "竞猜",
+      "赛车",
+      "押注",
+      "一起赢",
+      "同时获胜"
+    ],
+    "proofs": [
+      "StarRail.CityChallenge6Checks.membership_scoring_permits_a_shared_win",
+      "StarRail.CityChallenge6Checks.exact_result_scoring_can_explain_the_verdict",
+      "StarRail.CityChallenge6Checks.simultaneous_finish_needs_a_ranking_rule"
+    ]
+  },
+  {
+    "id": "vacancy",
+    "title": "归寂获永久权柄后，欢愉为何还能无主？",
+    "status": "candidate",
+    "summary": "若永久授予意味着归寂从此必须持续主宰欢愉，后来无主就有冲突。若只表示授予没有到期日，后来无主仍说得通。",
+    "assumptions": [
+      "采纳虚照所述的临界时刻获奖和此后无主两项陈述。",
+      "两项陈述指向同一权柄，归寂仍在可能的主宰者之列。",
+      "核对永久是否排除一切中途终止的情形。"
+    ],
+    "keywords": [
+      "归寂",
+      "虚照",
+      "欢愉星神",
+      "幻月游戏",
+      "永久授予",
+      "永久权柄",
+      "命途无主",
+      "主宰",
+      "第五魔术"
+    ],
+    "proofs": [
+      "StarRail.PlanarcadiaCircus4Checks.permanent_award_and_later_vacancy_conflict_under_uninterrupted_rule",
+      "StarRail.PlanarcadiaCircus4Checks.a_grant_without_a_timer_can_precede_a_vacancy",
+      "StarRail.PlanarcadiaCircus4Checks.the_earlier_announcement_and_the_reveal_agree"
+    ]
+  },
+  {
+    "id": "maze",
+    "title": "迷宫只有一个解，怎么又有第二条路？",
+    "status": "compatible",
+    "summary": "原沙盘只有一解，加入两人后的沙盘可以有两条解法。即使两条路通往同一出口，路线也可以不同。",
+    "assumptions": [
+      "分别计算改动前和改动后的沙盘。",
+      "判断两条解法是否相同要比较路线，不能只看终点。"
+    ],
+    "keywords": [
+      "狐斋志异",
+      "犀照",
+      "迷宫",
+      "沙盘",
+      "唯一解",
+      "第二条路",
+      "两条路线",
+      "同一出口",
+      "桂乃芬"
+    ],
+    "proofs": [
+      "StarRail.Fox5Checks.different_configurations_allow_one_and_two_solutions",
+      "StarRail.Fox5Checks.old_and_modified_maze_require_distinct_configurations",
+      "StarRail.Fox5Checks.same_exit_does_not_make_routes_identical"
+    ]
+  },
+  {
+    "id": "hotel",
+    "title": "匹诺康尼怎么既是监狱星又是豪华酒店？",
+    "status": "compatible",
+    "summary": "把智库记载的监狱星和姬子所说的公司边陲监狱放在过去，帕姆所说的豪华酒店放在现在，三种说法可以同时成立。",
+    "assumptions": [
+      "暂把智库记载的年代和姬子提到的数千年前视为同一时期。",
+      "这三段描述无法确定用途改变的具体年份。"
+    ],
+    "keywords": [
+      "匹诺康尼",
+      "监狱星",
+      "豪华酒店",
+      "公司边陲监狱",
+      "智库",
+      "姬子",
+      "帕姆",
+      "历史沿革"
+    ],
+    "proofs": [
+      "StarRail.PenaconyArrivalChecks.prison_and_hotel_in_different_eras"
+    ]
+  },
+  {
+    "id": "memory",
+    "title": "黄泉说会遗忘，开拓者为何醒后还记得？",
+    "status": "conditional",
+    "summary": "若黄泉预言醒来立刻忘掉全部梦境，真实的醒后回忆就与预言冲突。若遗忘发生在回答之后，刚醒时还记得就说得通。",
+    "assumptions": [
+      "采纳预言，并确认玩家选中了讲述梦境的回答。",
+      "这句回答要能证明当时确实记得至少一件梦中经历。"
+    ],
+    "keywords": [
+      "黄泉",
+      "匹诺康尼",
+      "初梦",
+      "醒来",
+      "忘记",
+      "遗忘",
+      "开拓者",
+      "记得梦境",
+      "预言"
+    ],
+    "proofs": [
+      "StarRail.PenaconyArrivalChecks.instant_total_forgetting_conflicts_with_recall",
+      "StarRail.PenaconyArrivalChecks.immediate_recall_and_later_forgetting"
+    ]
+  },
+  {
+    "id": "hunger",
+    "title": "贪饕从未满足，还是在太初满足过一次？",
+    "status": "candidate",
+    "summary": "归寂的骰称贪饕从未满足，虚照却说太初那次是首次也是末次满足。若双方说的是同一对象、同一段历史里的同一种满足，两说冲突。",
+    "assumptions": [
+      "选全旧时恩怨相关问答，并采纳双方的说法。",
+      "贪饕与奥博洛斯指向同一对象，所说的过往包括太初。",
+      "通过理解得到的满足也要算在内。"
+    ],
+    "keywords": [
+      "贪饕",
+      "奥博洛斯",
+      "归寂的骰",
+      "虚照",
+      "从未满足",
+      "太初",
+      "首次满足",
+      "最后一次满足"
+    ],
+    "proofs": [
+      "StarRail.PlanarcadiaBeast4Checks.satiety_conflict_requires_common_history_and_meaning"
+    ]
+  },
+  {
+    "id": "fields",
+    "title": "开拓者所在的地方是稻田还是麦田？",
+    "status": "conditional",
+    "summary": "《创世凯歌》正文写稻田，梗概写麦田。要判定冲突，还需确认两段讲的是同一时刻，开拓者只能在一处，且两个名称确实指向不同地点。",
+    "assumptions": [
+      "同时采纳正文和梗概对开拓者位置的描述。",
+      "核对两段的场景、时间和地点指称。"
+    ],
+    "keywords": [
+      "创世凯歌",
+      "翁法罗斯",
+      "稻田",
+      "麦田",
+      "田地",
+      "正文",
+      "梗概",
+      "开拓者在哪里"
+    ],
+    "proofs": [
+      "StarRail.HeroStatue2Checks.rice_and_wheat_wordings_alone_do_not_force_a_contradiction",
+      "StarRail.HeroStatue2Checks.a_field_conflict_needs_same_scene_unique_place_and_distinct_names"
+    ]
+  },
+  {
+    "id": "departure",
+    "title": "列车在雅利洛无限期停靠就是永远不走吗？",
+    "status": "compatible",
+    "summary": "原计划停靠7天，后来不再确定离站日期，列车仍可能在有限时间后离开。即使障碍已经清除，也推不出列车一定立刻出发。",
+    "assumptions": [
+      "区分计划中的离站日期与实际离站事件。",
+      "清障是继续旅程的必要条件，单凭这条规则无法确定出发日期。"
+    ],
+    "keywords": [
+      "星穹列车",
+      "雅利洛",
+      "无限期停靠",
+      "永久停留",
+      "七天",
+      "7天",
+      "清障",
+      "离站时间"
+    ],
+    "proofs": [
+      "StarRail.JariloChecks.indefinite_plan_does_not_imply_permanent_stay",
+      "StarRail.JariloChecks.clearing_does_not_force_departure"
+    ]
+  },
+  {
+    "id": "cipher",
+    "title": "乱破解开舱门密码究竟用了几个系统时？",
+    "status": "conditional",
+    "summary": "乱破的追忆里同时出现“不到两个系统时”和“两个系统时”。若说的是同一次解密，只有把后者理解为精确值才会冲突。",
+    "assumptions": [
+      "核对两段是否从同一起点算到同一终点。",
+      "核对口语中的两个系统时是否允许近似。"
+    ],
+    "keywords": [
+      "乱破",
+      "踏猴尾",
+      "解密",
+      "解舱密码",
+      "两个系统时",
+      "不到两小时",
+      "约数",
+      "耗时"
+    ],
+    "proofs": [
+      "StarRail.PenaconyBanana6Checks.precise_two_hours_conflicts_with_under_two_only_if_same_duration",
+      "StarRail.PenaconyBanana6Checks.approximate_two_center_does_not_force_actual_two"
+    ]
+  }
+]
